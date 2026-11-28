@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-28T15:06:03.389Z",
- "lastAttempt": "2026-11-28T15:06:03.389Z",
+ "updatedAt": "2026-11-28T16:06:08.392Z",
+ "lastAttempt": "2026-11-28T16:06:08.392Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -55,6 +55,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-28T05:19:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "スマート農業は「数百万円」からしか始められないのか｜北海道むかわ町、LINEと生成AIの100ha農場を訪ねて",
    "link": "https://note.com/team_mirai_jp/n/n4d942497ef29",
    "date": "2026-11-27T23:00:15.000Z",
@@ -82,17 +93,6 @@
    "thumb": "https://i2.ytimg.com/vi/19RTp_BQrAc/hqdefault.jpg",
    "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼国会",
    "firstSeen": "2026-11-26T10:06:05.047Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-27T20:21:30.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "ＳＮＳ向け動画費用３年前の２・６倍、有権者の支持狙い各党注力…所属議員に発信方法教える研修も",
@@ -1079,7 +1079,7 @@
   },
   {
    "title": "文科相問責決議案、２７日に採決 与野党、過半数獲得へ攻防",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SdW5lM3lIYjZEMlpHLUo0aEtnNXNIZXJSejBYVlNFeU9YSWxlME5vS25iTU05Zi1saVFHUFRxOFpMWVctNVZTaHR3MkFnQTh3a1Fz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50MG5SNzZlc0JUeWVFcktZdWNWc1BDcHN3WGo0T0dSdTN4TmlHblRicEFWcnQtZ3hTS0NuY0hnaEU5QVRZWmVZLUJFVVRHSlF3SExmcHg5bWFlNDloazlHOUY3Qlo?oc=5",
    "date": "2026-11-25T10:03:54.000Z",
    "type": "media",
    "kind": "article",
