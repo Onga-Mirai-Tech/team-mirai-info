@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-11-28T16:06:08.392Z",
- "lastAttempt": "2026-11-28T16:06:08.392Z",
+ "updatedAt": "2026-11-28T17:06:03.331Z",
+ "lastAttempt": "2026-11-28T17:06:03.331Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-28T14:19:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "専門家の「焦ってください」の理由 #サイバー攻撃 #チームみらい",
    "link": "https://www.youtube.com/shorts/y4FqmmJkoEU",
@@ -52,17 +63,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T20:06:18.181Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-28T05:19:38.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -1079,7 +1079,7 @@
   },
   {
    "title": "文科相問責決議案、２７日に採決 与野党、過半数獲得へ攻防",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50MG5SNzZlc0JUeWVFcktZdWNWc1BDcHN3WGo0T0dSdTN4TmlHblRicEFWcnQtZ3hTS0NuY0hnaEU5QVRZWmVZLUJFVVRHSlF3SExmcHg5bWFlNDloazlHOUY3Qlo?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SdW5lM3lIYjZEMlpHLUo0aEtnNXNIZXJSejBYVlNFeU9YSWxlME5vS25iTU05Zi1saVFHUFRxOFpMWVctNVZTaHR3MkFnQTh3a1Fz?oc=5",
    "date": "2026-11-25T10:03:54.000Z",
    "type": "media",
    "kind": "article",
