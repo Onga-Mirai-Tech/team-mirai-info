@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T22:06:04.013Z",
- "lastAttempt": "2026-11-29T22:06:04.013Z",
+ "updatedAt": "2026-11-29T23:06:03.469Z",
+ "lastAttempt": "2026-11-29T23:06:03.469Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -19,6 +19,17 @@
    "firstSeen": "2026-11-29T12:37:03.192Z"
   },
   {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-29T10:44:44.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
+   "mention": "body"
+  },
+  {
    "title": "高市内閣支持2ポイント低下60% 関文科相の任命「不適切」64%",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84VFJmS1VLOThkWHE1MktSSXhYNVZnVVI4YnF2NWdXb0tTOHdLMHZCMEZUWldCSWY1SzNYMGZ0OXowRGNtQkZtd04xek9EaUZMMkZMZkFJSW5tWHpQZUdMYmdLZEJLQjBPWndoMA?oc=5",
    "date": "2026-11-29T10:00:00.000Z",
@@ -27,17 +38,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-11-29T10:06:04.848Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-29T10:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
@@ -66,6 +66,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-29T02:51:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "月間のサイバー攻撃 過去最多に",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
    "date": "2026-11-29T02:49:32.000Z",
@@ -74,17 +85,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T20:06:18.181Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-29T01:53:30.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
