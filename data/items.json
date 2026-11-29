@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-11-29T03:06:03.279Z",
- "lastAttempt": "2026-11-29T03:06:03.279Z",
+ "updatedAt": "2026-11-29T04:06:03.295Z",
+ "lastAttempt": "2026-11-29T04:06:03.295Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "消費税減税関連法案 与党 成立へ協力を 野党 負担増など懸念",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91V1hoTHNjQnJZWHZvRHVJLXg3TFhnLWctb1BQTDR4Tl9FMUdOUE9yTGRNN3FTZmdaWjRtNmVkYm1xbzF4ckU3OWhfNF9xeF91ekExNlJyTXVCb0NzOHNz?oc=5",
+   "date": "2026-11-29T03:12:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-11-29T04:06:03.295Z",
+   "mention": "body"
+  },
   {
    "title": "専門家の「焦ってください」の理由 #サイバー攻撃 #チームみらい",
    "link": "https://www.youtube.com/shorts/y4FqmmJkoEU",
@@ -57,7 +68,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-28T05:12:08.000Z",
+   "date": "2026-11-28T05:12:12.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
