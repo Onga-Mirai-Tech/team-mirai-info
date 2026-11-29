@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T08:06:08.030Z",
- "lastAttempt": "2026-11-29T08:06:08.030Z",
+ "updatedAt": "2026-11-29T09:06:04.312Z",
+ "lastAttempt": "2026-11-29T09:06:04.312Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -30,17 +30,6 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-28T12:08:42.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "専門家の「焦ってください」の理由 #サイバー攻撃 #チームみらい",
    "link": "https://www.youtube.com/shorts/y4FqmmJkoEU",
    "date": "2026-11-28T10:26:15.000Z",
@@ -53,6 +42,17 @@
    "thumb": "https://i2.ytimg.com/vi/y4FqmmJkoEU/hqdefault.jpg",
    "description": "AI時代の日本のサイバー対策について、セキュリティリサーチャー・瀬治山豊氏に #安野貴博 が聞いたインタビューの後編をお届けします。",
    "firstSeen": "2026-11-28T11:06:05.794Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-28T09:06:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "【サイバー犯罪の今】サイバー版「耐震基準」？AI時代に企業と国が打つべき手をセキュリティリサーチャー・瀬治山豊氏に聞く【後編】#チームみらい #安野貴博",
