@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T14:06:04.614Z",
- "lastAttempt": "2026-11-29T14:06:04.614Z",
+ "updatedAt": "2026-11-29T15:06:03.925Z",
+ "lastAttempt": "2026-11-29T15:06:03.925Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -27,6 +27,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-11-29T10:06:04.848Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-29T10:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
@@ -650,17 +661,6 @@
    "source": "東京新聞",
    "mediaId": "tokyo",
    "firstSeen": "2026-11-26T12:06:03.728Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-26T08:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
