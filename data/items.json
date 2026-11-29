@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-11-29T10:06:04.848Z",
- "lastAttempt": "2026-11-29T10:06:04.848Z",
+ "updatedAt": "2026-11-29T11:06:02.108Z",
+ "lastAttempt": "2026-11-29T11:06:02.108Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-29T10:37:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
+   "mention": "body"
+  },
   {
    "title": "高市内閣支持2ポイント低下60% 関文科相の任命「不適切」64%",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84VFJmS1VLOThkWHE1MktSSXhYNVZnVVI4YnF2NWdXb0tTOHdLMHZCMEZUWldCSWY1SzNYMGZ0OXowRGNtQkZtd04xek9EaUZMMkZMZkFJSW5tWHpQZUdMYmdLZEJLQjBPWndoMA?oc=5",
@@ -43,7 +54,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-28T14:05:28.000Z",
+   "date": "2026-11-28T15:05:16.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
