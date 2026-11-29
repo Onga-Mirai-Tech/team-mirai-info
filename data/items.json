@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T20:06:05.372Z",
- "lastAttempt": "2026-11-29T20:06:05.372Z",
+ "updatedAt": "2026-11-29T20:55:08.987Z",
+ "lastAttempt": "2026-11-29T20:55:08.987Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -30,6 +30,17 @@
    "mention": "body"
   },
   {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-29T10:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
+   "mention": "body"
+  },
+  {
    "title": "なぜサイバー攻撃が増えたの？ #チームみらい",
    "link": "https://www.youtube.com/shorts/EjgQoNvrIpc",
    "date": "2026-11-29T07:49:47.000Z",
@@ -55,25 +66,25 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-28T23:57:05.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "月間のサイバー攻撃 過去最多に",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-11-28T23:49:32.000Z",
+   "date": "2026-11-29T01:19:32.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T20:06:18.181Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-29T01:17:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -327,17 +338,6 @@
    "source": "朝日新聞",
    "mediaId": "asahi",
    "firstSeen": "2026-11-27T09:06:05.182Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-27T08:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
