@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T07:06:04.956Z",
- "lastAttempt": "2026-11-30T07:06:04.956Z",
+ "updatedAt": "2026-11-30T08:06:03.878Z",
+ "lastAttempt": "2026-11-30T08:06:03.878Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -68,7 +68,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-29T08:36:32.000Z",
+   "date": "2026-11-29T09:34:39.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -161,6 +161,17 @@
    "thumb": "https://i1.ytimg.com/vi/tx6dQFizuNI/hqdefault.jpg",
    "description": "セキュリティリサーチャーの瀬治山豊さんに安野貴博が聞く、AIで激変するサイバー攻撃への対策【後編】 ▷ AIで政治はどう変わる？｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_",
    "firstSeen": "2026-11-28T09:06:15.742Z"
+  },
+  {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-28T08:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
+   "mention": "body"
   },
   {
    "title": "日曜サロン【榛葉賀津也（国民民主幹事長）…「国会停滞させた罪は大きい」】",
@@ -385,17 +396,6 @@
    "source": "朝日新聞",
    "mediaId": "asahi",
    "firstSeen": "2026-11-27T09:06:05.182Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-27T08:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
