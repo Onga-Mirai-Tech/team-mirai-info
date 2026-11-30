@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T14:06:10.811Z",
- "lastAttempt": "2026-11-30T14:06:10.811Z",
+ "updatedAt": "2026-11-30T14:29:38.247Z",
+ "lastAttempt": "2026-11-30T14:29:38.247Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -178,6 +178,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T13:06:09.966Z",
+   "mention": "body"
+  },
+  {
+   "title": "“二刀流”吉井和哉「張り詰めていたものが…」と自身の変化を明かす",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wQ0ZkVUVLa2NYc1RMekN1S3BkcGxGalZrbU9GTHJlSFVoRjkta0RscmJnZ0d0MUpSUFpYLTB1NHNHQTFIRXNuc0ZSb1UxZ2JLZlFTNmxxMkVRVUU3d0dMRmhfcnQwM1g3djg5NzRRUFg?oc=5",
+   "date": "2026-11-30T10:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:29:38.247Z",
    "mention": "body"
   },
   {
@@ -577,6 +588,17 @@
    "mention": "body"
   },
   {
+   "title": "アメリカ・カナダニュース一覧",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01Ny1XRnBjMWMtdjZ1a2VlVWZzY3NxQlBwZ0w2ZV9oTTluUUl2QVUzTXpzUHBKdUsyaUF4NkVkMHFXeWVGSG1IMnVjMUpZeVlTbnR5SWlpSXl0bWRQdzZlZkNmTm4?oc=5",
+   "date": "2026-11-30T07:05:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T10:06:11.737Z",
+   "mention": "body"
+  },
+  {
    "title": "玉袋筋太郎、妻との別居生活をつづった著書発売へ「オレの『生き恥』しか書いてない」",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrODhmdXh2bTI1cmlMQ1VGbHA5bXJ4NzFHN3ItN3ZQQ3B3S0NoMVpibUU5NXNab1h1clplaDJxUFZxU3JuREt0RXVSZDEwRGhsMUVOUHpRSHZKMldYLUdqX1dGcTFNRXdxNk91cm9ack0?oc=5",
    "date": "2026-11-30T06:59:00.000Z",
@@ -739,17 +761,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T12:06:13.576Z",
-   "mention": "body"
-  },
-  {
-   "title": "アメリカ・カナダニュース一覧",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01Ny1XRnBjMWMtdjZ1a2VlVWZzY3NxQlBwZ0w2ZV9oTTluUUl2QVUzTXpzUHBKdUsyaUF4NkVkMHFXeWVGSG1IMnVjMUpZeVlTbnR5SWlpSXl0bWRQdzZlZkNmTm4?oc=5",
-   "date": "2026-11-30T04:10:51.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-30T10:06:11.737Z",
    "mention": "body"
   },
   {
@@ -1017,6 +1028,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T12:06:13.576Z",
+   "mention": "body"
+  },
+  {
+   "title": "交番に出頭の32歳男を逮捕 三軒茶屋駅近くで男性殴られ死亡 「口論になり手が出た」",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xV0p2anhPMVp1MVJMU3JHbk5UMWNWVk5Ra3EwWllvMjFoTjUxUENKRzBVaGhRcGRwM1Z6QWJUTmowUXhwTU83c3gxUnNMMUVRZFdkZDdtRFRkdUNHNi11UHJJVWxKekVXQmNSN28za3hadw?oc=5",
+   "date": "2026-11-30T01:58:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:29:38.247Z",
    "mention": "body"
   },
   {
@@ -1317,17 +1339,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T12:06:13.576Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-29T10:44:44.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
@@ -1840,6 +1851,17 @@
    "mention": "body"
   },
   {
+   "title": "“危険な大波”ペットと飼い主が… 桟橋が崩落“高さ9m”も アメリカ・オレゴン州",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wMWtGZ3dpSDV6eW9uOHBaeW5PV0xNSGNjLTlYYm4wTnZ5MHVWUjZiclhqUjBWVlJMZzd1OWt1MlJzSjNqd0NlMUI5YnI3VTFHRWlZR3Vyc2s5OUJxLW5SZ2g2eHp6cV96Njl3dTE4WEFZYVR0TGNRaGR3?oc=5",
+   "date": "2026-11-27T09:28:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:29:38.247Z",
+   "mention": "body"
+  },
+  {
    "title": "「“2億円”無駄に」新庁舎どうなる 有名建築家に設計依頼も… 北海道八雲町",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oaDI2bGZLWUJpQ0lqMXAtUGhhOEctdjdLRmpjVGVab3IzRWxRYlFJZGxsUzliMG41amFQSHdjcGJudHlVMHZYTk4xejVIa3V6QUk2eHVqQVZVSjVsUEJFUWltN1Azak1Ia3hnMnk2Vnk2dw?oc=5",
    "date": "2026-11-27T09:23:08.000Z",
@@ -1884,6 +1906,17 @@
    "mention": "body"
   },
   {
+   "title": "【速報】関文科大臣、問責決議案の否決を受け「丁寧に説明を重ねてまいりたい」",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FeUhMVFhxNXZQNnZQQ1FYa0UzV3h6OW96LURGTjYyb3hVSG43SHdmVEYxbk1rYlBkOTZXV1k4Njdhdjh5dDkyMmZ2NUtsUGxlcVNaSmhoZWhmVmtpQ1BEN2N5clZVamNNWXNXMDVrYlA5QQ?oc=5",
+   "date": "2026-11-27T08:37:52.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:29:38.247Z",
+   "mention": "body"
+  },
+  {
    "title": "【まとめてわかる】政治資金収支報告書を公表 2025年の特徴は？",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByUFF6eEFrY2F4UHJFbi0tVFhFSm44YW02dzNJakVTcEluYVQyX3NzS0VrM1pYUi0yMWV3RE1jUnd1aUZXc3R0ZjV3LU9waDRIOTZwcW9Ra0U2MXN1NVBycEgzdzZaNzA?oc=5",
    "date": "2026-11-27T08:01:00.000Z",
@@ -1892,6 +1925,17 @@
    "source": "朝日新聞",
    "mediaId": "asahi",
    "firstSeen": "2026-11-27T09:06:05.182Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-27T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
@@ -2093,6 +2137,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T13:06:09.966Z",
+   "mention": "body"
+  },
+  {
+   "title": "マンションで男性刺される 逮捕の女「殺そうと思って刺した」 名古屋",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyVzNhNlhSMTJwX3hRT19rOGRmNkU5R0Z6QVFpN09wWXBNZUx4NzNTb296STJOZ0hkYmw4eldOZDY2Wkh1RU80TUVQVXlPSWk0d3pjSE9hcnowNnE3cDNKWmc0aThyYk9SS0x4Y1U4T3QzQQ?oc=5",
+   "date": "2026-11-26T21:01:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:29:38.247Z",
    "mention": "body"
   },
   {
