@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T21:06:04.396Z",
- "lastAttempt": "2026-11-30T21:06:04.396Z",
+ "updatedAt": "2026-11-30T22:06:08.138Z",
+ "lastAttempt": "2026-11-30T22:06:08.138Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -3166,6 +3166,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-11-26T05:06:03.973Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】関文科大臣の問責決議案提出へ 参院野党6党、週内にも 自民内から辞任求める声",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5teXdlbFktOWp5YVd1LUtsNzZjRTlYYzM0TnpiV0UyVFI5eXV6VkJLN1ZiTDFNdVZDbV9zaEJCSVM1Ry1XQWZSSzJWSUNkbnVZRk5mQnY2dDJvbElnNloxTVhJZFgySmwxZTZBLVdMOXZPbUVJUk9sMWpkTC0?oc=5",
+   "date": "2026-11-25T02:27:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T22:06:08.138Z",
    "mention": "body"
   },
   {
