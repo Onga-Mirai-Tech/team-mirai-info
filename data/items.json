@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-11-30T19:06:09.659Z",
- "lastAttempt": "2026-11-30T19:06:09.659Z",
+ "updatedAt": "2026-11-30T20:06:05.269Z",
+ "lastAttempt": "2026-11-30T20:06:05.269Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "衆議院の比例代表「31議席」削減法案が特別委員会で可決 議席配分「修正サン・ラグ式」に変更など盛り込む きょうにも衆院通過へ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BUmhBNTI0MjExWnhxVjVVZlFGRC1CdXNZYk1jcWxHX2c5MUNHa29lclQ0VmNJaVdEUENNdDY4Wk1wdTg4ZUVPd0Y1ejd0SF9QRjdiT0hTMFpaNHYxbTVYS2VyMWlCV1ZzN3czei1hQTZMZnhx?oc=5",
+   "date": "2026-11-30T19:34:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-11-30T20:06:05.269Z",
+   "mention": "body"
+  },
   {
    "title": "衆院選挙制度改革：定数削減 特別委可決 きょう衆院通過、参院へ",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RkpwcTJKcmhyN1V6NEQ3NE9ZemxnLThnWGFWZ1M5TVdfY051dG9RUnYyTzk4MER6RG9ZWms5c2FPdWxvV2kxeG9McXJKLUhuQWFpV0pFWVVfYU1yREdzRzNGb3VMdS1M?oc=5",
@@ -523,8 +534,8 @@
   },
   {
    "title": "【速報】衆院比例定数「31議席」削減法案が衆院・政治改革特別委で可決 自民・維新の与党と国民民主の賛成多数 中国・四国ブロック統合など盛り込む",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jQ0tjNmZTU2lsdHJqVHZOb2lsQ2NISndfUmVtT0RkRnk5aWpRWVVxOEExSTU5Q2tiMERtc0Q1eUpqSmpCVC1sRVl2VzluN09CM2ZVYnpHdFFjUkVxUkpMZmhEVFRNVmtfUkN6cnp5VDVSTkZH?oc=5",
-   "date": "2026-11-30T08:50:40.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSY0E2SEpWTkcteVRhbjRFVTZ5MktQWU8zbThPU2E3TmRub2xzVXF3LW9vWUNzOFFkMHBHTVZaOGdDVnJyZUVLdjRJSThBdlozSXF2MjI1eVhMSnY2cjlWdg?oc=5",
+   "date": "2026-11-30T08:50:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "TBS",
@@ -585,6 +596,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-11-30T11:06:11.461Z",
+   "mention": "body"
+  },
+  {
+   "title": "定数削減法案 衆院特別委で可決 自民・維新・国民が賛成 | NHKニュース | 衆議院、国会",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lZVBSYzlFT0hXM0FmeTlQRWxOVk84QTNNSkdLY0RMR2N5UmVwaUxhcHRPS0dLbWRuRDBQMVo2Y2dJSmU4RnZRUlpMVFJ3cGtTMENTUnNwU2dMYkdZSkdN?oc=5",
+   "date": "2026-11-30T07:56:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-11-30T20:06:05.269Z",
    "mention": "body"
   },
   {
