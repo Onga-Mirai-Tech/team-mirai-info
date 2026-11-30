@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T13:06:09.966Z",
- "lastAttempt": "2026-11-30T13:06:09.966Z",
+ "updatedAt": "2026-11-30T14:06:10.811Z",
+ "lastAttempt": "2026-11-30T14:06:10.811Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -13,6 +13,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T13:06:09.966Z",
+   "mention": "body"
+  },
+  {
+   "title": "“第3子に1000万円”は「1つの考え」と軌道修正 自民・鈴木幹事長",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tOHZ3UWtTSGp4TE8zUzVHak9QcTNFanFYeElMb2JHcUoyMldpYUpWMDJlVVh6NjdHTkpkYjItMVlydEp6SUVBSS15X083U05KTHhSM3BJMXAtWS1PX014X2dZUXRPSnlVR2lNYjI5T1FFTmc?oc=5",
+   "date": "2026-11-30T12:43:12.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
    "mention": "body"
   },
   {
@@ -60,17 +71,6 @@
    "mention": "body"
   },
   {
-   "title": "議員定数31減法案、衆院委で可決 与党党首「今国会で実現」堅持",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zWHpHX2syYklPN3dCYm1qVVBLb0poNl9vcFRfQnhwM3FEUVRERC0wQlh4cndOTmFBVms1UTY4WG0zWlRJZ3dNU3RHdTlxcDREUmc1Y1RMMTJQNFJQR29jQkpHei1wNHRUTmVXNA?oc=5",
-   "date": "2026-11-30T11:30:54.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "日本経済新聞",
-   "mediaId": "nikkei",
-   "firstSeen": "2026-11-30T11:06:11.461Z",
-   "mention": "body"
-  },
-  {
    "title": "採決直前まで相次いだ「そもそも論」 定数削減法案、ヤジの中で可決",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83LW5mNkI5Sjl0cmJQRWZLZTFlOWJEQUhWakZjREIwMW92Y3pIY28zTFFfY0RhRk9jX3duNVY0OGVBbWE5ZDJsUWFiVUhCMV83eGVmOXZMTGlnY185MF9DQzVrZHJPbzg?oc=5",
    "date": "2026-11-30T11:30:00.000Z",
@@ -79,6 +79,17 @@
    "source": "朝日新聞",
    "mediaId": "asahi",
    "firstSeen": "2026-11-30T12:06:13.576Z",
+   "mention": "body"
+  },
+  {
+   "title": "イラン高官「今世紀最大の経済危機始まる」米国の再攻撃を牽制",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xc2VObEpXd21IREF4TjhuMDYxMG8tSmRFYVdPRlhHeHFWaXBjUjRHanNYcjlIc0t6bGM2WGlnVlRzQVF0VGR3SEZMWmJTajhkZTJ3aFlrMG9URFI1X2VMX2Nmb2MzOUx0M045dEZ0TGxaRjc3clJVZHl3?oc=5",
+   "date": "2026-11-30T11:27:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
    "mention": "body"
   },
   {
@@ -192,6 +203,17 @@
    "mention": "body"
   },
   {
+   "title": "議員定数31減法案、衆院委で可決 与党党首「今国会で実現」堅持",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zWHpHX2syYklPN3dCYm1qVVBLb0poNl9vcFRfQnhwM3FEUVRERC0wQlh4cndOTmFBVms1UTY4WG0zWlRJZ3dNU3RHdTlxcDREUmc1Y1RMMTJQNFJQR29jQkpHei1wNHRUTmVXNA?oc=5",
+   "date": "2026-11-30T10:09:19.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-11-30T11:06:11.461Z",
+   "mention": "body"
+  },
+  {
    "title": "「皇室の活動量を適切に」定年是非は触れず 木原官房長官",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBselIyNXBmcUIxSWwwQktNckxiYk1rc3VKeTgwWnI5bjFvb05JSGJqVXFndW44MW1jZmdiMlB4Rnd5STVRNkRzR19oUjc2Z2lMWmJ6N0xFakN4dWk4TnM1WjZZVm5tdGxaQWdaX0NvZTREX0E?oc=5",
    "date": "2026-11-30T10:06:19.000Z",
@@ -259,8 +281,8 @@
   },
   {
    "title": "定数減法案、衆院特別委で可決 自維国賛成、１日通過へ",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40RExSM08yc09sWVFrVS05aTNYM1Z5bU4xWjNBcTdDcFN0U3RPTmp3VG1sdXV1RXNNMWZiTnVlSFVrdDIzbHpwRUpDbWlqaVZFXzc4?oc=5",
-   "date": "2026-11-30T09:58:04.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yS3ZzcEtJZDZlaENIZ25laDREbGJTMF9tSHE2TlcxSE1FZUx6UW0xMUREYmFVcmE1aElGVFJOR0pUU2hlcTJUSG5wVjNVSUZQNlQ3eVhnSTExMmNvSUJrLVpYQUY?oc=5",
+   "date": "2026-11-30T09:57:25.000Z",
    "type": "media",
    "kind": "article",
    "source": "東京新聞",
@@ -310,6 +332,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T13:06:09.966Z",
+   "mention": "body"
+  },
+  {
+   "title": "イノシシにかまれる 7人けが 住宅街 驚愕「ばかでかい」 静岡市",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zNXRJdnlYb2FYRG50aGt2UE1mZkNTUGN5bUVVYzh4T200bGVxc2J5WW5nb3lIcG5PNWY3Nk45ZnZLVk16eW8yLThkV0k2NXd3bS1maHg2LW53WE5sbk9UYUpDeWNYVk42dEpkQlRGTVJ2Zw?oc=5",
+   "date": "2026-11-30T09:33:18.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
    "mention": "body"
   },
   {
@@ -720,6 +753,17 @@
    "mention": "body"
   },
   {
+   "title": "東関東道でトレーラー横転 4人けが 大型バスも絡む事故",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wekVhbDRoWlRTdWo2ZnVaZlVtMlN5UmYtLXI2RzJNX0kwYzh6a2FYTUFWZW8xd2VKcGF0Q3hPUndrNzR2Z09vbXBIR0w0eVotejJYYmFxd2thR2tHZVBEb2VPRnZfdmxYcm10dlBDM1Vydw?oc=5",
+   "date": "2026-11-30T04:07:09.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
+   "mention": "body"
+  },
+  {
    "title": "【国会中継・ライブ】衆議院・政治改革特別委員会 「議員定数削減法案」審議 採決なるか？（2026年11月30日午後3時40分～）",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTOGRTYjNHNUo0ODUwNEhIaC1fTjRvaXFERFRLYXF4X2huUHFXdXR5UGxqZGFZNU1JY3VXOFhOcDR5cDlTLVlDTUItSUlGeHB6bE5hM25HdDZqdUJ3b1RsZFN3ZGo?oc=5",
    "date": "2026-11-30T04:00:00.000Z",
@@ -731,6 +775,17 @@
     "mineshima"
    ],
    "firstSeen": "2026-11-30T04:06:02.063Z",
+   "mention": "body"
+  },
+  {
+   "title": "ヨーロッパ・ロシアニュース一覧",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iWjFoSG8yVGpmMWRIeUpudG9EZ2tPUlBSdVZQRXpOcjhBRHVkUnBoN3FMdU5UWHljQUYzaXNVdE1YM1llSllGOEFvTmxYejZsNGVpZFNWdEVxWWZqVFNuVmg4cjk?oc=5",
+   "date": "2026-11-30T03:59:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
    "mention": "body"
   },
   {
@@ -885,6 +940,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T11:06:11.461Z",
+   "mention": "body"
+  },
+  {
+   "title": "日本代表・谷口彰悟が“実質”劇的同点弾！ 2度ゴール取り消し→OGで逆転の珍事に指揮官も異例のジェスチャー",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfYTNzbzNTRDdhall6UmsyQ2ROZWtoOUpqRkVic19oYWdsZDZwYllqbm55LVUwanN2S2JIVUlhZVoycktzZGktbFBRV1d0OGNHdFZZWXhHMWdpNmlHeG9QS3J1cURYRFlUcTRacmwyVWo?oc=5",
+   "date": "2026-11-30T02:45:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
    "mention": "body"
   },
   {
@@ -1064,9 +1130,31 @@
    "mention": "body"
   },
   {
+   "title": "マネー・くらしニュース一覧",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xRm5oQU5xT1hRN2NnMlFocGlYalExMTQwX0NRQWtzNERwNjA5elZfLVlMNFB0b3pzaXpTS2xpbGNoNVVGM1JNVGZxYXVUS2RMVkx2MWxaeDJlZjNW?oc=5",
+   "date": "2026-11-29T22:59:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
+   "mention": "body"
+  },
+  {
    "title": "「やっぱバケモン」伊東純也、“たった2分で”連続アシスト→チームが逆転！ 2戦連続2Aの離れ業に「わずか数分で」SNS沸騰",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KZVJYbG1PdHFzQlF4SHVsODhnNDlDRUhKYTRIbzc1NldIbWo5d2lwbC1UYVNmZVBXSEY2SE9wVE82eWpaMmxOaUpjc1JsU3RtQ3JqYjNYSk9EZF91TGNidlEtYWRyeU1Qb2lnYXB3T2Q?oc=5",
    "date": "2026-11-29T22:45:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T11:06:11.461Z",
+   "mention": "body"
+  },
+  {
+   "title": "サタデーステーションのニュース一覧",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84TTd5aEEwWHpWSFhvUXh3TzRUU3J6a3VqSzNOcnNlV0lWZlZMMVc3V2tYYVdSTWJOaFNsS211T3FfdE91VnhIb0dXOWxfTmZNWHR0TU5mRlNXLTJWN2c?oc=5",
+   "date": "2026-11-29T22:19:26.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -1141,17 +1229,6 @@
    "mention": "body"
   },
   {
-   "title": "サタデーステーションのニュース一覧",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84TTd5aEEwWHpWSFhvUXh3TzRUU3J6a3VqSzNOcnNlV0lWZlZMMVc3V2tYYVdSTWJOaFNsS211T3FfdE91VnhIb0dXOWxfTmZNWHR0TU5mRlNXLTJWN2c?oc=5",
-   "date": "2026-11-29T20:19:10.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-30T11:06:11.461Z",
-   "mention": "body"
-  },
-  {
    "title": "中東・アフリカニュース一覧",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uOW5qU25WZ2puQlAycmExYWhjV01RUjZxc1hySnFFWG8xTWE2U0ZDdlp0U0VVZkZTRHdCQ1FjbEI1d19WVzVlYVlENS1pSUdvVHM0OS1NdlJtNm1vUDhxWHF3bkk?oc=5",
    "date": "2026-11-29T16:47:02.000Z",
@@ -1174,6 +1251,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-29T15:25:34.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "秋篠宮さま 61歳の誕生日 皇室の公的な活動「リタイアする時期が必要になる」",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YYnlqSFRzaUVZNkV3UDM1dXZYdDY0WUZGWmhKdWJzdmxlUUdaZFRFNHFCbFdIS3RtQWZSVGZsLWhKeEpfMHJSQi1EbzlsX0Ewem5qNXQzQzQ5SS02QlFGWEtoLWhMQ2dCZk9LOFozenNCdw?oc=5",
    "date": "2026-11-29T15:00:25.000Z",
@@ -1182,17 +1270,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T11:06:11.461Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-29T12:31:03.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -1389,6 +1466,17 @@
    "mention": "body"
   },
   {
+   "title": "自民、高齢者定義見直しを提言へ 70歳以上への引き上げ検討 社会保障にも影響か",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0alNYdWRiekVzOFpKdlVoUGF1WUh0UHJvVEJWSHdIZVh2Qk1DMUl3OVRwbzZJNVFsWDAtMDlLUEd0RTU5ZV9IUE94ckpVb29Wdm5nZUxwd1NjMUVfTFdnNkJXM2F1YmxUa2FELTI3VlhDZ3c?oc=5",
+   "date": "2026-11-29T01:09:22.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
+   "mention": "body"
+  },
+  {
    "title": "福永祐一調教師「馬生に責任」 ドラゴンバルドと紡ぐ物語 父・無敗三冠馬コントレイル",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jQThpZE85RHB4U2toTklmNVFIZ3BPSkpXUWVvaW4xRDZ3bnMyb0NyU3dpdjZhdDgtdWs4RWxpZkR1a0VXUFpLLUtQLWRSQVd6NG5oRkdDTnZ3dWxQUUtWbnB5U1pvV1hXWTRka21FVTU?oc=5",
    "date": "2026-11-28T22:17:00.000Z",
@@ -1543,6 +1631,17 @@
    "thumb": "https://i2.ytimg.com/vi/19RTp_BQrAc/hqdefault.jpg",
    "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼国会",
    "firstSeen": "2026-11-26T10:06:05.047Z"
+  },
+  {
+   "title": "「どんな小さなことでも情報提供を」福島 行方不明中学生の捜索続く 新たな映像公開",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UTEs4RmNINVRJaDk5TWFoVGtYaEFPYTB5VnlWTHRwb096amMtN2k0UFNpcTNXSEszVXZHQ1hFWEtxX1Bpc3dNMFpmRGJiZHN5Z0FRU0JGYzFoSEs4amI3Tm9HaDg2Y01KNDh0SkRUOWQxdw?oc=5",
+   "date": "2026-11-27T20:56:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
+   "mention": "body"
   },
   {
    "title": "ＳＮＳ向け動画費用３年前の２・６倍、有権者の支持狙い各党注力…所属議員に発信方法教える研修も",
@@ -1832,6 +1931,17 @@
    "firstSeen": "2026-11-27T06:06:17.395Z"
   },
   {
+   "title": "「第3子生まれたら1000万円」自民が政府に提言へ",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iWk10U3ljTmFpb2RwV09MckhIcy1NcUtTeDdjZkZhU0xxVUV2aHFWLVNNUUpaRTh2VC1NWlBPa3hIaE9GTmM5X3pWd2FPazZlNVVHQ1JELS0zNE1NUUpxNWRGUW1BSDNEMjJlRXdPOVFLV0U?oc=5",
+   "date": "2026-11-27T05:10:52.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
+   "mention": "body"
+  },
+  {
    "title": "中村江里子、検査で病気が判明「青天の霹靂」 近く手術へ",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NbWR2NjBtMVloWGpuejlJZUlNbGkxQjAxMmpPZmtEclhjcjVVS2xYd3I4d1ZVNUpKdEhsRlVUUG0ybS1Leld4MVpOX3I1V09GaC1IVC1xYW9najNiTXNhZVBYbG9lVmtCVXVTNG5sMDg?oc=5",
    "date": "2026-11-27T03:57:00.000Z",
@@ -1840,6 +1950,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T12:06:13.576Z",
+   "mention": "body"
+  },
+  {
+   "title": "水路に？親グマ見つからず 高性能カメラで再び捜索 前橋市",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hSkJjN2JFckhDT2ExQTQtXzVobzNDY0hCa244NXRLWDNNeWpqVTcyZ1RaRTVZTGl1bFV4OEQ5c0owZFBia0hJTC1QcXFmNU41SG9OX1RtRENfSXpzVk9ZNFdhMksyZVVmbENhd0NuSW9udw?oc=5",
+   "date": "2026-11-27T03:14:58.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
    "mention": "body"
   },
   {
@@ -1928,6 +2049,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T12:06:13.576Z",
+   "mention": "body"
+  },
+  {
+   "title": "SNSのライブ配信で「マンジャロ」販売か 40歳の女逮捕",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzMFpKdXZzdF9CRDBfRUpNd1ZlN3BDZHF5elBya0cwQkxVSFZudWRFTGtnSUptTEVLR2Q4REo5RUFabFZDRF83eWloQTJldHNpNjdmWTdvUUdiMDdHQXo3LWpoUlVfMS1uanZSNHZoX1RWQQ?oc=5",
+   "date": "2026-11-27T00:55:11.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
    "mention": "body"
   },
   {
@@ -2218,6 +2350,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-11-26T06:06:04.536Z",
+   "mention": "body"
+  },
+  {
+   "title": "【全文掲載】ロシアで拘束の北海道新聞 今井記者の妻が手記を公開「家族は悲しみのどん底」「小さな娘に、どうか大切なパパを返して」",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13SloteGtBWVRUX1FrdmV5Wi1mdnJ1dElfVEZvc0pOU3hHcUZRb3oweHV6cS0ySXdTSVlTMUliRG5yR053TXcxTUl4YzV3VXpUZkdoMXdJWUNjb3haRmhNckN4OXl2QlFMbXp5UjVXdnZjRms?oc=5",
+   "date": "2026-11-26T05:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
    "mention": "body"
   },
   {
@@ -2627,6 +2770,17 @@
    "mention": "body"
   },
   {
+   "title": "武井咲の夫・EXILE TAKAHIRO（41）、19年前の秘蔵写真公開に「めっちゃ若い」「エモすぎです」などの声",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rTk5vTWM0OHhhcUhvNXQ4NHY1TWZMcE5hc2tZT3pQMUNibDluS0dxMW1pZWRGSnQ3bFBjQVBSRUdXMHp0MDNnRzk3d3p5Q2pRMXkzT1EyMnU1ZmdFMUU0M0ZPZ1I1YjRvd0JmRVI4cXM?oc=5",
+   "date": "2026-11-25T15:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
+   "mention": "body"
+  },
+  {
    "title": "日立、ファナックとAIロボットアーム開発 「自律型工場」へ布石",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Kbm1EWFJLMjVINHFjRy1uaF9qNWpFREU4RkxFMGxMV29WQUd5Vkd4WDZDNVQxc3BJcDQ4clJUaDRpcTRGMjNPeWtZR19kWExFZ1VRdVZUSGVXNFppVnA3azUyQVdLZkJNbTNjag?oc=5",
    "date": "2026-11-25T11:00:00.000Z",
@@ -2872,6 +3026,17 @@
    "mention": "body"
   },
   {
+   "title": "“広々とした自宅が話題”工藤静香（56）、天国に旅立った愛犬との思い出「最後に一緒に見た紅葉が1番心に残っています」",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR09yWjhPR0thLVJXZlBLN1NwcUJ5ekIyTHVsSEtLSzU3bHZmaU5ob1ZQV2ZUR3JQTks2b0lEcTdZT0laLW9kWnRUU3RFaEV1UGVfYjl6dUVCRUVlQUpReUxtdGd5ZlF2bTJ3U1llLU1ZeUxHYVpDR1VFY2ZmOXMtMjNn?oc=5",
+   "date": "2026-11-24T14:45:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
+   "mention": "body"
+  },
+  {
    "title": "月100万円の調研費、議員は何に使ってる？ #チームみらい #峰島侑也",
    "link": "https://www.youtube.com/shorts/jOBNs-KYAOk",
    "date": "2026-11-24T13:50:07.000Z",
@@ -2955,6 +3120,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-11-26T05:06:03.973Z",
+   "mention": "body"
+  },
+  {
+   "title": "「一生遊ぶ金欲しい」ルフィGトップ 犯行の動機語る",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lTlEyVC0tdjVpNy11dGlNbG11MEdPLXVQWUtFN1lLOFNJZ2ZiQ2xBaGUtMnFCR1dwSDRCMEdZUHRoT2EwRGlldk8xeFdBa0JDMDY3Zy1salE5ckZaRk9iRVJYbHlFVnFIckdERjJCQkQ2QQ?oc=5",
+   "date": "2026-11-24T10:24:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T14:06:10.811Z",
    "mention": "body"
   },
   {
