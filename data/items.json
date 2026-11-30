@@ -1,9 +1,33 @@
 {
- "updatedAt": "2026-11-30T08:06:03.878Z",
- "lastAttempt": "2026-11-30T08:06:03.878Z",
+ "updatedAt": "2026-11-30T09:06:17.165Z",
+ "lastAttempt": "2026-11-30T09:06:17.165Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 NHK"
+ ],
  "items": [
+  {
+   "title": "議員定数削減法案が特別委で可決 来月1日に衆議院通過へ",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TQkNzbGpWeXlHYlAzV3JCNHp2cVUwZUJIM2dvYjNRbXRvRWpJcUlFLTZZOFNKMHZ2Yks3SVFITmF1Sm54OTJfRzdPZkRhS0FLbmk2Z0JZOERseWl5Z1Y3cXUzNmFmQmNUbEVCeHpvdnJkUDg?oc=5",
+   "date": "2026-11-30T08:54:35.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T09:06:17.165Z",
+   "mention": "body"
+  },
+  {
+   "title": "【速報】衆院比例定数「31議席」削減法案が衆院・政治改革特別委で可決 自民・維新の与党と国民民主の賛成多数 中国・四国ブロック統合など盛り込む",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jQ0tjNmZTU2lsdHJqVHZOb2lsQ2NISndfUmVtT0RkRnk5aWpRWVVxOEExSTU5Q2tiMERtc0Q1eUpqSmpCVC1sRVl2VzluN09CM2ZVYnpHdFFjUkVxUkpMZmhEVFRNVmtfUkN6cnp5VDVSTkZH?oc=5",
+   "date": "2026-11-30T08:50:40.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-11-30T09:06:17.165Z",
+   "mention": "body"
+  },
   {
    "title": "“国会”にあたる最高人民会議、12月末に平壌で開かれることが決定 北朝鮮メディア",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0o2RVdGMUVZczV0NU1RYk1zcHRfV1FEWDVsa3N2b3Z6d2xaUkJFdlVjZ0RZbDllNnZyU1hNazhZRHNpbkFqMHZzODZKWVhhU0t4a01wclVHcW1BOGlucU9UODdWaF90OG91ekViSFp5bjB3eEswQk12MUhmU29GbkxDaWs?oc=5",
@@ -55,6 +79,28 @@
    "firstSeen": "2026-11-29T12:37:03.192Z"
   },
   {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-29T10:37:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-29T10:34:42.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "高市内閣支持2ポイント低下60% 関文科相の任命「不適切」64%",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84VFJmS1VLOThkWHE1MktSSXhYNVZnVVI4YnF2NWdXb0tTOHdLMHZCMEZUWldCSWY1SzNYMGZ0OXowRGNtQkZtd04xek9EaUZMMkZMZkFJSW5tWHpQZUdMYmdLZEJLQjBPWndoMA?oc=5",
    "date": "2026-11-29T10:00:00.000Z",
@@ -63,17 +109,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-11-29T10:06:04.848Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-29T09:34:39.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -161,17 +196,6 @@
    "thumb": "https://i1.ytimg.com/vi/tx6dQFizuNI/hqdefault.jpg",
    "description": "セキュリティリサーチャーの瀬治山豊さんに安野貴博が聞く、AIで激変するサイバー攻撃への対策【後編】 ▷ AIで政治はどう変わる？｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_",
    "firstSeen": "2026-11-28T09:06:15.742Z"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-28T08:30:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
-   "mention": "body"
   },
   {
    "title": "日曜サロン【榛葉賀津也（国民民主幹事長）…「国会停滞させた罪は大きい」】",
