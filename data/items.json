@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-11-30T20:06:05.269Z",
- "lastAttempt": "2026-11-30T20:06:05.269Z",
+ "updatedAt": "2026-11-30T21:06:04.396Z",
+ "lastAttempt": "2026-11-30T21:06:04.396Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-30T20:15:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "衆議院の比例代表「31議席」削減法案が特別委員会で可決 議席配分「修正サン・ラグ式」に変更など盛り込む きょうにも衆院通過へ",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BUmhBNTI0MjExWnhxVjVVZlFGRC1CdXNZYk1jcWxHX2c5MUNHa29lclQ0VmNJaVdEUENNdDY4Wk1wdTg4ZUVPd0Y1ejd0SF9QRjdiT0hTMFpaNHYxbTVYS2VyMWlCV1ZzN3czei1hQTZMZnhx?oc=5",
@@ -13,6 +24,17 @@
    "source": "TBS",
    "mediaId": "tbs",
    "firstSeen": "2026-11-30T20:06:05.269Z",
+   "mention": "body"
+  },
+  {
+   "title": "「速度や性質からAI使用は明らか」英雇用・年金省へのサイバー攻撃でバーナム首相",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90dnc4Rk15b2I3VTFFX1VRaHdnSU1USV91dDA0cDR0OXUxTHVxTTdGWmNFUGs0SUIzeTBUZTBFMThkcmZjSjRmbVZkZFhGVVZDN1p6Z2RXRWo5UDVEb0pURVlmUXRjUDlrSW9ZSkVKRXNBZmZ2aU9nQUVB?oc=5",
+   "date": "2026-11-30T18:27:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T21:06:04.396Z",
    "mention": "body"
   },
   {
@@ -940,17 +962,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T13:06:09.966Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-30T03:21:52.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
