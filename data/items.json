@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-11-30T16:06:05.760Z",
- "lastAttempt": "2026-11-30T16:06:05.760Z",
+ "updatedAt": "2026-11-30T17:06:05.460Z",
+ "lastAttempt": "2026-11-30T17:06:05.460Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "衆院選挙制度改革：定数削減 特別委可決 きょう衆院通過、参院へ",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RkpwcTJKcmhyN1V6NEQ3NE9ZemxnLThnWGFWZ1M5TVdfY051dG9RUnYyTzk4MER6RG9ZWms5c2FPdWxvV2kxeG9McXJKLUhuQWFpV0pFWVVfYU1yREdzRzNGb3VMdS1M?oc=5",
+   "date": "2026-11-30T17:00:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-11-30T17:06:05.460Z",
+   "mention": "body"
+  },
   {
    "title": "衆院定数削減法案を特別委可決、きょう衆院通過…６０日ルール「適用せず」で決着",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YRVhGb000SmxxWWMzZy1TaTNYOUJZSjhEb29nUjhLZUlFbUZXZnc1Si1NdTFmc0Jwdl9qWjFHa0FNMzZlUjMtZ3dBanJTWTBIQVoxYU1Jb0V3eE42ZEVjOEFOWEoydw?oc=5",
@@ -912,7 +923,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-30T03:23:46.000Z",
+   "date": "2026-11-30T03:21:52.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
