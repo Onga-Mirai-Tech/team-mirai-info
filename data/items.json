@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T15:06:08.609Z",
- "lastAttempt": "2026-11-30T15:06:08.609Z",
+ "updatedAt": "2026-11-30T16:06:05.760Z",
+ "lastAttempt": "2026-11-30T16:06:05.760Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -910,6 +910,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-30T03:23:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "赤坂・ライブハウス前女性刺傷 被告の自衛官 初公判で“殺人未遂”認める",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nSHBldHRVOWxOWi0taWZQV29Tc216RDhMMjlUWnk1aUc1eU0yRGIzZG44OXZ6dkZUR2Q2VEJNRXFHUm9HLXVRcWtqY18xQ1J4XzFoTzFSb0NLai11OHNad2c4M0JrMThBcXFTaVhUcXVidw?oc=5",
    "date": "2026-11-30T03:17:46.000Z",
@@ -1328,17 +1339,6 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-29T15:25:34.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "秋篠宮さま 61歳の誕生日 皇室の公的な活動「リタイアする時期が必要になる」",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YYnlqSFRzaUVZNkV3UDM1dXZYdDY0WUZGWmhKdWJzdmxlUUdaZFRFNHFCbFdIS3RtQWZSVGZsLWhKeEpfMHJSQi1EbzlsX0Ewem5qNXQzQzQ5SS02QlFGWEtoLWhMQ2dCZk9LOFozenNCdw?oc=5",
    "date": "2026-11-29T15:00:25.000Z",
@@ -1347,6 +1347,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T11:06:11.461Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率が急落 10ポイント減の58％ テレ東・日経 7月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BYUowLXVwbEtOaUc4OEVTRF9ldE9FOVZfel83dzRhRUI1ZVNxdURERGRTUHFpa2Z1azJ0dl9lWS1oajJpRFpyUVNQa0FPN1RGTS1kdA?oc=5",
+   "date": "2026-11-29T14:14:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "body"
   },
   {
@@ -1405,6 +1416,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T12:06:13.576Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-29T10:37:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
@@ -1812,6 +1834,17 @@
    "mention": "body"
   },
   {
+   "title": "横浜市でサルの出没相次ぐ 官庁や企業が集まる中区でも目撃が",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rb1E5VWJUeGdNdHNWNDZJZ2lOZGxjbnRKVFA0bGJfcF84a3JKSnlubzBodERWN1BlRFZxQlR0ZUdreFJpSnV2QjlLQ0tLdGpxZnctX1pFRlNCMDc1YUwwdmNiMk13djFHOGlkZzJ4Y0VPZw?oc=5",
+   "date": "2026-11-27T11:48:40.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T16:06:05.760Z",
+   "mention": "body"
+  },
+  {
    "title": "【ゆる考察】「AIワーム」とは？ #安野貴博 #ai",
    "link": "https://www.youtube.com/shorts/TIebep5T9jU",
    "date": "2026-11-27T11:15:00.000Z",
@@ -1991,17 +2024,6 @@
    "source": "朝日新聞",
    "mediaId": "asahi",
    "firstSeen": "2026-11-27T09:06:05.182Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-27T08:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
@@ -3478,6 +3500,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-24T04:06:08.862Z",
+   "mention": "body"
+  },
+  {
+   "title": "日経平均 午前の終値は5万8675円（＋2239円） 一時5万9000円台を回復する場面も",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LVk9DZ0xQME5SMm9LNWNaTGtxN0JvWUY1ZmJrcFp5aFZTY2gzaVFGLUhQeVg0NGFxb2tnSnU0WFJVVjltdzJSVnpzSkhtcS0yWk1sMGduV3E1Vk12R0ZISVJ6cERYUnlIZGhTMl9hXzNqQQ?oc=5",
+   "date": "2026-11-24T02:34:02.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-30T16:06:05.760Z",
    "mention": "body"
   },
   {
@@ -13226,17 +13259,6 @@
    ],
    "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "title"
-  },
-  {
-   "title": "高市内閣支持率が急落 10ポイント減の58％ テレ東・日経 7月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BYUowLXVwbEtOaUc4OEVTRF9ldE9FOVZfel83dzRhRUI1ZVNxdURERGRTUHFpa2Z1azJ0dl9lWS1oajJpRFpyUVNQa0FPN1RGTS1kdA?oc=5",
-   "date": "2026-07-26T07:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-18T13:28:18.738Z",
-   "mention": "body"
   },
   {
    "title": "「副首都」構想関連法が成立 自民・維新・みらいなど賛成",
