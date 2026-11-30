@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T01:06:04.735Z",
- "lastAttempt": "2026-11-30T01:06:04.735Z",
+ "updatedAt": "2026-11-30T02:06:06.508Z",
+ "lastAttempt": "2026-11-30T02:06:06.508Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -17,17 +17,6 @@
    "thumb": "https://i2.ytimg.com/vi/YVGL0RHZYtU/hqdefault.jpg",
    "description": "子どもの送迎や電車・バスでの移動で困ったことを伺い、国会での質問につなげました。 動画の下の段で読んでいるのは、AIが聞き役を務める「AIインタビュー」に寄せられた皆さんの声です。 . . チームみらい・衆議院議員の 須田英太郎です。 📣",
    "firstSeen": "2026-11-29T12:37:03.192Z"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-29T10:44:44.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
-   "mention": "body"
   },
   {
    "title": "高市内閣支持2ポイント低下60% 関文科相の任命「不適切」64%",
@@ -55,6 +44,17 @@
    "firstSeen": "2026-11-29T08:06:08.030Z"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-29T03:45:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "消費税減税関連法案 与党 成立へ協力を 野党 負担増など懸念",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91V1hoTHNjQnJZWHZvRHVJLXg3TFhnLWctb1BQTDR4Tl9FMUdOUE9yTGRNN3FTZmdaWjRtNmVkYm1xbzF4ckU3OWhfNF9xeF91ekExNlJyTXVCb0NzOHNz?oc=5",
    "date": "2026-11-29T03:12:06.000Z",
@@ -74,17 +74,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T20:06:18.181Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-29T02:47:46.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -338,6 +327,17 @@
    "source": "朝日新聞",
    "mediaId": "asahi",
    "firstSeen": "2026-11-27T09:06:05.182Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-27T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
