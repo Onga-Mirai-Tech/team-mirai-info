@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-01T14:06:09.324Z",
- "lastAttempt": "2026-12-01T14:06:09.324Z",
+ "updatedAt": "2026-12-01T15:06:16.310Z",
+ "lastAttempt": "2026-12-01T15:06:16.310Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "読む政治：戦後最大31減、根拠乏しいまま 発端の与党「政治とカネ」再燃",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zRTBJaU9mYjhXTEdwM0E5Ql92M0hxTFFmVVNYcmI1MXktRnI1dFgwT2FkTVNLa3BDVHNScnJyaXRXU2RvNUFpQzBoNEgtcWI1UnVFM1J4Wm42NGZsOS1GWXVlaE8xeVhF?oc=5",
+   "date": "2026-12-01T14:00:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "members": [
+    "mineshima"
+   ],
+   "firstSeen": "2026-12-01T13:06:12.102Z",
+   "mention": "body"
+  },
   {
    "title": "比例31減法案が衆院通過、一方で献金規制は棚上げ…高市政権の「政治とカネ」対応に批判も",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWZXB4V2VkdVN2MnBGSENCaUExUEROOXhqd3N0dHJpSElFOHpqRXlpemIxZU12Z3VaODJNS2VTRW1Pb2QtX3NIZ3pXekVnUTJuSFA0?oc=5",
@@ -39,20 +53,6 @@
    "thumb": "https://i1.ytimg.com/vi/t210sOQBKIY/hqdefault.jpg",
    "description": "政治の「なんで？」を気軽に聞く逆インタビュー番組『#チみラジ』。ゲストは #野村高文さんです。 ▷ ポッドキャストは毎週火曜日22時公開！︎｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_j",
    "firstSeen": "2026-12-01T13:06:12.102Z"
-  },
-  {
-   "title": "読む政治：戦後最大31減、根拠乏しいまま 発端の与党「政治とカネ」再燃",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zRTBJaU9mYjhXTEdwM0E5Ql92M0hxTFFmVVNYcmI1MXktRnI1dFgwT2FkTVNLa3BDVHNScnJyaXRXU2RvNUFpQzBoNEgtcWI1UnVFM1J4Wm42NGZsOS1GWXVlaE8xeVhF?oc=5",
-   "date": "2026-12-01T12:37:08.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "毎日新聞",
-   "mediaId": "mainichi",
-   "members": [
-    "mineshima"
-   ],
-   "firstSeen": "2026-12-01T13:06:12.102Z",
-   "mention": "body"
   },
   {
    "title": "衆院比例定数３１削減法案、自民・維新・国民などの賛成多数で衆院通過…会期内成立へ参院での審議焦点に",
