@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-01T20:06:02.150Z",
- "lastAttempt": "2026-12-01T20:06:02.150Z",
+ "updatedAt": "2026-12-01T21:06:09.044Z",
+ "lastAttempt": "2026-12-01T21:06:09.044Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-01T20:06:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "衆院選挙制度改革：比例31減法案、衆院通過 会期内成立見通せず",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11UlFsQmt3N1BBRExmaGNBMjRIQ2dWV1plc2czbDRnYTlJbnpTc1p5MWhDMER6azhzd3VUMk1Pc1BUZTFBZlRrTHMyLXoyZUZ6WDNxZ014RTBJVzlSdDRtZ3hRS1BLVHVn?oc=5",
@@ -256,17 +267,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-11-30T17:06:05.460Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-30T15:59:56.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
