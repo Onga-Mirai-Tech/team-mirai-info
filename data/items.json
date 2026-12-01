@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-01T06:06:06.233Z",
- "lastAttempt": "2026-12-01T06:06:06.233Z",
+ "updatedAt": "2026-12-01T06:08:45.972Z",
+ "lastAttempt": "2026-12-01T06:08:45.972Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-01T05:53:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "【速報】議員定数削減法案が衆議院を通過",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnWTBaVVQwYlhjb2F5WmlfeC1peHZORndza21HSkxGZ05aWUE2dkItNktqa1FXTUg5TjVJMVQ4dU9HZERyOEthVGdOQkNSam5WXzVyRkpCOXQtWmVSamNwZVdMRHZFYnRtNG82ZGpZUXkyblk?oc=5",
@@ -24,17 +35,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-01T05:06:10.012Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-01T03:09:53.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
