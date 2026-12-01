@@ -1,36 +1,8 @@
 {
- "updatedAt": "2026-12-01T01:13:30.571Z",
- "lastAttempt": "2026-12-01T01:13:30.571Z",
+ "updatedAt": "2026-12-01T02:06:15.483Z",
+ "lastAttempt": "2026-12-01T02:06:15.483Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 党名",
-  "ニュース検索 朝日新聞",
-  "ニュース検索 読売新聞",
-  "ニュース検索 毎日新聞",
-  "ニュース検索 日本経済新聞",
-  "ニュース検索 産経新聞",
-  "ニュース検索 東京新聞",
-  "ニュース検索 共同通信",
-  "ニュース検索 時事通信",
-  "ニュース検索 NHK",
-  "ニュース検索 日本テレビ",
-  "ニュース検索 TBS",
-  "ニュース検索 テレビ朝日",
-  "ニュース検索 フジテレビ",
-  "ニュース検索 テレビ東京",
-  "ニュース検索 安野貴博",
-  "ニュース検索 古川あおい",
-  "ニュース検索 宇佐美登",
-  "ニュース検索 河合道雄",
-  "ニュース検索 小林修平",
-  "ニュース検索 須田英太郎",
-  "ニュース検索 高山聡史",
-  "ニュース検索 土橋章宏",
-  "ニュース検索 林拓海",
-  "ニュース検索 峰島侑也",
-  "ニュース検索 武藤かず子",
-  "ニュース検索 山田瑛理"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "進化するAI 可能性とリスクは…",
@@ -3004,6 +2976,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-11-26T07:06:09.684Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】米中ロによる“名指し非難”かつてない“制裁”「それでもICC死守」赤根所長に聞く",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZUFzVmhFRldLVE5IeHJ1X0gzMjVqWnFGWTI3dW9CZWtRRGtnZFR1MkF5QXpNNWJfQlBTQ0VmcVNtR3JFcnR1T2NDenlGazVIdk12QVkwTkxRVW5pWmpUY0RKSmJnQ0U1RElsM0lqWFBnbDV2VkhzdUUzaElZOUNweEFIdw?oc=5",
+   "date": "2026-11-25T16:52:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-01T02:06:15.483Z",
    "mention": "body"
   },
   {
