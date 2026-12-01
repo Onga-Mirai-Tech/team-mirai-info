@@ -1,13 +1,24 @@
 {
- "updatedAt": "2026-12-01T04:06:12.169Z",
- "lastAttempt": "2026-12-01T04:06:12.169Z",
+ "updatedAt": "2026-12-01T05:06:10.012Z",
+ "lastAttempt": "2026-12-01T05:06:10.012Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
+   "title": "衆院・比例定数31削減法案、賛成多数で可決 戦後最大の削減幅",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xU2Y3MndSSVJPTUpuckRRSzJRSjBzb0JMQU9BLTJNUmZwZDZKbU8yejdWaUZSeXo2QmtJTnBhWXh3eFR3dTBjSG9OQWFzaFhnSENKdUtpTXRXV1JleDd3SG1rcU00SXh2?oc=5",
+   "date": "2026-12-01T05:01:53.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-01T05:06:10.012Z",
+   "mention": "body"
+  },
+  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-30T20:13:31.000Z",
+   "date": "2026-12-01T03:09:53.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
