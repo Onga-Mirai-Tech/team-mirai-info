@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-01T09:06:02.854Z",
- "lastAttempt": "2026-12-01T09:06:02.854Z",
+ "updatedAt": "2026-12-01T10:06:20.493Z",
+ "lastAttempt": "2026-12-01T10:06:20.493Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
-   "title": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZajNjbHZzLXFVMnhUd1JISWpKYWpBTlEwNGZpWXRtcVlLTUFsZkZubW5saTFuQ0xOQXNEUmM4NXhVTk5iTk9lNlJJZUpBN2NFeXJpdVktOFVqOExFdDVj?oc=5",
-   "date": "2026-12-01T08:13:45.000Z",
+   "title": "維新・藤田氏「会期内に完結が務め」 比例31減法案が衆院通過",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EekpHUEhsdGRsUzRXNUdscjFxbFUzak9fSFdrUUo4amwyNDlsTEgyejVzMGZBMDdLTzYwN2phblFXLWFDM01Za3loVThudUpscm1vMzVlejI5UWdNWjdPTkxqdTBsTldN?oc=5",
+   "date": "2026-12-01T09:09:25.000Z",
    "type": "media",
    "kind": "article",
-   "source": "NHK",
-   "mediaId": "nhk",
-   "firstSeen": "2026-12-01T07:06:06.541Z",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-01T10:06:20.493Z",
    "mention": "body"
   },
   {
@@ -107,6 +107,17 @@
    "mention": "body"
   },
   {
+   "title": "「自民による参政つぶし」との見方も 議員定数削減、中小政党に打撃",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vcHJ4QV9IS0RidlQ2X3o0ZEFLRVpLN1NZX04wYXQ2VjRZcmFvb2haRDV6bEx6Nk1LUW1UbElVSlJJNDN3MXhVd19OaTYtUmNVY3Z3R1VXUnNuSzdFeGdGYnNjay1UZ1k?oc=5",
+   "date": "2026-12-01T05:04:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "朝日新聞",
+   "mediaId": "asahi",
+   "firstSeen": "2026-12-01T10:06:20.493Z",
+   "mention": "body"
+  },
+  {
    "title": "衆院・比例定数31削減法案、賛成多数で可決 戦後最大の削減幅",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xU2Y3MndSSVJPTUpuckRRSzJRSjBzb0JMQU9BLTJNUmZwZDZKbU8yejdWaUZSeXo2QmtJTnBhWXh3eFR3dTBjSG9OQWFzaFhnSENKdUtpTXRXV1JleDd3SG1rcU00SXh2?oc=5",
    "date": "2026-12-01T05:01:53.000Z",
@@ -115,6 +126,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-01T05:06:10.012Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZajNjbHZzLXFVMnhUd1JISWpKYWpBTlEwNGZpWXRtcVlLTUFsZkZubW5saTFuQ0xOQXNEUmM4NXhVTk5iTk9lNlJJZUpBN2NFeXJpdVktOFVqOExFdDVj?oc=5",
+   "date": "2026-12-01T04:55:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-01T07:06:06.541Z",
    "mention": "body"
   },
   {
