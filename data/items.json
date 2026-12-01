@@ -1,32 +1,40 @@
 {
- "updatedAt": "2026-12-01T11:06:13.808Z",
- "lastAttempt": "2026-12-01T11:06:13.808Z",
+ "updatedAt": "2026-12-01T12:06:12.014Z",
+ "lastAttempt": "2026-12-01T12:06:12.014Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
+   "title": "定数削減法案、衆院可決で野党から批判の声「歴史に汚点」「数の力で制度改悪を強行」",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4waVM5Uml6UDMzZVBpbG9BUTdHOGhLeWFETFA0TGV5ejN3alFlQzdlWXdNYXg5U2xRb3F2Umcza1hfaVZReHdSX01KM2tnQzBYeTFnNkN5MXl1VExjMnJleUlxbDJKSzRjN2hfV0pqeHZjMGtm?oc=5",
+   "date": "2026-12-01T11:53:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-01T12:06:12.014Z",
+   "mention": "body"
+  },
+  {
+   "title": "そもそも定数削減なぜ必要…参考人全員に疑問呈されたままの衆院通過",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tZHZIWTFCTjVBdE9zUjVBNDZmYk5tbzgwX1ljYW83Nndwb2xHRjV2QnJSdUQ2NmVoWjhsVXBoV3hhdXQ1a2RqZC1fSkZMMFJ6UHRwQ3lhSzJrWWtabUQ1OEN3dF9oQnc?oc=5",
+   "date": "2026-12-01T11:37:07.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "朝日新聞",
+   "mediaId": "asahi",
+   "firstSeen": "2026-12-01T12:06:12.014Z",
+   "mention": "body"
+  },
+  {
    "title": "「議会制民主主義の危機」 定数削減、参考人全員が批判の理由は",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XdzdnSlBMR290OTNuVDhpN0xVeUFyZmZ6NjUxWldjN0E3QzJDcXkyVGNhU0J0NlFjcnRuaEVYLVM5cnJVWmtzMGQyNG9aVHZLdmlDcEpZa1RBWjRoSm41azE0Mms2MDg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WUUl3dmdNVk1YVlV6ckRaRkR1MkpyR3U2Sm9CX2ZIQ01sRERpOWNyX3RLUWZjbUVmRmpnYzVfMm5ZWGZHU2lBZXduX21NTzVlbFplSnpoX3NjQ1F5SmkzZUlKZ3g3QkZl?oc=5",
    "date": "2026-12-01T10:16:35.000Z",
    "type": "media",
    "kind": "article",
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-01T11:06:13.808Z",
-   "mention": "body"
-  },
-  {
-   "title": "衆院比例定数31減法案が衆院通過 野党は批判「民意つぶす」 与党は会期内成立に全力",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tdGtxNE50M3dOc0hxcGpBbThQMjF1VktZX1NZSXlsN3BjSUxuQ0czQmR6ZU5wVXk2ZE5TVDBreERCUXFId0dJTThFVHVGSmJtZUQzd2hYQ2EwRFZOaXA1WERVSUtKNTRvUXBKQUxabGdZckFyZHc?oc=5",
-   "date": "2026-12-01T10:13:11.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "産経新聞",
-   "mediaId": "sankei",
-   "members": [
-    "mineshima"
-   ],
-   "firstSeen": "2026-12-01T08:06:04.630Z",
    "mention": "body"
   },
   {
@@ -53,6 +61,20 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/343219725/rectangle_large_type_2_cddc6fe7012ca991a1a063cc6efdf7d7.jpeg?width=800",
    "description": "2026年12月1日、衆議院比例代表の定数31削減を柱とする選挙制度改革法案が、衆議院本会議で自民党・日本維新の会・国民民主党の3党の賛成多数により可決されました。チームみらいは反対しました。 本法案には、比例代表の定数削減に加え、比例復活",
    "firstSeen": "2026-12-01T08:06:04.630Z"
+  },
+  {
+   "title": "衆院比例定数31減法案が衆院通過 野党は批判「民意つぶす」 与党は会期内成立に全力",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tdGtxNE50M3dOc0hxcGpBbThQMjF1VktZX1NZSXlsN3BjSUxuQ0czQmR6ZU5wVXk2ZE5TVDBreERCUXFId0dJTThFVHVGSmJtZUQzd2hYQ2EwRFZOaXA1WERVSUtKNTRvUXBKQUxabGdZckFyZHc?oc=5",
+   "date": "2026-12-01T07:10:18.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "members": [
+    "mineshima"
+   ],
+   "firstSeen": "2026-12-01T08:06:04.630Z",
+   "mention": "body"
   },
   {
    "title": "いま、なぜ衆院議員定数削減なのか 自維合意で改革の柱に、比例31減巡り与野党の思惑交錯",
