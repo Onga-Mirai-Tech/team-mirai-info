@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-01T06:08:45.972Z",
- "lastAttempt": "2026-12-01T06:08:45.972Z",
+ "updatedAt": "2026-12-01T07:06:06.541Z",
+ "lastAttempt": "2026-12-01T07:06:06.541Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "いま、なぜ衆院議員定数削減なのか 自維合意で改革の柱に、比例31減巡り与野党の思惑交錯",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDTUtSV2pBVHpWeUJMdFg3OVo2a19ZQlpmYTdFYTI0QVZGbjZxNVZMeWRrUmdjWjFrOXVoQVBlUTBxX3ZQMHZEd1RLWTNzaVFXY2RESW9INW5YMi05OU1rN1NzR2E3dF9nLUxYc2E0SUJYdS04T0E?oc=5",
+   "date": "2026-12-01T07:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-01T07:06:06.541Z",
+   "mention": "body"
+  },
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
@@ -35,6 +46,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-01T05:06:10.012Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZajNjbHZzLXFVMnhUd1JISWpKYWpBTlEwNGZpWXRtcVlLTUFsZkZubW5saTFuQ0xOQXNEUmM4NXhVTk5iTk9lNlJJZUpBN2NFeXJpdVktOFVqOExFdDVj?oc=5",
+   "date": "2026-12-01T04:55:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-01T07:06:06.541Z",
    "mention": "body"
   },
   {
