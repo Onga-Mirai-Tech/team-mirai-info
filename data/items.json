@@ -1,9 +1,59 @@
 {
- "updatedAt": "2026-12-01T12:06:12.014Z",
- "lastAttempt": "2026-12-01T12:06:12.014Z",
+ "updatedAt": "2026-12-01T13:06:12.102Z",
+ "lastAttempt": "2026-12-01T13:06:12.102Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【チみラジ】#07「ビジネスパーソンが政治家になるってどういうことですか？」ゲスト：野村高文氏【安野貴博×石井玄｜ポッドキャスト】",
+   "link": "https://www.youtube.com/watch?v=t210sOQBKIY",
+   "date": "2026-12-01T13:00:09.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i1.ytimg.com/vi/t210sOQBKIY/hqdefault.jpg",
+   "description": "政治の「なんで？」を気軽に聞く逆インタビュー番組『#チみラジ』。ゲストは #野村高文さんです。 ▷ ポッドキャストは毎週火曜日22時公開！︎｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_j",
+   "firstSeen": "2026-12-01T13:06:12.102Z"
+  },
+  {
+   "title": "読む政治：戦後最大31減、根拠乏しいまま 発端の与党「政治とカネ」再燃",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zRTBJaU9mYjhXTEdwM0E5Ql92M0hxTFFmVVNYcmI1MXktRnI1dFgwT2FkTVNLa3BDVHNScnJyaXRXU2RvNUFpQzBoNEgtcWI1UnVFM1J4Wm42NGZsOS1GWXVlaE8xeVhF?oc=5",
+   "date": "2026-12-01T12:37:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "members": [
+    "mineshima"
+   ],
+   "firstSeen": "2026-12-01T13:06:12.102Z",
+   "mention": "body"
+  },
+  {
+   "title": "衆院比例定数３１削減法案、自民・維新・国民などの賛成多数で衆院通過…会期内成立へ参院での審議焦点に",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RazBBcWpTNEl2TkdGWUlmMkY0TF9iTkl6YW91NExBOUZCZGxSYVZ6Rmp0azJYV1R0anBqb0IyMU0tVVhRaU1ic2FlcGhxOGNTMmpkWEstaTM0TnpaYzg0VnBPdmNqdw?oc=5",
+   "date": "2026-12-01T12:13:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-01T13:06:12.102Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例31減法案が衆院通過、一方で献金規制は棚上げ…高市政権の「政治とカネ」対応に批判も",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWZXB4V2VkdVN2MnBGSENCaUExUEROOXhqd3N0dHJpSElFOHpqRXlpemIxZU12Z3VaODJNS2VTRW1Pb2QtX3NIZ3pXekVnUTJuSFA0?oc=5",
+   "date": "2026-12-01T12:03:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "東京新聞",
+   "mediaId": "tokyo",
+   "firstSeen": "2026-12-01T13:06:12.102Z",
+   "mention": "body"
+  },
   {
    "title": "定数削減法案、衆院可決で野党から批判の声「歴史に汚点」「数の力で制度改悪を強行」",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4waVM5Uml6UDMzZVBpbG9BUTdHOGhLeWFETFA0TGV5ejN3alFlQzdlWXdNYXg5U2xRb3F2Umcza1hfaVZReHdSX01KM2tnQzBYeTFnNkN5MXl1VExjMnJleUlxbDJKSzRjN2hfV0pqeHZjMGtm?oc=5",
@@ -17,8 +67,8 @@
   },
   {
    "title": "そもそも定数削減なぜ必要…参考人全員に疑問呈されたままの衆院通過",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tZHZIWTFCTjVBdE9zUjVBNDZmYk5tbzgwX1ljYW83Nndwb2xHRjV2QnJSdUQ2NmVoWjhsVXBoV3hhdXQ1a2RqZC1fSkZMMFJ6UHRwQ3lhSzJrWWtabUQ1OEN3dF9oQnc?oc=5",
-   "date": "2026-12-01T11:37:07.000Z",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbVhHMXJJMWFkWmpFUEpLYmw0cENHaVZBWk9FdU5USUNHOHFuVURlWmE3WjdnckdFVjVDWW8wcnE2ZlFWaEhvakZVUTdaZE5MTGExX1RlUzhPd1FSNmpUZ3F0UTlTa0ZESFdnRl9lYVd3ck9ITm9qRlVGMTVyOHdTNDRMdFU3ZDMtNVhBOXpScGZwUTlfbjdUZmw4VFRJM3ZVam5oRzBpbWlIWGVteW9TZFBnOGNjQTRKczVfc1J0d2p0akNWRThZNUhtSFFtdEJqMTZFeDBKMWp2dVlucG9pcloyOC1fVkE1aldkemJnZTRrcmM4cGYwWVBjTQ?oc=5",
+   "date": "2026-12-01T11:10:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "朝日新聞",
@@ -28,7 +78,7 @@
   },
   {
    "title": "「議会制民主主義の危機」 定数削減、参考人全員が批判の理由は",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WUUl3dmdNVk1YVlV6ckRaRkR1MkpyR3U2Sm9CX2ZIQ01sRERpOWNyX3RLUWZjbUVmRmpnYzVfMm5ZWGZHU2lBZXduX21NTzVlbFplSnpoX3NjQ1F5SmkzZUlKZ3g3QkZl?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XdzdnSlBMR290OTNuVDhpN0xVeUFyZmZ6NjUxWldjN0E3QzJDcXkyVGNhU0J0NlFjcnRuaEVYLVM5cnJVWmtzMGQyNG9aVHZLdmlDcEpZa1RBWjRoSm41azE0Mms2MDg?oc=5",
    "date": "2026-12-01T10:16:35.000Z",
    "type": "media",
    "kind": "article",
@@ -121,17 +171,6 @@
    "mention": "body"
   },
   {
-   "title": "月間のサイバー攻撃 過去最多に",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-01T05:51:15.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T20:06:18.181Z",
-   "mention": "body"
-  },
-  {
    "title": "【速報】議員定数削減法案が衆議院を通過",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnWTBaVVQwYlhjb2F5WmlfeC1peHZORndza21HSkxGZ05aWUE2dkItNktqa1FXTUg5TjVJMVQ4dU9HZERyOEthVGdOQkNSam5WXzVyRkpCOXQtWmVSamNwZVdMRHZFYnRtNG82ZGpZUXkyblk?oc=5",
    "date": "2026-12-01T05:04:49.000Z",
@@ -176,6 +215,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-11-30T20:59:56.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "衆議院の比例代表「31議席」削減法案が特別委員会で可決 議席配分「修正サン・ラグ式」に変更など盛り込む きょうにも衆院通過へ",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BUmhBNTI0MjExWnhxVjVVZlFGRC1CdXNZYk1jcWxHX2c5MUNHa29lclQ0VmNJaVdEUENNdDY4Wk1wdTg4ZUVPd0Y1ejd0SF9QRjdiT0hTMFpaNHYxbTVYS2VyMWlCV1ZzN3czei1hQTZMZnhx?oc=5",
    "date": "2026-11-30T19:34:21.000Z",
@@ -206,6 +256,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-11-30T17:06:05.460Z",
+   "mention": "body"
+  },
+  {
+   "title": "月間のサイバー攻撃 過去最多に",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-11-30T15:51:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
@@ -272,6 +333,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T13:06:09.966Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-30T12:27:28.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
@@ -349,17 +421,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T15:06:08.609Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-30T11:02:39.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -1642,17 +1703,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T12:06:13.576Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-29T10:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
