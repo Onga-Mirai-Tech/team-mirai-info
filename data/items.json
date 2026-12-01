@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-01T22:06:04.053Z",
- "lastAttempt": "2026-12-01T22:06:04.053Z",
+ "updatedAt": "2026-12-01T23:06:06.946Z",
+ "lastAttempt": "2026-12-01T23:06:06.946Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -3010,6 +3010,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/340786749/rectangle_large_type_2_893172dfa14107cb613ed0bdae3aa0c2.jpeg?width=800",
    "description": "2026年11月25日に衆議院 経済産業委員会で行われた質疑における、チームみらい 小林修平の質問と、各答弁者による答弁を全文書き起こしたものです。 質問者＝チームみらい 小林修平 答弁者＝畑田 政府参考人、奥家 政府参考人、小林 政府参考",
    "firstSeen": "2026-11-25T22:06:04.191Z"
+  },
+  {
+   "title": "フアン氏不倫相手にスパイ証拠なし CIAなどが議会に極秘で報告 米紙報道",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlRERENFdEX0l3ak5aMV9aZUZTdmtUUVMwZUphbE1PWFFkUC1VQlVEYXZaLThmcXlMa2lNUVUzQmpUUE1STUE5VUpCYUttQnBNbzhpekdoQ2VhMS1hRVJ1OGNpVWwwSER6RXZMbXc1YW1wT3dwYkZLMExn?oc=5",
+   "date": "2026-11-25T21:52:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-01T23:06:06.946Z",
+   "mention": "body"
   },
   {
    "title": "【全文】衆議院 国土交通委員会 質疑／組織活動本部長・須田英太郎（2026年11月25日）",
@@ -19910,6 +19921,17 @@
    "source": "フジテレビ",
    "mediaId": "fuji",
    "firstSeen": "2026-11-18T13:28:18.738Z",
+   "mention": "body"
+  },
+  {
+   "title": "小選挙区 東京２区",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSOGt6ZVduOERrV2hjUkZLVGlKMDhSeVhPUHBpb3RBWFZrY2pmczRMMVZjRnRqX0JBMnF6SkM2WDkwTnRVNUxTM2RmQTl4MVBwcnpzNjBGTmhDUGd5YlRqQmJISnM?oc=5",
+   "date": "2026-02-08T07:36:02.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-01T23:06:06.946Z",
    "mention": "body"
   },
   {
