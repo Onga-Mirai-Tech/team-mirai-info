@@ -1,9 +1,34 @@
 {
- "updatedAt": "2026-12-01T07:06:06.541Z",
- "lastAttempt": "2026-12-01T07:06:06.541Z",
+ "updatedAt": "2026-12-01T08:06:04.630Z",
+ "lastAttempt": "2026-12-01T08:06:04.630Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "抜本的改革に向けて、引き続き議論を 定数削減法案の衆院通過を経て ぶら下がり取材全文／広報本部長・峰島侑也（2026年12月1日）",
+   "link": "https://note.com/team_mirai_jp/n/ned742e3e54e1",
+   "date": "2026-12-01T07:31:20.000Z",
+   "type": "official",
+   "kind": "note",
+   "source": "党公式 note",
+   "members": [
+    "mineshima"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/343219725/rectangle_large_type_2_cddc6fe7012ca991a1a063cc6efdf7d7.jpeg?width=800",
+   "description": "2026年12月1日、衆議院比例代表の定数31削減を柱とする選挙制度改革法案が、衆議院本会議で自民党・日本維新の会・国民民主党の3党の賛成多数により可決されました。チームみらいは反対しました。 本法案には、比例代表の定数削減に加え、比例復活",
+   "firstSeen": "2026-12-01T08:06:04.630Z"
+  },
+  {
+   "title": "衆院比例定数31減法案が衆院通過 野党は批判「民意つぶす」 与党は会期内成立に全力",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tdGtxNE50M3dOc0hxcGpBbThQMjF1VktZX1NZSXlsN3BjSUxuQ0czQmR6ZU5wVXk2ZE5TVDBreERCUXFId0dJTThFVHVGSmJtZUQzd2hYQ2EwRFZOaXA1WERVSUtKNTRvUXBKQUxabGdZckFyZHc?oc=5",
+   "date": "2026-12-01T07:10:18.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-01T08:06:04.630Z",
+   "mention": "body"
+  },
   {
    "title": "いま、なぜ衆院議員定数削減なのか 自維合意で改革の柱に、比例31減巡り与野党の思惑交錯",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDTUtSV2pBVHpWeUJMdFg3OVo2a19ZQlpmYTdFYTI0QVZGbjZxNVZMeWRrUmdjWjFrOXVoQVBlUTBxX3ZQMHZEd1RLWTNzaVFXY2RESW9INW5YMi05OU1rN1NzR2E3dF9nLUxYc2E0SUJYdS04T0E?oc=5",
@@ -13,6 +38,28 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-01T07:06:06.541Z",
+   "mention": "body"
+  },
+  {
+   "title": "いま、なぜ衆院議員定数削減なのか 自維合意で改革の柱に、比例31減巡り与野党の思惑交錯 ニュースQ",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDTUtSV2pBVHpWeUJMdFg3OVo2a19ZQlpmYTdFYTI0QVZGbjZxNVZMeWRrUmdjWjFrOXVoQVBlUTBxX3ZQMHZEd1RLWTNzaVFXY2RESW9INW5YMi05OU1rN1NzR2E3dF9nLUxYc2E0SUJYdS04T0E?oc=5",
+   "date": "2026-12-01T07:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-01T08:06:04.630Z",
+   "mention": "body"
+  },
+  {
+   "title": "定数削減法案が衆院通過 与党・国民賛成、会期延長含み",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42QVNXOHdNMTk0Skx4ZkFEZmVBZXJEeDhZMUI1bThHaUs0cTFPQnN5NHhkSVZMdF9hOEliZk5VV2xrbndWYWN5dTdhSnAwRmhWeS1oZ2ozQXd5R1VTdnhXa1I0WQ?oc=5",
+   "date": "2026-12-01T06:46:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-01T08:06:04.630Z",
    "mention": "body"
   },
   {
