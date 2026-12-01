@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-11-30T23:06:07.514Z",
- "lastAttempt": "2026-11-30T23:06:07.514Z",
+ "updatedAt": "2026-12-01T00:06:04.955Z",
+ "lastAttempt": "2026-12-01T00:06:04.955Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-11-30T20:14:43.000Z",
+   "date": "2026-11-30T20:13:31.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -1463,6 +1463,17 @@
    "mention": "body"
   },
   {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-29T10:44:44.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
+   "mention": "body"
+  },
+  {
    "title": "元AKB48永尾まりや、プロデュースしたアイドルグループ2組の解散を発表「最後までやり遂げることができず…」",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JbjN6aV82d0MwaFJGSl9iZ2VTWEs0M3NNamJGWXVqQUViMU9hZ0hsOVNwWW41QXRHLWV6ZGlnd2pTUmkwX211aTZ4RmtuczJmUmVRTnRoZXdsQXluY3p4RzhnOW93Z3NVT3VRV3Z0RF8?oc=5",
    "date": "2026-11-29T10:39:00.000Z",
@@ -1471,17 +1482,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T12:06:13.576Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-29T10:37:48.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
