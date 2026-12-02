@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-02T11:06:05.525Z",
- "lastAttempt": "2026-12-02T11:06:05.525Z",
+ "updatedAt": "2026-12-02T12:06:22.268Z",
+ "lastAttempt": "2026-12-02T12:06:22.268Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 須田英太郎"
+ ],
  "items": [
   {
    "title": "渋谷スクランブルスクエア クリスマス広告のデザイン模倣認め謝罪 掲出は取り下げ「深くお詫び」（スポニチ）",
@@ -73,7 +75,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T02:32:04.000Z",
+   "date": "2026-12-02T02:30:12.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -20287,6 +20289,17 @@
    ],
    "thumb": "https://i4.ytimg.com/vi/kXmf4v-Gem4/hqdefault.jpg",
    "firstSeen": "2026-11-18T13:28:18.738Z"
+  },
+  {
+   "title": "高市総理の動画…異例の“1億回超え”再生 野党「いくら使って広告宣伝をしたのか」 自民党は取材に「適切な広告出稿を実施」 各党の再生回数は？【news23】",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZVVZOYjQxaElicUczcGhXbmo4QTRnMzlJSzlGSzBmekpfejhiTGJuV2FDU1o1UkxWWW83SVJRSGRhUTExamlLT3J2dEJyYk9ObldsakFMei1NZ0hRUmVJ?oc=5",
+   "date": "2026-02-07T05:49:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-02T12:06:22.268Z",
+   "mention": "body"
   },
   {
    "title": "雨ニモマケズ #shorts #チームみらい #最終日",
