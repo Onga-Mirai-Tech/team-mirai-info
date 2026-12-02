@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02T16:06:09.000Z",
- "lastAttempt": "2026-12-02T16:06:09.000Z",
+ "updatedAt": "2026-12-02T17:06:06.424Z",
+ "lastAttempt": "2026-12-02T17:06:06.424Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -117,7 +117,7 @@
   {
    "title": "月間のサイバー攻撃 過去最多に",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-02T00:23:12.000Z",
+   "date": "2026-12-02T01:21:30.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -688,6 +688,17 @@
    "mention": "body"
   },
   {
+   "title": "定数減法案、衆院特別委で可決 自維国賛成、１日通過へ",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40RExSM08yc09sWVFrVS05aTNYM1Z5bU4xWjNBcTdDcFN0U3RPTmp3VG1sdXV1RXNNMWZiTnVlSFVrdDIzbHpwRUpDbWlqaVZFXzc4?oc=5",
+   "date": "2026-11-30T10:11:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "東京新聞",
+   "mediaId": "tokyo",
+   "firstSeen": "2026-11-30T10:06:11.737Z",
+   "mention": "body"
+  },
+  {
    "title": "議員定数31減法案、衆院委で可決 与党党首「今国会で実現」堅持",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zWHpHX2syYklPN3dCYm1qVVBLb0poNl9vcFRfQnhwM3FEUVRERC0wQlh4cndOTmFBVms1UTY4WG0zWlRJZ3dNU3RHdTlxcDREUmc1Y1RMMTJQNFJQR29jQkpHei1wNHRUTmVXNA?oc=5",
    "date": "2026-11-30T10:09:19.000Z",
@@ -750,17 +761,6 @@
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
-   "firstSeen": "2026-11-30T10:06:11.737Z",
-   "mention": "body"
-  },
-  {
-   "title": "定数減法案、衆院特別委で可決 自維国賛成、１日通過へ",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yS3ZzcEtJZDZlaENIZ25laDREbGJTMF9tSHE2TlcxSE1FZUx6UW0xMUREYmFVcmE1aElGVFJOR0pUU2hlcTJUSG5wVjNVSUZQNlQ3eVhnSTExMmNvSUJrLVpYQUY?oc=5",
-   "date": "2026-11-30T09:57:25.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "東京新聞",
-   "mediaId": "tokyo",
    "firstSeen": "2026-11-30T10:06:11.737Z",
    "mention": "body"
   },
@@ -17240,6 +17240,17 @@
    "source": "東京新聞",
    "mediaId": "tokyo",
    "firstSeen": "2026-11-18T13:28:18.738Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例代表 東海【衆議院選挙】開票速報・結果 衆院選2026",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91S2NOUGJNVFRmU1ZsT3hTTXgtdWNBVTQ3VjVpcllpaXFLeV9HMlYzdGdudTNweEpuVnpEMEJ5Y0QwUElnbXd0aV85SmtzRXhnc25mOVZHelM4aFN5N2dJcGhVWE9MNWRqZjFIVUFWMA?oc=5",
+   "date": "2026-03-13T06:36:03.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-02T17:06:06.424Z",
    "mention": "body"
   },
   {
