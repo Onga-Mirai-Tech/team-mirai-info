@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-02T04:06:03.874Z",
- "lastAttempt": "2026-12-02T04:06:03.874Z",
+ "updatedAt": "2026-12-02T05:06:04.666Z",
+ "lastAttempt": "2026-12-02T05:06:04.666Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T02:42:51.000Z",
+   "date": "2026-12-02T02:41:03.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -29,12 +29,23 @@
   {
    "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xYjM2QnRDOGhUb29QWmdCc3RCYzZJbmhKUXAxcXpnSUhWRVJwcF9xNHl0bGg2Y05xeU03Q2x1c18yb1hmYjFNcHRxS0NFbVVGNEM2U3hBMFNaS2NWdW16MGZWd1k?oc=5",
-   "date": "2026-12-02T02:14:18.000Z",
+   "date": "2026-12-02T02:13:34.000Z",
    "type": "media",
    "kind": "article",
    "source": "東京新聞",
    "mediaId": "tokyo",
    "firstSeen": "2026-12-02T03:06:16.363Z",
+   "mention": "body"
+  },
+  {
+   "title": "月間のサイバー攻撃 過去最多に",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-02T01:40:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
@@ -133,7 +144,7 @@
   },
   {
    "title": "そもそも定数削減なぜ必要…参考人全員に疑問呈されたままの衆院通過",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tZHZIWTFCTjVBdE9zUjVBNDZmYk5tbzgwX1ljYW83Nndwb2xHRjV2QnJSdUQ2NmVoWjhsVXBoV3hhdXQ1a2RqZC1fSkZMMFJ6UHRwQ3lhSzJrWWtabUQ1OEN3dF9oQnc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbVhHMXJJMWFkWmpFUEpLYmw0cENHaVZBWk9FdU5USUNHOHFuVURlWmE3WjdnckdFVjVDWW8wcnE2ZlFWaEhvakZVUTdaZE5MTGExX1RlUzhPd1FSNmpUZ3F0UTlTa0ZESFdnRl9lYVd3ck9ITm9qRlVGMTVyOHdTNDRMdFU3ZDMtNVhBOXpScGZwUTlfbjdUZmw4VFRJM3ZVam5oRzBpbWlIWGVteW9TZFBnOGNjQTRKczVfc1J0d2p0akNWRThZNUhtSFFtdEJqMTZFeDBKMWp2dVlucG9pcloyOC1fVkE1aldkemJnZTRrcmM4cGYwWVBjTQ?oc=5",
    "date": "2026-12-01T11:10:00.000Z",
    "type": "media",
    "kind": "article",
@@ -151,17 +162,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-01T11:06:13.808Z",
-   "mention": "body"
-  },
-  {
-   "title": "月間のサイバー攻撃 過去最多に",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-01T09:44:23.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
