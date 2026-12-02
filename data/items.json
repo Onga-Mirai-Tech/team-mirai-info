@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-01T23:06:06.946Z",
- "lastAttempt": "2026-12-01T23:06:06.946Z",
+ "updatedAt": "2026-12-02T00:06:17.866Z",
+ "lastAttempt": "2026-12-02T00:06:17.866Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -234,6 +234,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-01T07:06:06.541Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成 | NHKニュース | 国会、選挙、衆議院",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZajNjbHZzLXFVMnhUd1JISWpKYWpBTlEwNGZpWXRtcVlLTUFsZkZubW5saTFuQ0xOQXNEUmM4NXhVTk5iTk9lNlJJZUpBN2NFeXJpdVktOFVqOExFdDVj?oc=5",
+   "date": "2026-12-01T04:55:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-02T00:06:17.866Z",
    "mention": "body"
   },
   {
