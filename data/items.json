@@ -1,9 +1,55 @@
 {
- "updatedAt": "2026-12-02T02:06:03.711Z",
- "lastAttempt": "2026-12-02T02:06:03.711Z",
+ "updatedAt": "2026-12-02T03:06:16.363Z",
+ "lastAttempt": "2026-12-02T03:06:16.363Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 須田英太郎"
+ ],
  "items": [
+  {
+   "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kRE5kdWQ1NzhJa0p0UEYyLVptS21pVEpHVktUWktpMG5TcndLd3pQSGQtNXVSX3BTdUlPZG83WHo2aktMUGJBbmJydw?oc=5",
+   "date": "2026-12-02T02:14:18.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "共同通信",
+   "mediaId": "kyodo",
+   "firstSeen": "2026-12-02T03:06:16.363Z",
+   "mention": "body"
+  },
+  {
+   "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xYjM2QnRDOGhUb29QWmdCc3RCYzZJbmhKUXAxcXpnSUhWRVJwcF9xNHl0bGg2Y05xeU03Q2x1c18yb1hmYjFNcHRxS0NFbVVGNEM2U3hBMFNaS2NWdW16MGZWd1k?oc=5",
+   "date": "2026-12-02T02:13:34.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "東京新聞",
+   "mediaId": "tokyo",
+   "firstSeen": "2026-12-02T03:06:16.363Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-02T01:42:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "月間のサイバー攻撃 過去最多に",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-02T01:40:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T20:06:18.181Z",
+   "mention": "body"
+  },
   {
    "title": "参院、重要土地調査法改正案が審議入り 取引許可制に",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aNEFsbEU1VE5PME9MZlM3ZnlacVVZbGJ6S3FRcENuUEtRaGVLamhBVEhNcHBrY3FqOU1NYVRGeDZRVC1JUndHNWE0ZGVHTV9VRnVQamdhS0o5aXRaWE1yZDdEVG50VFJoMWc4ZDVUdkl4dGRNU0E?oc=5",
@@ -16,14 +62,14 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T00:51:44.000Z",
+   "title": "会期末まで2週間を切る国会 法案審議の行方は",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-02T01:06:31.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "firstSeen": "2026-12-02T03:06:16.363Z",
    "mention": "body"
   },
   {
@@ -118,17 +164,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-01T11:06:13.808Z",
-   "mention": "body"
-  },
-  {
-   "title": "月間のサイバー攻撃 過去最多に",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-01T09:44:23.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
@@ -23054,6 +23089,17 @@
    "source": "読売新聞",
    "mediaId": "yomiuri",
    "firstSeen": "2026-11-24T23:06:02.644Z",
+   "mention": "body"
+  },
+  {
+   "title": "参院選当選者 再生比例名簿・候補者 選挙・開票結果",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ORFZuRzdXREhuY2hhV3FZX054emYyZ19OSlEwNEZNWkVKWG0wUXhhcUpTcjhEQVV3ODZKRXJYMThHMkZZU2h2WERlUWlRSGFKYkZ1aDQ3QnV0ek9WTDk2ODBfWjliVHlh?oc=5",
+   "date": "2025-07-03T02:57:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-02T03:06:16.363Z",
    "mention": "body"
   },
   {
