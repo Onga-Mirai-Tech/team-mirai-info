@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-02T21:06:08.143Z",
- "lastAttempt": "2026-12-02T21:06:08.143Z",
+ "updatedAt": "2026-12-02T22:06:06.417Z",
+ "lastAttempt": "2026-12-02T22:06:06.417Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "比例31減法案、衆院通過",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5McTU3R3Y3MENUY2lqdnUwQXpwVHN1SmZBM3VCQndaR3duLTF4NlJGMWk3eWNvbl9uS0N5MDRucS1mMUxkelhDdW8wMmIyWU9rS3NDbDhIN0tLTlRDVy1Zay1kOUVVTzh2dFZQR3RoMlU?oc=5",
+   "date": "2026-12-02T21:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-02T22:06:06.417Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-02T18:16:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "月間のサイバー攻撃 過去最多に",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
@@ -79,17 +101,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-02T06:06:04.636Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T02:16:35.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
