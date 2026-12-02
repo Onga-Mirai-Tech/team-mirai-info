@@ -1,13 +1,24 @@
 {
- "updatedAt": "2026-12-02T01:06:04.592Z",
- "lastAttempt": "2026-12-02T01:06:04.592Z",
+ "updatedAt": "2026-12-02T02:06:03.711Z",
+ "lastAttempt": "2026-12-02T02:06:03.711Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
+   "title": "参院、重要土地調査法改正案が審議入り 取引許可制に",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aNEFsbEU1VE5PME9MZlM3ZnlacVVZbGJ6S3FRcENuUEtRaGVLamhBVEhNcHBrY3FqOU1NYVRGeDZRVC1JUndHNWE0ZGVHTV9VRnVQamdhS0o5aXRaWE1yZDdEVG50VFJoMWc4ZDVUdkl4dGRNU0E?oc=5",
+   "date": "2026-12-02T01:37:31.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-02T02:06:03.711Z",
+   "mention": "body"
+  },
+  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-01T21:48:48.000Z",
+   "date": "2026-12-02T00:51:44.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -107,6 +118,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-01T11:06:13.808Z",
+   "mention": "body"
+  },
+  {
+   "title": "月間のサイバー攻撃 過去最多に",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-01T09:44:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
@@ -278,17 +300,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-11-30T17:06:05.460Z",
-   "mention": "body"
-  },
-  {
-   "title": "月間のサイバー攻撃 過去最多に",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-11-30T15:51:43.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
