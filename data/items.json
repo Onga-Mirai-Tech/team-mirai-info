@@ -1,9 +1,22 @@
 {
- "updatedAt": "2026-12-02T09:06:04.417Z",
- "lastAttempt": "2026-12-02T09:06:04.417Z",
+ "updatedAt": "2026-12-02T10:06:17.181Z",
+ "lastAttempt": "2026-12-02T10:06:17.181Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 高山聡史"
+ ],
  "items": [
+  {
+   "title": "渋谷スクランブルスクエア クリスマス広告のデザイン模倣認め謝罪 掲出は取り下げ「深くお詫び」（スポニチ）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MaUZhQlhFYmZld21EM2g4Q011TngxWFpfNG5NVDJGY2FNUXVUYlhaRlFfa1VqV3FsblFXSWR6NnRYVVBiU2hoYk81cXp5ZE1MdUV6M0xFbHZLQjdyNVk5WkU2b1NBMktS?oc=5",
+   "date": "2026-12-02T08:17:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-02T10:06:17.181Z",
+   "mention": "body"
+  },
   {
    "title": "ルフィ事件 指示役への死刑求刑を清原弁護士が解説 「かなり異例」も「多くの国民は納得できるのでは」（スポニチ）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MbjFiaWUyX25XN0VRb253ZDlibm1vdWhMNFR2bVNxdXJ4ZTF5Z3R0RFdrNllydkFGSTNqUkEtdzJEblBmR19mT3NOZEt1V21JbnhlSFl1MzVGY2M2aWJQLWJXRUd1SkVT?oc=5",
@@ -410,17 +423,6 @@
    "source": "読売新聞",
    "mediaId": "yomiuri",
    "firstSeen": "2026-11-30T15:06:08.609Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-11-30T14:44:31.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
@@ -1835,6 +1837,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T12:06:13.576Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-11-29T10:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
