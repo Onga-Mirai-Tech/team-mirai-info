@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-02T12:06:22.268Z",
- "lastAttempt": "2026-12-02T12:06:22.268Z",
+ "updatedAt": "2026-12-02T13:06:19.142Z",
+ "lastAttempt": "2026-12-02T13:06:19.142Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 須田英太郎"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "渋谷スクランブルスクエア クリスマス広告のデザイン模倣認め謝罪 掲出は取り下げ「深くお詫び」（スポニチ）",
@@ -75,7 +73,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T02:30:12.000Z",
+   "date": "2026-12-02T02:28:27.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -117,6 +115,17 @@
    "mention": "body"
   },
   {
+   "title": "月間のサイバー攻撃 過去最多に",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-01T20:38:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T20:06:18.181Z",
+   "mention": "body"
+  },
+  {
    "title": "衆院選挙制度改革：比例31減法案、衆院通過 会期内成立見通せず",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11UlFsQmt3N1BBRExmaGNBMjRIQ2dWV1plc2czbDRnYTlJbnpTc1p5MWhDMER6azhzd3VUMk1Pc1BUZTFBZlRrTHMyLXoyZUZ6WDNxZ014RTBJVzlSdDRtZ3hRS1BLVHVn?oc=5",
    "date": "2026-12-01T17:02:02.000Z",
@@ -125,17 +134,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-01T18:06:15.251Z",
-   "mention": "body"
-  },
-  {
-   "title": "月間のサイバー攻撃 過去最多に",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-01T16:08:36.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
@@ -154,7 +152,7 @@
   },
   {
    "title": "読む政治：戦後最大31減、根拠乏しいまま 発端の与党「政治とカネ」再燃",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zRTBJaU9mYjhXTEdwM0E5Ql92M0hxTFFmVVNYcmI1MXktRnI1dFgwT2FkTVNLa3BDVHNScnJyaXRXU2RvNUFpQzBoNEgtcWI1UnVFM1J4Wm42NGZsOS1GWXVlaE8xeVhF?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FdFQ3azBRM0JEZVNFNFp4VnFHOGJHRGdXTUpnUkxpZEhmSWg1c0JLVHpkX001VHV1MnJxY0pmUk5BNmNfd2pWZWxFUjhqNUZnQUI4TkJDSnNpMndYWWYtQXVvVnRERFE?oc=5",
    "date": "2026-12-01T12:37:08.000Z",
    "type": "media",
    "kind": "article",
@@ -1929,6 +1927,21 @@
    "thumb": "https://i2.ytimg.com/vi/EjgQoNvrIpc/hqdefault.jpg",
    "description": "チームみらい党首 #安野貴博 が「AIにはAIを」の考え方を解説します。 AIの進歩で、システムの脆弱性を見つけて攻撃するハードルが大きく下がっています。人間だけで守り続けるのは、もう限界です。チームみらいは2026年10月23日、古川俊治",
    "firstSeen": "2026-11-29T08:06:08.030Z"
+  },
+  {
+   "title": "【チームみらい】47都道府県完走！全国キャラバン2026 振り返り生配信（12月3日19時～）",
+   "link": "https://www.youtube.com/watch?v=bZ7N6SHw_H4",
+   "date": "2026-11-29T07:48:06.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "kobayashi",
+    "yamada"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/bZ7N6SHw_H4/hqdefault.jpg",
+   "description": "7月30日の札幌から11月22日の熊本まで、チームみらいの議員が47都道府県をまわった全国キャラバン2026。 各地のAI体験会や国政報告でのエピソードを、#小林修平 と #山田瑛理 が振り返ります。 ▷ 国会の今を毎週お届け｜チャンネル登",
+   "firstSeen": "2026-12-02T13:06:19.142Z"
   },
   {
    "title": "特製「政党ギモン図鑑」 各党の特徴や主張がひと目でわかります【参院選“100のギモン”番外編】",
