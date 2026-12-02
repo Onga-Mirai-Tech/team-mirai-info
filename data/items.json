@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-02T10:06:17.181Z",
- "lastAttempt": "2026-12-02T10:06:17.181Z",
+ "updatedAt": "2026-12-02T11:06:05.525Z",
+ "lastAttempt": "2026-12-02T11:06:05.525Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 高山聡史"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "渋谷スクランブルスクエア クリスマス広告のデザイン模倣認め謝罪 掲出は取り下げ「深くお詫び」（スポニチ）",
@@ -40,17 +38,6 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T05:39:27.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "衆院比例３１議席削減、四国・中国ブロックの統合に＜当事県＞政界から賛否の声…「地方を含めた多様な民意を拾える」「地方を軽視している」",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51OHNIakFfeElzdHFDS1dlaDNwZVNZczZackRNVHkyamRCa1dnZ2VVSEFlRmFCVE1hdG1xam1RSHhrZzlIdVRLejBQTVNNdWVvSmRQWEw2UmRxeXg5Tnc5eU1wdjNZOFRYbUxxWkxsc2lNZw?oc=5",
    "date": "2026-12-02T05:25:00.000Z",
@@ -81,6 +68,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-02T03:06:16.363Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-02T02:32:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -357,6 +355,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-02T00:06:17.866Z",
+   "mention": "body"
+  },
+  {
+   "title": "収支報告書に不正確な記載「今後は十分注意」 木原官房長官",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91SHlNY2c5cFMybXI1b01sSE8zUXlIdjdPSXNNYURJekptd0JxTkFVaHZYZUx4SHRfM1FNNDk4SFlsdWtjdTViTjhtUEdQdXVIYjhxc1dpdmpZY01RclFTdzRQcEZiVEd0Y3NUc1FVbVBnSGs?oc=5",
+   "date": "2026-12-01T04:05:52.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-02T11:06:05.525Z",
    "mention": "body"
   },
   {
@@ -5418,7 +5427,7 @@
    "mention": "body"
   },
   {
-   "title": "【見逃し配信】議員の調研費もまる見えに｜比例定数削減法案｜発足2ヵ月・広聴本部の進捗｜週刊チームみらいNEWS (2026年11月20日) #河合道雄 #加藤直樹",
+   "title": "議員の調研費もまる見えに｜比例定数削減法案｜発足2ヵ月・広聴本部の進捗｜週刊チームみらいNEWS (2026年11月20日) #河合道雄 #加藤直樹",
    "link": "https://www.youtube.com/watch?v=h2cYAGUSJg8",
    "date": "2026-11-20T22:32:34.000Z",
    "type": "official",
