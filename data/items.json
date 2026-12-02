@@ -1,9 +1,53 @@
 {
- "updatedAt": "2026-12-02T06:06:04.636Z",
- "lastAttempt": "2026-12-02T06:06:04.636Z",
+ "updatedAt": "2026-12-02T07:06:02.183Z",
+ "lastAttempt": "2026-12-02T07:06:02.183Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "ルフィ事件 指示役への死刑求刑を清原弁護士が解説 「かなり異例」も「多くの国民は納得できるのでは」（スポニチ）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MbjFiaWUyX25XN0VRb253ZDlibm1vdWhMNFR2bVNxdXJ4ZTF5Z3R0RFdrNllydkFGSTNqUkEtdzJEblBmR19mT3NOZEt1V21JbnhlSFl1MzVGY2M2aWJQLWJXRUd1SkVT?oc=5",
+   "date": "2026-12-02T06:24:47.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-02T07:06:02.183Z",
+   "mention": "body"
+  },
+  {
+   "title": "“重要土地”改正法案が参院で審議入り 審査基準の明確化など示せるか注目",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wQXgtcDd2aUpYMkdkUF8xdjBESUdodVhsSWtXdEI2N1ctc1RzdkdjQ2c5cnJBWVNLTV9XaHpDMjM4d2hyd2FCVW5FSXZxdw?oc=5",
+   "date": "2026-12-02T06:20:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "フジテレビ",
+   "mediaId": "fuji",
+   "firstSeen": "2026-12-02T07:06:02.183Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-02T05:39:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "月間のサイバー攻撃 過去最多に",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-02T05:35:25.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T20:06:18.181Z",
+   "mention": "body"
+  },
   {
    "title": "衆院比例３１議席削減、四国・中国ブロックの統合に＜当事県＞政界から賛否の声…「地方を含めた多様な民意を拾える」「地方を軽視している」",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51OHNIakFfeElzdHFDS1dlaDNwZVNZczZackRNVHkyamRCa1dnZ2VVSEFlRmFCVE1hdG1xam1RSHhrZzlIdVRLejBQTVNNdWVvSmRQWEw2UmRxeXg5Tnc5eU1wdjNZOFRYbUxxWkxsc2lNZw?oc=5",
@@ -29,34 +73,12 @@
   {
    "title": "会期末まで2週間を切る国会 法案審議の行方は",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-02T03:02:56.000Z",
+   "date": "2026-12-02T04:01:07.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-02T03:06:16.363Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T02:39:31.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
-   "title": "月間のサイバー攻撃 過去最多に",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-02T02:37:15.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
@@ -72,8 +94,8 @@
   },
   {
    "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xYjM2QnRDOGhUb29QWmdCc3RCYzZJbmhKUXAxcXpnSUhWRVJwcF9xNHl0bGg2Y05xeU03Q2x1c18yb1hmYjFNcHRxS0NFbVVGNEM2U3hBMFNaS2NWdW16MGZWd1k?oc=5",
-   "date": "2026-12-02T02:13:34.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tZDU3VEVTUnNPMVpOVmpnYm5ReXd3aE1IRDdCTldhS25lM29qWlB6SzF4M0dMNGRZU2xSZ2RTSV96TWxJUDhXZUZKd3ZEUnRVNXow?oc=5",
+   "date": "2026-12-02T02:14:18.000Z",
    "type": "media",
    "kind": "article",
    "source": "東京新聞",
