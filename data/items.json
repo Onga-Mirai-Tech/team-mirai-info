@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02T19:06:06.625Z",
- "lastAttempt": "2026-12-02T19:06:06.625Z",
+ "updatedAt": "2026-12-02T20:06:05.183Z",
+ "lastAttempt": "2026-12-02T20:06:05.183Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -2924,6 +2924,17 @@
    "source": "東京新聞",
    "mediaId": "tokyo",
    "firstSeen": "2026-11-26T12:06:03.728Z",
+   "mention": "body"
+  },
+  {
+   "title": "EXITりんたろー。＆本郷杏奈、夫婦で受賞！りんたろー。の子育ての点数は「50点」！？",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RTTVQY2hIelh4OEdwRG8xTjFUVlJreHVJWkFhc0k3dnQzb1BvRXVZUWM1X1hJTFRuaU0tT1R1QU1OY3VORS1QSTdVNDNUNVJBcDZrbC1fdnRzS1l5aXg3aGFma3ZTMWVMc19GQWU5bU4?oc=5",
+   "date": "2026-11-26T08:27:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-02T20:06:05.183Z",
    "mention": "body"
   },
   {
