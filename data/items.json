@@ -1,18 +1,62 @@
 {
- "updatedAt": "2026-12-02T05:06:04.666Z",
- "lastAttempt": "2026-12-02T05:06:04.666Z",
+ "updatedAt": "2026-12-02T06:06:04.636Z",
+ "lastAttempt": "2026-12-02T06:06:04.636Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
+   "title": "衆院比例３１議席削減、四国・中国ブロックの統合に＜当事県＞政界から賛否の声…「地方を含めた多様な民意を拾える」「地方を軽視している」",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51OHNIakFfeElzdHFDS1dlaDNwZVNZczZackRNVHkyamRCa1dnZ2VVSEFlRmFCVE1hdG1xam1RSHhrZzlIdVRLejBQTVNNdWVvSmRQWEw2UmRxeXg5Tnc5eU1wdjNZOFRYbUxxWkxsc2lNZw?oc=5",
+   "date": "2026-12-02T05:25:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-02T06:06:04.636Z",
+   "mention": "body"
+  },
+  {
+   "title": "土地規制法改正案が参院審議入り 事前許可制、権利の侵害懸念",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwTHJxd2U5N2llQXNEVjdwc0FyZFB3U2FRb0FLVXV1YW5WZVFhQlNvRzVycTVCZUJwRUpxX1F4UWhRUVVZU0pIUUdGYlRKVnVKSVVGUnBZQnluNTRkYURYdVotWVlzM25t?oc=5",
+   "date": "2026-12-02T05:24:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-02T06:06:04.636Z",
+   "mention": "body"
+  },
+  {
+   "title": "会期末まで2週間を切る国会 法案審議の行方は",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-02T03:02:56.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-02T03:06:16.363Z",
+   "mention": "body"
+  },
+  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T02:41:03.000Z",
+   "date": "2026-12-02T02:39:31.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "月間のサイバー攻撃 過去最多に",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-02T02:37:15.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
@@ -38,17 +82,6 @@
    "mention": "body"
   },
   {
-   "title": "月間のサイバー攻撃 過去最多に",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-02T01:40:41.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T20:06:18.181Z",
-   "mention": "body"
-  },
-  {
    "title": "参院、重要土地調査法改正案が審議入り 取引許可制に",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aNEFsbEU1VE5PME9MZlM3ZnlacVVZbGJ6S3FRcENuUEtRaGVLamhBVEhNcHBrY3FqOU1NYVRGeDZRVC1JUndHNWE0ZGVHTV9VRnVQamdhS0o5aXRaWE1yZDdEVG50VFJoMWc4ZDVUdkl4dGRNU0E?oc=5",
    "date": "2026-12-02T01:37:31.000Z",
@@ -57,17 +90,6 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-02T02:06:03.711Z",
-   "mention": "body"
-  },
-  {
-   "title": "会期末まで2週間を切る国会 法案審議の行方は",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-02T01:06:31.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-02T03:06:16.363Z",
    "mention": "body"
   },
   {
