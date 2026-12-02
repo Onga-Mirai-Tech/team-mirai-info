@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-02T13:06:19.142Z",
- "lastAttempt": "2026-12-02T13:06:19.142Z",
+ "updatedAt": "2026-12-02T14:06:08.033Z",
+ "lastAttempt": "2026-12-02T14:06:08.033Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "月間のサイバー攻撃 過去最多に",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-02T10:26:34.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T20:06:18.181Z",
+   "mention": "body"
+  },
   {
    "title": "渋谷スクランブルスクエア クリスマス広告のデザイン模倣認め謝罪 掲出は取り下げ「深くお詫び」（スポニチ）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MaUZhQlhFYmZld21EM2g4Q011TngxWFpfNG5NVDJGY2FNUXVUYlhaRlFfa1VqV3FsblFXSWR6NnRYVVBiU2hoYk81cXp5ZE1MdUV6M0xFbHZLQjdyNVk5WkU2b1NBMktS?oc=5",
@@ -112,17 +123,6 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-02T02:06:03.711Z",
-   "mention": "body"
-  },
-  {
-   "title": "月間のサイバー攻撃 過去最多に",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-01T20:38:36.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
@@ -289,6 +289,17 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-01T09:06:02.854Z",
+   "mention": "body"
+  },
+  {
+   "title": "いま、なぜ衆院議員定数削減なのか 自維合意で改革の柱に、比例31減で与野党の思惑交錯 ニュースQ",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDTUtSV2pBVHpWeUJMdFg3OVo2a19ZQlpmYTdFYTI0QVZGbjZxNVZMeWRrUmdjWjFrOXVoQVBlUTBxX3ZQMHZEd1RLWTNzaVFXY2RESW9INW5YMi05OU1rN1NzR2E3dF9nLUxYc2E0SUJYdS04T0E?oc=5",
+   "date": "2026-12-01T07:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-02T14:06:08.033Z",
    "mention": "body"
   },
   {
