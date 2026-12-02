@@ -1,11 +1,20 @@
 {
- "updatedAt": "2026-12-02T03:06:16.363Z",
- "lastAttempt": "2026-12-02T03:06:16.363Z",
+ "updatedAt": "2026-12-02T03:36:59.625Z",
+ "lastAttempt": "2026-12-02T03:36:59.625Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 須田英太郎"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-02T02:21:44.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kRE5kdWQ1NzhJa0p0UEYyLVptS21pVEpHVktUWktpMG5TcndLd3pQSGQtNXVSX3BTdUlPZG83WHo2aktMUGJBbmJydw?oc=5",
@@ -26,17 +35,6 @@
    "source": "東京新聞",
    "mediaId": "tokyo",
    "firstSeen": "2026-12-02T03:06:16.363Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T01:42:49.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
