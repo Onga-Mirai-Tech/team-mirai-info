@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-03T09:06:03.635Z",
- "lastAttempt": "2026-12-03T09:06:03.635Z",
+ "updatedAt": "2026-12-03T10:06:06.012Z",
+ "lastAttempt": "2026-12-03T10:06:06.012Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "与野党 政治資金チェックの第三者機関 権限めぐり議論継続",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ncXpvekhRMy0zcEI1LVZhMnQycXFRRmhRM3ROZ2JWeVRiU09KS0pEZVQ4QnczNE5zOHd3YkJfMnVvblBlNkhiSk01X2RyWVVha1NQLUpKOVBRM1daRmZF?oc=5",
+   "date": "2026-12-03T09:39:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-03T10:06:06.012Z",
+   "mention": "body"
+  },
   {
    "title": "福岡県議会で「根回し廃止」も審議中断…音喜多駿氏「極端から極端に走りすぎ」どこまで必要？",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iRWtXY29iRmFHSWpsbllZcEFmZC1uRTlYTXgwVWl6Zk8wdnhoazBpTUtLbmtWZ1MtZ1I1R0NVNWQ0ZmpDdnUxT3lsRFd0QmxtN0RaYU1xSVlLaEQ2RlN6OERsblNkQ1JMVzRwN0NZbUNhSGc?oc=5",
@@ -95,7 +106,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T09:10:05.000Z",
+   "date": "2026-12-02T11:06:24.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
