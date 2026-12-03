@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-03T02:06:08.367Z",
- "lastAttempt": "2026-12-03T02:06:08.367Z",
+ "updatedAt": "2026-12-03T03:06:09.796Z",
+ "lastAttempt": "2026-12-03T03:06:09.796Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "月間のサイバー攻撃 過去最多に",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-03T01:35:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T20:06:18.181Z",
+   "mention": "body"
+  },
   {
    "title": "比例31減法案、衆院通過",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5McTU3R3Y3MENUY2lqdnUwQXpwVHN1SmZBM3VCQndaR3duLTF4NlJGMWk3eWNvbl9uS0N5MDRucS1mMUxkelhDdW8wMmIyWU9rS3NDbDhIN0tLTlRDVy1Zay1kOUVVTzh2dFZQR3RoMlU?oc=5",
@@ -35,17 +46,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-02T10:06:17.181Z",
-   "mention": "body"
-  },
-  {
-   "title": "月間のサイバー攻撃 過去最多に",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-02T08:13:28.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T20:06:18.181Z",
    "mention": "body"
   },
   {
@@ -93,6 +93,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-02T04:13:53.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kRE5kdWQ1NzhJa0p0UEYyLVptS21pVEpHVktUWktpMG5TcndLd3pQSGQtNXVSX3BTdUlPZG83WHo2aktMUGJBbmJydw?oc=5",
    "date": "2026-12-02T02:14:18.000Z",
@@ -112,17 +123,6 @@
    "source": "東京新聞",
    "mediaId": "tokyo",
    "firstSeen": "2026-12-02T03:06:16.363Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T02:13:14.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
