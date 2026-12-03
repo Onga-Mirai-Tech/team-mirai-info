@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-03T18:06:06.385Z",
- "lastAttempt": "2026-12-03T18:06:06.385Z",
+ "updatedAt": "2026-12-03T19:06:14.798Z",
+ "lastAttempt": "2026-12-03T19:06:14.798Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -54,7 +54,7 @@
   },
   {
    "title": "福岡県議会で「根回し廃止」も審議中断…音喜多駿氏「極端から極端に走りすぎ」どこまで必要？",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iRWtXY29iRmFHSWpsbllZcEFmZC1uRTlYTXgwVWl6Zk8wdnhoazBpTUtLbmtWZ1MtZ1I1R0NVNWQ0ZmpDdnUxT3lsRFd0QmxtN0RaYU1xSVlLaEQ2RlN6OERsblNkQ1JMVzRwN0NZbUNhSGc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZThzemFlbmVxTzBub3RrLXJzZ3ZnVTJfS2xjQU92OGx6NnZWNDlmRUdkZm9IZmNMZHh1ZndRYXoxSjB2cGliU2t6dkVUSWhnemhUMEpNYUhhdHdCMGNCd3dqUHJYemZBX29NYk5haGFzeDVscExIcW1HaTY5eVp3ZklNSTc?oc=5",
    "date": "2026-12-03T08:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -132,12 +132,23 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T16:55:34.000Z",
+   "date": "2026-12-02T18:52:13.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣 支持率72％ 3カ月ぶりに7割台回復 テレ東・日経 3月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vNDFxZHN0VmFRZUpRajN0RzdUbXVPUkFjcExycy1MZ3hBU3doTE54SjhzNlJxUVczWWNPRURRM3RjZzhNbzJjcktCQ1VrY3N2SFo3eQ?oc=5",
+   "date": "2026-12-02T17:47:58.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "body"
   },
   {
@@ -219,8 +230,8 @@
   },
   {
    "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xYjM2QnRDOGhUb29QWmdCc3RCYzZJbmhKUXAxcXpnSUhWRVJwcF9xNHl0bGg2Y05xeU03Q2x1c18yb1hmYjFNcHRxS0NFbVVGNEM2U3hBMFNaS2NWdW16MGZWd1k?oc=5",
-   "date": "2026-12-02T02:13:34.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tZDU3VEVTUnNPMVpOVmpnYm5ReXd3aE1IRDdCTldhS25lM29qWlB6SzF4M0dMNGRZU2xSZ2RTSV96TWxJUDhXZUZKd3ZEUnRVNXow?oc=5",
+   "date": "2026-12-02T02:14:18.000Z",
    "type": "media",
    "kind": "article",
    "source": "東京新聞",
@@ -17084,17 +17095,6 @@
     "takayama"
    ],
    "firstSeen": "2026-11-18T13:28:18.738Z"
-  },
-  {
-   "title": "高市内閣 支持率72％ 3カ月ぶりに7割台回復 テレ東・日経 3月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vNDFxZHN0VmFRZUpRajN0RzdUbXVPUkFjcExycy1MZ3hBU3doTE54SjhzNlJxUVczWWNPRURRM3RjZzhNbzJjcktCQ1VrY3N2SFo3eQ?oc=5",
-   "date": "2026-03-29T07:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-18T13:28:18.738Z",
-   "mention": "body"
   },
   {
    "title": "みらい党首「現時点で予算反対」 暫定案は賛成方針",
