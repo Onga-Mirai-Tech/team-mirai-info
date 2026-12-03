@@ -1,9 +1,24 @@
 {
- "updatedAt": "2026-12-03T13:06:06.203Z",
- "lastAttempt": "2026-12-03T13:06:06.203Z",
+ "updatedAt": "2026-12-03T14:06:11.428Z",
+ "lastAttempt": "2026-12-03T14:06:11.428Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【生配信】週刊チームみらいNEWS (2026年12月4日19:00頃開始予定) #高山聡史 #林拓海",
+   "link": "https://www.youtube.com/watch?v=a5eo7duqxjs",
+   "date": "2026-12-03T11:52:00.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "takayama",
+    "hayashi"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/a5eo7duqxjs/hqdefault.jpg",
+   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼出演",
+   "firstSeen": "2026-12-03T14:06:11.428Z"
+  },
   {
    "title": "【全国キャラバン2026京都編】小学生も挑戦！どんなアプリを作った？AI体験会＆国政報告 #チームみらい",
    "link": "https://www.youtube.com/watch?v=6e1LnwRTug8",
@@ -193,8 +208,8 @@
   },
   {
    "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tZDU3VEVTUnNPMVpOVmpnYm5ReXd3aE1IRDdCTldhS25lM29qWlB6SzF4M0dMNGRZU2xSZ2RTSV96TWxJUDhXZUZKd3ZEUnRVNXow?oc=5",
-   "date": "2026-12-02T02:14:18.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xYjM2QnRDOGhUb29QWmdCc3RCYzZJbmhKUXAxcXpnSUhWRVJwcF9xNHl0bGg2Y05xeU03Q2x1c18yb1hmYjFNcHRxS0NFbVVGNEM2U3hBMFNaS2NWdW16MGZWd1k?oc=5",
+   "date": "2026-12-02T02:13:34.000Z",
    "type": "media",
    "kind": "article",
    "source": "東京新聞",
