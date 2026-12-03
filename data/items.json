@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-03T04:06:05.871Z",
- "lastAttempt": "2026-12-03T04:06:05.871Z",
+ "updatedAt": "2026-12-03T05:06:06.413Z",
+ "lastAttempt": "2026-12-03T05:06:06.413Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "衆院憲法審査会 憲法9条と自衛隊位置づけで4回目の集中的討議",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4R0l5LUVmMmNXWkM5ZF9MTHZCME05MmVyU0pja3JRRDlMN2NjQ0FJbXRtQlJYM3F2ZlAzVmNMSmRjcjdmUHFONVBmTkh1aEZ5RzZGWDlva0NKX1JLUDlV?oc=5",
+   "date": "2026-12-03T04:56:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-03T05:06:06.413Z",
+   "mention": "body"
+  },
   {
    "title": "月間のサイバー攻撃 過去最多に",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
@@ -71,6 +82,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-02T06:11:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "衆院比例３１議席削減、四国・中国ブロックの統合に＜当事県＞政界から賛否の声…「地方を含めた多様な民意を拾える」「地方を軽視している」",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51OHNIakFfeElzdHFDS1dlaDNwZVNZczZackRNVHkyamRCa1dnZ2VVSEFlRmFCVE1hdG1xam1RSHhrZzlIdVRLejBQTVNNdWVvSmRQWEw2UmRxeXg5Tnc5eU1wdjNZOFRYbUxxWkxsc2lNZw?oc=5",
    "date": "2026-12-02T05:25:00.000Z",
@@ -90,17 +112,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-02T06:06:04.636Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T05:13:32.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
