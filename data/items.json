@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-03T08:06:04.346Z",
- "lastAttempt": "2026-12-03T08:06:04.346Z",
+ "updatedAt": "2026-12-03T09:06:03.635Z",
+ "lastAttempt": "2026-12-03T09:06:03.635Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "福岡県議会で「根回し廃止」も審議中断…音喜多駿氏「極端から極端に走りすぎ」どこまで必要？",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iRWtXY29iRmFHSWpsbllZcEFmZC1uRTlYTXgwVWl6Zk8wdnhoazBpTUtLbmtWZ1MtZ1I1R0NVNWQ0ZmpDdnUxT3lsRFd0QmxtN0RaYU1xSVlLaEQ2RlN6OERsblNkQ1JMVzRwN0NZbUNhSGc?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-03T09:06:03.635Z",
+   "mention": "body"
+  },
   {
    "title": "まだ出会っていない人に、会いに行く──全国キャラバン47都道府県完走の舞台裏",
    "link": "https://note.com/team_mirai_jp/n/n9e2e162c5534",
@@ -82,6 +93,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-02T09:10:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "渋谷スクランブルスクエア クリスマス広告のデザイン模倣認め謝罪 掲出は取り下げ「深くお詫び」（スポニチ）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MaUZhQlhFYmZld21EM2g4Q011TngxWFpfNG5NVDJGY2FNUXVUYlhaRlFfa1VqV3FsblFXSWR6NnRYVVBiU2hoYk81cXp5ZE1MdUV6M0xFbHZLQjdyNVk5WkU2b1NBMktS?oc=5",
    "date": "2026-12-02T08:17:41.000Z",
@@ -90,17 +112,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-02T10:06:17.181Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T07:11:57.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
