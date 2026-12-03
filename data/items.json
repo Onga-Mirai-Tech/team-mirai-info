@@ -1,9 +1,34 @@
 {
- "updatedAt": "2026-12-03T20:06:05.357Z",
- "lastAttempt": "2026-12-03T20:06:05.357Z",
+ "updatedAt": "2026-12-03T21:06:13.994Z",
+ "lastAttempt": "2026-12-03T21:06:13.994Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【国会中継・ライブ】衆議院・文部科学委員会 関文部科学大臣を追及へ 政治資金パーティーめぐる問題（2026年12月4日午前9時～ LIVE配信）",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqT0xYa1ZPMEZYMUZLWE94YUtKak8wR2ItQ2VkOFJaRXNfbnY1Z25MZlc1VUNKVnJnbDRFQUxzMVBrRy1EOE1GWGM0YWFReExkRjlXYWhiOEpCbGRNaFBISkNRVTQ?oc=5",
+   "date": "2026-12-03T21:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "members": [
+    "kawai"
+   ],
+   "firstSeen": "2026-12-03T21:06:13.994Z",
+   "mention": "body"
+  },
+  {
+   "title": "会期末まであとわずか 法案審議の行方は",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-03T17:19:58.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-03T21:06:13.994Z",
+   "mention": "body"
+  },
   {
    "title": "【開催案内｜12月10日・世界人権デー】法律ができれば、こどもは性暴力から守られるのか？",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QdmYwYjhPWDRKbHExU1VxeDViVzZaZHpYenZuMW9WcFJxQnNfeUh2QmFFNnlOSHI3UXR6ZWtGbW54YjFSZmg2Tnd4LTdwclktU043M0hHRF9NY2laaXl4eTEzVlZ4elNSU1pz?oc=5",
@@ -141,6 +166,17 @@
    "mention": "body"
   },
   {
+   "title": "高市内閣支持率、横ばい62％ 効果のある物価高対策「食料品消費税減税」が54% テレ東・日経10月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6eFlrMGpWZTRZNHpBclBjN2NRWEsxNHRFeEItS0tPWW4ySGl4OGhNQS1ZaEhyVjVSRUxKcUUyaFdIQ1IzVFBPcEVsUXgxWXZHaHlyWA?oc=5",
+   "date": "2026-12-02T18:41:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-25T20:06:04.307Z",
+   "mention": "body"
+  },
+  {
    "title": "高市内閣 支持率72％ 3カ月ぶりに7割台回復 テレ東・日経 3月世論調査",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vNDFxZHN0VmFRZUpRajN0RzdUbXVPUkFjcExycy1MZ3hBU3doTE54SjhzNlJxUVczWWNPRURRM3RjZzhNbzJjcktCQ1VrY3N2SFo3eQ?oc=5",
    "date": "2026-12-02T17:47:58.000Z",
@@ -230,8 +266,8 @@
   },
   {
    "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tZDU3VEVTUnNPMVpOVmpnYm5ReXd3aE1IRDdCTldhS25lM29qWlB6SzF4M0dMNGRZU2xSZ2RTSV96TWxJUDhXZUZKd3ZEUnRVNXow?oc=5",
-   "date": "2026-12-02T02:14:18.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xYjM2QnRDOGhUb29QWmdCc3RCYzZJbmhKUXAxcXpnSUhWRVJwcF9xNHl0bGg2Y05xeU03Q2x1c18yb1hmYjFNcHRxS0NFbVVGNEM2U3hBMFNaS2NWdW16MGZWd1k?oc=5",
+   "date": "2026-12-02T02:13:34.000Z",
    "type": "media",
    "kind": "article",
    "source": "東京新聞",
@@ -1151,6 +1187,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T10:06:11.737Z",
+   "mention": "body"
+  },
+  {
+   "title": "日曜サロン【榛葉賀津也（国民民主幹事長）…「国会停滞させた罪は大きい」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXFaZ3ZmRkU0SFo1QjJBU0JldVFMZHdHMlNzRjdqMGVtZUFHd1Rxc0IxczNvaC1fWG5DMGpUeGtyQ0VXOENyWHhWRXltWmk5dzVfWUV6TWxvcWlmOWhnbVRVRm9IZnk3aU1JaEp6bDZ2bktfdkRTV0x4U1EzNmQteVAzeEt1Y1BWWTRreVpBaG9rdw?oc=5",
+   "date": "2026-11-30T07:45:22.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-27T21:06:11.598Z",
    "mention": "body"
   },
   {
@@ -2240,17 +2287,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T11:06:11.461Z",
-   "mention": "body"
-  },
-  {
-   "title": "日曜サロン【榛葉賀津也（国民民主幹事長）…「国会停滞させた罪は大きい」】",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXFaZ3ZmRkU0SFo1QjJBU0JldVFMZHdHMlNzRjdqMGVtZUFHd1Rxc0IxczNvaC1fWG5DMGpUeGtyQ0VXOENyWHhWRXltWmk5dzVfWUV6TWxvcWlmOWhnbVRVRm9IZnk3aU1JaEp6bDZ2bktfdkRTV0x4U1EzNmQteVAzeEt1Y1BWWTRreVpBaG9rdw?oc=5",
-   "date": "2026-11-28T08:08:25.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-27T21:06:11.598Z",
    "mention": "body"
   },
   {
@@ -3805,17 +3841,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-11-26T05:06:03.973Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率、横ばい62％ 効果のある物価高対策「食料品消費税減税」が54% テレ東・日経10月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6eFlrMGpWZTRZNHpBclBjN2NRWEsxNHRFeEItS0tPWW4ySGl4OGhNQS1ZaEhyVjVSRUxKcUUyaFdIQ1IzVFBPcEVsUXgxWXZHaHlyWA?oc=5",
-   "date": "2026-11-24T17:46:20.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-25T20:06:04.307Z",
    "mention": "body"
   },
   {
