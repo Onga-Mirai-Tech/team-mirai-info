@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-03T06:06:05.117Z",
- "lastAttempt": "2026-12-03T06:06:05.117Z",
+ "updatedAt": "2026-12-03T07:06:05.357Z",
+ "lastAttempt": "2026-12-03T07:06:05.357Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【開催案内｜12月10日・世界人権デー】法律ができれば、こどもは性暴力から守られるのか？",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QdmYwYjhPWDRKbHExU1VxeDViVzZaZHpYenZuMW9WcFJxQnNfeUh2QmFFNnlOSHI3UXR6ZWtGbW54YjFSZmg2Tnd4LTdwclktU043M0hHRF9NY2laaXl4eTEzVlZ4elNSU1pz?oc=5",
+   "date": "2026-12-03T05:46:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-03T07:06:05.357Z",
+   "mention": "body"
+  },
   {
    "title": "プレスリリース：［開催案内｜12月10日・世界人権デー］法律ができれば、こどもは性暴力から守られるのか？（PR TIMES）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LcF9FeTRKcGt5MUNNZ2ExUTJBaXdBbEhnYkExcjN0aXB3SnRGZjdkS241ckI0NzN3bk03enhoQTMzbkw1QUZoZFhrTk5oR3NNRDRwVkt5X2kxX0JOVXUyUTF6TzAzeGc3?oc=5",
