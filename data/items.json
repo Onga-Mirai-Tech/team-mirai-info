@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-03T05:06:06.413Z",
- "lastAttempt": "2026-12-03T05:06:06.413Z",
+ "updatedAt": "2026-12-03T06:06:05.117Z",
+ "lastAttempt": "2026-12-03T06:06:05.117Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "プレスリリース：［開催案内｜12月10日・世界人権デー］法律ができれば、こどもは性暴力から守られるのか？（PR TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LcF9FeTRKcGt5MUNNZ2ExUTJBaXdBbEhnYkExcjN0aXB3SnRGZjdkS241ckI0NzN3bk03enhoQTMzbkw1QUZoZFhrTk5oR3NNRDRwVkt5X2kxX0JOVXUyUTF6TzAzeGc3?oc=5",
+   "date": "2026-12-03T05:23:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-03T06:06:05.117Z",
+   "mention": "body"
+  },
   {
    "title": "衆院憲法審査会 憲法9条と自衛隊位置づけで4回目の集中的討議",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4R0l5LUVmMmNXWkM5ZF9MTHZCME05MmVyU0pja3JRRDlMN2NjQ0FJbXRtQlJYM3F2ZlAzVmNMSmRjcjdmUHFONVBmTkh1aEZ5RzZGWDlva0NKX1JLUDlV?oc=5",
@@ -60,6 +71,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-02T07:11:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "ルフィ事件 指示役への死刑求刑を清原弁護士が解説 「かなり異例」も「多くの国民は納得できるのでは」（スポニチ）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MbjFiaWUyX25XN0VRb253ZDlibm1vdWhMNFR2bVNxdXJ4ZTF5Z3R0RFdrNllydkFGSTNqUkEtdzJEblBmR19mT3NOZEt1V21JbnhlSFl1MzVGY2M2aWJQLWJXRUd1SkVT?oc=5",
    "date": "2026-12-02T06:24:47.000Z",
@@ -79,17 +101,6 @@
    "source": "フジテレビ",
    "mediaId": "fuji",
    "firstSeen": "2026-12-02T07:06:02.183Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-02T06:11:54.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -1822,6 +1833,20 @@
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "body"
+  },
+  {
+   "title": "【チームみらい】定例会見 (2026年12月4日）開始予定14:00〜 #安野貴博",
+   "link": "https://www.youtube.com/watch?v=GHf8SkYHZD0",
+   "date": "2026-11-29T13:58:13.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/GHf8SkYHZD0/hqdefault.jpg",
+   "description": "チームみらい党首 安野貴博による記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼会見全文",
+   "firstSeen": "2026-12-03T06:06:05.117Z"
   },
   {
    "title": "国会質問ができるまで #チームみらい",
