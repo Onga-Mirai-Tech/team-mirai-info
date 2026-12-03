@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-03T17:06:08.939Z",
- "lastAttempt": "2026-12-03T17:06:08.939Z",
+ "updatedAt": "2026-12-03T18:06:06.385Z",
+ "lastAttempt": "2026-12-03T18:06:06.385Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 高山聡史"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "【開催案内｜12月10日・世界人権デー】法律ができれば、こどもは性暴力から守られるのか？",
@@ -221,8 +219,8 @@
   },
   {
    "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tZDU3VEVTUnNPMVpOVmpnYm5ReXd3aE1IRDdCTldhS25lM29qWlB6SzF4M0dMNGRZU2xSZ2RTSV96TWxJUDhXZUZKd3ZEUnRVNXow?oc=5",
-   "date": "2026-12-02T02:14:18.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xYjM2QnRDOGhUb29QWmdCc3RCYzZJbmhKUXAxcXpnSUhWRVJwcF9xNHl0bGg2Y05xeU03Q2x1c18yb1hmYjFNcHRxS0NFbVVGNEM2U3hBMFNaS2NWdW16MGZWd1k?oc=5",
+   "date": "2026-12-02T02:13:34.000Z",
    "type": "media",
    "kind": "article",
    "source": "東京新聞",
