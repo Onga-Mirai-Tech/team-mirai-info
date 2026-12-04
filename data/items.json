@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T14:06:05.879Z",
- "lastAttempt": "2026-12-04T14:06:05.879Z",
+ "updatedAt": "2026-12-04T15:06:05.590Z",
+ "lastAttempt": "2026-12-04T15:06:05.590Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -19,6 +19,28 @@
    "mention": "title"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-04T12:19:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-04T12:18:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "2025年の党首収入 高市総理がトップ2億6532万円 2位は国民・玉木代表の5427万円",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qUUVaOHBmdnAwakpOdnRxblZYbWpvRkJvcjlOd0hDQi1vaEt5OHVQUlo1YTdyUzN3VjdGRE9GX0hxb1JCa3NhcVBUUTJYUQ?oc=5",
    "date": "2026-12-04T10:15:00.000Z",
@@ -33,17 +55,6 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-04T09:23:29.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "月間のサイバー攻撃 過去最多に",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
    "date": "2026-12-04T08:27:00.000Z",
@@ -52,17 +63,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T20:06:18.181Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-04T08:19:54.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "title": "２５年収入、高市首相トップ２億６５３２万円 みらい安野氏、個人献金が倍増―党首比較・政治資金",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVNfeldlRHEtUUc5U2hkUS1hZjRtcGNJdy1ENjM4WFpqdFUxTnhadjBqbDdqVnR6eV9tLWIyWFhHT3BRSm40X3k3b1FnOHE2bzd5ZEl4RzVXc21ORlh4ZnJOTlNuYlU0WmdudjZ6RzN6RnJVbjBPaVVjV1gzcUFVSV9n?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlZuNXVtRl80OWRQOVlKSzFZdWs5bTRyMlRiQ1hLTl9SZUZ4ZjNvSy1JV1hxX01PaEw3MlVKLXhhaUt5VFlRUXl1LWJaNEpZVzRXblRkNld0bnJKZXc5YjZwUEE2U2RLYm9sMktYOU9PZmJMVHZnZW1jSFJtTHYzRld3?oc=5",
    "date": "2026-12-04T08:05:00.000Z",
    "type": "media",
    "kind": "article",
