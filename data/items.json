@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T15:23:49.344Z",
- "lastAttempt": "2026-12-04T15:23:49.344Z",
+ "updatedAt": "2026-12-04T16:06:03.915Z",
+ "lastAttempt": "2026-12-04T16:06:03.915Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -17,17 +17,6 @@
    ],
    "firstSeen": "2026-12-04T13:06:05.241Z",
    "mention": "title"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-04T12:18:06.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "2025年の党首収入 高市総理がトップ2億6532万円 2位は国民・玉木代表の5427万円",
@@ -100,7 +89,7 @@
   },
   {
    "title": "２５年収入、高市首相トップ２億６５３２万円 みらい安野氏、個人献金が倍増―党首比較・政治資金",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVNfeldlRHEtUUc5U2hkUS1hZjRtcGNJdy1ENjM4WFpqdFUxTnhadjBqbDdqVnR6eV9tLWIyWFhHT3BRSm40X3k3b1FnOHE2bzd5ZEl4RzVXc21ORlh4ZnJOTlNuYlU0WmdudjZ6RzN6RnJVbjBPaVVjV1gzcUFVSV9n?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlZuNXVtRl80OWRQOVlKSzFZdWs5bTRyMlRiQ1hLTl9SZUZ4ZjNvSy1JV1hxX01PaEw3MlVKLXhhaUt5VFlRUXl1LWJaNEpZVzRXblRkNld0bnJKZXc5YjZwUEE2U2RLYm9sMktYOU9PZmJMVHZnZW1jSFJtTHYzRld3?oc=5",
    "date": "2026-12-04T08:05:00.000Z",
    "type": "media",
    "kind": "article",
@@ -220,6 +209,17 @@
    "thumb": "https://i3.ytimg.com/vi/bZ7N6SHw_H4/hqdefault.jpg",
    "description": "▼全国キャラバン京都編 12月3日20時よりプレミア公開！ https://www.youtube.com/watch?v=6e1LnwRTug8 7月30日の札幌から11月22日の熊本まで、チームみらいの議員が47都道府県をまわった全国キ",
    "firstSeen": "2026-12-02T13:06:19.142Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-03T22:16:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "【国会中継・ライブ】衆議院・文部科学委員会 関文部科学大臣を追及へ 政治資金パーティーめぐる問題（2026年12月4日午前9時～ LIVE配信）",
