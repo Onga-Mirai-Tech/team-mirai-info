@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T11:06:06.936Z",
- "lastAttempt": "2026-12-04T11:06:06.936Z",
+ "updatedAt": "2026-12-04T12:06:07.798Z",
+ "lastAttempt": "2026-12-04T12:06:07.798Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -12,6 +12,9 @@
    "kind": "article",
    "source": "フジテレビ",
    "mediaId": "fuji",
+   "members": [
+    "anno"
+   ],
    "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
@@ -97,7 +100,7 @@
   },
   {
    "title": "障害児手当、所得制限撤廃法案を提出 野党：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UbHZjZnlGdFVlWVp2T3JUZmhRLWdENnFGd0k5cGU4Zl9fNENqTDczdlltc0xsRFBUY3BCclBnOFpDa0l6TzEwTlZTNkxuTTNIMjlBeHdza000OVdfT2lpNG82MA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mV2x3UVF2OXJ3bWVsVUh0YkpWTEdIUlZscXozTmdVZmxYSzBtYnN3V3NMM2JXdWZJZFYxeDJ3dGxEZHIzZlJ6Yi1hc0xaanFNZHB0enl5cTN6cXRLZHNHbjA2VQ?oc=5",
    "date": "2026-12-04T06:41:00.000Z",
    "type": "media",
    "kind": "article",
@@ -196,7 +199,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-03T22:27:00.000Z",
+   "date": "2026-12-03T22:23:29.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -263,7 +266,7 @@
    "mention": "body"
   },
   {
-   "title": "【生配信】週刊チームみらいNEWS (2026年12月4日19:00頃開始予定) #高山聡史 #林拓海",
+   "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月4日19:00頃開始予定) #高山聡史 #林拓海",
    "link": "https://www.youtube.com/watch?v=a5eo7duqxjs",
    "date": "2026-12-03T11:52:00.000Z",
    "type": "official",
