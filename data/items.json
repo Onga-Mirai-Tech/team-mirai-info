@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-04T06:06:10.218Z",
- "lastAttempt": "2026-12-04T06:06:10.218Z",
+ "updatedAt": "2026-12-04T07:06:05.585Z",
+ "lastAttempt": "2026-12-04T07:06:05.585Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "障害児手当、所得制限撤廃法案を提出 野党：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UbHZjZnlGdFVlWVp2T3JUZmhRLWdENnFGd0k5cGU4Zl9fNENqTDczdlltc0xsRFBUY3BCclBnOFpDa0l6TzEwTlZTNkxuTTNIMjlBeHdza000OVdfT2lpNG82MA?oc=5",
+   "date": "2026-12-04T06:41:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-04T07:06:05.585Z",
+   "mention": "body"
+  },
+  {
+   "title": "2027年統一地方選挙・公認候補予定者発表会見（品川区議会議員選挙 公認候補予定者 平りさこ）",
+   "link": "https://note.com/team_mirai_jp/n/n282bd3c9127a",
+   "date": "2026-12-04T06:21:14.000Z",
+   "type": "official",
+   "kind": "note",
+   "source": "党公式 note",
+   "thumb": "https://assets.st-note.com/production/uploads/images/344587209/rectangle_large_type_2_0e703326643af0cbc759324f0c319fcc.jpeg?width=800",
+   "description": "12月4日、チームみらいの定例会見を行いました。本稿は会見後半に行われた「2027年統一地方選挙・公認候補予定者の発表」の平りさこ（品川区議会議員選挙 公認候補予定者）による挨拶全文を書き起こしたものです。 会見前半の書き起こしはこちら 続",
+   "firstSeen": "2026-12-04T07:06:05.585Z"
+  },
   {
    "title": "港がサイバー攻撃で止まったら、食べ物や燃料はどう届く？ #チームみらい",
    "link": "https://www.youtube.com/shorts/J9Afv9rLF9Y",
@@ -17,6 +39,17 @@
    "thumb": "https://i3.ytimg.com/vi/J9Afv9rLF9Y/hqdefault.jpg",
    "description": "港がサイバー攻撃で止まったら、食べ物や燃料はどう届く？ いつもの暮らしを守るため、中小の事業者もサイバー対策に取り組めるよう、専門家を派遣する支援を国会で求めました。 . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きて",
    "firstSeen": "2026-12-04T06:06:10.218Z"
+  },
+  {
+   "title": "福岡県議会の海外視察費 議会事務局が公文書偽造か",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hejgxa29uN1RGeHBTcjNSTXp6eThOMUlwN0dweHpTTHpqY2FLdVFhMUt1dktTZ1BmSXJoX1NWMDNyX3JhbVg4SGt4ek1zbmJCcXRlNmhXckFMNzA1aGxWZk9RclBYd2lmRS1CVllab1FkUQ?oc=5",
+   "date": "2026-12-04T05:01:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T07:06:05.585Z",
+   "mention": "body"
   },
   {
    "title": "チームみらいの国会改革案を、衆議院の国会改革小委員会に提出しました",
@@ -669,6 +702,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-23T07:06:11.652Z",
+   "mention": "body"
+  },
+  {
+   "title": "日曜サロン【河野太郎（自民党）…「防衛予算は優先順位が必要」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVpKS1dYZXcxcjk1bEhzRUd3cFU1N1M4S0NqVzdCT2NlRGZiVGtYWGFkdzBZMjVENG1adWpHUC1SSm5HMHhsb2VFUHRGelZKbkRTODdWLVgyV0hMRktEUFhidnlsU0xzdWE1LWpOT1h4eU5DN2t6WW1PVC01MWNRdU5HZ2pnSklTXzNzM0hSM1lLUQ?oc=5",
+   "date": "2026-11-30T15:33:26.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-04T07:06:05.585Z",
    "mention": "body"
   },
   {
@@ -2060,7 +2104,7 @@
     "anno"
    ],
    "thumb": "https://i4.ytimg.com/vi/GHf8SkYHZD0/hqdefault.jpg",
-   "description": "チームみらい党首 安野貴博による記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼会見全文",
+   "description": "チームみらい党首 安野貴博による記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼会見原稿",
    "firstSeen": "2026-12-03T06:06:05.117Z"
   },
   {
@@ -12527,12 +12571,12 @@
    "firstSeen": "2026-11-18T13:28:18.738Z"
   },
   {
-   "title": "【全文】チームみらい 定例会見／幹事長・古川あおい（2026年10月8日）",
+   "title": "幹部会見（古川幹事長）を実施",
    "link": "https://note.com/team_mirai_jp/n/n2e76c9e697ed",
    "date": "2026-10-09T00:30:01.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "furukawa"
    ],
