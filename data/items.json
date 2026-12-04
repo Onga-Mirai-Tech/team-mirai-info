@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T21:06:04.465Z",
- "lastAttempt": "2026-12-04T21:06:04.465Z",
+ "updatedAt": "2026-12-04T22:06:04.500Z",
+ "lastAttempt": "2026-12-04T22:06:04.500Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -28,6 +28,17 @@
    "thumb": "https://i4.ytimg.com/vi/GHf8SkYHZD0/hqdefault.jpg",
    "description": "チームみらい党首 安野貴博による記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼会見原稿",
    "firstSeen": "2026-12-03T06:06:05.117Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-04T17:14:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "党首資金力は高市首相が圧倒 2位玉木氏、安野氏続く",
@@ -234,17 +245,6 @@
    "thumb": "https://i3.ytimg.com/vi/bZ7N6SHw_H4/hqdefault.jpg",
    "description": "▼全国キャラバン京都編 12月3日20時よりプレミア公開！ https://www.youtube.com/watch?v=6e1LnwRTug8 7月30日の札幌から11月22日の熊本まで、チームみらいの議員が47都道府県をまわった全国キ",
    "firstSeen": "2026-12-02T13:06:19.142Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-03T22:15:01.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "【国会中継・ライブ】衆議院・文部科学委員会 関文部科学大臣を追及へ 政治資金パーティーめぐる問題（2026年12月4日午前9時～ LIVE配信）",
