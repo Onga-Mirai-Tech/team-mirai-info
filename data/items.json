@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T16:06:03.915Z",
- "lastAttempt": "2026-12-04T16:06:03.915Z",
+ "updatedAt": "2026-12-04T17:06:13.551Z",
+ "lastAttempt": "2026-12-04T17:06:13.551Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -46,7 +46,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-04T08:16:22.000Z",
+   "date": "2026-12-04T08:16:25.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -89,7 +89,7 @@
   },
   {
    "title": "２５年収入、高市首相トップ２億６５３２万円 みらい安野氏、個人献金が倍増―党首比較・政治資金",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlZuNXVtRl80OWRQOVlKSzFZdWs5bTRyMlRiQ1hLTl9SZUZ4ZjNvSy1JV1hxX01PaEw3MlVKLXhhaUt5VFlRUXl1LWJaNEpZVzRXblRkNld0bnJKZXc5YjZwUEE2U2RLYm9sMktYOU9PZmJMVHZnZW1jSFJtTHYzRld3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVNfeldlRHEtUUc5U2hkUS1hZjRtcGNJdy1ENjM4WFpqdFUxTnhadjBqbDdqVnR6eV9tLWIyWFhHT3BRSm40X3k3b1FnOHE2bzd5ZEl4RzVXc21ORlh4ZnJOTlNuYlU0WmdudjZ6RzN6RnJVbjBPaVVjV1gzcUFVSV9n?oc=5",
    "date": "2026-12-04T08:05:00.000Z",
    "type": "media",
    "kind": "article",
@@ -213,7 +213,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-03T22:16:23.000Z",
+   "date": "2026-12-03T22:16:27.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -5233,6 +5233,17 @@
    "mention": "body"
   },
   {
+   "title": "【直近の民意は衆院選】日本維新の会 総務会長 金村 龍那｜NIKKEI 日曜サロン",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuZTZ5Rml0UnFQdmRaWmRDcThoLTBzVEdITk1rVkx4VllhQ0tzNmI3X1luTmtOSy1YWDd4ZFZlbWE0Mm1pS2JjUzRleW0tMk1YWlFOSF9JX04tbldpMUlEU1l4YTR0Q2s?oc=5",
+   "date": "2026-11-22T03:08:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-22T04:06:02.660Z",
+   "mention": "body"
+  },
+  {
    "title": "「OCEAN TRICO（オーシャントリコ）」の第3弾ビジュアルに登場する佐野勇斗",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDJwcDdzYzJFdHdtVHZNMFN3Qy1TYW5TbUVGTTJmSzBDRnVvUDdtb1U2a2x4STNudWxpOXRsRm0xb3VDSUtuNHA4Si1nS2VEb0ZxT01WazVWS19mY1RWUjR2V0ZwVkFiaHZZZm5CN2l5aHBtWE90Um1lZVhWVTNRaHI5WlM0aHZGWklPeTdWaXFMU2FULXlESlNROGhEcE5Wdmc?oc=5",
    "date": "2026-11-22T03:01:09.000Z",
@@ -5373,17 +5384,6 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-11-22T23:06:03.161Z",
-   "mention": "body"
-  },
-  {
-   "title": "【直近の民意は衆院選】日本維新の会 総務会長 金村 龍那｜NIKKEI 日曜サロン",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuZTZ5Rml0UnFQdmRaWmRDcThoLTBzVEdITk1rVkx4VllhQ0tzNmI3X1luTmtOSy1YWDd4ZFZlbWE0Mm1pS2JjUzRleW0tMk1YWlFOSF9JX04tbldpMUlEU1l4YTR0Q2s?oc=5",
-   "date": "2026-11-22T00:30:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-22T04:06:02.660Z",
    "mention": "body"
   },
   {
