@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T01:06:34.893Z",
- "lastAttempt": "2026-12-04T01:06:34.893Z",
+ "updatedAt": "2026-12-04T02:06:05.768Z",
+ "lastAttempt": "2026-12-04T02:06:05.768Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -75,6 +75,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-03T22:06:05.518Z",
+   "mention": "body"
+  },
+  {
+   "title": "地元支援者に景品配布 支出が収入を上回る？ 井林国交大臣“ランチ会”で追及",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DRGhaekZic19wZkpmUTRPV2xGeVM1bDFOR0U1X1ZWZWlnbFlFMDd1UGVBZHN3bTZqa1hfcUpJNHotbTNJNl9ZYXBkLXdvUlZRYWRKX0h6Rm9VRWlQSXZucm40RmJBTmJidTJTNnJ4WnZ3MFU?oc=5",
+   "date": "2026-12-03T14:54:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T02:06:05.768Z",
    "mention": "body"
   },
   {
@@ -397,7 +408,7 @@
   },
   {
    "title": "「議会制民主主義の危機」 定数削減、参考人全員が批判の理由は",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WUUl3dmdNVk1YVlV6ckRaRkR1MkpyR3U2Sm9CX2ZIQ01sRERpOWNyX3RLUWZjbUVmRmpnYzVfMm5ZWGZHU2lBZXduX21NTzVlbFplSnpoX3NjQ1F5SmkzZUlKZ3g3QkZl?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XdzdnSlBMR290OTNuVDhpN0xVeUFyZmZ6NjUxWldjN0E3QzJDcXkyVGNhU0J0NlFjcnRuaEVYLVM5cnJVWmtzMGQyNG9aVHZLdmlDcEpZa1RBWjRoSm41azE0Mms2MDg?oc=5",
    "date": "2026-12-01T10:16:35.000Z",
    "type": "media",
    "kind": "article",
