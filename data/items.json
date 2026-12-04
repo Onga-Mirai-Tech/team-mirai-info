@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-04T20:06:04.061Z",
- "lastAttempt": "2026-12-04T20:06:04.061Z",
+ "updatedAt": "2026-12-04T21:06:04.465Z",
+ "lastAttempt": "2026-12-04T21:06:04.465Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "日曜サロン【河野太郎（自民党）…「防衛予算は優先順位が必要」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVpKS1dYZXcxcjk1bEhzRUd3cFU1N1M4S0NqVzdCT2NlRGZiVGtYWGFkdzBZMjVENG1adWpHUC1SSm5HMHhsb2VFUHRGelZKbkRTODdWLVgyV0hMRktEUFhidnlsU0xzdWE1LWpOT1h4eU5DN2t6WW1PVC01MWNRdU5HZ2pnSklTXzNzM0hSM1lLUQ?oc=5",
+   "date": "2026-12-04T20:16:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-04T07:06:05.585Z",
+   "mention": "body"
+  },
   {
    "title": "【チームみらい】定例会見 (2026年12月4日）開始予定14:00〜 #安野貴博",
    "link": "https://www.youtube.com/watch?v=GHf8SkYHZD0",
@@ -17,17 +28,6 @@
    "thumb": "https://i4.ytimg.com/vi/GHf8SkYHZD0/hqdefault.jpg",
    "description": "チームみらい党首 安野貴博による記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼会見原稿",
    "firstSeen": "2026-12-03T06:06:05.117Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-04T15:14:53.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "党首資金力は高市首相が圧倒 2位玉木氏、安野氏続く",
@@ -234,6 +234,17 @@
    "thumb": "https://i3.ytimg.com/vi/bZ7N6SHw_H4/hqdefault.jpg",
    "description": "▼全国キャラバン京都編 12月3日20時よりプレミア公開！ https://www.youtube.com/watch?v=6e1LnwRTug8 7月30日の札幌から11月22日の熊本まで、チームみらいの議員が47都道府県をまわった全国キ",
    "firstSeen": "2026-12-02T13:06:19.142Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-03T22:15:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "【国会中継・ライブ】衆議院・文部科学委員会 関文部科学大臣を追及へ 政治資金パーティーめぐる問題（2026年12月4日午前9時～ LIVE配信）",
@@ -824,17 +835,6 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-23T07:06:11.652Z",
-   "mention": "body"
-  },
-  {
-   "title": "日曜サロン【河野太郎（自民党）…「防衛予算は優先順位が必要」】",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVpKS1dYZXcxcjk1bEhzRUd3cFU1N1M4S0NqVzdCT2NlRGZiVGtYWGFkdzBZMjVENG1adWpHUC1SSm5HMHhsb2VFUHRGelZKbkRTODdWLVgyV0hMRktEUFhidnlsU0xzdWE1LWpOT1h4eU5DN2t6WW1PVC01MWNRdU5HZ2pnSklTXzNzM0hSM1lLUQ?oc=5",
-   "date": "2026-11-30T15:33:26.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-04T07:06:05.585Z",
    "mention": "body"
   },
   {
