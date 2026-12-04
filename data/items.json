@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-04T17:06:13.551Z",
- "lastAttempt": "2026-12-04T17:06:13.551Z",
+ "updatedAt": "2026-12-04T18:06:05.369Z",
+ "lastAttempt": "2026-12-04T18:06:05.369Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【チームみらい】定例会見 (2026年12月4日）開始予定14:00〜 #安野貴博",
+   "link": "https://www.youtube.com/watch?v=GHf8SkYHZD0",
+   "date": "2026-12-04T17:38:25.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/GHf8SkYHZD0/hqdefault.jpg",
+   "description": "チームみらい党首 安野貴博による記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼会見原稿",
+   "firstSeen": "2026-12-03T06:06:05.117Z"
+  },
   {
    "title": "党首資金力は高市首相が圧倒 2位玉木氏、安野氏続く",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MSzg2RXR1ZFNiWHlpcG9GWERMazhrd2tGWkFBclNqSG1MQU9UT3oybFhLWDhRa3lhOGduYnFCcHhBM0lIemFOVDBLMXJOZ2lCcDc4c3ZMbjhNSnk3WEUteVVQTzd1ZDJiNFJVeg?oc=5",
@@ -213,7 +227,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-03T22:16:27.000Z",
+   "date": "2026-12-03T22:14:53.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -2200,20 +2214,6 @@
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "body"
-  },
-  {
-   "title": "【チームみらい】定例会見 (2026年12月4日）開始予定14:00〜 #安野貴博",
-   "link": "https://www.youtube.com/watch?v=GHf8SkYHZD0",
-   "date": "2026-11-29T13:58:13.000Z",
-   "type": "official",
-   "kind": "video",
-   "source": "党公式 YouTube",
-   "members": [
-    "anno"
-   ],
-   "thumb": "https://i4.ytimg.com/vi/GHf8SkYHZD0/hqdefault.jpg",
-   "description": "チームみらい党首 安野貴博による記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼会見原稿",
-   "firstSeen": "2026-12-03T06:06:05.117Z"
   },
   {
    "title": "国会質問ができるまで #チームみらい",
