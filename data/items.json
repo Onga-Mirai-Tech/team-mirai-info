@@ -1,9 +1,35 @@
 {
- "updatedAt": "2026-12-04T22:06:04.500Z",
- "lastAttempt": "2026-12-04T22:06:04.500Z",
+ "updatedAt": "2026-12-04T22:45:27.436Z",
+ "lastAttempt": "2026-12-04T22:45:27.436Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月4日19:00頃開始予定) #高山聡史 #林拓海",
+   "link": "https://www.youtube.com/watch?v=a5eo7duqxjs",
+   "date": "2026-12-04T22:44:07.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "takayama",
+    "hayashi"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/a5eo7duqxjs/hqdefault.jpg",
+   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼衆議",
+   "firstSeen": "2026-12-03T14:06:11.428Z"
+  },
+  {
+   "title": "党首の収入、高市首相が２・６億円で突出…２位の国民民主・玉木代表の５倍",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IZnRXSmNiT3Z2REowNHIwRTRMbURUSTZEM1l2WUpVVElneHBfbTlZcjU2NGJvcWtTNDFpeFlFNFp3dF9nMmZFNWQ1MTBZakdHMzBSUlFBU0hvb3lWemN2bDIxRE1hZw?oc=5",
+   "date": "2026-12-04T22:24:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-04T22:45:27.436Z",
+   "mention": "body"
+  },
   {
    "title": "日曜サロン【河野太郎（自民党）…「防衛予算は優先順位が必要」】",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVpKS1dYZXcxcjk1bEhzRUd3cFU1N1M4S0NqVzdCT2NlRGZiVGtYWGFkdzBZMjVENG1adWpHUC1SSm5HMHhsb2VFUHRGelZKbkRTODdWLVgyV0hMRktEUFhidnlsU0xzdWE1LWpOT1h4eU5DN2t6WW1PVC01MWNRdU5HZ2pnSklTXzNzM0hSM1lLUQ?oc=5",
@@ -303,21 +329,6 @@
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-04T02:06:05.768Z",
    "mention": "body"
-  },
-  {
-   "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月4日19:00頃開始予定) #高山聡史 #林拓海",
-   "link": "https://www.youtube.com/watch?v=a5eo7duqxjs",
-   "date": "2026-12-03T11:52:00.000Z",
-   "type": "official",
-   "kind": "video",
-   "source": "党公式 YouTube",
-   "members": [
-    "takayama",
-    "hayashi"
-   ],
-   "thumb": "https://i2.ytimg.com/vi/a5eo7duqxjs/hqdefault.jpg",
-   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼衆議",
-   "firstSeen": "2026-12-03T14:06:11.428Z"
   },
   {
    "title": "【全国キャラバン2026京都編】小学生も挑戦！どんなアプリを作った？AI体験会＆国政報告 #チームみらい",
