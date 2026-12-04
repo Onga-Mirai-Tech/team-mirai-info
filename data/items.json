@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-03T23:06:05.868Z",
- "lastAttempt": "2026-12-03T23:06:05.868Z",
+ "updatedAt": "2026-12-04T00:06:04.283Z",
+ "lastAttempt": "2026-12-04T00:06:04.283Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -18,17 +18,6 @@
    "thumb": "https://i3.ytimg.com/vi/bZ7N6SHw_H4/hqdefault.jpg",
    "description": "▼全国キャラバン京都編 12月3日20時よりプレミア公開！ https://www.youtube.com/watch?v=6e1LnwRTug8 7月30日の札幌から11月22日の熊本まで、チームみらいの議員が47都道府県をまわった全国キ",
    "firstSeen": "2026-12-02T13:06:19.142Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-03T21:44:38.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "【国会中継・ライブ】衆議院・文部科学委員会 関文部科学大臣を追及へ 政治資金パーティーめぐる問題（2026年12月4日午前9時～ LIVE配信）",
@@ -178,6 +167,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T20:06:18.181Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-03T01:40:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -20265,6 +20265,17 @@
    "source": "フジテレビ",
    "mediaId": "fuji",
    "firstSeen": "2026-11-18T13:28:18.738Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例・東京ブロック | 2026 衆議院選挙 特設サイト・開票結果",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLcjVOOXBMb2czS3lSTEJIN3RuN3pFSnZvR21KWEhrWVBTcU9rVzBHX3gwN3pldTNsYTFIOGJwNjRrVWpaRjNVamprc3dOMm5TVG54S3JDWmtNcTJJcktzMnlUelM?oc=5",
+   "date": "2026-02-08T07:38:07.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-04T00:06:04.283Z",
    "mention": "body"
   },
   {
