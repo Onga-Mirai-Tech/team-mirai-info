@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-04T10:06:36.428Z",
- "lastAttempt": "2026-12-04T10:06:36.428Z",
+ "updatedAt": "2026-12-04T11:06:06.936Z",
+ "lastAttempt": "2026-12-04T11:06:06.936Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "2025年の党首収入 高市総理がトップ2億6532万円 2位は国民・玉木代表の5427万円",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qUUVaOHBmdnAwakpOdnRxblZYbWpvRkJvcjlOd0hDQi1vaEt5OHVQUlo1YTdyUzN3VjdGRE9GX0hxb1JCa3NhcVBUUTJYUQ?oc=5",
+   "date": "2026-12-04T10:15:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "フジテレビ",
+   "mediaId": "fuji",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
   {
    "title": "月間のサイバー攻撃 過去最多に",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
@@ -13,6 +24,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T20:06:18.181Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-04T08:25:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
