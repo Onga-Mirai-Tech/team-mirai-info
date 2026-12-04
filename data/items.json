@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T19:06:07.470Z",
- "lastAttempt": "2026-12-04T19:06:07.470Z",
+ "updatedAt": "2026-12-04T20:06:04.061Z",
+ "lastAttempt": "2026-12-04T20:06:04.061Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -21,7 +21,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-04T17:15:06.000Z",
+   "date": "2026-12-04T15:14:53.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -69,17 +69,6 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-04T08:16:25.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "各党党首の去年の政治資金収入 高市首相が最多",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TaEh4QXpwc3BraVFiQmlvWW9HR05YYnBZc09wb0t0dEJXR1hxUENlNjdDeVJxUU5YU3FFSXp5WVpyZmNXdnZfRWZLMlRSOVZfQ3N0UjNGdnNKZ3dRUVRv?oc=5",
    "date": "2026-12-04T08:16:00.000Z",
@@ -113,8 +102,19 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-04T08:14:53.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "２５年収入、高市首相トップ２億６５３２万円 みらい安野氏、個人献金が倍増―党首比較・政治資金",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlZuNXVtRl80OWRQOVlKSzFZdWs5bTRyMlRiQ1hLTl9SZUZ4ZjNvSy1JV1hxX01PaEw3MlVKLXhhaUt5VFlRUXl1LWJaNEpZVzRXblRkNld0bnJKZXc5YjZwUEE2U2RLYm9sMktYOU9PZmJMVHZnZW1jSFJtTHYzRld3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVNfeldlRHEtUUc5U2hkUS1hZjRtcGNJdy1ENjM4WFpqdFUxTnhadjBqbDdqVnR6eV9tLWIyWFhHT3BRSm40X3k3b1FnOHE2bzd5ZEl4RzVXc21ORlh4ZnJOTlNuYlU0WmdudjZ6RzN6RnJVbjBPaVVjV1gzcUFVSV9n?oc=5",
    "date": "2026-12-04T08:05:00.000Z",
    "type": "media",
    "kind": "article",
