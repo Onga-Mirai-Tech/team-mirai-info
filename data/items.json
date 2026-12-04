@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-04T07:06:05.585Z",
- "lastAttempt": "2026-12-04T07:06:05.585Z",
+ "updatedAt": "2026-12-04T08:06:06.331Z",
+ "lastAttempt": "2026-12-04T08:06:06.331Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "大江麻理子氏、石井玄氏ら5名が審査員に就任！「Voicy年間エピソードアワード2026」ノミネート11放送を発表。",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUNnNEZTJ5MG9lN2IySE9uejRMNll6Sm5hd3ZfS21pRXBNdmJOT3I4bFA0Wm14bzdoNTc2WVlkUWtoS1A0QXFta3IzYzNkZHRuRm1iMTNHMHhvTV9rRlMwNkF0cVJKVjdTdlBV?oc=5",
+   "date": "2026-12-04T07:16:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-04T08:06:06.331Z",
+   "mention": "body"
+  },
   {
    "title": "障害児手当、所得制限撤廃法案を提出 野党：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UbHZjZnlGdFVlWVp2T3JUZmhRLWdENnFGd0k5cGU4Zl9fNENqTDczdlltc0xsRFBUY3BCclBnOFpDa0l6TzEwTlZTNkxuTTNIMjlBeHdza000OVdfT2lpNG82MA?oc=5",
@@ -39,6 +50,17 @@
    "thumb": "https://i3.ytimg.com/vi/J9Afv9rLF9Y/hqdefault.jpg",
    "description": "港がサイバー攻撃で止まったら、食べ物や燃料はどう届く？ いつもの暮らしを守るため、中小の事業者もサイバー対策に取り組めるよう、専門家を派遣する支援を国会で求めました。 . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きて",
    "firstSeen": "2026-12-04T06:06:10.218Z"
+  },
+  {
+   "title": "月間のサイバー攻撃 過去最多に",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-04T05:28:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T20:06:18.181Z",
+   "mention": "body"
   },
   {
    "title": "福岡県議会の海外視察費 議会事務局が公文書偽造か",
@@ -77,25 +99,14 @@
    "firstSeen": "2026-12-04T06:06:10.218Z"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-04T01:35:47.000Z",
+   "title": "関文科相“2021年の政治資金パーティーに高市首相が出席”",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zUXFVUGwwWVRHbHVBZ1dmd2U4anRrNUlrak5aTzk3X0FsQURjbmZnWldMb19MNG1DMy1QUV93NEFMM3hWLXVsQnl5Z2ROZHpBOUk0ZEV3MTNGbzQ5Rkpz?oc=5",
+   "date": "2026-12-04T02:01:02.000Z",
    "type": "media",
    "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
-   "title": "月間のサイバー攻撃 過去最多に",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-03T23:33:59.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T20:06:18.181Z",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-04T08:06:06.331Z",
    "mention": "body"
   },
   {
@@ -112,6 +123,17 @@
    "thumb": "https://i3.ytimg.com/vi/bZ7N6SHw_H4/hqdefault.jpg",
    "description": "▼全国キャラバン京都編 12月3日20時よりプレミア公開！ https://www.youtube.com/watch?v=6e1LnwRTug8 7月30日の札幌から11月22日の熊本まで、チームみらいの議員が47都道府県をまわった全国キ",
    "firstSeen": "2026-12-02T13:06:19.142Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-03T22:28:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "【国会中継・ライブ】衆議院・文部科学委員会 関文部科学大臣を追及へ 政治資金パーティーめぐる問題（2026年12月4日午前9時～ LIVE配信）",
