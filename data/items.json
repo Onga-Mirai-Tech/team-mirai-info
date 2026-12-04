@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-04T12:06:07.798Z",
- "lastAttempt": "2026-12-04T12:06:07.798Z",
+ "updatedAt": "2026-12-04T13:06:05.241Z",
+ "lastAttempt": "2026-12-04T13:06:05.241Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "党首資金力は高市首相が圧倒 2位玉木氏、安野氏続く",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MSzg2RXR1ZFNiWHlpcG9GWERMazhrd2tGWkFBclNqSG1MQU9UT3oybFhLWDhRa3lhOGduYnFCcHhBM0lIemFOVDBLMXJOZ2lCcDc4c3ZMbjhNSnk3WEUteVVQTzd1ZDJiNFJVeg?oc=5",
+   "date": "2026-12-04T12:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-04T13:06:05.241Z",
+   "mention": "title"
+  },
   {
    "title": "2025年の党首収入 高市総理がトップ2億6532万円 2位は国民・玉木代表の5427万円",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qUUVaOHBmdnAwakpOdnRxblZYbWpvRkJvcjlOd0hDQi1vaEt5OHVQUlo1YTdyUzN3VjdGRE9GX0hxb1JCa3NhcVBUUTJYUQ?oc=5",
@@ -32,7 +46,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-04T08:25:16.000Z",
+   "date": "2026-12-04T08:21:44.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -43,7 +57,7 @@
   {
    "title": "各党党首の去年の政治資金収入 高市首相が最多",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TaEh4QXpwc3BraVFiQmlvWW9HR05YYnBZc09wb0t0dEJXR1hxUENlNjdDeVJxUU5YU3FFSXp5WVpyZmNXdnZfRWZLMlRSOVZfQ3N0UjNGdnNKZ3dRUVRv?oc=5",
-   "date": "2026-12-04T08:16:19.000Z",
+   "date": "2026-12-04T08:16:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "NHK",
