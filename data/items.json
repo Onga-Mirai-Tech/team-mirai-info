@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-05T18:06:04.049Z",
- "lastAttempt": "2026-12-05T18:06:04.049Z",
+ "updatedAt": "2026-12-05T18:25:56.123Z",
+ "lastAttempt": "2026-12-05T18:25:56.123Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -13,6 +13,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T17:06:02.651Z",
+   "mention": "body"
+  },
+  {
+   "title": "【動画】「男が走り去るのを見た」 男性に複数の刺し傷 千葉・稲毛区の集合住宅敷地内",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KVVRUWTByWktaVDdQeHZZelQtNEk1RUdhOEl4SkhwM05ybWNTZzN2akhXYjNkMnl0OVBlTkZCVENCUU5sSzVmbGJFVEZsWVU?oc=5",
+   "date": "2026-12-05T16:06:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T18:25:56.123Z",
    "mention": "body"
   },
   {
@@ -134,7 +145,7 @@
   },
   {
    "title": "山田涼介が六本木に登場！ファンからは驚きと歓声が…「ティファニーの輝きに負けない男にならないと」",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03aTd1b2RXdVpnbDQ0R3Z2ZnRYcjM5QU1acG5TUzFQanF2ZHdrQklCbkR4NjdBYnRTc0o0Nm91OHpsM0lBRnZ2VU5mMERLVTRMUkQyNTRqY1Q0eC04bDhJT000UHlHaGxsazI5SnN5b2I?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qRVRRS1pkbjF4T2pVZkM3dU1pVE9qaVpsdFR3QzZBY2gtM1NHbzFIQkZuczNaNU9JZkR6dlVQcGlXbElJTHZvd0ZxVENnaXJsZ25lS1NWSGFIbzZENXBld25kSnUwMHB1Qnk1d0p6WHVUT2ZDNXhQUWlB?oc=5",
    "date": "2026-12-05T11:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -1214,7 +1225,7 @@
   },
   {
    "title": "元TOKIO・山口達也さん（54）、朝一で獲ったカワハギやイセエビなどで漁師めしを作る様子に「ほぼほぼDASHなんよ」などの反響",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXBGZ2FqT2YtU1M0c0NRUWIxdndlSWlhQUFFb3gtNDRRckU0UU16RFlXb19pbWc0MjFrTFA2MnhJd2xFTWV1NzlnV1ZxTm1sTU9MSEdES0ZNbTczUDhZbnBpM3FES1JZY3BLQldSdVQyeUNSRW1WbTdLVEJJMEJiSnd3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wUm1oM2JMUkI4dmpFazBUdDB2UGlET0l0Wll1bU4xeHZNSFdBU09ILVRSR2w5WUZfTTYyYzFMOU5mQVhiQ2luTkFoTnZoX24tWkxyb1lkVEJfR2c3ckNNVWlqUUg5a2lLZXRVbDhfNlU?oc=5",
    "date": "2026-12-04T21:45:00.000Z",
    "type": "media",
    "kind": "article",
@@ -1538,6 +1549,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T15:06:08.552Z",
+   "mention": "body"
+  },
+  {
+   "title": "車の“上に”車が乗る事故相次ぐ 「どんな運転？」ドラレコに“その瞬間”",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91UXpuT3ZDWW51bVh0dmNhbEFmNEFKQ3dES2xsQ0Z5bUlTRXV5SWhzMl9RdF8yU2xJekNKX2FyVjl0cEt4ME5RYkY2d3I3ZHdtQTBiZ1R4U1k1QmtGRXlYdU84UVo5VkY2NHJiR1VTa1JzSzNRVDBKYmd3?oc=5",
+   "date": "2026-12-04T10:04:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T18:25:56.123Z",
    "mention": "body"
   },
   {
