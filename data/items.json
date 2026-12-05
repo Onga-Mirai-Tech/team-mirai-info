@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-05T09:06:04.014Z",
- "lastAttempt": "2026-12-05T09:06:04.014Z",
+ "updatedAt": "2026-12-05T10:06:08.842Z",
+ "lastAttempt": "2026-12-05T10:06:08.842Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -28,7 +28,7 @@
   },
   {
    "title": "【画像まとめ】5.4億円の行政相談システム AI活用1時間で作成できたと問題提起",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qR0FlYXVpb2ppU3JUZmxjalZndF9UWC1wcG5lM2xFU2I5ajY3WGd2WEtvczUxQU5oOTRRTmltZ3FRdXhuTG9VNHZ4cXRMZFRJbFlHYzlpVTFaMGR4Q3ZFek8tcDhFY0NkXzdDTXZPekZDWENRY3RZeFVGcVg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGh4ZFJwa3pwS2R5RFluVmdVOEhHbGItN2RoalpPbW5GdUJLWURHQUQ2QlFGeGFjN0FScndEYmZydHQ0eHZJRUxMSWJQRWVWcnI3V1l1am5jYUJiWTdYLU1Jc1BaSko4UlFtRFREeEhKYWl3elE0M1d3M0l0UHBuSEpCelFIQlRybjlQSDhtM2Z2ZHFJY2Q1ZlZrQ2NzMVlQSm5QeURVLURXeDlpc3djeF9mV3hsbFJrc2c?oc=5",
    "date": "2026-12-05T04:18:00.000Z",
    "type": "media",
    "kind": "article",
@@ -38,6 +38,17 @@
     "anno"
    ],
    "firstSeen": "2026-12-05T06:06:01.670Z",
+   "mention": "body"
+  },
+  {
+   "title": "福岡県議会 海外視察の高額宿泊隠ぺいか 1泊10万円も 偽造指示認める",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5cVRVYnVza3JZdzlmbHVYRkp1WGVmVVg2TlZuRGJueFpVMXZnN2VpTXFjUnhPc2ZfVnptSk9uVG5oQmlFckRoMkprREllaktNWTYxR3kxMWdOSjNrZE52aV9SMjluTjE1WVlNRWFQSVdOUQ?oc=5",
+   "date": "2026-12-05T03:52:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T10:06:08.842Z",
    "mention": "body"
   },
   {
@@ -4510,12 +4521,12 @@
    "firstSeen": "2026-11-23T12:06:05.979Z"
   },
   {
-   "title": "【AIインタビュー報告】障害のある方の暮らしの節目と壁 2,200件超の声から見えたこと #チームみらい",
-   "link": "https://www.youtube.com/watch?v=NtSiCVd8N-4",
+   "title": "YouTube【AIインタビュー報告】障害のある方の暮らしの節目と壁 2,200件超の声から見えたこと",
+   "link": "https://youtu.be/NtSiCVd8N-4",
    "date": "2026-11-23T09:00:15.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "thumb": "https://i3.ytimg.com/vi/NtSiCVd8N-4/hqdefault.jpg",
    "description": "障害のある方の暮らしの節目について、AIインタビューでいただいた声とこれからをお伝えします。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_",
    "firstSeen": "2026-11-23T09:06:03.201Z"
@@ -4679,12 +4690,12 @@
    "firstSeen": "2026-11-22T12:00:21.172Z"
   },
   {
-   "title": "【サイバー犯罪の今】まるで一流企業？AIで激変する攻撃と被害の実態をセキュリティリサーチャー・瀬治山豊氏に聞く【前編】#チームみらい #安野貴博 #サイバーパンデミック",
-   "link": "https://www.youtube.com/watch?v=tDLg5FSTNyc",
+   "title": "YouTube【サイバー犯罪の今】AIで激変する攻撃と被害の実態を瀬治山豊氏に聞く（前編）",
+   "link": "https://youtu.be/tDLg5FSTNyc",
    "date": "2026-11-22T11:30:21.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -5902,12 +5913,12 @@
    "mention": "body"
   },
   {
-   "title": "議員の調研費もまる見えに｜比例定数削減法案｜発足2ヵ月・広聴本部の進捗｜週刊チームみらいNEWS (2026年11月20日) #河合道雄 #加藤直樹",
-   "link": "https://www.youtube.com/watch?v=h2cYAGUSJg8",
+   "title": "YouTube「週刊チームみらいNEWS」（議員の調研費もまる見えに／比例定数削減法案／広聴本部の進捗）",
+   "link": "https://youtu.be/h2cYAGUSJg8",
    "date": "2026-11-20T22:32:34.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "kawai"
    ],
@@ -6463,12 +6474,12 @@
    "firstSeen": "2026-11-20T03:06:06.401Z"
   },
   {
-   "title": "【政治とカネの問題を終わらせる】月100万円の「調研費」って？明細から活用方針まで公開開始！まる見え政治資金第2弾 #チームみらい",
-   "link": "https://www.youtube.com/watch?v=-71ujV0kOcc",
+   "title": "YouTube【政治とカネの問題を終わらせる】月100万円の「調研費」って？まる見え政治資金第2弾",
+   "link": "https://youtu.be/-71ujV0kOcc",
    "date": "2026-11-20T02:00:04.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "thumb": "https://i2.ytimg.com/vi/-71ujV0kOcc/hqdefault.jpg",
    "description": "チームみらいの議員の「調研費」の使い道を、『まる見え政治資金』で公開していきます！ ▷ AIで政治はどう変わる？｜チャンネル登録はこちらhttps://www.youtube.com/@team_mirai_jp?sub_confirmat",
    "firstSeen": "2026-11-20T03:06:06.401Z"
@@ -6667,12 +6678,12 @@
    "mention": "body"
   },
   {
-   "title": "【AI×サイバー攻撃】企業・自治体に必要な対策は？政治の役割は？サイバーセキュリティ専門家・中谷翔氏に聞く【後編】#チームみらい #安野貴博 #サイバーパンデミック",
-   "link": "https://www.youtube.com/watch?v=b94shVWtZlA",
+   "title": "YouTube【AI×サイバー攻撃】企業・自治体に必要な対策は？中谷翔氏に聞く（後編）",
+   "link": "https://youtu.be/b94shVWtZlA",
    "date": "2026-11-19T10:29:57.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -7389,12 +7400,12 @@
    "mention": "body"
   },
   {
-   "title": "【チームみらい】衆議院比例定数削減法案・3党合意案への受け止め #峰島侑也",
-   "link": "https://www.youtube.com/watch?v=z7uC_DtjJpk",
+   "title": "YouTube 衆議院比例定数削減法案・3党合意案への受け止め（峰島侑也）",
+   "link": "https://youtu.be/z7uC_DtjJpk",
    "date": "2026-11-18T09:00:05.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
@@ -7714,12 +7725,12 @@
    "mention": "body"
   },
   {
-   "title": "【チみラジ】#05 「日常の“おかしくない？”は誰に持っていけばいいですか？」ゲスト：林士平氏【安野貴博×石井玄｜ポッドキャスト】",
-   "link": "https://www.youtube.com/watch?v=zZQe_9KPd24",
+   "title": "ポッドキャスト「チみラジ」#05 配信",
+   "link": "https://youtu.be/zZQe_9KPd24",
    "date": "2026-11-17T13:00:25.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -7797,12 +7808,12 @@
    "mention": "body"
   },
   {
-   "title": "【チームみらい】デジタル民主主義って何？どう伝える？みんなで考えるデジ民公開企画会議（2026年11月17日19時～開始予定）",
-   "link": "https://www.youtube.com/watch?v=MxY3jmLPVeg",
+   "title": "YouTube デジタル民主主義って何？どう伝える？みんなで考えるデジ民公開企画会議",
+   "link": "https://youtu.be/MxY3jmLPVeg",
    "date": "2026-11-17T11:06:44.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "thumb": "https://i2.ytimg.com/vi/MxY3jmLPVeg/hqdefault.jpg",
    "description": "デジタル民主主義を「どう説明したら伝わるか」を、皆さんと一緒に考える公開の企画会議です。ぜひチャットでご参加ください！ ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_",
    "firstSeen": "2026-11-18T13:28:18.738Z"
@@ -8252,12 +8263,12 @@
    "mention": "body"
   },
   {
-   "title": "【チームみらい】『ポリティカルパン』リアル永田町から見るガチ考察 ※ネタバレあり (2026年11月16日20:00頃開始予定)",
-   "link": "https://www.youtube.com/watch?v=EO8QL4lqRfo",
+   "title": "YouTube『ポリティカルパン』リアル永田町から見るガチ考察",
+   "link": "https://youtu.be/EO8QL4lqRfo",
    "date": "2026-11-16T12:06:27.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "thumb": "https://i2.ytimg.com/vi/EO8QL4lqRfo/hqdefault.jpg",
    "description": "石原さとみさん主演のドラマ『ポリティカルパン』ガチ考察ライブ配信です。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmatio",
    "firstSeen": "2026-11-18T13:28:18.738Z"
@@ -8618,12 +8629,12 @@
    "firstSeen": "2026-11-18T13:28:18.738Z"
   },
   {
-   "title": "【AI×サイバー攻撃】サイバーパンデミックにどう備える？サイバーセキュリティ専門家・中谷翔氏に聞く【前編】#チームみらい #安野貴博",
-   "link": "https://www.youtube.com/watch?v=KlhaQsbxUZI",
+   "title": "YouTube【AI×サイバー攻撃】サイバーパンデミックにどう備える？中谷翔氏に聞く（前編）",
+   "link": "https://youtu.be/KlhaQsbxUZI",
    "date": "2026-11-15T10:30:38.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
