@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-05T17:06:02.651Z",
- "lastAttempt": "2026-12-05T17:06:02.651Z",
+ "updatedAt": "2026-12-05T18:06:04.049Z",
+ "lastAttempt": "2026-12-05T18:06:04.049Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -24,6 +24,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T15:06:08.552Z",
+   "mention": "body"
+  },
+  {
+   "title": "気球から男性スタッフが転落し死亡 神奈川・清川村",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzZjU3b055ekJiejFzM1U3RXd5czU2MlcyU0FLNTV1d3dIcWNzRUM2amhHNVRlOGJCeURXcmx4OXRvcEdEaFp2ajJ4MDIwOVpadkNfbDNzRnVuaVpHbHEyX01rZWx4VkdWcmlheUk1WEtrdw?oc=5",
+   "date": "2026-12-05T14:55:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -123,7 +134,7 @@
   },
   {
    "title": "山田涼介が六本木に登場！ファンからは驚きと歓声が…「ティファニーの輝きに負けない男にならないと」",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qRVRRS1pkbjF4T2pVZkM3dU1pVE9qaVpsdFR3QzZBY2gtM1NHbzFIQkZuczNaNU9JZkR6dlVQcGlXbElJTHZvd0ZxVENnaXJsZ25lS1NWSGFIbzZENXBld25kSnUwMHB1Qnk1d0p6WHVUT2ZDNXhQUWlB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03aTd1b2RXdVpnbDQ0R3Z2ZnRYcjM5QU1acG5TUzFQanF2ZHdrQklCbkR4NjdBYnRTc0o0Nm91OHpsM0lBRnZ2VU5mMERLVTRMUkQyNTRqY1Q0eC04bDhJT000UHlHaGxsazI5SnN5b2I?oc=5",
    "date": "2026-12-05T11:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -266,7 +277,7 @@
   },
   {
    "title": "秋篠宮さま「リタイアする時期が必要」皇位継承の壁と“皇族の人権”を専門家が議論",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaXdjMnZ5WDE5X08wRlZ2ZVdjY09hc1FqbzdqVkREU0wyNFlpMjFsWF85dG93ZTlqeU9KLUtyV0RFWDV0NEl1cV9lS1J3LWY0MnJ4QjVqYVBXM3ZZVEJjY04zZHRoUFpkUS1PajhmS0gzX2h0WGxZaXBFM1ZNUDUxWGhxUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91dllDWVktMjVNSVlxRFNYYUN5bXdQSmZyQmtqbjNQQzhvM25IUlhoYl9fcDdjMHpvWkp4dzhfQlJOZHdQeVBMenlLNVd2OWhjZjB6R3V4Tjg3a2E2TFpQay1wb1hLbEhEeFZCWUI0QmxpUQ?oc=5",
    "date": "2026-12-05T09:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -295,6 +306,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T11:06:07.574Z",
+   "mention": "body"
+  },
+  {
+   "title": "伊瀬茉莉也が“薬屋のひとりごと”シリーズに初参加「プレッシャーを感じていましたが…」共演声優の支えに感謝",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96bm1BaFNTRGhnam1uREFOV1lxR3lvRkZDNVcxNk5hQWRtb00xUUtETXU4VTBoS3ZxNmE5S2RKenU2V3ZDcDlmZHdDa25DYjFFR2NwVW5LOHNNaWZGTHlWU0V5SldaS0NFZjVQQ0MwU01fT0J4OWs0bUtR?oc=5",
+   "date": "2026-12-05T08:46:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -365,7 +387,7 @@
   },
   {
    "title": "【画像まとめ】若冲の鳳凰、北斎の謎の一枚も 皇室の至宝5作品に秘められた物語",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc1kyM1BmbTE1cUxrZTNYYWVHdHRjSGhGNHNQSzRObWhmVzQzbUlkVXZYMk9UNUNubDA1bWpSRms2R2x5WUpQU3U5dFBhS1I4MUlRZDRoME9aSTVoQUhfa3lESGZsbHNVTTJ3eTlwTi1TMWtLSjRLeEh5VVNzd2NBa3dPODQzLUhSZzNWOU9fc0hCV2NZa3dONkpJSzMwTWxheXh5RjZCSkJyVWhsMmFkNVVrd01NMFdE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9veXVzRTZRRUxQb0xkamdJcXdfYUp0dndVVEE0Tk82NWRhck1jSnpDTTlTejN2S2JfNWVrTm9DUS1Sa1ZNZFlIS1lVWlRFMUJEeHY2dmV1UERKVmN4aHRIX1dKSVJtZnc2QzlJSDFHQVJ0WjhwTDh3QzJUUQ?oc=5",
    "date": "2026-12-05T08:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -1924,6 +1946,17 @@
    "mention": "body"
   },
   {
+   "title": "「MATSURI」松岡卓弥…体調不良で欠席",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MRDFkZlNLNE5UT3RaVVc0T3JOY2pScm9BQVhKWVRtTUp6SkM5QXB2Z19Zck5jbUR1YmlSRzVBNTc3VkF5WmVhc0ZxX3pyLTZfQ0RHSE1OLXhpVno5Y3NJM0VwaXJUUzh6b2stYkFzSmw?oc=5",
+   "date": "2026-12-04T02:40:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "【画像まとめ】季節はずれの長雨 警報級の大雨のおそれ 東京の降水量は最多記録へ",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnVk0xdXU2aHFQZFhhLU81cmduN09ZcGZZbHgzdUNhY0MwM0hYemNPTTZ2eFhVS0xvM2s1bFJ1ckR5U1JkcFVrSXdQMTNMZVdONHRyMmh4bE00a2pZcG9LYXE0WXpxekdweDZ0TFNEUWtiaXhZUkY1UDR0NA?oc=5",
    "date": "2026-12-04T02:10:00.000Z",
@@ -2415,6 +2448,17 @@
    "mention": "body"
   },
   {
+   "title": "「上手すぎて反則レベル」長谷川唯の“吸着トラップ”に海外ファンも驚愕！超繊細な右足アウトサイドタッチに「さすが世界最高峰のMFだ」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XMzFBN2UzWVlBRFdfUDBUWTRWV2xPSUdkUWhpZnRKUUd3bmRNd1V3NWs2dWNKNUx0RHBkWnB2amRfelNYTEZwcldndUVxdEx0a19Wd1ZRd3NuNzVsZnc5U2JtSUxtTkRYSUNYbEpUdVY?oc=5",
+   "date": "2026-12-03T04:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "来日前に「母親に暴力をふるい、警察沙汰になった」 ホームから突き落とされ女性死亡",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14WjBGcUZWNGpHSVItMzhEYnNOTGRfQmc4UThzOUoydkxyUlUzb2M4WVZtTW04RjQ4R2hoNEYya010VktfaGlwUmdna092aVhFNGhJdHlob0piVFpSZkhuY3Y0a0l0d2MwX1EtelZtV2pudw?oc=5",
    "date": "2026-12-03T03:01:19.000Z",
@@ -2423,6 +2467,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T14:06:09.369Z",
+   "mention": "body"
+  },
+  {
+   "title": "【訃報】漫画家・つのだじろうさん、90歳 代表作に「恐怖新聞」「空手バカ一代」など",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJTXg1M0tBa29tWThBSXdCOGlNRXk5aGxEWnBsVVZZTUM1SUREWVNLVEdkYktZRTZjMk1NbHFNWFREbm15b0hXOGFDb2VIYnVtd2tXYnFncHg4Y04xRW5LclVhSUNRTFJsekpGbS00bjA?oc=5",
+   "date": "2026-12-03T02:26:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -2687,6 +2742,17 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-02T02:06:03.711Z",
+   "mention": "body"
+  },
+  {
+   "title": "今年も開催「1人忘年会」元社員も参戦し波乱の展開に【詳細版】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lZGN1UFBUUVpySDBNX2lUVGk2RzRFVWcyZExuZjJrdEZIeHRvVHpKeTlKcVdLV1ZrS0pRa19JT2s3cy1mLTA4SjZZQVhETmFGcnZXZXR2U01iR2lLbUZzbmVoay12RWRJNW1fTTZZYXBsdw?oc=5",
+   "date": "2026-12-01T23:27:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T18:06:04.049Z",
    "mention": "body"
   },
   {
