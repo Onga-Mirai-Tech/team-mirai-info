@@ -1,11 +1,20 @@
 {
- "updatedAt": "2026-12-05T08:06:04.748Z",
- "lastAttempt": "2026-12-05T08:06:04.748Z",
+ "updatedAt": "2026-12-05T08:28:19.736Z",
+ "lastAttempt": "2026-12-05T08:28:19.736Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 武藤かず子"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "日曜サロン【河野太郎（自民党）…「防衛予算は優先順位が必要」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVpKS1dYZXcxcjk1bEhzRUd3cFU1N1M4S0NqVzdCT2NlRGZiVGtYWGFkdzBZMjVENG1adWpHUC1SSm5HMHhsb2VFUHRGelZKbkRTODdWLVgyV0hMRktEUFhidnlsU0xzdWE1LWpOT1h4eU5DN2t6WW1PVC01MWNRdU5HZ2pnSklTXzNzM0hSM1lLUQ?oc=5",
+   "date": "2026-12-05T08:16:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-04T07:06:05.585Z",
+   "mention": "body"
+  },
   {
    "title": "5.4億円の行政相談システム AI活用1時間で作成できたと問題提起",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZdjkwWFZCNWRNVEVrc0g1ai14OFNrTEFJbFJSYklnQXdUVjVVT2hBU2I4S2V1UTVNOGtVSkVWWlBXZS11aHhEbms5TmRQNkxLQWYwcVRzLXhkcnF3ck5pT1JZRmtUNklvWVpKSFhyQThtOE0?oc=5",
@@ -29,17 +38,6 @@
     "anno"
    ],
    "firstSeen": "2026-12-05T06:06:01.670Z",
-   "mention": "body"
-  },
-  {
-   "title": "日曜サロン【河野太郎（自民党）…「防衛予算は優先順位が必要」】",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVpKS1dYZXcxcjk1bEhzRUd3cFU1N1M4S0NqVzdCT2NlRGZiVGtYWGFkdzBZMjVENG1adWpHUC1SSm5HMHhsb2VFUHRGelZKbkRTODdWLVgyV0hMRktEUFhidnlsU0xzdWE1LWpOT1h4eU5DN2t6WW1PVC01MWNRdU5HZ2pnSklTXzNzM0hSM1lLUQ?oc=5",
-   "date": "2026-12-05T02:16:46.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-04T07:06:05.585Z",
    "mention": "body"
   },
   {
