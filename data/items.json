@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-05T14:06:09.369Z",
- "lastAttempt": "2026-12-05T14:06:09.369Z",
+ "updatedAt": "2026-12-05T15:06:08.552Z",
+ "lastAttempt": "2026-12-05T15:06:08.552Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "気球から男性落下 意識不明の重体 神奈川・清川村",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzZjU3b055ekJiejFzM1U3RXd5czU2MlcyU0FLNTV1d3dIcWNzRUM2amhHNVRlOGJCeURXcmx4OXRvcEdEaFp2ajJ4MDIwOVpadkNfbDNzRnVuaVpHbHEyX01rZWx4VkdWcmlheUk1WEtrdw?oc=5",
+   "date": "2026-12-05T14:55:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
+   "mention": "body"
+  },
   {
    "title": "議員定数削減、政治資金の公表…今週の国会は？ #チームみらい",
    "link": "https://www.youtube.com/shorts/NSOccHyhzLg",
@@ -79,7 +90,7 @@
   },
   {
    "title": "山田涼介が六本木に登場！ファンからは驚きと歓声が…「ティファニーの輝きに負けない男にならないと」",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTWNwbHZoRFpTLXpIclpvR09LamdWQUhmbkxjY1RvTGY2cEFXOEZvVXJHb3hGb2NaaWJ0Y1YwS1dVWUpKQ2FJXzJrNHdDd1UtVE1zTVE3ZVlmelptVXNFZUczdklkSGVOVzUxdFFvZFYzMTNPNXpROFg4SHJtOTRrNjJXUU43a29pN0JXZF9vcFNyaXZuaDBWTVJDVGhuOHVJaWduWENXbk00SHRSVUNDNXBSRGZrUW05bjZPcFFqR0V3SzVNYUM1QzZCZ1Rzak45UFNIV0p2Si00M0hPOWpUZVdNcjJRSVkxSTY3cFlwMXNRNTRvekRKOG5aVThIc0xCMEgtQzl0NEFiWDlfT0FF?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qRVRRS1pkbjF4T2pVZkM3dU1pVE9qaVpsdFR3QzZBY2gtM1NHbzFIQkZuczNaNU9JZkR6dlVQcGlXbElJTHZvd0ZxVENnaXJsZ25lS1NWSGFIbzZENXBld25kSnUwMHB1Qnk1d0p6WHVUT2ZDNXhQUWlB?oc=5",
    "date": "2026-12-05T11:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -174,6 +185,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T11:06:07.574Z",
+   "mention": "body"
+  },
+  {
+   "title": "小野賢章、共演した声優に「しゅき？」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55YjFxNngwWWNhTzVETlV5aUhuOHYxdFIzbVBEd0ZYR0JEZ1FEMHdMMkV6LWN1aG5GczBBTmNvRmlGUF9vR3d0MkxfcmlRcE5nM3JTSUw0X0h0cFN4bXhIN1Y0RkZoTHNWSXhiT0RSdF8?oc=5",
+   "date": "2026-12-05T09:25:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
    "mention": "body"
   },
   {
@@ -667,6 +689,17 @@
    "mention": "body"
   },
   {
+   "title": "【画像まとめ】不要な漁網をスーツに再利用 海洋ごみの懸念も特殊な洗浄で 値段・手触り変わりなし",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFMS1TTXl1anY3V0NicFFuM040QkhhWndBNFljSmVKZEQxS0VmdHlJb3Y4QkxONk9OM0NlMDBqVGVDdUdsU0dpTzZPbGtIUnNtZFZPMkdSTHR0dl8yb1JsZUowc09KRHlqXzNPNFMtTmN0VzVLZXRCVzJFSQ?oc=5",
+   "date": "2026-12-05T03:15:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
+   "mention": "body"
+  },
+  {
    "title": "集合住宅全焼 一夜明け現場検証 火元は集合住宅の一室か 大阪・藤井寺市",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BazRrZldfMWNicDJnYVZZdFpLOXc0LWppSXZ4TXdOMXB0dW9JcS1hczRsT0FON3M5RmhkWTZ3STIyYm1kNnYxM0dBM29VZjlrZ1lEQ3JzY2ZCaXdKWG93dWVTby1GRC1wVXMwSzU3bi12QQ?oc=5",
    "date": "2026-12-05T03:13:17.000Z",
@@ -1093,7 +1126,7 @@
   },
   {
    "title": "元TOKIO・山口達也さん（54）、朝一で獲ったカワハギやイセエビなどで漁師めしを作る様子に「ほぼほぼDASHなんよ」などの反響",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wUm1oM2JMUkI4dmpFazBUdDB2UGlET0l0Wll1bU4xeHZNSFdBU09ILVRSR2w5WUZfTTYyYzFMOU5mQVhiQ2luTkFoTnZoX24tWkxyb1lkVEJfR2c3ckNNVWlqUUg5a2lLZXRVbDhfNlU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXBGZ2FqT2YtU1M0c0NRUWIxdndlSWlhQUFFb3gtNDRRckU0UU16RFlXb19pbWc0MjFrTFA2MnhJd2xFTWV1NzlnV1ZxTm1sTU9MSEdES0ZNbTczUDhZbnBpM3FES1JZY3BLQldSdVQyeUNSRW1WbTdLVEJJMEJiSnd3?oc=5",
    "date": "2026-12-04T21:45:00.000Z",
    "type": "media",
    "kind": "article",
@@ -1122,6 +1155,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T11:06:07.574Z",
+   "mention": "body"
+  },
+  {
+   "title": "川崎麻世（63）「まさにドタイプだった」手放した大好きな愛車を公開",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSHRUdDZRai13M2EySWJ4bkE0X3dUNHJRUXBtbk4wS1RGaEhNMUhCcmtRNXplZDJTRVJTSkJ5TVlYMVljeWhPdzgwYXN1MTdtUzhCRERsaWtuTU1wN05NVkZDU0dOXzgwMUFCYjVpUEc5S2pXdHRPVG5hY2xrTTBZcnJ3?oc=5",
+   "date": "2026-12-04T21:15:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
    "mention": "body"
   },
   {
@@ -1376,6 +1420,28 @@
    "mention": "body"
   },
   {
+   "title": "【関東の天気】あすも冬晴れ 洗濯はあす！！ 日曜日季節外れの本降りの雨",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Hdk5zYWthTzZrMm9CWW8tZUE2TUpWbVFPYWxEbi15bEtROHNySUpFUVZTQnpmYmxzaXFWR2VVZS05c0lONzlicTVVNUQxQXcwdUtVYmNLVV9rTVhrM0g1RC1ybFZxaWRma3lKblQtVWM5Zw?oc=5",
+   "date": "2026-12-04T10:04:31.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
+   "mention": "body"
+  },
+  {
+   "title": "国民民主 浅野副代表を処分へ",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13X0FxUmNnR29mZHJjRWNZSndOanRfWWdmT2tTTTZlemdjSldEVkFXLVFoYlpwRlZBYjc5Y0o5ejNueWdiM3VPaEdHVzljb1JnWEk1d1pra0lrNEh2VlVoLThtcEdyY21pY0tBTjVjWGEtS2M?oc=5",
+   "date": "2026-12-04T09:54:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
+   "mention": "body"
+  },
+  {
    "title": "車6台が次々と…多重事故 歩行者3人が巻き込まれる 福岡",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZY01tdWh1YmVqRWV0a3FMMDUtNmgzVmwyRk92bVJZRWlDTFl1SXpYMmpVN2dIWGdkRW54LXk4WlBtY01Fa2RVVEd6X2V3NzJlNVpxMVhyRGRfd0hiNFpIVmxybjRCc2pvX2VfZDB1MGpfdw?oc=5",
    "date": "2026-12-04T09:37:19.000Z",
@@ -1406,6 +1472,28 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T14:06:09.369Z",
+   "mention": "body"
+  },
+  {
+   "title": "「CJ機構とは役割異なる」コンテンツ産業の新法人に木原長官",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PYjhlVm14cGNWU3gyaVVmeExhRGx6TExIamZNaUFNWnNwbXkxZ1FUQTM3T3B2QkxSWU1DNFBwVThxSFpvTmxTeTNmcWFCNllNR0tXNEVSMkw3MDdtcHY2X1kyVHZBc1R2VDZvWFZKNlk3S00?oc=5",
+   "date": "2026-12-04T09:05:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
+   "mention": "body"
+  },
+  {
+   "title": "【会見詳報】「犯罪だ」小池都知事 “馬喰町駅の突き落とし” ホームドア設置について「事業者の皆さんと連携し着実に進める」",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPcWpkU2dkMkpfdkNiWkp5ZFRJb2ZYTThmNXIwQmQyaE5yU0h4eno1SG1rYlBjQ0h2S3ZYT1hJc0Y1czhEd1QxcjBVVUVPbTRhS3VfMmVHM3JpbXNvLW5kSkRtd1BzZUtDSlBxdXlqalVzdw?oc=5",
+   "date": "2026-12-04T08:35:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
    "mention": "body"
   },
   {
@@ -1486,6 +1574,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T13:06:04.101Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】永尾柚乃が“神”と心酔する芸能人は！？横山裕とも仲良しで…",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0ybm9CU3pqYWdqWWM0alp6YUNzSzhCeGVxWU9heldSbE9VUm16MkVqemlwckIwQTdRaXZrYS1zN2ZoWkZtT2p3S1JiSHIxYkNuUUp3eXpZNk1vRVUtdFR2cVF2dWk3eFczeVdGNGpLWEhGejNOVl9lN293?oc=5",
+   "date": "2026-12-04T07:48:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
    "mention": "body"
   },
   {
@@ -1668,6 +1767,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T12:06:02.380Z",
+   "mention": "body"
+  },
+  {
+   "title": "芸能界引退を電撃発表した沢口愛華、反響の大きさに「困惑しております」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwY2ZTQVNicU1IcTVYWk8zcGlZM3k5Q0FVRlVTYzNFcHlyR1BJXzFIblZ0ZEZHZmJMcU1BbE5yY3pOakRTal9zd3c0bEtzbW5WZmJELWIxM2VrSkItSGdrazZIZVctLUY5cEZvTGs0NEQ?oc=5",
+   "date": "2026-12-04T03:03:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
    "mention": "body"
   },
   {
@@ -2096,6 +2206,17 @@
    "mention": "body"
   },
   {
+   "title": "木原官房長官 中国軍パトロール実施に反論「自衛隊は正当な活動を行っている」",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yZ1dVR1JmTWwtbEJSeG9lRXNweVZ0bzZpWk5hdVhNQlJKenZLelZFM0RVVm11V0gwbkx3anpWVE5wRWE2MDlFZGVrTEJPRnF4YTAxN05zRHkyV25Zby1ndldNU3J2dFFrMkMxV1hXV0VZNlE?oc=5",
+   "date": "2026-12-03T04:33:42.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
+   "mention": "body"
+  },
+  {
    "title": "来日前に「母親に暴力をふるい、警察沙汰になった」 ホームから突き落とされ女性死亡",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14WjBGcUZWNGpHSVItMzhEYnNOTGRfQmc4UThzOUoydkxyUlUzb2M4WVZtTW04RjQ4R2hoNEYya010VktfaGlwUmdna092aVhFNGhJdHlob0piVFpSZkhuY3Y0a0l0d2MwX1EtelZtV2pudw?oc=5",
    "date": "2026-12-03T03:01:19.000Z",
@@ -2137,6 +2258,28 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-02T22:06:06.417Z",
+   "mention": "body"
+  },
+  {
+   "title": "木梨憲武「いざ勝負が始まると、みんなガチ」 トップアスリートたちが異種競技で真剣勝負！",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14WDZPbEtITU5nMXloeVA0N3ZrZjhuZjVJVjM3U2d0SmVtRlhOM3p1OExRbUl6NDg3dEtBcFhrZDdFT3d1a3gydF9XVmZoclI3b3hkNDFZUW5SRjEyWGtlOE5SZ3BBVWJVZlZxMkVHWU0?oc=5",
+   "date": "2026-12-02T21:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
+   "mention": "body"
+  },
+  {
+   "title": "「ぶっ飛ばした！」口論勃発！ 煽られてブチギレ… まさかの“問題行動”「めっちゃ痛そう」バイエルン主将、相手の髪を掴んで一発退場",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LMHBydXVnOWE2TVZFb3RCMnlFSjZxSUw5bVNWY0FmY0dtVl8yMnI3UmtIbTNRSGpnenZrMU1oZkx0Zm1hMDFFODBScUFlU0dnRnJPcGVXc3FmSTdST1o0U2R1aFBycXlrUTlwbjNRdHE?oc=5",
+   "date": "2026-12-02T21:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-05T15:06:08.552Z",
    "mention": "body"
   },
   {
