@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-05T07:06:06.976Z",
- "lastAttempt": "2026-12-05T07:06:06.976Z",
+ "updatedAt": "2026-12-05T08:06:04.748Z",
+ "lastAttempt": "2026-12-05T08:06:04.748Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 武藤かず子"
+ ],
  "items": [
   {
    "title": "5.4億円の行政相談システム AI活用1時間で作成できたと問題提起",
@@ -104,6 +106,17 @@
    "thumb": "https://i4.ytimg.com/vi/GHf8SkYHZD0/hqdefault.jpg",
    "description": "チームみらい党首 安野貴博による記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼会見原稿",
    "firstSeen": "2026-12-03T06:06:05.117Z"
+  },
+  {
+   "title": "会期末まであとわずか 法案審議の行方は",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-04T14:29:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-03T21:06:13.994Z",
+   "mention": "body"
   },
   {
    "title": "党首資金力は高市首相が圧倒 2位玉木氏、安野氏続く",
@@ -333,17 +346,6 @@
    "members": [
     "kawai"
    ],
-   "firstSeen": "2026-12-03T21:06:13.994Z",
-   "mention": "body"
-  },
-  {
-   "title": "会期末まであとわずか 法案審議の行方は",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-03T17:19:58.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
    "firstSeen": "2026-12-03T21:06:13.994Z",
    "mention": "body"
   },
