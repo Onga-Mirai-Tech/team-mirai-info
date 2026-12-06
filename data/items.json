@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-06T04:06:02.421Z",
- "lastAttempt": "2026-12-06T04:06:02.421Z",
+ "updatedAt": "2026-12-06T05:06:04.254Z",
+ "lastAttempt": "2026-12-06T05:06:04.254Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【速報】JR池袋駅近くのマンションで火災1人けが 東京・豊島区",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HRjBZdDlhNGJ0TlhUTVlEWnV6TXpId3hBS2Rma3djNnpGMWtMVkhRRGk0REtYNU13UjdTN0pCd2RxX0tTNWc3dUszdk1oMGFxR0lkcnhMVVRoTm5rOUpYQ282anhEOVFQVjFuMU0wbnhvdw?oc=5",
+   "date": "2026-12-06T04:07:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T05:06:04.254Z",
+   "mention": "body"
+  },
   {
    "title": "消費税減税法案めぐり与野党意見交わす NHK日曜討論",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtcnhLZmx0TENBRUVIb1J4TlRxVXQ1N3ZKMm83TlRISnA5N2VsUEZ1b2tWSFZXNEJ6Y050cWdhZ0o2U3FRUFJDVmMtemJhc1JCdkdhSEZaVkwyOVVaRElz?oc=5",
@@ -13,6 +24,28 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
+   "title": "「泣ける」長崎FWチアゴ・サンタナ、悪性腫瘍で療養中のチームメイトに捧げる一撃！鮮烈ボレー＆ゴールパフォに本人もSNSで反応「まだまだこれからだよ」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rRDZVblYzX2Y3bDgyRmxSU3l2RFZZdkw2Yzltblo5NWNvR0puVWVKc2JybWxORlI4cklfaTgyanI4TFl1ZEQwelBrN2RYV0ZtQUNNYnktUmg4SUhrSkNsZkZ4OGlISWFNZkw4NjRyejc?oc=5",
+   "date": "2026-12-06T03:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T05:06:04.254Z",
+   "mention": "body"
+  },
+  {
+   "title": "ジャンボたかお、長年悩まされた膝の病名判明「一度は手術した方がいいとまで言われ…」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2aUw3aXFvMkxuWkpVSUNnVGpfSGM3bW1jcVRiMWdEWHZObHVYU2dwU1RFNDlfeWIzdmlxb2ptYWZuZnRGZmVfN01sT1NiNG5HZ3JCWmhaZXFBUW9lN0NUQWdWVzcwRHZsdFBIckg5QXE?oc=5",
+   "date": "2026-12-06T03:28:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T05:06:04.254Z",
    "mention": "body"
   },
   {
@@ -46,17 +79,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T04:06:02.421Z",
-   "mention": "body"
-  },
-  {
-   "title": "【速報】前橋市のクマ地下水路から逃げ出す 周辺でクマに襲われ2人けが",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hZ2lLemxLUW1TT1ZJbTBtU0lGdWcweGhFZV9rQ3hyNFNVc1NIUHNlRWtHNnBUanBYcjlLd3AyRG83aUN3Y1ZSX0pkbHVnZEZ5MHBCcHhCODJMMVZtM0F5dmc0amJjZ21sbUNUTGRmNXE3QQ?oc=5",
-   "date": "2026-12-06T02:24:15.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-06T00:06:06.187Z",
    "mention": "body"
   },
   {
@@ -101,6 +123,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
+   "title": "若者を中心に広がる“16タイプ性格診断”「人間関係の取扱説明書が欲しかった」136人に診断を依頼した女性も…専門家は“レッテル貼り”を懸念「排除につながる」",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16Rm8zUk9IX0M4by1MYXNhTkxQU1ZHTXBRVFZhQUh6VHRPODEzVW5ZTWpjZmRndWN5Vnc4SHVqMUlvdDBPVERlQ2FZSkJDcFdYeWpuN1ppX1lDX1VDYVFwcTY4UEQ4Q2VLQ2xkRGo5NjctZw?oc=5",
+   "date": "2026-12-06T02:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T05:06:04.254Z",
    "mention": "body"
   },
   {
@@ -192,6 +225,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
+   "title": "【速報】前橋市のクマ地下水路から逃げ出す 周辺でクマに襲われ2人けが",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hZ2lLemxLUW1TT1ZJbTBtU0lGdWcweGhFZV9rQ3hyNFNVc1NIUHNlRWtHNnBUanBYcjlLd3AyRG83aUN3Y1ZSX0pkbHVnZEZ5MHBCcHhCODJMMVZtM0F5dmc0amJjZ21sbUNUTGRmNXE3QQ?oc=5",
+   "date": "2026-12-05T23:49:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
    "mention": "body"
   },
   {
@@ -390,6 +434,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T03:06:04.951Z",
+   "mention": "body"
+  },
+  {
+   "title": "【動画】現場の様子",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVXVBeTZRRXRWaDNobllaWjJoSEJUU1lpOGpsRUdncTJjbXJzd1hHUVhKWEppUUhoVXM5TGN3YVNFdWlJVkdmMnlxQ2lTQUlVZEhGMGxXYlAzcUtFWkE?oc=5",
+   "date": "2026-12-05T17:32:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T05:06:04.254Z",
    "mention": "body"
   },
   {
@@ -1305,6 +1360,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T20:06:15.349Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】お耳レーダーON！ でも作動するのは“片耳”だけ 省エネモードなウサギさん なぜ？",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vMHU3emtqQjJrZlRqdXF5bTdLUmpVc1hPMHVLeVdYbzNyTkFHOUtZd1E5bG5sQTFpeTZ2SUpydTVFY2lYeXJjcS1pR1RoSG9RdXZ3UWp4VDFyQ1ZQZ1dPVHJSRXVLY0JyWW0wdm1vOHUtcjJ2WFNXYi1n?oc=5",
+   "date": "2026-12-05T02:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T05:06:04.254Z",
    "mention": "body"
   },
   {
@@ -3273,6 +3339,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T22:06:04.207Z",
+   "mention": "body"
+  },
+  {
+   "title": "女優の小池栄子がコメント「私の人生において生涯忘れることのない大切な宝物です」《追悼・野田義治さん》",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwV2FVNFpnVlB0OVVqTEZwZUZjTFhiWkN1NVdIbFhHMEliODloLVBQb1drMjJMQ1VOMjBwVC1tZXhWX1JuZURRNFl5czN0Z0U4OEJEMTZlT2NYX2N1Q2hKa3lmeU5MeTNhUGNzb1RlcEY?oc=5",
+   "date": "2026-12-03T10:27:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T05:06:04.254Z",
    "mention": "body"
   },
   {
