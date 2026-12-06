@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-05T23:06:03.145Z",
- "lastAttempt": "2026-12-05T23:06:03.145Z",
+ "updatedAt": "2026-12-06T00:06:06.187Z",
+ "lastAttempt": "2026-12-06T00:06:06.187Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【速報】前橋市のクマ地下水路から逃げ出す 周辺でクマに襲われ2人けが",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hZ2lLemxLUW1TT1ZJbTBtU0lGdWcweGhFZV9rQ3hyNFNVc1NIUHNlRWtHNnBUanBYcjlLd3AyRG83aUN3Y1ZSX0pkbHVnZEZ5MHBCcHhCODJMMVZtM0F5dmc0amJjZ21sbUNUTGRmNXE3QQ?oc=5",
+   "date": "2026-12-05T23:49:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
+   "title": "佐賀県・基山町にレベル4大雨危険警報",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0RWhDaXhqX0lqYjZFeGgtSGNucUxqUjdzdVdPbEtISTJ3NjJqQk4ta0JjcGhYRl9nRDNsOG1wNTFPVk85dzNTUS1FWE9VaXBkUHlRdWtrQW0wWGQ4aXFta2Y2V2E2OURSQUtEblZSMU9nQQ?oc=5",
+   "date": "2026-12-05T23:24:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
   {
    "title": "山梨県 男性職員の酒気帯び運転疑いを発表 逮捕されておらず自宅待機中",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLcTJvTmJBaFd4QjFLRTN2dlVVSml2RGF6VUlnMWJ6VjNucFc2NjU3ZkhGS0JvVXJuUzhwclFXSDBqbFhKQUtETlgtQ2hfMVVxSTBZY25yeXBJaVBLekpNQllaNmxEeHFqTjdNbzQxTEt6dw?oc=5",
@@ -24,6 +46,39 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T23:06:03.145Z",
+   "mention": "body"
+  },
+  {
+   "title": "「何してんねん！」鈴木唯人、突然倒れる… 爆速ドリブル後に“不自然な肘打ち”被弾「やってんな」相手選手の“危険な接触”にファン激怒",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd1d3RDI4SmhNZUNRaFk3eUU2S0l4N29zSmxuSTdFcUJjUWZNVHVSZFphM3lvZVBvZW9Gai13bTFaSDUzSHF6UG5KYTEzTjFMS1BEckcwNFpqd1VkdmNyc2huT1d5UHBKY0ZvUkMtQTlSVm5SeENnU09EQk5GcFEtZXpB?oc=5",
+   "date": "2026-12-05T22:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
+   "title": "「どこがファウル？」谷川萌々子の“幻のスーパーゴール”にファン困惑「リプレイでもわからん…」ブラジルDF＆GK翻弄の超絶弾がVAR取り消しに",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrUV9HR2JnUzFiUW4tcTlTVW96dzlNRDBFNzBkYWdlRGw4N1FjenZuR3FoY3YyN1dBWHhYZ0lHMXpLcEthTENOcG9HRy1NT29aTFVGbGVQU1EzUHBXTUpyR2FMU1gzSFVTNTlzeXNtVEM?oc=5",
+   "date": "2026-12-05T22:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
+   "title": "福岡県にレベル4土砂災害危険警報 朝倉市と東峰村",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5POHFMalJvbXRRNjRPTWVQN3o3bkMzbnJJUU9zSkxyM1JKNVNVWUZGbFFFbjkyTWE3djRYRDJ1TU40U2JaN1ZGVXRfNkNKMGJQcGZFNWxEeFBibzNjTEd1Nm11ZnJOSFBVWFVVWUtkM19tdw?oc=5",
+   "date": "2026-12-05T22:19:09.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
    "mention": "body"
   },
   {
@@ -71,6 +126,17 @@
    "mention": "body"
   },
   {
+   "title": "パキスタンで鉱山襲撃 5人死亡 外国人ら約20人が人質に",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUQUFtMWZJLXhGWXRPOWx4NVVPcnFVdG8xR0txWnJ2bG1zVmt1RnA2SkFJdHA4LTBHVXpJNG5BcGNZMGdLdmlQel9sc0dDOUltVTFxTmtKWU5IcG5hNlB3VDRwajZyU0VqVXhvQ1VKXzJzZ0MyQkRPQ3FB?oc=5",
+   "date": "2026-12-05T21:31:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
    "title": "どうなってんだよ！佐野海舟、怖すぎる…“まさかの光景”「ウソだろ」「めっちゃ速い」衝撃の爆速スプリント→“ノルウェーのネイマール”を封殺",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYMHcwczdKU0NCT1F2LS1LUzR1RmpZY0VncHNtYWJNeWhLYkMzbktfNm9KVllESnpzMk5NaWRjSjRuWUpLdjhDV2tKOVBSbXlJMmJoaUM3d2NvWTZUR054cjAzXzdEOWt5dFluWGZmMDU?oc=5",
    "date": "2026-12-05T21:30:00.000Z",
@@ -104,6 +170,17 @@
    "mention": "body"
   },
   {
+   "title": "三浦宏規、上白石萌音に置いていかれ「違うところでやっちゃって、悔しかった」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3N3dGcUJZUHk0OTVYQXRsbWY5Um9ZaGZ3MEd2d3dSMGNpaEFaeTROVHpEOTJTT0FTSXBycXNtcmJicUkwNnJrWEFPcjJTOFpIOVJhbS1waHNPRmJaVEd5MDV0cU4yWmtWSTk2U0Fpdjc?oc=5",
+   "date": "2026-12-05T19:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
    "title": "ネタニヤフ首相に退陣の可能性 イスラエル新たな政権樹立へ 調整大詰め",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4MlRnR0FnMlRlUTdGY2swT01seE8tTmFKZVNpSHZENVZwM2w3OHBjYkxZOV9HTXZ6bzJjMnpBT3lYUHN5SDBEamloMWhCeFFtRTJpRm1rWWRTbkxER2VQMkpPaU51emh0cUVER2g3emJTc1U4MFVuRmpn?oc=5",
    "date": "2026-12-05T16:39:00.000Z",
@@ -134,6 +211,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T19:06:03.730Z",
+   "mention": "body"
+  },
+  {
+   "title": "“異常に高い海面水温” あの大衆魚も激減 食卓に影響する海の異変を追跡",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ySlViS05GczFMQVVaRVQwSExpbDUybVBPZ29BT1EycXU5Mk1WWXFUdG9JYThVZURuN2VsMG12RjNKYnk2dXhJWV9hWTNuM0R5YmRnSjloQ3VJZm1RSTlkVDNBS1FUS2xTenBSRkxhTmNqUQ?oc=5",
+   "date": "2026-12-05T15:45:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
    "mention": "body"
   },
   {
@@ -752,6 +840,17 @@
     "anno"
    ],
    "firstSeen": "2026-12-05T06:06:01.670Z",
+   "mention": "body"
+  },
+  {
+   "title": "“日本語”の怪文書が発端 ロシアが英仏首脳を非難 “戦争準備の証拠”と主張",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KOFZLZnlraV9ETjhLOS1lc2lnbWRveWJQSWJvYUtVT282THdFdTZRZ2lNZFhRdXZBMXA5Rk9LZDZVMTJkMlF1WDVHeEd2RHVTTWFiQ3hTR2dMckZ4ckxDZHJzQU5HNWUwclpaM0duR2RJNW9lN09VNjJR?oc=5",
+   "date": "2026-12-05T04:11:42.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
    "mention": "body"
   },
   {
@@ -1623,6 +1722,17 @@
    "mention": "body"
   },
   {
+   "title": "AIエージェントが勝手に電話したら…責任は誰に？",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wektPZnhJZXp0QzViTUdobGVXMkRKdFM1a2FISFJpOGs5VlpRdm5VcHZMYWRMaHVuWnExeW1pSUlPMUQ4VlAzQS1tRFBzMkd4ZVFKQ1lERHRVTlR3TDNfeVpnTnNaUEJYc3AyRFp3QXFKQQ?oc=5",
+   "date": "2026-12-04T13:09:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
    "title": "OECD 世界経済成長率上方修正 AI投資が押し上げるも 日本は主要国で最低水準",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81VFRzX0g1OVliUk5kdzN6RFBUWnZDVjRuT1o5QThhVnlmVnFJZzRYTkZVU0NyVjBTMGZ0OFhmSjN4NkprUXFnYmxodEt1WDQ1eUZNUmJpbGZseDJIN0c0bUZPNTRkdVRlUU5qNVRjZlRCaTZfaUhGT0ZB?oc=5",
    "date": "2026-12-04T12:57:06.000Z",
@@ -1860,6 +1970,17 @@
    "mention": "body"
   },
   {
+   "title": "使途未定の資金の国庫返納を原則化へ 高市総理 基金管理の新ルール具体化を指示",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ma1Q2bUNteVpZMkdoZ2JteXVWSUFrOWJ0Ym5DcElaX0t3NjNzMGczR0oxTHlEOVh3ZGNKb0JmaGVrMnIxNS1qVkRiUVdqVktRMlUybDA2UGwtczZrc3hnMmFBeVhOdW9McFBuWnM4TkVyd1E?oc=5",
+   "date": "2026-12-04T09:04:09.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
    "title": "小池都知事 定例会見 馬喰町駅ホームドア整備に関して",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JaE1vYTRXYmJXYkNmSGVwRmZqYjQtd1A0NWYyWjVlWnc3RnNESHFzVk9zNm1nRkU5Rk1ieDV6b0lyc3V6MVN2ZkY5aTNwME1Bbl9LcmZMb3Z4VGVoVERRUlMtaUtPTjY1UC1KdW44akJGUQ?oc=5",
    "date": "2026-12-04T08:40:06.000Z",
@@ -2006,6 +2127,17 @@
    "mention": "body"
   },
   {
+   "title": "政府備蓄米 2028年6月末100t回復へ 備蓄期間5年→3年を提示",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pU1VJdzNzSGtJTlZTQ19CdTlhekhGaHcwaHBtTlU1YVZoZ2dYLXhPVEtWMDNpWDc1bVhReEw0VEZTQWhnYmlwTzA2VEpNNnpObHktbFg0SndsVkw3M1pBQ0FrY1llajVtNTg4T0FSY1FZdw?oc=5",
+   "date": "2026-12-04T06:24:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
    "title": "2027年統一地方選挙・公認候補予定者発表会見（品川区議会議員選挙 公認候補予定者 平りさこ）",
    "link": "https://note.com/team_mirai_jp/n/n282bd3c9127a",
    "date": "2026-12-04T06:21:14.000Z",
@@ -2111,6 +2243,17 @@
    "firstSeen": "2026-12-04T06:06:10.218Z"
   },
   {
+   "title": "線状降水帯の半日前予測的中率は約12％で3年連続目標を下回る 気象庁",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RelpPMkJ6bUw3amthc2JiOWhpSW5VdERyT2pwRjduZFMxUldTOHp6dHVSaGZ3dllHNzQ3NnpmU0lYcTMzcnI4OFdwNWdBY1Vtc2hQd21OVURyb0pqdEN2eWtJRXhQcG1TMVE1NWp6WmlvZw?oc=5",
+   "date": "2026-12-04T04:52:15.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
    "title": "相葉雅紀「そんな忙しく無いですよ…」まさかの“21分しばり”にビックリ！？",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UVkh3RVQxcW1aWnZPQ3IxNzB0M0x5ZUZlRDY3QXlRc0pwV0RhYURXNUlPNXJXZlVjN0Jkdm5TeW5scnZXTjVWS05fd29fODRaRkdPSXA1cmdpX1hiZE5ycnJSeF91QUFVWUZvRGpKS1I?oc=5",
    "date": "2026-12-04T04:48:00.000Z",
@@ -2210,6 +2353,17 @@
    "mention": "body"
   },
   {
+   "title": "【画像まとめ】妻の遺体をセメント工場に？ 行方不明届提出の夫逮捕 30年以上勤務の工場退職 三重",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wOGRsV0dnTlR3U1F3NVJVZ2hZNEcwR2FlQkdMVHR5VWp6NmY5N2xxc29TazhLZGZqNVQzQmNlcVRVM1lrYlJfOVc1YzhyNGNSZ09SSHlLZEV2ZTZYcHZnbHZETDQyeHJfNTJ1dEFWU1lBMjYxb05kV2w4aw?oc=5",
+   "date": "2026-12-04T02:52:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
    "title": "恵俊彰、今日も欠席…5日連続に",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtOHBUd3dlZmxPVTNySnJvT2cxaWxXUVFDcVNtNGFfSl9wRXphNktHbV9KZXNPS2ZiZmxxTFdXczBRMmcxUVFYZzdZcnlxcGwySjE1N2Z4ZjVEeHJkRmpIV090dXI4SlVhZU5HWVFLZ3g?oc=5",
    "date": "2026-12-04T02:47:00.000Z",
@@ -2299,7 +2453,7 @@
   },
   {
    "title": "【情報まとめ】馬喰町駅突き落とし事件 中国籍の男 逮捕時に中国で処方された向精神薬を所持 来日前には「母親に暴力」 「父親を鉄アレイで殴った」",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZLURzVXBNYWZFeVhpV0xPay1TTll0UU5lREk1MUZIQjQ1ZVlVS09FdkI5VDBpR1QzSDBhdnZMbkd4ZmFWZUJwd3VoQkRnNmhhaUw5WWxpUUY2WHNEdmpDN2U5V0NkVXNTc3d4VHFJYUdnSkZralRZWWRyMA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4MzdCdEZYRzJqYXZYZmRHOVhNVnk2UjRWUHlGczNFYXZTZUFGM0k4NjJESUlLQm10Yk96UHlsTy1lYXFGVHBUVzZMNURYWkRnMEZLSG10WWtsT3R6TENwOEo2UUFuQnZiSGgtTWRaaWQtQQ?oc=5",
    "date": "2026-12-04T02:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -2569,6 +2723,17 @@
    "mention": "body"
   },
   {
+   "title": "【画像まとめ】松本穂香、30歳の誕生日に写真集発売 沖縄で撮影「そのまんまの私を撮ってもらえた」",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjVUhRcDhQOG5uTlhZX3hJdEd4WHVHUVowYmp1WXh5V3ZfY1BOVW4yelVvODI2cF91NzJsa0x4RHloXy1CbnJYYVpDSjg3elpQcE5aUlhPaERPOGlZMnNJOUFTZjZIcnducGI5bHYyVUl3aEg5aGVKXzBn?oc=5",
+   "date": "2026-12-03T13:21:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
    "title": "M-1グランプリ2026 決勝進出者決定 6年連続「真空ジェシカ」やラストイヤーで初進出の「アインシュタイン」など…プロフィールやルールを総まとめ",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DVHJON0NmMUpZRHRnY0RkVG1GYlNDdXJhLWdJZ1U5Qno4M0k4MmRqLXJGSjFHSWNWdzc3QU9YR1NBYlZ4SUhKa0pHMWhvX2lLSWFOVmJaQThtY25yMEtxNXBBaVhQWHJSeGppTmhZVUk?oc=5",
    "date": "2026-12-03T12:50:00.000Z",
@@ -2775,6 +2940,17 @@
    "source": "TBS",
    "mediaId": "tbs",
    "firstSeen": "2026-11-18T13:38:00.416Z",
+   "mention": "body"
+  },
+  {
+   "title": "【速報】千葉・柏市の夫婦殺人・放火事件 被告に無期懲役判決 千葉地裁",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uYlAzZklobXJ1QXBQNW5hRnJKa282ek9RVm1JMWx5YV9ScWI4OTQwc3dkWGlBbklWSTJ4TUNZaFNzeDcyMGdYZlFkUzVabklHM2d4cmhpZlhmZ1dTN3lldFczOTVldF9ORi1FWk5hcGxJZw?oc=5",
+   "date": "2026-12-03T06:15:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
    "mention": "body"
   },
   {
@@ -3031,6 +3207,17 @@
    "mention": "body"
   },
   {
+   "title": "12月で“夏日寸前”「良い気温」 一方で食卓に影響・「ドカ雪」に警鐘",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MUUNEUGxLbGdjZmtob0liclRhUUVvbGo5eXBCQ3ZnVkJEclJqb1U4SEtnWXNEU09LVVNnWFVxVXY3WmhTS0ZjRF9WQXN3TXBEN1dyYXVuNHdCTnRqYzctVDE5SGJMUldxNVViQWctbFhOQQ?oc=5",
+   "date": "2026-12-02T08:44:17.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
    "title": "「大丈夫、寝てていいよ」を真に受け3カ月…シソンヌ長谷川、夜泣き対応で妻とのすれ違い告白【夫が寝たあとに】",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85ME5FZm9zWmZBSm1wZ3cxWWhKV3QzREdxSnRRUm82RVdZMFJzajBYX0VIOElBQ01NOG5fYUg0T3hGX3lSVU5iYVRNWUFlVm5jTFhlSGJVYTZZZHd5bXVsMFNTU1BqYXhCTklLTF8xdHE?oc=5",
    "date": "2026-12-02T08:38:00.000Z",
@@ -3061,6 +3248,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-02T10:06:17.181Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】太田光代さん「夫婦仲が冷え込んできて…」とぶっちゃけ！？夫の太田光はタジタジ…",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wa0s5UnNkREkzY3VGeWRBcDEyTWptMGt1YXRBZ3QxZjVORGpXM21WcFdib0FPYUFkNkJlY3pjZ2pyTXgwTHhXdnJYVFk2eXlpN3dnUGw2TllMRlpRUTlkdEFUMGh3Sk8wckhIaU9GMGpRN2F1STlBV3Bn?oc=5",
+   "date": "2026-12-02T07:49:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
    "mention": "body"
   },
   {
@@ -3119,6 +3317,17 @@
    "mention": "body"
   },
   {
+   "title": "数百m手前から女子大学生つける 防カメ映像から判明 性的暴行し強盗した疑い男逮捕",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10bjRpYUZnQ3RUVW45elVieHJMV2ZfTzZpMmJ2cUQ5aXlwak1PLVdZbklPRktJVWRkRHVwb25MRlhJcHBVN3dlMUJOMlI2bFhWeVZCbnJxWnlGbmVxTW1SRVRHZW9YMUtmS2hScU5sLWlMZw?oc=5",
+   "date": "2026-12-02T02:24:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
    "title": "参院、土地規制法審議入り 取引許可制、権利侵害懸念",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kRE5kdWQ1NzhJa0p0UEYyLVptS21pVEpHVktUWktpMG5TcndLd3pQSGQtNXVSX3BTdUlPZG83WHo2aktMUGJBbmJydw?oc=5",
    "date": "2026-12-02T02:14:18.000Z",
@@ -3149,6 +3358,17 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-02T02:06:03.711Z",
+   "mention": "body"
+  },
+  {
+   "title": "ファーストサマーウイカが苦手を克服「急激に辛いものが…」「平気を超えて好き」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnR2hvUTB5WWlMVU9NazFOLTBzNms1WE9Ga3dpcGphZndydHRqNmwyZkRNel9QeTdHMUl4MTNyWjIzLWN1ME5uVW9ELVNxYllFRHZKWC1SNjZXTkRRck01M0tRcnFiWENoLWNqQ0JvNms?oc=5",
+   "date": "2026-12-02T00:48:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T00:06:06.187Z",
    "mention": "body"
   },
   {
