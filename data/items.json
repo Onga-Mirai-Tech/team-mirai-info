@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-06T11:06:09.315Z",
- "lastAttempt": "2026-12-06T11:06:09.315Z",
+ "updatedAt": "2026-12-06T12:06:03.729Z",
+ "lastAttempt": "2026-12-06T12:06:03.729Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【ダイジェスト版】Govbotの課題、生成AIで解決できる？安野貴博が行政チャットボットをライブコーディング！ #チームみらい",
+   "link": "https://www.youtube.com/watch?v=LwMT67eNkyg",
+   "date": "2026-12-06T11:30:15.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i1.ytimg.com/vi/LwMT67eNkyg/hqdefault.jpg",
+   "description": "政府のチャットボット「Govbot」の課題を解説しながら、安野貴博が生成AIで行政チャットボットを試作しました【ダイジェスト版】 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@",
+   "firstSeen": "2026-12-06T12:06:03.729Z"
+  },
   {
    "title": "生活費のために文芸本6冊窃盗か 33歳男逮捕",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBc2tzaDVHQWQ2TEwzekpmbDlUdnJGaDNOaVpJUVo2MFpJRThCVUlFZDhXd1JRUlZSMUQtMllkbFpiVFpkbHRWVld5WFpsRWZNYkhtVGJDOHVlR3cwR1lKdGVVQzk1YUxmTXJwSkhVZ3BKZw?oc=5",
@@ -101,6 +115,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
+   "title": "元STU48森香穂、第1子出産「夢をかなえてくれた夫への感謝と…」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TNnVkTXlTeDFsdUR5RGR0SmpvZEtVUzU5YV9XSXFiMmFjLVN3M2FvYjN0VkdwR0I2cUhjeVJocEkyYl9yWHF1YTRoR2E3UWVNZ25Qb29KbjRLQVBTR1hFa3Exa09nMF9GbXFqQ3dvVlM?oc=5",
+   "date": "2026-12-06T03:12:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T12:06:03.729Z",
    "mention": "body"
   },
   {
@@ -2983,6 +3008,17 @@
    "mention": "body"
   },
   {
+   "title": "【画像まとめ】背筋ピーン！きれいな姿勢はまるで人魚 行儀良いアザラシさん なぜお座りするの？",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGTFRJZHMwNVl0TFRhVkZubVJaQmFXWi1xamVLcWdZOUhxeTFncGhvb2ZEVVlZUEoyNkdFd1ZjMmZsR0ZyVThLdndxcWtWMDFJYkl1X2t4bURZdkpYSndialctRUcwOGNNRlQyNWdLbHdra0RMT3NqSF9B?oc=5",
+   "date": "2026-12-04T02:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T12:06:03.729Z",
+   "mention": "body"
+  },
+  {
    "title": "【画像まとめ】季節はずれの長雨 警報級の大雨のおそれ 東京の降水量は最多記録へ",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnVk0xdXU2aHFQZFhhLU81cmduN09ZcGZZbHgzdUNhY0MwM0hYemNPTTZ2eFhVS0xvM2s1bFJ1ckR5U1JkcFVrSXdQMTNMZVdONHRyMmh4bE00a2pZcG9LYXE0WXpxekdweDZ0TFNEUWtiaXhZUkY1UDR0NA?oc=5",
    "date": "2026-12-04T02:10:00.000Z",
@@ -4032,6 +4068,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T23:06:03.145Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】お歳暮シーズン注意「郵便局員」騙る詐欺増",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kcGxIRUZrWGI3MWd1WUxpcnBBWXVfTi1QZVB6dm5sdlF4Z185VE5TOVdxTFgyWjMxQTdCZGg1ejdCV2stSUV4NjhUazJ3UFFyVjh5THlHYnJWaFpBbld1VTkySnJFWEprblVTOVQ1VEIyTE5LcWd4WHBLRQ?oc=5",
+   "date": "2026-12-02T10:44:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T12:06:03.729Z",
    "mention": "body"
   },
   {
@@ -7987,12 +8034,12 @@
    "mention": "body"
   },
   {
-   "title": "【チみラジ】#06「国会議員の1日を教えてください」ゲスト：林士平氏【安野貴博×石井玄｜ポッドキャスト】",
-   "link": "https://www.youtube.com/watch?v=yM_YO5pJg3o",
+   "title": "ポッドキャスト「チみラジ」#06 配信",
+   "link": "https://youtu.be/yM_YO5pJg3o",
    "date": "2026-11-24T13:00:13.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
