@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T10:06:01.639Z",
- "lastAttempt": "2026-12-06T10:06:01.639Z",
+ "updatedAt": "2026-12-06T11:06:09.315Z",
+ "lastAttempt": "2026-12-06T11:06:09.315Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -4434,6 +4434,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-01T10:06:20.493Z",
+   "mention": "body"
+  },
+  {
+   "title": "「あかり、信じてるからな」長谷川あかり氏が流行語大賞トップ10選出で登壇「一言も言ったことがない」",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzTEJIZDZhTmJFQWQ3VExPa0JjT1RDOU90M2MzLVJUVUsyUWJhbjZBelBYTjZEWFQxcXR2aHRiTDdiM3Zjaks4QlhPbHl6YXJBb3ozNHZhZWZ3cGNkM3B0QXhpUkcyWHpkY1k5TWZCX1dQMXlGTTcwLTZR?oc=5",
+   "date": "2026-12-01T08:13:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T11:06:09.315Z",
    "mention": "body"
   },
   {
