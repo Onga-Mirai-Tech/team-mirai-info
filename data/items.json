@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T18:17:12.803Z",
- "lastAttempt": "2026-12-06T18:17:12.803Z",
+ "updatedAt": "2026-12-06T19:06:04.505Z",
+ "lastAttempt": "2026-12-06T19:06:04.505Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -24,6 +24,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-23T07:06:11.652Z",
+   "mention": "body"
+  },
+  {
+   "title": "「仲間入り名誉」ノーベル化学賞の硤合憲三さん “恒例行事”博物館の椅子にサイン",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52QTlVWDg1UWkwSGhGWG45UjFxQVFOOXlDOGZYZkZvamhGbEh3V29aWGpoNGNFU2NRTlhMeHJZRzdPZmxOd1YwOWRkcGlMLVlKc2tOZ3RWUXZDSGVRcXdEeldmV0stRWxaQlBFWkQ3MWNFY0JweFR5X2Nn?oc=5",
+   "date": "2026-12-06T17:33:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T19:06:04.505Z",
    "mention": "body"
   },
   {
@@ -60,6 +71,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T17:06:06.368Z",
+   "mention": "body"
+  },
+  {
+   "title": "滝川クリステルさんが車でスーパー駐車場の男性警備員と息子に衝突 捜査関係者",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15LUJXR1hPVXRQdTFOTEtuZnhMWGJhMExsREhpb3FRcHRWSE9FZlByMWtYb1R3SW1lVFRCQTRvV25yTFZHc01YUTNEWDdfQWc0Nk1lYW9XeThHX1RJV2hXU3FzbWx6RV9MOVN0MlVOWW9Hdw?oc=5",
+   "date": "2026-12-06T08:15:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T19:06:04.505Z",
    "mention": "body"
   },
   {
@@ -2600,6 +2622,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
+   "title": "ダンプカーが自転車に衝突 ひき逃げか 男性死亡",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3akNlM0FrQ3BjX1NfRTdPaUduNTY3OVNuQU02SU1PWFFQOUQ1a0pzMVhvRUkwbWlYdXZBV2I1c09hMWNMd2JrRERtX0l3RkFkclBvMzVhNzhDUnI5dnBPYTVtWk1BRXJaSDFDd21XeU5wUQ?oc=5",
+   "date": "2026-12-04T08:47:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T19:06:04.505Z",
    "mention": "body"
   },
   {
