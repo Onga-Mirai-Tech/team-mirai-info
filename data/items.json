@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T09:06:03.928Z",
- "lastAttempt": "2026-12-06T09:06:03.928Z",
+ "updatedAt": "2026-12-06T10:06:01.639Z",
+ "lastAttempt": "2026-12-06T10:06:01.639Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -173,6 +173,17 @@
    "title": "若者を中心に広がる“16タイプ性格診断”「人間関係の取扱説明書が欲しかった」136人に診断を依頼した女性も…専門家は“レッテル貼り”を懸念「排除につながる」",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16Rm8zUk9IX0M4by1MYXNhTkxQU1ZHTXBRVFZhQUh6VHRPODEzVW5ZTWpjZmRndWN5Vnc4SHVqMUlvdDBPVERlQ2FZSkJDcFdYeWpuN1ppX1lDX1VDYVFwcTY4UEQ4Q2VLQ2xkRGo5NjctZw?oc=5",
    "date": "2026-12-06T02:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T05:06:04.254Z",
+   "mention": "body"
+  },
+  {
+   "title": "【動画】現場の様子",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VNDROeml6SG9qakNTX2Z2WDBJcnI0ZTktMkM4RlZuWi1XVWxUTDlCZlhmdjdVRXJ3Q0YyMTNReGdaWElFZ0gzOVV4RUNFV28?oc=5",
+   "date": "2026-12-06T01:47:56.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -489,17 +500,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T03:06:04.951Z",
-   "mention": "body"
-  },
-  {
-   "title": "【動画】現場の様子",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVXVBeTZRRXRWaDNobllaWjJoSEJUU1lpOGpsRUdncTJjbXJzd1hHUVhKWEppUUhoVXM5TGN3YVNFdWlJVkdmMnlxQ2lTQUlVZEhGMGxXYlAzcUtFWkE?oc=5",
-   "date": "2026-12-05T17:32:41.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-06T05:06:04.254Z",
    "mention": "body"
   },
   {
@@ -2209,6 +2209,17 @@
    "mention": "body"
   },
   {
+   "title": "「古い建物が多く…」激しい火の手 長屋1棟全焼か…大阪・藤井寺市で火災",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OUno2MXAwT3NTZnB6RkJ2X3hmWUlDbzR3WmVmYTNfVGc1UWhtSjFONG9idV9rSDlTQlRIXzJtVEN1SXBFdTFVcGVHY213b0tlMDRGdTJ5c2JqVDk1RGtSNGtjemZtOGh0dFFjbl81cVFVZw?oc=5",
+   "date": "2026-12-04T14:15:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T10:06:01.639Z",
+   "mention": "body"
+  },
+  {
    "title": "AIエージェントが勝手に電話したら…責任は誰に？",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wektPZnhJZXp0QzViTUdobGVXMkRKdFM1a2FISFJpOGs5VlpRdm5VcHZMYWRMaHVuWnExeW1pSUlPMUQ4VlAzQS1tRFBzMkd4ZVFKQ1lERHRVTlR3TDNfeVpnTnNaUEJYc3AyRFp3QXFKQQ?oc=5",
    "date": "2026-12-04T13:09:41.000Z",
@@ -3493,6 +3504,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T13:06:04.101Z",
+   "mention": "body"
+  },
+  {
+   "title": "警察官との交通事故で重体の女性（72）死亡 警察「ご冥福を心よりお祈りいたします」",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14d1lSRW05UWh3OFRqMU94MkI3M1JTZEhrejhWeXdHQTJVUDhSdzJZblZhSzgyc3VTUG9vcDA3eVQxdXd4WlVrQTVEbm5zazlSOGxmRUNWaDB4VFJFQ3FwaEg0Y29uVElNNHMxcWNHanhLZw?oc=5",
+   "date": "2026-12-03T09:45:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T10:06:01.639Z",
    "mention": "body"
   },
   {
