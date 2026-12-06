@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-06T03:06:04.951Z",
- "lastAttempt": "2026-12-06T03:06:04.951Z",
+ "updatedAt": "2026-12-06T04:06:02.421Z",
+ "lastAttempt": "2026-12-06T04:06:02.421Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "消費税減税法案めぐり与野党意見交わす NHK日曜討論",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtcnhLZmx0TENBRUVIb1J4TlRxVXQ1N3ZKMm83TlRISnA5N2VsUEZ1b2tWSFZXNEJ6Y050cWdhZ0o2U3FRUFJDVmMtemJhc1JCdkdhSEZaVkwyOVVaRElz?oc=5",
+   "date": "2026-12-06T03:50:31.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
+   "title": "29歳女性がはねられ死亡 警察がひき逃げ事件で捜査",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QbXVTZG9aSEN0WlRlWW5VWEhTLWFxbzBURXVPcGp0V2Y0MDhVdWxUSlV0ZXJhWW9Zdmg0dU5pU0FMRl8xejlNSWc2QU15SnBsU2I1NWsxcW9kQURvNlVvS2xWTTVZY0dCYUl2Q1Nza3hodw?oc=5",
+   "date": "2026-12-06T03:20:42.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
   {
    "title": "九州で12月史上最大の雨 大雨災害に厳重な警戒を",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByOTNqQW1STGNHbVpXUGsxY1lhMFM3WFMxai1ETFh2TWNTSlFMWkJ6NnJqRnpiVGdTWmRYNUVxODlXUFQ0Z0ZWSDRyNEh1UVNBWVg2N192b2JYcVJnRHJDN0Q2aVpXV1BQMGRnbDlhVS1LUQ?oc=5",
@@ -16,6 +38,17 @@
    "mention": "body"
   },
   {
+   "title": "等身大の“手作り夫”に「キスしたい」 家族や友人も出席した結婚式 ゲームキャラへの愛",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MSnU0S0c4V2VmUmFSRTRmVVNTUjJlVTZSOEJJb19uOHlOS1FudVdtcVluc1hNTElFeU5wRmFDdGYyTy1oc05saTMySHJEODluamtLTUVScnNqNk1MMFJNV2dDNlpremU1R2s2MzJ2Tm1WZw?oc=5",
+   "date": "2026-12-06T02:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
    "title": "【速報】前橋市のクマ地下水路から逃げ出す 周辺でクマに襲われ2人けが",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hZ2lLemxLUW1TT1ZJbTBtU0lGdWcweGhFZV9rQ3hyNFNVc1NIUHNlRWtHNnBUanBYcjlLd3AyRG83aUN3Y1ZSX0pkbHVnZEZ5MHBCcHhCODJMMVZtM0F5dmc0amJjZ21sbUNUTGRmNXE3QQ?oc=5",
    "date": "2026-12-06T02:24:15.000Z",
@@ -24,6 +57,50 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T00:06:06.187Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】全国の海の幸集結 お台場“海鮮グルメフェス”盛況 魚高騰で苦境も値下げで勝負",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTWsxOWZ6aE5OcVZlZ080ZXFiVWprV3E2bkNzMlJmU0NwMllRQm16QUpPNTlSbl9pdXU4V3NOd25ZcGxIdWVuUGZhYlpvRmwxVXVoZnBmYXBhSVVqelIyU2c2LUx1WFBkMVNMR3FBNnJqb2VMdXNRal9DQWFIWHlIT0ZjdlRqWWp0eXRFSnJQdjFiYjdKeGZzZmpGSjJHS0x0cmJTQU9pMmNYNklZODFpWjVVX1hxLWxfUHc?oc=5",
+   "date": "2026-12-06T02:24:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】季節外れの陽気 紅葉とクリスマスイルミネーションが共存 カピバラは長風呂せず",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SdjhOektyVWhENlo4X2VZajVrSkp5Tkwyd2w1bkg4Mkt2dFlkeHI4VEJEa291WkJ0eXJSUlRWVEcyQXFuSWhwWFBOeDRjdC1xYzEzdDY0NnBpVFZOUnhQLVhVM0dlY2lRcTRYREZkOWNTNE40aElJNUJQaw?oc=5",
+   "date": "2026-12-06T02:22:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
+   "title": "「ATMみたいな扱い」と小池都知事が猛反発…東京と地方の税収格差、国の制度に問題がある？",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xM2xzT0VZallod2lzRVBmVXlhUUpHaVJaY3VMSUR2ZEJSSVB4YXZiRjg0aVIwbFZTWDFCbm14Z3MzcndBel9EQWhwMUJtMVRjODdYRTZqSkF2b2dnUC1jem1hZk52R0JXdzF3TzlsMTRFWkk?oc=5",
+   "date": "2026-12-06T02:15:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
+   "title": "中国が「軍用人型ロボット」初公開 ヘルメットかぶり地面はう 危険任務に従事",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40YXJvMkt0d1l5aTdjVzFETkJoM09kY2JhWHRWeWFoY05GYlZidWlsOTVBeWo4eTY2S3QtZ0xtd3pMSUgxMmRpNDNrWVBPNWlpdmkxRjRDNDctNDhmVXRsak5yWi11MUpyS2NaOTVhVE9aaU91VnBnYm53?oc=5",
+   "date": "2026-12-06T02:06:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
    "mention": "body"
   },
   {
@@ -104,6 +181,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T01:06:02.770Z",
+   "mention": "body"
+  },
+  {
+   "title": "不正アクセスで休館へ 109シネマズが全19劇場で 個人情報170万件漏洩か",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1RWhYOUZ1X2dsNjhhVUthZkFrOE10cmE3YXNGOWMwR0NYQXNqTTZ3cTI2ZUhpa24zVDlvZ2Ixd2hTVTJndjFZazJyM1J2ck9CYjFzNXpGdDdoaEJ5MkI3N241SWkyaExHbG5MN284UEVWZw?oc=5",
+   "date": "2026-12-06T00:39:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
    "mention": "body"
   },
   {
@@ -2807,6 +2895,17 @@
    "mention": "body"
   },
   {
+   "title": "【速報】ダンプカーでひき逃げか 1人死亡 東京・江戸川区",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qYXkxSlJIdVI0c3FyU0ZMMTdWWEdiZGtPeW5jTF9LSXdZVHFkUFZDdjhadUJ2SDNXRnhoNDlfQTJ5TVBGSXVUa2NzaHhadlFMTnlPZUF6dTNjSWd0dl9ndm9FMXBORmxrcmxDUUZqbm45Zw?oc=5",
+   "date": "2026-12-04T01:49:25.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
    "title": "高市総理 米側の認識「安定」 片山財務大臣がベッセント財務長官との会談報告",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lU1dwVWpUazhIbVJqWjhYbWRUSHhJd0E5NVJkb3J2X25HV0RqZ25tQkMwZ0FnS3l3YmVDQWJJQU1Lb2lrSFpDQTZVVnRFWlp1ZWFMMG9BTkltNjhWYkQtTUV0dU9lSWRzb2lEZzVhTGRSSnM?oc=5",
    "date": "2026-12-04T01:44:12.000Z",
@@ -3364,6 +3463,17 @@
    "mention": "body"
   },
   {
+   "title": "アニメやドラマなどコンテンツ産業強化を 高市総理に自民提言",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZNzAyVWhJcEtBNk1JTVR5a18tVUVJRVVJbllEelZJZ0k3LVIxbzd6VmllNXlMWms1c2YwT252cnU3M0xCbEhOYVlBRDEwZTI1bjUxSUF2VXVOZ0Qzc09RVF9vVWQ5YkpGdnhZNXJVSmVhbUE?oc=5",
+   "date": "2026-12-03T04:56:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
    "title": "衆院憲法審査会 憲法9条と自衛隊位置づけで4回目の集中的討議",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4R0l5LUVmMmNXWkM5ZF9MTHZCME05MmVyU0pja3JRRDlMN2NjQ0FJbXRtQlJYM3F2ZlAzVmNMSmRjcjdmUHFONVBmTkh1aEZ5RzZGWDlva0NKX1JLUDlV?oc=5",
    "date": "2026-12-03T04:56:00.000Z",
@@ -3441,6 +3551,17 @@
    "mention": "body"
   },
   {
+   "title": "「ダウンタイム」で話題の天野はな、今夜「アナログナース」に登場",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TZXpvc0dORGZ3cnZ6ZG4tcEtiNkN3bm12ZWtJYU16ZzRaV2w4d2MyS2RwVW9pa1dVay1lMkNHeHo5SDhjWnNoU3pCelM1cDQ5MXNCeXJ4WGU4S3VydnVzcHVuTEtOLTV0MThZVmxKU2U?oc=5",
+   "date": "2026-12-03T02:37:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
    "title": "【訃報】漫画家・つのだじろうさん、90歳 代表作に「恐怖新聞」「空手バカ一代」など",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJTXg1M0tBa29tWThBSXdCOGlNRXk5aGxEWnBsVVZZTUM1SUREWVNLVEdkYktZRTZjMk1NbHFNWFREbm15b0hXOGFDb2VIYnVtd2tXYnFncHg4Y04xRW5LclVhSUNRTFJsekpGbS00bjA?oc=5",
    "date": "2026-12-03T02:26:00.000Z",
@@ -3493,6 +3614,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T13:06:04.101Z",
+   "mention": "body"
+  },
+  {
+   "title": "辻希美（39）散らかった自宅リビングを公開 1歳次女・夢空ちゃんの子守をしながら片付け",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaTB4Q2Q1SGdZWkw2VUpmRDZRemFyRWp4Q1h5RmN3bmI4TEZmdTQ5R2dUcGtiSDVSbkJucnN1UG02SEhuc3FBeWtHbFpCdWZPRDkxREVoM01uMnE3WEZnWVd4eXl1b1dwQVRvRFhGc3ZzR0ozeEF3SEZkYVJjYldyak1R?oc=5",
+   "date": "2026-12-02T22:15:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
    "mention": "body"
   },
   {
@@ -3892,6 +4024,17 @@
    "mention": "body"
   },
   {
+   "title": "“災害対応”ロボットなど公開 JR東日本「働き方の変革取り組む」",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44UUs4TkJIR3hhT3ltblhJbWJ3YmdaYlJycmZkZ2xnclJkWjdlRzNXQ2xQZWd2WGFwX3MtYUIwT0JXal9MRzFWMUpIQzVaeWVGc0xzTElfN3Q4RllmWGVJRXJnSmZHSlI2RlRWb0NhYWY2QQ?oc=5",
+   "date": "2026-12-01T20:56:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
    "title": "英俳優マイケル・ケインさん死去 93歳 アカデミー賞2度受賞",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hVGwzcF9zdHp6cDllOUl6ZWdiN1Z1QVVuVGZRX3RHdHplVjFCNlhYaHdJMlpoRTBERzdYNTRKSXJJUjVWVVNOQTdEU2hOZ0hTOFE0VmppdmxGeWhtYUxTYlZQQUNJUVlkbE1JNXVlYS01a3FhNWlsLUVB?oc=5",
    "date": "2026-12-01T18:38:47.000Z",
@@ -3994,6 +4137,17 @@
    "source": "朝日新聞",
    "mediaId": "asahi",
    "firstSeen": "2026-12-01T12:06:12.014Z",
+   "mention": "body"
+  },
+  {
+   "title": "マンジャロ不適切使用「重く受け止め」 木原官房長官",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sY001UVVndUV0OUh2NVNWakJlUGk4NjVNSWhvcGV4QTdVM0VqTlI5MlRVSmlaQUJ5UE5OaE9XSlNUa2U3QTk3ZGhxTFNtNnBiaGwxV3c0OVNCS090VTNFWFRVeHhyZkZXVncxZGJVYnozOWM?oc=5",
+   "date": "2026-12-01T11:02:11.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
    "mention": "body"
   },
   {
@@ -4179,6 +4333,17 @@
    "mention": "body"
   },
   {
+   "title": "【画像まとめ】師走なのに20℃続出！西日本と東日本は異例の暖かさ 北日本は不安定で竜巻目撃も",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vR3pJQ3Joa3l4WkdXaUtVR0hyeW04ZUJScVFiUkVGYVEtVHdhdE1rOFA3VnFSS1FqYnIydHhLOXZQbzQtRkhhSlkydDN4eVFTeEVwdGo1dldYN09zUFQtaUFVZUp6ZzFfVUVaMG5POWZkWTNGck5IeHE1WQ?oc=5",
+   "date": "2026-12-01T03:25:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
    "title": "安保3文書見直し 防衛費「70から80兆円必要」予算増額めぐり攻防激化",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JMDE0bkR6QUdRd0V4YURNMm1GaUVpU2tzdkdrVDZuZ3B3clJ6RTk2Z0gzWDY1TlpsNFlVY093VnhQWHZfNjN4eUp5QUJGY0tPRnBKa1dCNjM0Zms0Wl9iUnhOdVJLM1NHbWxrLTdONjZpc28?oc=5",
    "date": "2026-12-01T02:59:13.000Z",
@@ -4308,6 +4473,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T13:06:09.966Z",
+   "mention": "body"
+  },
+  {
+   "title": "「警備費の削減になる」横浜市の原澤市長が借り上げ物件めぐり市議会で説明",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SVEFsMDF2VmRINy1tZDRNNGJ3aVNhaFVEVElXMDVGZzJ4M2ZaWVJST1phVXo5VEVJMXRYR20wakt0RkY0cGFxY3FGRWplLW9ZYkt3R1hzV2I3QVF1RlBnbkRXTzc0VXRFZDVJQXZ0LUNxdw?oc=5",
+   "date": "2026-11-30T12:31:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T04:06:02.421Z",
    "mention": "body"
   },
   {
