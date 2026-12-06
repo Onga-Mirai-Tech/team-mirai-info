@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T15:06:03.622Z",
- "lastAttempt": "2026-12-06T15:06:03.622Z",
+ "updatedAt": "2026-12-06T16:06:01.832Z",
+ "lastAttempt": "2026-12-06T16:06:01.832Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -137,6 +137,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T03:06:04.951Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】中井亜美（18）失敗から一夜、成長を実感した涙 重圧乗り越えフィギュアGPファイナルへ",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRXBzenJTejZfd2FwcGZPTDJ2dDFsNnZPZDZuTTJ0OHo0V2VWRUhGUVlHMWFPbkx3NTZSSUxaTDF3X2N0ZVA4MnRQYmlqYWZVdi1HN3VnX2xLN1dYU291Y3pRZ1ZCLXM0NWd0bGtReUQ0WHdJSEpGM0c5TWhVWFgtWmZ0QkQzOGJCMkpZZnlsalhiNHVuWFZ2ZHg5dndaZzFjaDlHWGJ3Wk41NV91R25xNnRfbTNyb0gyV2FmblozS2RhbTFoQTl3aFZuY3FEeUZrdkRJX2RYcklqaHI4R1N6alphZkM2N0RTVGJhZEZEV0h0Zk9SVlZSZmtUbFdvblBGVlBDSjdmS3VaeDF1ZDln?oc=5",
+   "date": "2026-12-06T02:43:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T16:06:01.832Z",
    "mention": "body"
   },
   {
@@ -1854,7 +1865,7 @@
   },
   {
    "title": "「ヤバすぎだろ！」超人・佐野海舟、怖すぎる…約30メートル爆走→“高速カバーリング”「どこにでもいるな」相手を追い詰める“鬼プレス”【日本人ハイライト】",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Bdmx2SmxPX25TaGRpaW5RdjdpQVFmYVlSVFdaZGxscWU5RU1XakQ3MldURGhpRnltMFl2MVZUT1Nid1ctRFc3cXVTSk9ROEhLaTI5YkNQcTRxamJfSGUzQWkwenhPS2ZxcGFaNkpPWmQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSUhIRXl0OTdUM0l2SWN5NnF0ZXh2SHZ3Q3lvTmNtMVNzY3BOYkU4U1ZLT1F4RjZXbFVoTDNKZGF3aERNN0RJRm93bzNNY2t3WHdEZUNBVnBtb0hQdl9oOEJXUXNlbkdoZGVBdndyRllBOHowZW01bHFLSEtzd2w0cWpR?oc=5",
    "date": "2026-12-04T23:15:00.000Z",
    "type": "media",
    "kind": "article",
@@ -2147,7 +2158,7 @@
   },
   {
    "title": "手術で胸から下が麻痺したりおなちゃん（9）、歩行訓練器具でリハビリ中の姿を公開",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92S1QtUFQ2X0RVaTBfUWtNZzNnXzNudW5OLVBTWm9JSnNtZVRHc2lzelYyVTdQQU15VnJqeE02eUdTUGNnbFRyNk1VbThHSVhyZENIT3EtTUJZVFpFaEk0TVpwMkxsM2dEV0FKTGNtUms?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkJqLWFoSnpMakxGZUYxMnV4M04xMWozdlllYlc5SWZEOUZTRnRodmx4NjdmZGxFdk5kcTg4S2NKNEZZUFFaRVM3RU5VTUs5Y051amprMHlyT3ZWbVJaMmdWUUVnWDd3amZRQmlmLS1UVDhLSnl2TG50Vzd3QllOUUV3?oc=5",
    "date": "2026-12-04T16:45:00.000Z",
    "type": "media",
    "kind": "article",
