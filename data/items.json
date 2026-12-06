@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T19:06:04.505Z",
- "lastAttempt": "2026-12-06T19:06:04.505Z",
+ "updatedAt": "2026-12-06T20:06:03.357Z",
+ "lastAttempt": "2026-12-06T20:06:03.357Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -1517,6 +1517,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T13:06:04.101Z",
+   "mention": "body"
+  },
+  {
+   "title": "こたけ正義感、単独ツアー「弁論2026」千秋楽開催 今後は「海外でもできたら」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqcHZNTGFRSWVLOXdtUTZiSWZmUjVSazdFQ2tZZ0dFbzR4azRkR0lZMjN6SDVNZUQ5ZUt6OGJ6OWtsVjlzNFJTVjFRSzV5SXhxT0hBSkFVZmtrWW56bmpxeWZQNlBfakdsZTgwVzY2Zlo?oc=5",
+   "date": "2026-12-05T02:48:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T20:06:03.357Z",
    "mention": "body"
   },
   {
@@ -4442,6 +4453,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "ワールドカーリングツアー ニューイヤーカーリングin御代田2027が今年も開催！",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MRV9MNDZ1bjVJRjFDY0ppbGQtcVdRMEw4Tm9FV254aUFaY3BSTjRPc1NXS2dicTRHWjhPVVlkY29UMVQtWGY2eHpCTkk5QWllYW1POF9WblpQNWw0VXVKbWNUem4zZTlYTDJ0a1VKdU8?oc=5",
+   "date": "2026-12-01T22:00:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-06T20:06:03.357Z",
    "mention": "body"
   },
   {
