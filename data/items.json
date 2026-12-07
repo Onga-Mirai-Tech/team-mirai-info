@@ -1,9 +1,22 @@
 {
- "updatedAt": "2026-12-07T07:06:11.552Z",
- "lastAttempt": "2026-12-07T07:06:11.552Z",
+ "updatedAt": "2026-12-07T08:06:23.123Z",
+ "lastAttempt": "2026-12-07T08:06:23.123Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 河合道雄"
+ ],
  "items": [
+  {
+   "title": "消費減税の財源に外為特会の剰余金 高市総理が初めて言及",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WX0QybTJkYVpZMld1TmJJUDNaZGlaa2ZxRmpOUTYwT2tDRndvczROZUdaZ01vWWxxYXdQQ25GMXFHblhGUVpUY3hQU2NSVUpGa3FsWDZDc0RUWFE2OGY0bmw3eU12a1ZfcDhjRzB2azdkR1U?oc=5",
+   "date": "2026-12-07T07:49:56.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T08:06:23.123Z",
+   "mention": "body"
+  },
   {
    "title": "今夜の「帰れマンデー」は…「帰れま10」特別編！",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0Vy1iR1Y5NnZrb3hSQmZQM1psUmpYTk51RG91TWRYOUFqdnpKT09HakdyWGhiTmxNa2ppd3QyUnFmLWVKeHZSY0twNmprQTBnUGo0ZmQwZEtHelVNeVNqQXZFU3hNd1RYVUJQaVY0eEk?oc=5",
@@ -24,6 +37,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-07T07:06:11.552Z",
+   "mention": "body"
+  },
+  {
+   "title": "へずまりゅう市議、事務員とのやり取りが「パワハラ認定」受け謝罪 議長注意「包み隠さず報告」（スポニチ）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BV0ZVemhqclFka25rR3FhT1B1TlNkWWQ4azRKMFZaUUp3UVppYklvM0RKMGU4dkNieU1Xb1NnV1hxY28xZUpUcE9GcFhIOHFybWhTQjd0el9wTDc5NEJaenVFV2d0SDJF?oc=5",
+   "date": "2026-12-07T04:46:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-07T08:06:23.123Z",
    "mention": "body"
   },
   {
@@ -232,6 +256,17 @@
    "mention": "body"
   },
   {
+   "title": "死亡ひき逃げ事件で逮捕 様子確認後立ち去ったか 神戸・須磨区",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PWHpPRUJIV3pUZkk3WWNzbVF2M05YQlBTWGJpbmw3bVN0c1EyRERPNFByelZGaG1SNUV0WjRkZzNhS2FxV1Q0QmhkN0F3MzZGSFBJT0I4TG12SjBlOWNvTzVxSXVXNloyeGprT1dzTGdEQQ?oc=5",
+   "date": "2026-12-06T22:48:31.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T08:06:23.123Z",
+   "mention": "body"
+  },
+  {
    "title": "「ふざけるなよ！」鈴木唯人、突き飛ばされる！ボールのない場所で…“まさかの暴挙”「酷すぎだろ」相手選手の“悪質プレー”にファン激怒",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hM25TYjhmS2xMb2huVGdYeHV0TGt4OE5tYUFKNDY4U0JfS0FHMXRzR3N1WEV4a2J0WTBrQjNxSFgtejFqczlRM3haYjdOZXNhZVlKOU45YUQtMklQRUt2M0xTMmM3dWh1dWVJcmZaOEQ?oc=5",
    "date": "2026-12-06T22:15:00.000Z",
@@ -310,7 +345,7 @@
   },
   {
    "title": "”高すぎる海外視察”実態を現地取材 高級ランチも「食事代出したことない」県議告白",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYTZ0RGxzaXpYeWt4SE9XeGN6Q2ZFZHd0ZlhPTjZzQ1BrNDBkR08tS3pzdXdFMC1YbV9pd0J0bDdsaWUzTWY0MzBKS1c1YnFWR1RZUkpvYzBYV0xDYWZ0djVyRnBnUWd2S1YyLTZvVXVrdlVrT3hoR2VTTXJBQ1lXVTYwX1FLN2JnM0ZOMkJURGFqamE1MktEY2U3ZjR1T2hyQmYzMVliSGhqdVFxbUN5Nnlsajl5Zzda?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2N4a0Y2Zk9CTFk4NjZUV3hpWGZ0c1hVQ2xsTUlpWWJKbVVNbHZBUVdJdEZzTy1tUnFMdHZOUWVSbUplVGNsUU1pZHBMdERYd0poOXZuTU16UllCeEQwdkVWOHQxN2NITEpaeVJYR1daa1NOMW5TNWhfV2hGVGdEVmdGZ3Y1Rk5rNDdaZ3FIRThMaXRRaWM4TWhXXzgxb0hnN0h4ZUNpX0FSc0RWeTI2TTVYMk11NFJo?oc=5",
    "date": "2026-12-06T16:27:00.000Z",
    "type": "media",
    "kind": "article",
@@ -1125,6 +1160,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T19:06:03.730Z",
+   "mention": "body"
+  },
+  {
+   "title": "旅行中のビキニ姿が話題・仲里依紗、入園料約2万円！夫・中尾明慶＆13歳長男とロンドンの動物園を満喫「90ポンドの思い出はできたよね」",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV2tVMWswejdkaEdSMWlobE5Xc2FLQlBQZjRCSVlIWGVkdnBfOWVTUU93NGxoZFlkVm42T2h0WVdnVXdSTHZsS003b081dTltaFFrbEl6eHFsVHJOMmYtTHl5RVN2NHkzcW9wcTlBbFd2UnVLNExEbTRDNUhoU1F0VVZ3?oc=5",
+   "date": "2026-12-05T13:15:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T08:06:23.123Z",
    "mention": "body"
   },
   {
@@ -3262,7 +3308,7 @@
   },
   {
    "title": "「大暴れしてるw」なでしこ内田篤人コーチ、長谷川唯らにスライディング連発！“熱すぎるボール回し”が話題「めっちゃ楽しそう」",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXFvTkMtU19MS2lxZEVSQTZDdXhzV2JreDZlM21zVHUwckl3eGVJTWx6VzJMbEFfY3dKQTNOZHRFaVE3VWEtcTBhUmRNR3cyTW0yekZGNUxEcE95SDVCUGFyeHVtbldtWXlDajNqU2Q1NHNyTk8xbWFRTy1vRVlTUVB3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RjM3M3BKaFo0d29FTjN2OXY2azZnYmlzUV9fTFBWeFM1cTdUWUJOU2tqZG5yaW5uSTgzNHZrd1daVFZ2ZGJhNW02NmluVGgwNGxnRDE2bF8zM1lSWW84ckpqT1VhOG1jTHdPZVMwRE0?oc=5",
    "date": "2026-12-04T08:00:00.000Z",
    "type": "media",
    "kind": "article",
