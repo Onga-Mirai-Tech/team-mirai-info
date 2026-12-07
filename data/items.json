@@ -1,11 +1,20 @@
 {
- "updatedAt": "2026-12-07T05:06:07.758Z",
- "lastAttempt": "2026-12-07T05:06:07.758Z",
+ "updatedAt": "2026-12-07T06:06:03.693Z",
+ "lastAttempt": "2026-12-07T06:06:03.693Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 山田瑛理"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "【画像まとめ】米国防長官が日本に防衛費増額要求 自民政調会長「相当な規模にならざるを得ない」",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0VJTloxVVNqa1VNM3Y5TElmVVNhNEN2bXhhaFpaYlliai1TdDJxdE1oVHV0TThkNXdwUlJLZmZSLURCb0t0d0tmQmNsOFoybFk2WHlMcnBZWC10eXpQamVVbUM3MU55aWk2OU5rejU0NFo3MFVXOTladjlDZjFFVFNxTmxLMW5sU3pWWnF0bUFpLXZCUDdza0t0Q29TaHhtbWZpRThpdDl2dW00bEZVaHFSMHM2TWhLa1g4?oc=5",
+   "date": "2026-12-07T04:35:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T06:06:03.693Z",
+   "mention": "body"
+  },
   {
    "title": "【全文】衆議院 消費者問題に関する特別委員会 質疑／土橋章宏（2026年12月2日）",
    "link": "https://note.com/team_mirai_log/n/n1dcf9d841ae9",
@@ -88,6 +97,17 @@
    "firstSeen": "2026-12-07T04:06:03.667Z"
   },
   {
+   "title": "【画像まとめ】12月に異例 九州で夏日・記録的大雨に 東京は年間降水量88年ぶりに更新か",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzOGQwQm90ZFJ0aGczSzYtTTJMZTJnTGxQYUx3aU9vRExxOHBudjItTFc2MElqYkl2QjJ3UlhQSTE5ZnZtRk9MX0xKR0pyNkhPM2xGWjlBOF9uRUN0Mm5VSTRCekZvN0NldklFZ3Z0Y1JubWNKZTdZUlJXWQ?oc=5",
+   "date": "2026-12-07T03:06:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T06:06:03.693Z",
+   "mention": "body"
+  },
+  {
    "title": "ウソでしょ…！？ 鈴木唯人、目を疑う“まさかの展開”「行くんかい！」「3人で囲んでるやん！」ド迫力の攻防…爆速ボールキャリー→相手守備陣が“完全包囲網”",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uTWN2WEQ4U29BRnVaTDhfTzJaM253ZS11YXlfdnRKdVl6ZDIwNC1pdWtwYmxwck1pTEJad2FiWThZbVM5Nnd4WVJoaWZ6YVE5T042NDZ0U0R2WVlDRGpEdmVTM1gzbkc1dm1ZNzRtYjk?oc=5",
    "date": "2026-12-07T03:00:00.000Z",
@@ -99,6 +119,17 @@
    "mention": "body"
   },
   {
+   "title": "これで倒れないの！？ 上田綺世、絶品ターン→圧巻フィジカルで強行突破「これだけ持たれていたら…」伊藤翔氏も脱帽",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSWlKcWRGUXVLeWlnNWxnRG5Ic1U5aEVUWmZzOEtId3RHdExVVGtxZlFOTFZ4UzJfN2xYcDZ5YUIyMlctdGF6WnZ3aGpvYjRUd3lnSkl1aGYyQ2U0OE5teDEwdEQ2T01EMWF0WFNER19uTDNtNEZTcGRZTGtlb2JKZm1n?oc=5",
+   "date": "2026-12-07T03:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T06:06:03.693Z",
+   "mention": "body"
+  },
+  {
    "title": "企業対抗の麻雀大会に36社200人参加 勝負と懇親会でビジネスの輪が広がる【詳細版】",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwWERUbktfMEJ3NjRnZmpzQUdOQUh0b2g3b3o5UzVLUUUtLWZXZ2FXdjNUdmJHUTFLU1A1WG0tSk9McUpGbG1xYUZiQTBYLVQxQ19aT3dHRzFQOGZJN0hCbFMwRjUxa2NZVkRPTjl3ZGpXdw?oc=5",
    "date": "2026-12-07T02:57:00.000Z",
@@ -107,6 +138,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-07T05:06:07.758Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】企業対抗の麻雀大会に36社200人参加 勝負と懇親会でビジネスの輪が広がる【詳細版】",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PQlE0RmZINEpOclVidk1nbEpuOTVaX0JKS0ZXZGdUSFNnbTRMemtWNmtkVTdYaFV2MncxRFpFSDcxN1pTbElTN0JscWhldXlvUW5rSUNXRG1iUGZVNVZlYm9WdnYxNmxPdjBDeG9TSkh0MW5MQzN2TG9xcw?oc=5",
+   "date": "2026-12-07T02:57:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T06:06:03.693Z",
    "mention": "body"
   },
   {
@@ -158,7 +200,7 @@
   },
   {
    "title": "どうなってる！？ 町田浩樹、ハンド疑惑？→“まさかの神ブロック”「ウソだろ」「すげえええ！」至近距離の強烈シュートに“超反応”…ファン歓喜",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaWpzY0VmOTdNRXV1UWRxUHpiMVp4M280bS1NQWI3TjRmVnYwU3NsQ19BVTNaNTJQZ3E0Rm9YSk9XSVowWDV2NS1TTHJrSVpHc2JWbUZSSXE3NUxCQVc5WnFhU1hMOGtNNUxuQmVudExzbjBaaE5rVXVxMXVjWnYyYVV3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZzJsMXdQS2ZUSkJxUEtORG9tSTZJS25qX0Judmp4eUJScXpTVldkM2U0ZzhnNXg0RzNWR3NtMzUteS0tYlJBVFVJSUhYMUtYVy01SWJpX3N1Z2dDbGhyaHBEdTNYeW1sSjN1WFRMTks?oc=5",
    "date": "2026-12-06T23:30:00.000Z",
    "type": "media",
    "kind": "article",
@@ -187,6 +229,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T22:06:07.170Z",
+   "mention": "body"
+  },
+  {
+   "title": "イスラエル元軍参謀総長が組閣成功「ネタニヤフ氏を権力の座から追放」新政権樹立へ",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85c2JsMk5tOE1uM3VsQURaMFFlNmg2WlhhSmRHV2ZWMVB2ZXZ4YW1yS3RERElhdGtTNWs5T1pPR3NFWEZPVkxCVjVoQVRScDRSX1dnTWZQU21jQlBqa1A0RTFIenhkck1fLTl6NVl3UXRUNlJ1ZkM4bF93?oc=5",
+   "date": "2026-12-06T21:56:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T06:06:03.693Z",
    "mention": "body"
   },
   {
@@ -508,6 +561,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T12:06:03.729Z",
+   "mention": "body"
+  },
+  {
+   "title": "新潟・長野の県境 蒲原沢 14人犠牲の土石流から30年",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KY2xZaGRyUThOOGUxZ3NqTVB6OFNOUUx4MnFPa3hTZ0pKWE90Q05YWjN6VHFZS0QyT1lzeGl4S3dwODB2a2dZbm5ZRWltbXRkNzRSQlMtNWJPWEpVSXljaE5SNXp4RTFHZ3pnUDVkRl90UQ?oc=5",
+   "date": "2026-12-06T03:08:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T06:06:03.693Z",
    "mention": "body"
   },
   {
@@ -3194,6 +3258,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T15:06:08.552Z",
+   "mention": "body"
+  },
+  {
+   "title": "総武本線など運転再開 線路内で枯草燃える影響で一時運転見合わせ JR東日本",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IbWlydUlfR1Q2QzVhcWJqa0gwTlZqbms1UjFjajc0bTRfN0ZCNkg0YjNlVjNIWUJScG1ROGt0enpiZVVlc1F3UGhIUy16RjhhVjdOMFBJUm8xS0M5SER1MExpelpNaFh1a3ZDVWFrWGZVdw?oc=5",
+   "date": "2026-12-04T07:36:20.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T06:06:03.693Z",
    "mention": "body"
   },
   {
