@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-07T10:06:13.011Z",
- "lastAttempt": "2026-12-07T10:06:13.011Z",
+ "updatedAt": "2026-12-07T11:06:04.633Z",
+ "lastAttempt": "2026-12-07T11:06:04.633Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -127,6 +127,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-07T07:06:11.552Z",
+   "mention": "body"
+  },
+  {
+   "title": "「相葉マナブ」年末2時間SP…今年も超豪華に放送決定!",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yZDRUTkZlOTJIQ19ENHV3aXc0WXRla3ZRTHRiU2J3OVdmTDMxOUNIUzYzWGhKTHl4RzNuTU90OGY1MEd6U0Y2aWZUQVJwWU5uOHdFeDJoOHVHc0czWTNPZkpzclBna2kwLUlvX1cwVHNOVlJYalY0OU53?oc=5",
+   "date": "2026-12-07T06:51:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T11:06:04.633Z",
    "mention": "body"
   },
   {
@@ -2202,7 +2213,7 @@
   },
   {
    "title": "「迷いゼロ」で生まれたサイドスロー 角盈男（70）が明かす長嶋茂雄さんの一言と松井秀喜新監督への期待",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03U0pzNWtiUU5UWHNJMHpSY1p5bG80cjJXbkFBZnhDR3lwU3c3cFpnVXZadFB1SnRlb2JTQ1ZpM2txOGpuS0p2RjZhb3NMenczZldDcnJ4QTZOWXJSeUZiZ2lhenhYRFhuYlpFekVGUXI?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT1FvRmVOdlRna1NhS0NRZ1JoYnRVTEdkOFRNOU14WGNjVGtTaUhYUWVzXzZFQ2x3NzhVQzhGVnJSYVR3WnA0OUY3NDBwelZQTENMWk5SNUZtaF9QNnVreVRFVGtWUVphYVdWbGUtN2h2UDdLLXpEbi11Znp6d21FSVpn?oc=5",
    "date": "2026-12-05T02:30:00.000Z",
    "type": "media",
    "kind": "article",
@@ -3453,7 +3464,7 @@
   },
   {
    "title": "「大暴れしてるw」なでしこ内田篤人コーチ、長谷川唯らにスライディング連発！“熱すぎるボール回し”が話題「めっちゃ楽しそう」",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXFvTkMtU19MS2lxZEVSQTZDdXhzV2JreDZlM21zVHUwckl3eGVJTWx6VzJMbEFfY3dKQTNOZHRFaVE3VWEtcTBhUmRNR3cyTW0yekZGNUxEcE95SDVCUGFyeHVtbldtWXlDajNqU2Q1NHNyTk8xbWFRTy1vRVlTUVB3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RjM3M3BKaFo0d29FTjN2OXY2azZnYmlzUV9fTFBWeFM1cTdUWUJOU2tqZG5yaW5uSTgzNHZrd1daVFZ2ZGJhNW02NmluVGgwNGxnRDE2bF8zM1lSWW84ckpqT1VhOG1jTHdPZVMwRE0?oc=5",
    "date": "2026-12-04T08:00:00.000Z",
    "type": "media",
    "kind": "article",
