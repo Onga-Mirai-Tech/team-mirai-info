@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-07T04:06:03.667Z",
- "lastAttempt": "2026-12-07T04:06:03.667Z",
+ "updatedAt": "2026-12-07T05:06:07.758Z",
+ "lastAttempt": "2026-12-07T05:06:07.758Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 山田瑛理"
+ ],
  "items": [
   {
    "title": "【全文】衆議院 消費者問題に関する特別委員会 質疑／土橋章宏（2026年12月2日）",
@@ -47,6 +49,17 @@
    "firstSeen": "2026-12-07T04:06:03.667Z"
   },
   {
+   "title": "「僕の曲だと思ってる方が…」秦 基博、“名曲”への反響を告白 スタジオも「異常なぐらいのフィット感」【EIGHT-JAM】",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWNLQ1p0VlZQR1N5aGdpUngtSVB0SjNmVDAxQUU5NUc5VHV5THQ2QWFyaTA4Wk9nYmtGR0hheHRScENZTjRmakt5TzRjTE0wSHhDNGsyc0xWSDBaVHRlTEItZ0VuVy1OR3NMSmlGUUl4YUs1aHdtTjRaRHpNelNFakJyaWxWVnB6eExjMFlpekFIa1JwNlMwZW9GbE1uRjJYZU5MZ2djckhyTGh0N3pjeG5Nd3hwYVdo?oc=5",
+   "date": "2026-12-07T03:36:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T05:06:07.758Z",
+   "mention": "body"
+  },
+  {
    "title": "【全文】衆議院 政治改革に関する特別委員会 質疑／広報本部長・峰島侑也（2026年11月30日）",
    "link": "https://note.com/team_mirai_log/n/n8f8b5f5169a3",
    "date": "2026-12-07T03:34:58.000Z",
@@ -73,6 +86,28 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/345988962/rectangle_large_type_2_61dca7c36ba57bf0d5412398bdd521d1.jpeg?width=800",
    "description": "2026年11月26日に衆議院 政治改革に関する特別委員会で行われた質疑における、チームみらい 広報本部長・峰島侑也の質問と、各答弁者による答弁を全文書き起こしたものです。 案件＝現行の衆議院選挙制度の見直しのための公職選挙法の一部を改正す",
    "firstSeen": "2026-12-07T04:06:03.667Z"
+  },
+  {
+   "title": "ウソでしょ…！？ 鈴木唯人、目を疑う“まさかの展開”「行くんかい！」「3人で囲んでるやん！」ド迫力の攻防…爆速ボールキャリー→相手守備陣が“完全包囲網”",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uTWN2WEQ4U29BRnVaTDhfTzJaM253ZS11YXlfdnRKdVl6ZDIwNC1pdWtwYmxwck1pTEJad2FiWThZbVM5Nnd4WVJoaWZ6YVE5T042NDZ0U0R2WVlDRGpEdmVTM1gzbkc1dm1ZNzRtYjk?oc=5",
+   "date": "2026-12-07T03:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T05:06:07.758Z",
+   "mention": "body"
+  },
+  {
+   "title": "企業対抗の麻雀大会に36社200人参加 勝負と懇親会でビジネスの輪が広がる【詳細版】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwWERUbktfMEJ3NjRnZmpzQUdOQUh0b2g3b3o5UzVLUUUtLWZXZ2FXdjNUdmJHUTFLU1A1WG0tSk9McUpGbG1xYUZiQTBYLVQxQ19aT3dHRzFQOGZJN0hCbFMwRjUxa2NZVkRPTjl3ZGpXdw?oc=5",
+   "date": "2026-12-07T02:57:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T05:06:07.758Z",
+   "mention": "body"
   },
   {
    "title": "出産費用の無償化で、産める場所がなくならないために",
@@ -196,6 +231,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T05:06:04.254Z",
+   "mention": "body"
+  },
+  {
+   "title": "”高すぎる海外視察”実態を現地取材 高級ランチも「食事代出したことない」県議告白",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYTZ0RGxzaXpYeWt4SE9XeGN6Q2ZFZHd0ZlhPTjZzQ1BrNDBkR08tS3pzdXdFMC1YbV9pd0J0bDdsaWUzTWY0MzBKS1c1YnFWR1RZUkpvYzBYV0xDYWZ0djVyRnBnUWd2S1YyLTZvVXVrdlVrT3hoR2VTTXJBQ1lXVTYwX1FLN2JnM0ZOMkJURGFqamE1MktEY2U3ZjR1T2hyQmYzMVliSGhqdVFxbUN5Nnlsajl5Zzda?oc=5",
+   "date": "2026-12-06T16:27:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T05:06:07.758Z",
    "mention": "body"
   },
   {
@@ -510,7 +556,7 @@
   },
   {
    "title": "【画像まとめ】季節外れの陽気 紅葉とクリスマスイルミネーションが共存 カピバラは長風呂せず",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SdjhOektyVWhENlo4X2VZajVrSkp5Tkwyd2w1bkg4Mkt2dFlkeHI4VEJEa291WkJ0eXJSUlRWVEcyQXFuSWhwWFBOeDRjdC1xYzEzdDY0NnBpVFZOUnhQLVhVM0dlY2lRcTRYREZkOWNTNE40aElJNUJQaw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNnRNWHlBNmRrT0dXVWY4Ym4tdzdrVzl6SHFkVjdGYjNGeVNyY2JjZXMyQXhpb243UkxkYmpYWUNMWEVZZVRnLTRnTVh2cmV0MmtBZ1o1RnJ5R3lFSGtGSGhMWlM4MFFuTEJoVDk1THFodEZ0enU4RU9BYktzUEFyTVoyaVUwNGJpMlZuNGhwOHZtM3gtLUo0MGoyb2JqWjJPdFNDUU9WUldnT2duU3p1X21udTREMUFpc3c?oc=5",
    "date": "2026-12-06T02:22:00.000Z",
    "type": "media",
    "kind": "article",
@@ -762,6 +808,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T23:06:03.145Z",
+   "mention": "body"
+  },
+  {
+   "title": "【動画】クマ出没の前橋市 現場の様子は",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wNEF5ZjV1Q0dHSjdURExmWVBEVjIwcWd1bkZoYU1fbmViTmR2VjVXZHozcmlRRERfZkNtbnNfa0NJUy1fZEhaaThlcjBTVF9qUzRteURiYW5sNkNyUGc?oc=5",
+   "date": "2026-12-05T21:57:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T05:06:07.758Z",
    "mention": "body"
   },
   {
@@ -3465,6 +3522,17 @@
    "mention": "body"
   },
   {
+   "title": "フアンCEO 議会で厳しい追及 トランプ氏の姿勢に変化も 先端半導体の中国流出疑惑",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03Nk1iMVladDlRdEF2V1lRV3dleXVMSWItT1FYVmpyRWZFVlRyaExMU2tlaTBVQjlDeGZiNTJ6T0NmN001cFhLcTdTSHhkQzhJYkxRbDhRWkxYcFNTTzdOSkdvSE9LZlVyZ0Z6UW1iQ3liOXFYMkZhMFVB?oc=5",
+   "date": "2026-12-04T02:51:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T05:06:07.758Z",
+   "mention": "body"
+  },
+  {
    "title": "恵俊彰、今日も欠席…5日連続に",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtOHBUd3dlZmxPVTNySnJvT2cxaWxXUVFDcVNtNGFfSl9wRXphNktHbV9KZXNPS2ZiZmxxTFdXczBRMmcxUVFYZzdZcnlxcGwySjE1N2Z4ZjVEeHJkRmpIV090dXI4SlVhZU5HWVFLZ3g?oc=5",
    "date": "2026-12-04T02:47:00.000Z",
@@ -3978,6 +4046,17 @@
    "mention": "body"
   },
   {
+   "title": "【画像まとめ】久間田琳加、カップラーメンを「人生で1回しか食べたことがなかった」",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qV1BGYjJNTTB6WFc5bDl2UlZUeWZWczFNd0p1bFh6VVNKcmVkM0w1SnppWFNPRXljN3U2bHl0VWQ2aVFsUnRkV3ZVWXVZbmVJSmM5NlJTRjUxS1BhTU56azhTc1kydkM3VHRtMFB6YTNRWTFmcUVjZGxn?oc=5",
+   "date": "2026-12-03T11:37:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T05:06:07.758Z",
+   "mention": "body"
+  },
+  {
    "title": "【画像まとめ】TWICE・SANA、アイススケートは苦手！？「もう一度挑戦してみたい」",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yeWdOdlZzMkxIWTJUbXRybjhLT2t2VlpYMkxrRGVMTnZ1SVJVbDRFZWNJZHA4WTVBQ0VmdjA5bktucVFXSVhrSlBIQWRGY016UnV2d00wSWJLMHZZY1hsU202UnVJc1FkN0pweko4YVNUQkRKUDVfVG5n?oc=5",
    "date": "2026-12-03T11:15:00.000Z",
@@ -4184,6 +4263,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T21:06:03.956Z",
+   "mention": "body"
+  },
+  {
+   "title": "【画像まとめ】MLB“ロックアウト”突入 最大の争点は年俸総額の制限 出口見えず…開幕ずれ込む可能性も",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ueUFicjZFbVZWUXZYN2FVYWl5MXdzd1pGYmEtQ05HLXZEeTNHNWNNVC15ZDFTbFdQWVdKSXI5YXlkVEtDZjlxU3VTTWhHUU5ILWw2dlp4VGVDZVpzSmZoNlktblJDZ05xQlllSjA3VU84b19URGxMZFpn?oc=5",
+   "date": "2026-12-03T07:19:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T05:06:07.758Z",
    "mention": "body"
   },
   {
@@ -4858,6 +4948,17 @@
    "mention": "body"
   },
   {
+   "title": "比例のみ議員定数削減法案が衆院通過 関文科相問題の停滞で与党に会期延長論",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hdmowdkZOaEZCNS1hU3Joem5fbGI3MjNlRld2WjNsNGhMc1RPSnpDWW9zODlxYTlGRmVDMV9RRHRBdG1acjZfVVcyaVNEWmIwRVEyNE43YU9xcUFtd1d2QmVBU0FPMkpJd3FtT19OYzVuMkU?oc=5",
+   "date": "2026-12-02T00:38:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T05:06:07.758Z",
+   "mention": "body"
+  },
+  {
    "title": "今年も開催「1人忘年会」元社員も参戦し波乱の展開に【詳細版】",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lZGN1UFBUUVpySDBNX2lUVGk2RzRFVWcyZExuZjJrdEZIeHRvVHpKeTlKcVdLV1ZrS0pRa19JT2s3cy1mLTA4SjZZQVhETmFGcnZXZXR2U01iR2lLbUZzbmVoay12RWRJNW1fTTZZYXBsdw?oc=5",
    "date": "2026-12-01T23:27:00.000Z",
@@ -5296,6 +5397,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-02T04:06:03.874Z",
+   "mention": "body"
+  },
+  {
+   "title": "「生きて帰るか海で殺されるか」監禁などの疑い 少女ら逮捕 北海道釧路市",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iY1FzVDlKSE1DYkZzUWRPSWkwZkJnWkUtdGpxbmwxRDJIV3JReUd5ZmdWWUJDU0ZqQ0NaRUtEZTZvRGxEYW5taTYwa2Vvb0JMYVVIaDlxbi1PTkEzQXlKN1g4T2NtRkVqUklfWVoya2Qzdw?oc=5",
+   "date": "2026-12-01T02:14:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T05:06:07.758Z",
    "mention": "body"
   },
   {
