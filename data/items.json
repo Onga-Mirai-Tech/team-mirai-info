@@ -1,11 +1,79 @@
 {
- "updatedAt": "2026-12-07T08:06:23.123Z",
- "lastAttempt": "2026-12-07T08:06:23.123Z",
+ "updatedAt": "2026-12-07T08:58:11.436Z",
+ "lastAttempt": "2026-12-07T08:58:11.436Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 河合道雄"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "【全文】衆議院 文部科学委員会 質疑／政調会長・河合道雄（2026年12月4日）",
+   "link": "https://note.com/team_mirai_log/n/nf9c0602451c4",
+   "date": "2026-12-07T08:54:31.000Z",
+   "type": "official",
+   "kind": "diet",
+   "source": "党公式 note（国会記録）",
+   "members": [
+    "kawai"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/346116108/rectangle_large_type_2_910983bffcf37888805cc5655626aec3.jpeg?width=800",
+   "description": "2026年12月4日に衆議院 文部科学委員会で行われた質疑における、チームみらい 政調会長・河合道雄の質問と、各答弁者による答弁を全文書き起こしたものです。 質問者＝チームみらい 政調会長・河合道雄 答弁者＝茂里 政府参考人、関芳弘 文部科",
+   "firstSeen": "2026-12-07T08:58:11.436Z"
+  },
+  {
+   "title": "【全文】衆議院 安全保障委員会 質疑／宇佐美登（2026年12月4日）",
+   "link": "https://note.com/team_mirai_log/n/n6c88e3895847",
+   "date": "2026-12-07T08:48:30.000Z",
+   "type": "official",
+   "kind": "diet",
+   "source": "党公式 note（国会記録）",
+   "members": [
+    "usami"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/346113710/rectangle_large_type_2_b05de9934c5c30093be158a81780f8a4.jpeg?width=800",
+   "description": "2026年12月4日に衆議院 安全保障委員会で行われた質疑における、チームみらい 宇佐美登の質問と、各答弁者による答弁を全文書き起こしたものです。 質問者＝チームみらい 宇佐美登 答弁者＝小泉進次郎 防衛大臣、末富 政府参考人、南 政府参考",
+   "firstSeen": "2026-12-07T08:58:11.436Z"
+  },
+  {
+   "title": "【全文】衆議院 東日本大震災復興及び原子力問題調査特別委員会 質疑／政調会長・河合道雄（2026年12月3日）",
+   "link": "https://note.com/team_mirai_log/n/n341446118991",
+   "date": "2026-12-07T08:38:59.000Z",
+   "type": "official",
+   "kind": "diet",
+   "source": "党公式 note（国会記録）",
+   "members": [
+    "kawai"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/346110117/rectangle_large_type_2_567f57a92a665d40cb9c9994dafb7927.jpeg?width=800",
+   "description": "2026年12月3日に衆議院 東日本大震災復興及び原子力問題調査特別委員会で行われた質疑における、チームみらい 政調会長・河合道雄の質問と、各答弁者による答弁を全文書き起こしたものです。 質問者＝チームみらい 政調会長・河合道雄 答弁者＝斉",
+   "firstSeen": "2026-12-07T08:58:11.436Z"
+  },
+  {
+   "title": "【全文】衆議院 憲法審査会 質疑・発言／幹事長・古川あおい（2026年12月3日）",
+   "link": "https://note.com/team_mirai_log/n/n9519131a8c28",
+   "date": "2026-12-07T08:25:57.000Z",
+   "type": "official",
+   "kind": "diet",
+   "source": "党公式 note（国会記録）",
+   "members": [
+    "furukawa"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/346104978/rectangle_large_type_2_4aeed4e4d87228dcde30b5e49dc2451a.jpeg?width=800",
+   "description": "2026年12月3日に衆議院 憲法審査会で行われたチームみらい 幹事長・古川あおいの質疑および発言を全文書き起こしたものです。 案件＝9条及び自衛隊の位置づけに関する集中的な討議 続きをみる",
+   "firstSeen": "2026-12-07T08:58:11.436Z"
+  },
+  {
+   "title": "台風で被災した千葉県の小湊鐵道を視察しました。 #チームみらい",
+   "link": "https://www.youtube.com/shorts/zRE5e-J01Fg",
+   "date": "2026-12-07T08:11:37.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "須田英太郎 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/zRE5e-J01Fg/hqdefault.jpg",
+   "description": "台風で被災した千葉県の小湊鐵道を訪ねました。通学や通院を支えるこの鉄道をどう守るか。現地でお話を聞きました。 . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・",
+   "firstSeen": "2026-12-07T08:58:11.436Z"
+  },
   {
    "title": "消費減税の財源に外為特会の剰余金 高市総理が初めて言及",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WX0QybTJkYVpZMld1TmJJUDNaZGlaa2ZxRmpOUTYwT2tDRndvczROZUdaZ01vWWxxYXdQQ25GMXFHblhGUVpUY3hQU2NSVUpGa3FsWDZDc0RUWFE2OGY0bmw3eU12a1ZfcDhjRzB2azdkR1U?oc=5",
@@ -37,6 +105,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-07T07:06:11.552Z",
+   "mention": "body"
+  },
+  {
+   "title": "声優・田中有紀、脚のけがで出演イベントのパフォーマンス一部制限へ",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96eFM5YVhFNTZFQkFpN3JRVEFNV1phbmJuZVp5RjAzSGQwcFNLV1N3U2tDSVBicDVhVUZZUkdGMEhYeXNZLS1YT19iM28zMEFfeTUzQVN5enlzQjlUZVE1Mm9yV184WUtkNTI4RUMydS0?oc=5",
+   "date": "2026-12-07T06:05:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T08:58:11.436Z",
    "mention": "body"
   },
   {
@@ -127,6 +206,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/345992456/rectangle_large_type_2_7f69bd429dd0fa0501028beb99452a78.jpeg?width=800",
    "description": "2026年11月30日に衆議院 政治改革に関する特別委員会で行われた質疑における、チームみらい 広報本部長・峰島侑也の質問と、各答弁者による答弁を全文書き起こしたものです。本稿の最後には、法案に対する反対討論も掲載しています。 案件＝現行の",
    "firstSeen": "2026-12-07T04:06:03.667Z"
+  },
+  {
+   "title": "【画像まとめ】滝川クリステルさんが車で2人はねる 警備員重傷、6歳長男は軽傷 スーパー駐車場で",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GWjRFOUpwckxyNVFKLTRLTXVTQUxidjg2Um4tM1RCa1dnTmNCQmRuRF84Mi1BdkpaRlJDSEtKOXR1SDFrSGtteXF3X0lUQjNvM1JjN1FIQWNQeTdFOEdMYk1MMjAwMVlxcHVTNWp0WmNQbDQxVHpCb0dRdw?oc=5",
+   "date": "2026-12-07T03:34:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T08:58:11.436Z",
+   "mention": "body"
   },
   {
    "title": "【全文】衆議院 政治改革に関する特別委員会 質疑／広報本部長・峰島侑也（2026年11月26日）",
@@ -246,7 +336,7 @@
   },
   {
    "title": "どうなってる！？ 町田浩樹、ハンド疑惑？→“まさかの神ブロック”「ウソだろ」「すげえええ！」至近距離の強烈シュートに“超反応”…ファン歓喜",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaWpzY0VmOTdNRXV1UWRxUHpiMVp4M280bS1NQWI3TjRmVnYwU3NsQ19BVTNaNTJQZ3E0Rm9YSk9XSVowWDV2NS1TTHJrSVpHc2JWbUZSSXE3NUxCQVc5WnFhU1hMOGtNNUxuQmVudExzbjBaaE5rVXVxMXVjWnYyYVV3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKZzJsMXdQS2ZUSkJxUEtORG9tSTZJS25qX0Judmp4eUJScXpTVldkM2U0ZzhnNXg0RzNWR3NtMzUteS0tYlJBVFVJSUhYMUtYVy01SWJpX3N1Z2dDbGhyaHBEdTNYeW1sSjN1WFRMTks?oc=5",
    "date": "2026-12-06T23:30:00.000Z",
    "type": "media",
    "kind": "article",
@@ -268,7 +358,7 @@
   },
   {
    "title": "「ふざけるなよ！」鈴木唯人、突き飛ばされる！ボールのない場所で…“まさかの暴挙”「酷すぎだろ」相手選手の“悪質プレー”にファン激怒",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hM25TYjhmS2xMb2huVGdYeHV0TGt4OE5tYUFKNDY4U0JfS0FHMXRzR3N1WEV4a2J0WTBrQjNxSFgtejFqczlRM3haYjdOZXNhZVlKOU45YUQtMklQRUt2M0xTMmM3dWh1dWVJcmZaOEQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXZYaVp0RDROSVpZcDUzV2YySWdUZmZmNWR2a1M2a2xEMTBnYUdEamEyd2xpVTM4aXpFWWg0SWRZSkUtSkZLeWo3YS0xeTBoUU1yaTJjdHZta1NfczZqR2FoV2pmdUx2OEU0Y3ZWNXY1X3NEY1k1RzV6Wm9nNDZ2UWR3?oc=5",
    "date": "2026-12-06T22:15:00.000Z",
    "type": "media",
    "kind": "article",
@@ -3308,7 +3398,7 @@
   },
   {
    "title": "「大暴れしてるw」なでしこ内田篤人コーチ、長谷川唯らにスライディング連発！“熱すぎるボール回し”が話題「めっちゃ楽しそう」",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5RjM3M3BKaFo0d29FTjN2OXY2azZnYmlzUV9fTFBWeFM1cTdUWUJOU2tqZG5yaW5uSTgzNHZrd1daVFZ2ZGJhNW02NmluVGgwNGxnRDE2bF8zM1lSWW84ckpqT1VhOG1jTHdPZVMwRE0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXFvTkMtU19MS2lxZEVSQTZDdXhzV2JreDZlM21zVHUwckl3eGVJTWx6VzJMbEFfY3dKQTNOZHRFaVE3VWEtcTBhUmRNR3cyTW0yekZGNUxEcE95SDVCUGFyeHVtbldtWXlDajNqU2Q1NHNyTk8xbWFRTy1vRVlTUVB3?oc=5",
    "date": "2026-12-04T08:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -12617,12 +12707,12 @@
    "mention": "body"
   },
   {
-   "title": "【全文】衆議院 政治改革に関する特別委員会 質疑／広報本部長・峰島侑也（2026年11月13日）",
+   "title": "衆議院政治改革に関する特別委員会にて峰島侑也が質疑",
    "link": "https://note.com/team_mirai_log/n/nd0a4424bc796",
    "date": "2026-11-17T08:23:26.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
@@ -12642,12 +12732,12 @@
    "mention": "body"
   },
   {
-   "title": "【全文】衆議院 内閣委員会 質疑／国会対策委員長・高山聡史（2026年11月13日）",
+   "title": "衆議院内閣委員会にて高山聡史が質疑",
    "link": "https://note.com/team_mirai_log/n/n67a02c4775de",
    "date": "2026-11-17T08:03:56.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "takayama"
    ],
@@ -12667,12 +12757,12 @@
    "mention": "body"
   },
   {
-   "title": "【全文】衆議院 経済産業委員会 質疑／小林修平（2026年11月13日）",
+   "title": "衆議院経済産業委員会にて小林修平が質疑",
    "link": "https://note.com/team_mirai_log/n/n701c66ac4cb2",
    "date": "2026-11-17T07:48:35.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "kobayashi"
    ],
