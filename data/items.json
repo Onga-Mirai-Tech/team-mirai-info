@@ -1,9 +1,34 @@
 {
- "updatedAt": "2026-12-07T02:06:05.653Z",
- "lastAttempt": "2026-12-07T02:06:05.653Z",
+ "updatedAt": "2026-12-07T03:06:03.189Z",
+ "lastAttempt": "2026-12-07T03:06:03.189Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "出産費用の無償化で、産める場所がなくならないために",
+   "link": "https://note.com/btaros/n/neda65e867704",
+   "date": "2026-12-07T02:51:08.000Z",
+   "type": "member",
+   "kind": "note",
+   "source": "須田英太郎 note",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/345973269/rectangle_large_type_2_eb268dfa7938ac46abeb418034254414.png?width=800",
+   "description": "出産費用の無償化に向けて、厚生労働省が分娩1件あたりの基本単価を全国一律で50万円台半ばとする案を検討していると報じられました。 出産基本単価 50万円台半ばで検討 - Yahoo!ニュース 出産する人の経済的な負担を軽くする新制度で、医療",
+   "firstSeen": "2026-12-07T03:06:03.189Z"
+  },
+  {
+   "title": "【速報】鹿児島市にレベル4大雨危険警報 早めの避難を心掛けて",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mQ3BKRkpXZlRmXzBSUzh3OW45TklYeTJvQ0xKY1pSaDFoYmlwbWZ2U2RoRlVTRzFzSTQyY1FzTTBHbXVadEJFTHNjZDRBSnRBS0tkUmJOazBlM1hXam1Cd1pac3h2QVNULVVqQm9qTUJYZw?oc=5",
+   "date": "2026-12-07T02:41:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T03:06:03.189Z",
+   "mention": "body"
+  },
   {
    "title": "鹿児島市に「レベル4土砂災害危険警報」 自治体からの避難情報の確認を",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBadGpmTFAzY3VSemZCVElEVTU0cTNGMGt6SUhQRjBJWXJOUVRKMDVFdU9ybGJtbjNYM3E2Si1CMGVXVkhwX09yRzdJT2dseUhQNzhXVjFkakpwc2FEYlNwRWpkM0tlUjBhek14YkZTOXR5QQ?oc=5",
@@ -1026,6 +1051,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T12:06:02.380Z",
+   "mention": "body"
+  },
+  {
+   "title": "電卓や観葉植物にも…巧妙化する“秘匿型カメラ”の盗撮 被害者「風呂場に使わない充電器が…」防犯・証拠保全の手段が悪用される実態にどう向き合う？",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNUtFcEJ3OTdNMUVsX1RuMlA4R0ktbTYxZUlIeWtWV3Q0bGF4WXJiMng4dVpPcXRKemJ6SXFJSU1BTzZfZGN3dlNBSFpSRzktYlJRNDAtSHBVbmhrVE1pWmM4QzI2WWlrdGNtV0F3WXFvdw?oc=5",
+   "date": "2026-12-05T10:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T03:06:03.189Z",
    "mention": "body"
   },
   {
@@ -3638,6 +3674,17 @@
    "mention": "body"
   },
   {
+   "title": "イスラエル 近く組閣の発表か 合意向け野党が大詰めの調整",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3cjhuWVFNMzNxMEU1cUVqenVDTllRbmJZdVpvZlNTUXV2dUxBcklNdkR5MHFucWd5THoxWllsWnMwV1k5Yk1TV1ZBTGg0N3FqNXBwbERRUXVRc0N5YTJURTJYMlRMcDBJaVdYM2VWTDQxM2VvYTZjOHhR?oc=5",
+   "date": "2026-12-03T21:10:17.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T03:06:03.189Z",
+   "mention": "body"
+  },
+  {
    "title": "妻の遺体遺棄か 55歳の夫逮捕 遺体見つからず 三重・いなべ市",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBndHp1TklCMGhqa2xSQU5sUjlGbW5nblVCUmdvTnE4OV9hVHl1bU9lWEk4elVCTkFmTEYxTWFWcVpYSEJMUjBzb3hPSmVzamY5WTBPdEdJWllNOHZHeVFidmFpM3VlTGZ3XzRJRmJVSlQ4UQ?oc=5",
    "date": "2026-12-03T21:05:19.000Z",
@@ -4609,6 +4656,17 @@
    "mention": "body"
   },
   {
+   "title": "第3子に1000万円給付案 高市総理「今は難しい」 親世代「金配るだけでは」",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RTUFLUm1RVEk0VnYxVTBXRE1OX0txRkVSYllqR05qUk8zcEFRYlU3aUFKQllzamdwVDBwbDByNGZqLXpyQjh0Q3NaN1JKV3RHN0NVdGswcnFxcm5IY0VQSVZJQjVENnh6UE1GSkpuZXV1VTg?oc=5",
+   "date": "2026-12-02T03:32:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T03:06:03.189Z",
+   "mention": "body"
+  },
+  {
    "title": "【画像まとめ】西日本から東日本で連日20℃超 来週は全国的に梅雨空続く？",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1enBBVXRQc2JWSjFwNVZQaUFDdGY3SHBOZ1lOb2hlYWZLdzRYak9BWEhYVzNXV3BNd0hDYmJhWHV0QWxIQ051ZUZaTHpXSERkTE1yaGJpT1Y3bmt6bFpQMzRrcVVHWWxXMzVFZGVqaFBQRzlSXzRCeGhhMA?oc=5",
    "date": "2026-12-02T03:15:00.000Z",
@@ -4981,6 +5039,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T22:06:04.207Z",
+   "mention": "body"
+  },
+  {
+   "title": "青森で竜巻とみられる突風 電柱が倒れるなどの被害",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YbUtGU2R1U0FlUmh6SnljSlpsbUNQeXhpZ0ticHpHTW91d0Q1OVdKWmMwcjVIckV5NUN4RWhxSGc5dEhCaV9DVWlPRHBqdkNMc3RzWDJxa0RQeU9md0FCblliNTJHMTN1dFJiV2pseGNhdw?oc=5",
+   "date": "2026-12-01T05:05:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-07T03:06:03.189Z",
    "mention": "body"
   },
   {
