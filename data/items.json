@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-08T12:06:04.676Z",
- "lastAttempt": "2026-12-08T12:06:04.676Z",
+ "updatedAt": "2026-12-08T13:06:04.650Z",
+ "lastAttempt": "2026-12-08T13:06:04.650Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【チみラジ】#08「政治家の発言を世間はどう見てると思いますか？」ゲスト：野村高文氏【安野貴博×石井玄｜ポッドキャスト】",
+   "link": "https://www.youtube.com/watch?v=mpmr2aFbeA4",
+   "date": "2026-12-08T13:00:20.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/mpmr2aFbeA4/hqdefault.jpg",
+   "description": "政治の「なんで？」を気軽に聞く逆インタビュー番組『#チみラジ』。ゲストは #野村高文さんです。 ▷ ポッドキャストは毎週火曜日22時公開！︎｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_j",
+   "firstSeen": "2026-12-08T13:06:04.650Z"
+  },
   {
    "title": "公明幹部「賛成は困難」 消費税法案、政権譲歩なければ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mMTlZc2tUejJhSnVJTFJrZUFFc3hmaEplUzM4Q0lWdmhkM0lpaU5PZmpUd2VLUnQzcHlYSXlJQV9aV1JqdG5sX1RSeE5EOVk2V2huNjdIdzYzd0luM3FPbG9mdw?oc=5",
@@ -2565,7 +2579,7 @@
   },
   {
    "title": "【画像まとめ】5.4億円の行政相談システム AI活用1時間で作成できたと問題提起",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qR0FlYXVpb2ppU3JUZmxjalZndF9UWC1wcG5lM2xFU2I5ajY3WGd2WEtvczUxQU5oOTRRTmltZ3FRdXhuTG9VNHZ4cXRMZFRJbFlHYzlpVTFaMGR4Q3ZFek8tcDhFY0NkXzdDTXZPekZDWENRY3RZeFVGcVg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGh4ZFJwa3pwS2R5RFluVmdVOEhHbGItN2RoalpPbW5GdUJLWURHQUQ2QlFGeGFjN0FScndEYmZydHQ0eHZJRUxMSWJQRWVWcnI3V1l1am5jYUJiWTdYLU1Jc1BaSko4UlFtRFREeEhKYWl3elE0M1d3M0l0UHBuSEpCelFIQlRybjlQSDhtM2Z2ZHFJY2Q1ZlZrQ2NzMVlQSm5QeURVLURXeDlpc3djeF9mV3hsbFJrc2c?oc=5",
    "date": "2026-12-05T04:18:00.000Z",
    "type": "media",
    "kind": "article",
@@ -4767,6 +4781,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T11:06:07.574Z",
+   "mention": "body"
+  },
+  {
+   "title": "全国サンマ水揚げ8割減 過去最低1万1548トン 北海道でも7割以上減",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVnhQSHlrNW1FNXN5dHdkcE96YTNxbEJCRTVDS1A2dGZUNG4yUEZYVlFSemNSaS1sUzI4V3UtS1NjUXdwWEpDYk9xeHQwR1pHcldiYVB0MUlYdEk3dTltUWpCQzREYTZzU2hSR2pjOEJXZw?oc=5",
+   "date": "2026-12-04T00:46:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-08T13:06:04.650Z",
    "mention": "body"
   },
   {
