@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T21:06:06.761Z",
- "lastAttempt": "2026-12-08T21:06:06.761Z",
+ "updatedAt": "2026-12-08T22:06:06.694Z",
+ "lastAttempt": "2026-12-08T22:06:06.694Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -5825,6 +5825,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-07T20:06:08.005Z",
+   "mention": "body"
+  },
+  {
+   "title": "ノーベル化学賞の授賞式へ 硤合憲三さん「うれしく楽しみ」",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13WW02endZZTRlay0zdmE0akJ2Q0thUEhsakRIdEFYdU8wN3E0Y2tqaERZZnVXa3hxNlV3a0lFa2p3TWVMdEhPSEo4NzQtQ0lUUk9QSzBqd0lBQ3ZVdC1zTmNMVlcyNDg2WUQxd2Z3eFV2Zw?oc=5",
+   "date": "2026-12-02T20:55:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-08T22:06:06.694Z",
    "mention": "body"
   },
   {
