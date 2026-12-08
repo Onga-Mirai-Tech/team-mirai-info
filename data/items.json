@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-08T15:06:04.058Z",
- "lastAttempt": "2026-12-08T15:06:04.058Z",
+ "updatedAt": "2026-12-08T16:06:03.191Z",
+ "lastAttempt": "2026-12-08T16:06:03.191Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【チェコ視察①】「AIそのものは脅威ではない、大切なのは使い方」｜Forum2000での登壇（動画書き起こし）",
+   "link": "https://note.com/ymineshima_mirai/n/n9ad0f8851bf4",
+   "date": "2026-12-08T15:13:42.000Z",
+   "type": "member",
+   "kind": "note",
+   "source": "峰島侑也 note",
+   "members": [
+    "mineshima"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/344772227/rectangle_large_type_2_65d783de2103eff94234826785e08543.png?width=800",
+   "description": "本記事は、2026年12月2日（水）に峰島侑也＠チームみらいYouTubeチャンネルで公開した以下の動画の内容の書き起こしです。 動画はチェコ・プラハで開かれた国際会議「Forum 2000」のパネルディスカッションの模様です。パネルでのや",
+   "firstSeen": "2026-12-08T16:06:03.191Z"
+  },
   {
    "title": "【チみラジ】#08「政治家の発言を世間はどう見てると思いますか？」ゲスト：野村高文氏【安野貴博×石井玄｜ポッドキャスト】",
    "link": "https://www.youtube.com/watch?v=mpmr2aFbeA4",
@@ -4956,6 +4970,17 @@
    "mention": "body"
   },
   {
+   "title": "カンボジアに“地雷”博物館開館 犠牲者の声伝える 日本と共にウクライナへ支援も",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RWmRybll5QkwyaTJlZ3NYNzBsWXdpYXVtUzZYQ2dhUG1DLTRmVHE0Wm5ZS3VGeU1WUWJVVDdaWHB0eGlhU2twc19GSHVQSDlmVEdpSlN6R1N5b1c3Y3FiZ24tYW9QUWpQcmZSWmZDMVNtNXh5ZEZyZDd3?oc=5",
+   "date": "2026-12-03T15:54:35.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-08T16:06:03.191Z",
+   "mention": "body"
+  },
+  {
    "title": "B’z 稲葉浩志（62）、“チョビひげ”写真に驚きの声「B’zと違う雰囲気」「ギャップが」「漫画に出てきそう」",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wMmxqcUN4Nmx5T2llSUVhVzV1TlZtbTV2WEFOY2phc2VMRmZ3WHFCMzZUbTVLc1QySnZsTnlCRG8yZmM0TzRtOG5TeVdFQW5FQ3JWdHIxNm9UTHRGTmtIZG5kSjh3ZHpKLVRwV3kxRHA?oc=5",
    "date": "2026-12-03T15:45:00.000Z",
@@ -5140,6 +5165,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T01:06:02.770Z",
+   "mention": "body"
+  },
+  {
+   "title": "妻の遺体遺棄の疑いで夫を逮捕 遺体をセメント製造工場に運搬か",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NZ05PUk9MOTVPb09aNWg0QV8tX2VEMkZlcDhRa1lsbnFYWUFNZjNvaTA2U0ZEcFNfSFA5dm91SnpwSkg0UG1NYUs2alJYZnIyT3pWREw2TE1uWU1meWhuSl9QWG4yUkEzSmFNcnlZdVRidw?oc=5",
+   "date": "2026-12-03T11:08:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-08T16:06:03.191Z",
    "mention": "body"
   },
   {
