@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T19:06:06.854Z",
- "lastAttempt": "2026-12-08T19:06:06.854Z",
+ "updatedAt": "2026-12-08T20:06:04.888Z",
+ "lastAttempt": "2026-12-08T20:06:04.888Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -5759,6 +5759,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T12:06:02.380Z",
+   "mention": "body"
+  },
+  {
+   "title": "“グラビアが話題”44歳の元NHKアナウンサー竹中知華 9年在籍したラジオ局を退社「責任を持って歩んでいかなければならない」理由を説明",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MUVJFVlhWTlBEbHlkU1haalI3UmVGejdtSHJXQjJmZzRQamtDX3cwRUItV0VnRGR3U0Rqb2JLZFV6eHJsMEdfUzRpUmVQRVVRY0o2d0N5SlF0aDRhbURjLTVISVNIWWxTWmRtX1dOb3k?oc=5",
+   "date": "2026-12-02T22:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-08T20:06:04.888Z",
    "mention": "body"
   },
   {
