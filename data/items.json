@@ -1,11 +1,22 @@
 {
- "updatedAt": "2026-12-08T10:06:08.362Z",
- "lastAttempt": "2026-12-08T10:06:08.362Z",
+ "updatedAt": "2026-12-08T11:06:05.361Z",
+ "lastAttempt": "2026-12-08T11:06:05.361Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
-   "title": "与野党でデジタル改革の提言を取りまとめた夜に妻に言われたこと #チームみらい",
+   "title": "公明幹部「賛成は困難」 消費税法案、政権譲歩なければ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mMTlZc2tUejJhSnVJTFJrZUFFc3hmaEplUzM4Q0lWdmhkM0lpaU5PZmpUd2VLUnQzcHlYSXlJQV9aV1JqdG5sX1RSeE5EOVk2V2huNjdIdzYzd0luM3FPbG9mdw?oc=5",
+   "date": "2026-12-08T10:49:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-08T11:06:05.361Z",
+   "mention": "body"
+  },
+  {
+   "title": "妻に『国会の仕事もリモートでできるの？』と聞かれました #チームみらい",
    "link": "https://www.youtube.com/shorts/a1fAopzI6Tc",
    "date": "2026-12-08T04:19:41.000Z",
    "type": "member",
@@ -768,7 +779,7 @@
   },
   {
    "title": "やんちゃで個性豊かな4頭のラッコが大阪の水族館にやって来た！ガラス越しに目が合う愛らしい姿と、輸入規制の壁を越えて“来日”した理由",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd3NVX09BcldIU0ROVVB3NU9Jang4YkNXUDlKajRNXzItRHdhbkswaUthMHNabEV5eTlzMmkzSThKbElkVEo1SEQtaVRpZHJnME5zRlJLX05UOXRsSWFuNWJVRXc1dkVPYzNuWUZ4WmdmSE5qRXBXSm8yT0JGeG0yQ1dlLUtHal84UkY4aWxVaXBKV3lkU1UtMDJWcnY1MVhOU0tOR1BqbkhTakFJV09IeWtrZU9LMmpIV2c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXFTa1Etcmx2VjlmQ0dQUkNZUjk5bzNtMVVSVHNaUUUxMVBQc0syQzZDcWs2eVlwLTJJNFlwalRlZVU5Wm02YnBpbi1LMUJmeXg2Njl6bjJLZ3dMbHBwa0JyaThhQjJBclNPakhndlRDX3hmdmJlOEVZaVQ2NmRoUlVHa1o3RjZhYlRseTkxeDRfNXJ3MmM1dDJSUHVPSkZyNTZJUFNIZk03ZExjVWNrcmlKSnVLZHU4aGc?oc=5",
    "date": "2026-12-06T22:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -3757,6 +3768,17 @@
    "mention": "body"
   },
   {
+   "title": "「健康診断を受けていたのに」毎年乳がん検診もステージ3で発覚 がん当事者2人の思い",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55RURpTzdZUWtFZ21wLWpBbHAxMFIyZzhjeGFDWkQ5Smc2djEzUUF6NHFMMmxCT25QVmRxclN2OVJDX2UyaS1vTHhPd25iZ19wY3M3TGRnYXN2ZWNiQXZ4VURKYnZ4TzhoVVp6dVJnT2czQQ?oc=5",
+   "date": "2026-12-04T11:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-08T11:06:05.361Z",
+   "mention": "body"
+  },
+  {
    "title": "尹前大統領に懲役23年 一部無罪 北朝鮮無人機事件",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42aG95RnJPVFBvaGRLVWZRSjF5ZXJjcDVYclVYYmRVTlZacGxTRHM4UFZlVzh0bkV4TEJ1TFJSdldJbUF6R1ZEU3R6VkwzY3FoMmxVV3hVUk1XMTJBdmhzN2lTZTctSVZBTm5FWHZicEhTY0lOYTd5QmFB?oc=5",
    "date": "2026-12-04T10:52:57.000Z",
@@ -4021,6 +4043,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T20:06:18.181Z",
+   "mention": "body"
+  },
+  {
+   "title": "【速報】大阪・藤井寺 住宅密集地で火災",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZbVg1X213Q1VLaUo0ZnZ4eWwwQnh6dUpRUFhVNENBdTVtbTZ2ekc5Q0l6cGgwMVZTcTRSQ2FyWGpBTkg3SWRwckgtU0NEMmozYWtidkVlaUJmQkZ0dnI2R3lqVWdYczVwSDl2QVdQbW11UQ?oc=5",
+   "date": "2026-12-04T08:24:39.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-08T11:06:05.361Z",
    "mention": "body"
   },
   {
