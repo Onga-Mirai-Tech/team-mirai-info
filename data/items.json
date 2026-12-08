@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T08:06:08.678Z",
- "lastAttempt": "2026-12-08T08:06:08.678Z",
+ "updatedAt": "2026-12-08T09:06:04.508Z",
+ "lastAttempt": "2026-12-08T09:06:04.508Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -2843,7 +2843,7 @@
   },
   {
    "title": "元巨人・角盈男（70）を支え続けた妻との40年、“ほぼ母子家庭”や“離婚危機”の乗り越え方と球団社長の次男",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xdVR5eVBDYUZvUUNlZGFoNkRJXzFLWnpzajJldmpVQmo3endsU3VCOUJFLVdjRlJFNHc2MkNwLURsYUJYYWVTUFdLOGxySnpCMy1STXBtb3VTN2hXSkJkN3hNc2tSTUxTc0l1ckxKSnU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWXZaLUp4RTZoMUt0MG5WTE5OamMtNmYzT01OdUNvYkJibGNvTFBESDZUV1NHLVBuYmV5TG1DRXV3dVYzOEQ5YnRucVF6WVk0cDlQX21QWUR5UllxNV9FT3dNbVFYQm5IdzRRYmZKMzZqWFFKX1dIVGwyWmJGNGNIOVln?oc=5",
    "date": "2026-12-05T02:15:00.000Z",
    "type": "media",
    "kind": "article",
@@ -4316,6 +4316,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T14:06:09.369Z",
+   "mention": "body"
+  },
+  {
+   "title": "相葉雅紀「天才的だなと思いました！」アザラシ×ベテラン俳優のコラボに感激",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fdEZPNlNjUUQtcUU4S2p2V1R0Tnk5dmNmd25fdG1wNkxUMU1hMUFoa1E4OVhFbEtQNjYxb21KbUgyWEY5X3k3VlJMTDV4eVVQbl9DWGlvV19heUoya0tIRWhqdzJ1aFVNcnhCTmdOR1A?oc=5",
+   "date": "2026-12-04T04:46:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-08T09:06:04.508Z",
    "mention": "body"
   },
   {
