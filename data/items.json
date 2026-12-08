@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T13:06:04.650Z",
- "lastAttempt": "2026-12-08T13:06:04.650Z",
+ "updatedAt": "2026-12-08T14:06:08.177Z",
+ "lastAttempt": "2026-12-08T14:06:08.177Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -4784,6 +4784,17 @@
    "mention": "body"
   },
   {
+   "title": "コンビニ店で強盗模擬訓練 犯人に目印つけるカラーボール使用",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZkpXQm9QODk3bVdUYUdLSmx0S1hOR1BJcEdscXFvdmhVUGlrbFpkNEhPSV9WMjREVWt5THI5bGtLcFZpSHhFVUhLTWdWTk5tZ2RxN3NJeTE0NnZ2UnBFVkF3Q091a1hESS0wWjRPdGVKdw?oc=5",
+   "date": "2026-12-04T00:50:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-08T14:06:08.177Z",
+   "mention": "body"
+  },
+  {
    "title": "全国サンマ水揚げ8割減 過去最低1万1548トン 北海道でも7割以上減",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVnhQSHlrNW1FNXN5dHdkcE96YTNxbEJCRTVDS1A2dGZUNG4yUEZYVlFSemNSaS1sUzI4V3UtS1NjUXdwWEpDYk9xeHQwR1pHcldiYVB0MUlYdEk3dTltUWpCQzREYTZzU2hSR2pjOEJXZw?oc=5",
    "date": "2026-12-04T00:46:45.000Z",
@@ -5547,6 +5558,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
+   "title": "12月なのに20℃以上続く 記録的な暖かさ 北海道は湿った大雪に注意",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JZDNzakxUeEZGejlCR2pMcTkxQU5UR0VvOG1VeU5QSkw0RU1yenlaVVdpMmNrMTZRemh2V0FSLW5qRkJUcmdOZVB5NElEN2V1VjE2bzVBdjJLanBGQ0pJWXZaajM0NmVtaVM0c2hNVnByZw?oc=5",
+   "date": "2026-12-03T02:34:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-08T14:06:08.177Z",
    "mention": "body"
   },
   {
