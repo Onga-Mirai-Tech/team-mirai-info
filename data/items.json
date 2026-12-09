@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T03:06:09.265Z",
- "lastAttempt": "2026-12-09T03:06:09.265Z",
+ "updatedAt": "2026-12-09T04:06:07.802Z",
+ "lastAttempt": "2026-12-09T04:06:07.802Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -6078,6 +6078,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T12:06:02.380Z",
+   "mention": "body"
+  },
+  {
+   "title": "米「ジョン・ウェイン空港」改名へ 名優ウェインさんの生前の差別的発言が発端",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11REtmTGZ5aUJyWjF3WGtSQWhxM2gxOWFhWlNWNEFvWXdFNkJSVkFFZkRRWlM5Tzlobm8tbXlFVk9SXzlRdnpnOWowbzJBMzdwSDFPek5jTmM1MzFDaEN0U2dNRlB3ZWl6R0dGcE8zblVxWEdPNTB1TDBn?oc=5",
+   "date": "2026-12-02T09:47:39.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-09T04:06:07.802Z",
    "mention": "body"
   },
   {
