@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-09T04:06:07.802Z",
- "lastAttempt": "2026-12-09T04:06:07.802Z",
+ "updatedAt": "2026-12-09T05:06:09.121Z",
+ "lastAttempt": "2026-12-09T05:06:09.121Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-09T00:46:52.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市総理「満額なら28万円」 中低所得者向け支援金",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-08T22:42:22.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-09T05:06:09.121Z",
+   "mention": "body"
+  },
   {
    "title": "【チェコ視察①】「AIそのものは脅威ではない、大切なのは使い方」｜Forum2000での登壇（動画書き起こし）",
    "link": "https://note.com/ymineshima_mirai/n/n9ad0f8851bf4",
@@ -56,6 +78,17 @@
    "thumb": "https://i2.ytimg.com/vi/a1fAopzI6Tc/hqdefault.jpg",
    "description": "子育て中の議員や出産を控えた議員も参加しやすい国会にするために、各党とどう調整して、どんな提言をしたのか。本編でお話ししています。 . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお",
    "firstSeen": "2026-12-08T05:06:07.543Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-08T03:45:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "水俣病の救済新法案、3回目の提出 被害者「全員救うために必要」",
@@ -902,6 +935,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-06T05:06:04.254Z",
+   "mention": "body"
+  },
+  {
+   "title": "【動画】現地の様子は",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FRTFEQW0zZWNxbnJrZDVxOTFFekRocHJXYTBnMnVfakRQUzZmaXFxV0NiUi0waVZOMEhNdFhQRlcxWF9TTDkwMDlJczhYUXM?oc=5",
+   "date": "2026-12-06T16:35:39.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-09T05:06:09.121Z",
    "mention": "body"
   },
   {
@@ -2292,17 +2336,6 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-05T08:09:04.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "佐藤駿が演技後に涙、失速8位でGPファイナル逃す…中田璃士は意地の5位＜br /＞",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TbEFnbjVQR0hTWjNWZkJJd1RUZWI0Ujl4RXdwWVhHbHBWZVVFc1g1UVdsOUdadHV3R29WcklHVV9VdVZmOHZ4ak0xd1pRTVRXNVpvUGdxNjZGR0NjRjJhSm1iV1FfeTdBTElZOFpGbUQ?oc=5",
    "date": "2026-12-05T08:00:00.000Z",
@@ -2509,17 +2542,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-30T10:06:11.737Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-05T04:48:26.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -6103,6 +6125,17 @@
    "mention": "body"
   },
   {
+   "title": "一週間ぶりに消費減税法案の審議再開 政府・自民が期待寄せる公明党",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuWUROYTNUU3RtVW5aLVRtRVZUWGpuQUJ2Y1c3UmFwXzlaVXhXRmM3S09qaUR6WkZtYVpwWXhvV3hYYTZ6SFJuVVhJMlZKTU5GVy1DMjU2cllxeGdmd0FFZXZraEplVWUxNzdGV0NydVQ5ekU?oc=5",
+   "date": "2026-12-02T09:02:15.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-09T05:06:09.121Z",
+   "mention": "body"
+  },
+  {
    "title": "12月で“夏日寸前”「良い気温」 一方で食卓に影響・「ドカ雪」に警鐘",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MUUNEUGxLbGdjZmtob0liclRhUUVvbGo5eXBCQ3ZnVkJEclJqb1U4SEtnWXNEU09LVVNnWFVxVXY3WmhTS0ZjRF9WQXN3TXBEN1dyYXVuNHdCTnRqYzctVDE5SGJMUldxNVViQWctbFhOQQ?oc=5",
    "date": "2026-12-02T08:44:17.000Z",
@@ -6188,6 +6221,17 @@
    "source": "フジテレビ",
    "mediaId": "fuji",
    "firstSeen": "2026-12-02T07:06:02.183Z",
+   "mention": "body"
+  },
+  {
+   "title": "訪日外国人も愛用 日本の手帳 スマホ時代に、なぜ手書き？ 予定管理超えた驚き機能",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nekhaRXNvaDZ6bzV5aVBNZWI2Vk5zSnVqcXI3b29qZnZHazdOQVNBTXE0OXRFcFl3ODh1ZkUxdGY4bFdoNS04VlFnRkJfUVBnUEIycjVWTWVLeV8tTzJ4dnZEdTNqbFB6bGlodl9MN1RfUQ?oc=5",
+   "date": "2026-12-02T05:46:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-09T05:06:09.121Z",
    "mention": "body"
   },
   {
@@ -29035,6 +29079,17 @@
    ],
    "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "title"
+  },
+  {
+   "title": "【佳子さま】「あたりまえの社会になることを強く願っています」手話でおことば述べられる【第12回全国高校生手話パフォーマンス甲子園 映像まとめ】",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01V0padVZSdHRZZDBLOGRocFpHODZnaTlyYWZCYndIZVlLR1MxZ1hDMGZ1cVRvbFF0N0E1MXpQcERNMHJQaDZiYVMtcUlkZ2s?oc=5",
+   "date": "2026-01-04T22:22:44.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-09T05:06:09.121Z",
+   "mention": "body"
   },
   {
    "title": "チームみらいが自民党と「出産・子育て支援」などで政策合意...補正予算審議も賛成し、与党にじわり歩み寄り",
