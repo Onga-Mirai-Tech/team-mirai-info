@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-09T10:06:11.451Z",
- "lastAttempt": "2026-12-09T10:06:11.451Z",
+ "updatedAt": "2026-12-09T11:06:05.401Z",
+ "lastAttempt": "2026-12-09T11:06:05.401Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "消費減税、１１日の採決提案 立民拒否、強まる延長論―自民",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04WU93VTZOYVJpM2lhMmdHVFROa094SVRKSTBPZlFkU2dTNVg4MUViV3dpX0lOVTJmalN5LWdDR0lqV1d6V0l5Vy1jOVpsa1pqdmNqdWRqNHM3NFFTTUNIYkhpTQ?oc=5",
+   "date": "2026-12-09T10:40:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-09T11:06:05.401Z",
+   "mention": "body"
+  },
   {
    "title": "政治の動きを写真で：政治の動きを写真で「12月9日」 消費税減税法案審議続く [写真特集1/17]",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05N1JfS0tNTTlWYTBvNmhPRkVydDcxMUlIaHRsa1RRWXNEZ2ZuT0xPQzVZVnF1M0NkSkV0emNwOGRfdzQ2R1kxUDd3SUxER09lNkhiMjlWQ0FvNDdab1pObldZOXVIdw?oc=5",
@@ -24,17 +35,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-09T01:37:33.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -85,6 +85,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-08T11:06:05.361Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-08T10:37:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -639,7 +650,7 @@
   },
   {
    "title": "【画像まとめ】わなにかからず地下水路から逃げたクマが住民2人襲う 緊急銃猟で駆除 前橋市",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQakt4YUxLNmR1c3FsekV4Tnk1Y0VMOTJubzJCZGJVN09rNUphYVYzY2t2Ni0tQUVFUTNUT1VkQV9OYXV1SmwwekNTQ1djTVM0VGFORGdTY2k4WnMtUU54djN3TlprcUdNd3AtWjdOYTNOV2VwaXh0blRrLVRTVXVUREFhZU9oaTU2WWVyV1JBcTBuaGV6dzR4b2tiT2NrNWJ6d0tFdXE4TVYtZnpVWVJKMFJaRVdWeFR5?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb3BmMzhRTl85TXBXekNCR2FIcE9lbzBDYUxrWW9FZ0FXUWJkVW9tYTZBNFJTREJJNGV3RVBfY0xVUzRBSkl0R1ZZZFZlZkZDX0UtdVF4SkxzUmRjTU1JdmFQQWZ3WGUxRDZ4S0hwMFJFRk5sMkcxZ2w3UWFrTWthLXRkcG1SS0x5SkhMRGdWREMwc2k1UzgxUzVoVkVyRUVMTHA3dTBlemRKN2RFYmlKbms4UVBsOGktVUE?oc=5",
    "date": "2026-12-07T03:18:00.000Z",
    "type": "media",
    "kind": "article",
