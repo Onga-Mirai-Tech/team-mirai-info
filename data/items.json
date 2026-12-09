@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-09T12:06:12.214Z",
- "lastAttempt": "2026-12-09T12:06:12.214Z",
+ "updatedAt": "2026-12-09T13:06:04.637Z",
+ "lastAttempt": "2026-12-09T13:06:04.637Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "消費減税、自民が１１日の採決提案 立民拒否、１週間延長論",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04WU93VTZOYVJpM2lhMmdHVFROa094SVRKSTBPZlFkU2dTNVg4MUViV3dpX0lOVTJmalN5LWdDR0lqV1d6V0l5Vy1jOVpsa1pqdmNqdWRqNHM3NFFTTUNIYkhpTQ?oc=5",
+   "date": "2026-12-09T11:46:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-09T13:06:04.637Z",
+   "mention": "body"
+  },
   {
    "title": "消費減税、１１日の採決提案 立民拒否、強まる延長論―自民",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04WU93VTZOYVJpM2lhMmdHVFROa094SVRKSTBPZlFkU2dTNVg4MUViV3dpX0lOVTJmalN5LWdDR0lqV1d6V0l5Vy1jOVpsa1pqdmNqdWRqNHM3NFFTTUNIYkhpTQ?oc=5",
@@ -77,6 +88,17 @@
    "firstSeen": "2026-12-08T13:06:04.650Z"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-08T12:35:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "公明幹部「賛成は困難」 消費税法案、政権譲歩なければ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mMTlZc2tUejJhSnVJTFJrZUFFc3hmaEplUzM4Q0lWdmhkM0lpaU5PZmpUd2VLUnQzcHlYSXlJQV9aV1JqdG5sX1RSeE5EOVk2V2huNjdIdzYzd0luM3FPbG9mdw?oc=5",
    "date": "2026-12-08T10:49:00.000Z",
@@ -85,17 +107,6 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-08T11:06:05.361Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-08T10:37:45.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
