@@ -1,12 +1,23 @@
 {
- "updatedAt": "2026-12-09T13:06:04.637Z",
- "lastAttempt": "2026-12-09T13:06:04.637Z",
+ "updatedAt": "2026-12-09T14:06:05.907Z",
+ "lastAttempt": "2026-12-09T14:06:05.907Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
-   "title": "消費減税、自民が１１日の採決提案 立民拒否、１週間延長論",
+   "title": "消費減税、自民が１１日の採決提案 立民拒否、会期延長の公算",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04WU93VTZOYVJpM2lhMmdHVFROa094SVRKSTBPZlFkU2dTNVg4MUViV3dpX0lOVTJmalN5LWdDR0lqV1d6V0l5Vy1jOVpsa1pqdmNqdWRqNHM3NFFTTUNIYkhpTQ?oc=5",
+   "date": "2026-12-09T12:44:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-09T14:06:05.907Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費減税、自民が１１日の採決提案 立民拒否、１週間延長論",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQczBmckNIOGZoQmFDd09mTHFlWUJsSUhwWFU2UXpwSXctMFpZRTRyUkNmVm5tckJaNUpFbU9fVzJFazZHSVVUTC1RckJGeE9La1pNOGlkNnZQWG9xOVkzclc4ZGZwQVJCVzYtdXZHckJXRk9TTW1sSmtKQmxBa2dJNTFR?oc=5",
    "date": "2026-12-09T11:46:00.000Z",
    "type": "media",
    "kind": "article",
@@ -40,7 +51,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-09T03:36:08.000Z",
+   "date": "2026-12-09T03:32:38.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -481,7 +492,7 @@
   },
   {
    "title": "【画像まとめ】米国防長官が日本に防衛費増額要求 自民政調会長「相当な規模にならざるを得ない」",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0VJTloxVVNqa1VNM3Y5TElmVVNhNEN2bXhhaFpaYlliai1TdDJxdE1oVHV0TThkNXdwUlJLZmZSLURCb0t0d0tmQmNsOFoybFk2WHlMcnBZWC10eXpQamVVbUM3MU55aWk2OU5rejU0NFo3MFVXOTladjlDZjFFVFNxTmxLMW5sU3pWWnF0bUFpLXZCUDdza0t0Q29TaHhtbWZpRThpdDl2dW00bEZVaHFSMHM2TWhLa1g4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ1d2FiMWIzT0VWVm5TQWs1UEo5UWdkellZM1NFd19XVjMwOFRXUThwLTMxamJOQ0hUeEFFX0RuREF2bjJtaWdRcUFjVk15TC1NdzRnbmlMakRKUWhTSHU1cW1ZNmVpUkZQWTlzcm8ybTA4Y0hkV1FqOTB4UEFWOVczYXNfUHBGT2lOemZEQ2J3bWlrRW1qUVhxVGdBZXpXQXNqc09TeTY0QVFqbzhXM3lMYXBYV19wNC1n?oc=5",
    "date": "2026-12-07T04:35:00.000Z",
    "type": "media",
    "kind": "article",
