@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-09T19:06:04.518Z",
- "lastAttempt": "2026-12-09T19:06:04.518Z",
+ "updatedAt": "2026-12-09T20:06:03.971Z",
+ "lastAttempt": "2026-12-09T20:06:03.971Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【全文】参議院 総務委員会 質疑／党首・安野貴博（2026年12月8日）",
+   "link": "https://note.com/team_mirai_log/n/n3d986e923844",
+   "date": "2026-12-09T19:37:03.000Z",
+   "type": "official",
+   "kind": "diet",
+   "source": "党公式 note（国会記録）",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/347285567/rectangle_large_type_2_f93c1449954fabbdce2b9f012d23a61c.jpeg?width=800",
+   "description": "2026年12月8日に参議院 総務委員会で行われた質疑における、チームみらい 党首・安野貴博の質問と、各答弁者による答弁を全文書き起こしたものです。 質問者＝チームみらい 党首・安野貴博 答弁者＝藤井比早之 総務大臣、上仮屋尚 政府参考人、",
+   "firstSeen": "2026-12-09T20:06:03.971Z"
+  },
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
@@ -62,7 +76,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-09T03:29:36.000Z",
+   "date": "2026-12-09T02:27:46.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -13325,12 +13339,12 @@
    "firstSeen": "2026-11-18T20:06:18.181Z"
   },
   {
-   "title": "【全文】参議院 行政監視委員会 質疑／党首・安野貴博（2026年11月16日",
+   "title": "参議院行政監視委員会にて安野貴博が質疑",
    "link": "https://note.com/team_mirai_log/n/nb5e6cd6dc132",
    "date": "2026-11-18T19:47:16.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
