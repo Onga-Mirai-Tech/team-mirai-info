@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T18:06:24.015Z",
- "lastAttempt": "2026-12-09T18:06:24.015Z",
+ "updatedAt": "2026-12-09T19:06:04.518Z",
+ "lastAttempt": "2026-12-09T19:06:04.518Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -16,17 +16,6 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-09T13:29:40.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "消費減税、自民が１１日の採決提案 立民拒否、会期延長の公算",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04WU93VTZOYVJpM2lhMmdHVFROa094SVRKSTBPZlFkU2dTNVg4MUViV3dpX0lOVTJmalN5LWdDR0lqV1d6V0l5Vy1jOVpsa1pqdmNqdWRqNHM3NFFTTUNIYkhpTQ?oc=5",
    "date": "2026-12-09T12:44:00.000Z",
@@ -39,7 +28,7 @@
   },
   {
    "title": "消費減税、自民が１１日の採決提案 立民拒否、１週間延長論",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQczBmckNIOGZoQmFDd09mTHFlWUJsSUhwWFU2UXpwSXctMFpZRTRyUkNmVm5tckJaNUpFbU9fVzJFazZHSVVUTC1RckJGeE9La1pNOGlkNnZQWG9xOVkzclc4ZGZwQVJCVzYtdXZHckJXRk9TTW1sSmtKQmxBa2dJNTFR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa1RScG5ZRjluQTVhakdrajZGajR2UFJvZERpUF9ScUFkWEs5eWp1UUhkSFZhcjYwZmlqZ2UxS216cHFOQjV1X1VEWElSbDVFNnZLS1hEVEs3NU9HaWVneHEwUGlXdG5YWmUzREY5RTFWbzhOTDFfbDE0SEY2dUlOMk53?oc=5",
    "date": "2026-12-09T11:46:00.000Z",
    "type": "media",
    "kind": "article",
@@ -68,6 +57,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-09T10:06:11.451Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-09T03:29:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
