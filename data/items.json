@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T15:06:07.872Z",
- "lastAttempt": "2026-12-09T15:06:07.872Z",
+ "updatedAt": "2026-12-09T16:06:05.677Z",
+ "lastAttempt": "2026-12-09T16:06:05.677Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -17,7 +17,7 @@
   },
   {
    "title": "消費減税、自民が１１日の採決提案 立民拒否、１週間延長論",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQczBmckNIOGZoQmFDd09mTHFlWUJsSUhwWFU2UXpwSXctMFpZRTRyUkNmVm5tckJaNUpFbU9fVzJFazZHSVVUTC1RckJGeE9La1pNOGlkNnZQWG9xOVkzclc4ZGZwQVJCVzYtdXZHckJXRk9TTW1sSmtKQmxBa2dJNTFR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa1RScG5ZRjluQTVhakdrajZGajR2UFJvZERpUF9ScUFkWEs5eWp1UUhkSFZhcjYwZmlqZ2UxS216cHFOQjV1X1VEWElSbDVFNnZLS1hEVEs3NU9HaWVneHEwUGlXdG5YWmUzREY5RTFWbzhOTDFfbDE0SEY2dUlOMk53?oc=5",
    "date": "2026-12-09T11:46:00.000Z",
    "type": "media",
    "kind": "article",
@@ -49,6 +49,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-09T07:29:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
    "date": "2026-12-09T03:32:38.000Z",
@@ -68,17 +79,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-09T05:06:09.121Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-08T15:32:33.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -895,7 +895,7 @@
   },
   {
    "title": "やんちゃで個性豊かな4頭のラッコが大阪の水族館にやって来た！ガラス越しに目が合う愛らしい姿と、輸入規制の壁を越えて“来日”した理由",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXFTa1Etcmx2VjlmQ0dQUkNZUjk5bzNtMVVSVHNaUUUxMVBQc0syQzZDcWs2eVlwLTJJNFlwalRlZVU5Wm02YnBpbi1LMUJmeXg2Njl6bjJLZ3dMbHBwa0JyaThhQjJBclNPakhndlRDX3hmdmJlOEVZaVQ2NmRoUlVHa1o3RjZhYlRseTkxeDRfNXJ3MmM1dDJSUHVPSkZyNTZJUFNIZk03ZExjVWNrcmlKSnVLZHU4aGc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd3NVX09BcldIU0ROVVB3NU9Jang4YkNXUDlKajRNXzItRHdhbkswaUthMHNabEV5eTlzMmkzSThKbElkVEo1SEQtaVRpZHJnME5zRlJLX05UOXRsSWFuNWJVRXc1dkVPYzNuWUZ4WmdmSE5qRXBXSm8yT0JGeG0yQ1dlLUtHal84UkY4aWxVaXBKV3lkU1UtMDJWcnY1MVhOU0tOR1BqbkhTakFJV09IeWtrZU9LMmpIV2c?oc=5",
    "date": "2026-12-06T22:00:00.000Z",
    "type": "media",
    "kind": "article",
