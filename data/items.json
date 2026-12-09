@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-09T22:06:06.735Z",
- "lastAttempt": "2026-12-09T22:06:06.735Z",
+ "updatedAt": "2026-12-09T23:06:03.301Z",
+ "lastAttempt": "2026-12-09T23:06:03.301Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-09T20:26:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "【全文】参議院 総務委員会 質疑／党首・安野貴博（2026年12月8日）",
    "link": "https://note.com/team_mirai_log/n/n3d986e923844",
@@ -17,28 +28,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/347285567/rectangle_large_type_2_f93c1449954fabbdce2b9f012d23a61c.jpeg?width=800",
    "description": "2026年12月8日に参議院 総務委員会で行われた質疑における、チームみらい 党首・安野貴博の質問と、各答弁者による答弁を全文書き起こしたものです。 質問者＝チームみらい 党首・安野貴博 答弁者＝藤井比早之 総務大臣、上仮屋尚 政府参考人、",
    "firstSeen": "2026-12-09T20:06:03.971Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-09T16:26:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-09T13:30:50.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "消費減税、自民が１１日の採決提案 立民拒否、会期延長の公算",
@@ -82,6 +71,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-09T10:06:11.451Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-09T03:26:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
