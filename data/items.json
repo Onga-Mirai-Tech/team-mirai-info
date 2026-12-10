@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-10T01:06:23.695Z",
- "lastAttempt": "2026-12-10T01:06:23.695Z",
+ "updatedAt": "2026-12-10T02:06:03.365Z",
+ "lastAttempt": "2026-12-10T02:06:03.365Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 高山聡史"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "進化するAI 可能性とリスクは…",
@@ -78,7 +76,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-09T02:24:22.000Z",
+   "date": "2026-12-09T03:22:43.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
