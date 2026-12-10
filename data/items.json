@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10T10:06:21.402Z",
- "lastAttempt": "2026-12-10T10:06:21.402Z",
+ "updatedAt": "2026-12-10T11:06:08.127Z",
+ "lastAttempt": "2026-12-10T11:06:08.127Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -17,17 +17,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/347579367/rectangle_large_type_2_64c0d9f4b6be630a2ef30139e43e5475.jpeg?width=800",
    "description": "2026年12月9日に参議院 消費税・支援金法案に関する特別委員会で行われた質疑における、チームみらい 党首・安野貴博の質問と、各答弁者による答弁を全文書き起こしたものです。 質問者＝チームみらい 党首・安野貴博 答弁者＝片山さつき 財務大",
    "firstSeen": "2026-12-10T10:06:21.402Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-10T09:11:14.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "党首・安野が聞く！平りさこが大切にしたい3つのこと #チームみらい",
@@ -95,6 +84,17 @@
    "firstSeen": "2026-12-10T05:06:07.386Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-10T03:15:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "土地規制法案、午後採決へ 参院委、国籍に関係なく取引には許可制導入",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfXzFnbDVmcE5ENEwyd0RBR2hfVVNZYWdFNFl5YWFua2lDUFRSR1ZCaUhxWndURUhfNC1SRmpRMnhzb2RlazYxX3FydElqUWpyUXZKbHRhd3ppRUhtRk5wTlJlN1JLbVBELWdEWVlmSnN0OHdpTXc?oc=5",
    "date": "2026-12-10T02:39:58.000Z",
@@ -153,6 +153,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-09T10:15:07.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "政治の動きを写真で：政治の動きを写真で「12月9日」 消費税減税法案審議続く [写真特集1/17]",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVQ1Z1EzeDlqTU0tNlVLbVRtM1o2ajl1MXZLVFlUdXI5RnV0NjVObGZGRnBTcEpZQXVsdWN2cnlfd1puSGctY1YtaUFucHY1ZnNNNExVU1RGVG5sYUZTaEJjeVlaNGoxQ0p2SndZNzM1UzAwY0owZ3BtdmhRcmFEMENkU1NEREk?oc=5",
    "date": "2026-12-09T09:39:17.000Z",
@@ -161,17 +172,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-09T10:06:11.451Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-09T09:16:52.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
