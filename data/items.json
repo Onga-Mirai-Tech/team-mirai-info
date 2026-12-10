@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-10T11:06:08.127Z",
- "lastAttempt": "2026-12-10T11:06:08.127Z",
+ "updatedAt": "2026-12-10T12:06:10.290Z",
+ "lastAttempt": "2026-12-10T12:06:10.290Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "国民民主党、若手が「2040年問題」へ提言 AIや次世代エネで",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4eUxUbHlET1RpMjk0cEtpS1BtUjB6WWJQajZneGN2d1RsMnBuU3FwZGFDUGgtdVg5bEV6UHhDMHM5dXRLQ1E5QWhCMnh5cm5KSTBBeW9lVFA2R2FuZWY2REhvNDctRGRvaUEzdQ?oc=5",
+   "date": "2026-12-10T12:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-10T12:06:10.290Z",
+   "mention": "body"
+  },
+  {
+   "title": "９条改正、自民が論点整理提案 中道・国民は慎重―衆院憲法審",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BOF9CSFFJVEc0YW01TDJiLWh2WU1fVDk4YjAzY1VBNVVSdlNhemFNVmVTeVRqUU5jNk1jaGlhVEx3TXN1ZERtVWNIeHhXbmg0RWk0T2xmaTZid2dwNzVSOWVFOA?oc=5",
+   "date": "2026-12-10T11:29:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-10T12:06:10.290Z",
+   "mention": "body"
+  },
   {
    "title": "【全文】参議院 消費税・支援金法案に関する特別委員会 質疑／党首・安野貴博（2026年12月9日）",
    "link": "https://note.com/team_mirai_log/n/ne80bf1a7d257",
@@ -17,6 +39,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/347579367/rectangle_large_type_2_64c0d9f4b6be630a2ef30139e43e5475.jpeg?width=800",
    "description": "2026年12月9日に参議院 消費税・支援金法案に関する特別委員会で行われた質疑における、チームみらい 党首・安野貴博の質問と、各答弁者による答弁を全文書き起こしたものです。 質問者＝チームみらい 党首・安野貴博 答弁者＝片山さつき 財務大",
    "firstSeen": "2026-12-10T10:06:21.402Z"
+  },
+  {
+   "title": "玉川徹氏 「ぶつかりおじさん」を一刀両断 「まさに、ひきょう者。差別すら感じる」（スポニチ）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42UmxuOHN3R0piR09XVkRuanU4SEdCZWR0X0hQUURMQXJIN3lHS0NNT19TSVpCNWt5YVJ3a1otNmh1S0ZmWFQ4S3RLT29sNHpnWElvOUlKWHctbmJ6cWlrLWFLb2tRT3ps?oc=5",
+   "date": "2026-12-10T09:55:18.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-10T12:06:10.290Z",
+   "mention": "body"
   },
   {
    "title": "党首・安野が聞く！平りさこが大切にしたい3つのこと #チームみらい",
@@ -84,17 +117,6 @@
    "firstSeen": "2026-12-10T05:06:07.386Z"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-10T03:15:14.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "土地規制法案、午後採決へ 参院委、国籍に関係なく取引には許可制導入",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfXzFnbDVmcE5ENEwyd0RBR2hfVVNZYWdFNFl5YWFua2lDUFRSR1ZCaUhxWndURUhfNC1SRmpRMnhzb2RlazYxX3FydElqUWpyUXZKbHRhd3ppRUhtRk5wTlJlN1JLbVBELWdEWVlmSnN0OHdpTXc?oc=5",
    "date": "2026-12-10T02:39:58.000Z",
@@ -118,6 +140,28 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/347285567/rectangle_large_type_2_f93c1449954fabbdce2b9f012d23a61c.jpeg?width=800",
    "description": "2026年12月8日に参議院 総務委員会で行われた質疑における、チームみらい 党首・安野貴博の質問と、各答弁者による答弁を全文書き起こしたものです。 質問者＝チームみらい 党首・安野貴博 答弁者＝藤井比早之 総務大臣、上仮屋尚 政府参考人、",
    "firstSeen": "2026-12-09T20:06:03.971Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-09T16:15:19.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-09T13:15:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
   },
   {
    "title": "消費減税、自民が１１日の採決提案 立民拒否、会期延長の公算",
@@ -150,17 +194,6 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-09T11:06:05.401Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-09T10:15:07.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
