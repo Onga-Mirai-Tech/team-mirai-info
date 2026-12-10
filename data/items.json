@@ -1,9 +1,24 @@
 {
- "updatedAt": "2026-12-10T04:06:04.470Z",
- "lastAttempt": "2026-12-10T04:06:04.470Z",
+ "updatedAt": "2026-12-10T05:06:07.386Z",
+ "lastAttempt": "2026-12-10T05:06:07.386Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【生配信】週刊チームみらいNEWS (2026年12月11日19:00頃開始予定) #河合道雄 #小林修平",
+   "link": "https://www.youtube.com/watch?v=3FQU_iSLwzM",
+   "date": "2026-12-10T04:39:43.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "kawai",
+    "kobayashi"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/3FQU_iSLwzM/hqdefault.jpg",
+   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼出演者▼ 「チームみらい」 ● 河合道雄（衆議院議員） X：https://twitter.com/michio_mirai Instagram：https://www.insta",
+   "firstSeen": "2026-12-10T05:06:07.386Z"
+  },
   {
    "title": "土地規制法案、午後採決へ 参院委、国籍に関係なく取引には許可制導入",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfXzFnbDVmcE5ENEwyd0RBR2hfVVNZYWdFNFl5YWFua2lDUFRSR1ZCaUhxWndURUhfNC1SRmpRMnhzb2RlazYxX3FydElqUWpyUXZKbHRhd3ppRUhtRk5wTlJlN1JLbVBELWdEWVlmSnN0OHdpTXc?oc=5",
@@ -74,17 +89,6 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-09T08:22:43.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "【チームみらい】定例会見 (2026年12月11日）開始予定10:00〜 #古川あおい",
    "link": "https://www.youtube.com/watch?v=SbvgoYqvUzQ",
    "date": "2026-12-09T05:53:26.000Z",
@@ -97,6 +101,17 @@
    "thumb": "https://i4.ytimg.com/vi/SbvgoYqvUzQ/hqdefault.jpg",
    "description": "【チームみらい】幹事長 古川あおいによる記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼",
    "firstSeen": "2026-12-10T03:06:04.564Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-09T05:19:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
