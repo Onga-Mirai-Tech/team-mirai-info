@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-10T02:06:03.365Z",
- "lastAttempt": "2026-12-10T02:06:03.365Z",
+ "updatedAt": "2026-12-10T03:06:04.564Z",
+ "lastAttempt": "2026-12-10T03:06:04.564Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-09T20:26:00.000Z",
+   "title": "土地規制法案、午後採決へ 参院委、国籍に関係なく取引には許可制導入",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfXzFnbDVmcE5ENEwyd0RBR2hfVVNZYWdFNFl5YWFua2lDUFRSR1ZCaUhxWndURUhfNC1SRmpRMnhzb2RlazYxX3FydElqUWpyUXZKbHRhd3ppRUhtRk5wTlJlN1JLbVBELWdEWVlmSnN0OHdpTXc?oc=5",
+   "date": "2026-12-10T02:39:58.000Z",
    "type": "media",
    "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-10T03:06:04.564Z",
    "mention": "body"
   },
   {
@@ -74,9 +74,34 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-09T08:22:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "【チームみらい】定例会見 (2026年12月11日）開始予定10:00〜 #古川あおい",
+   "link": "https://www.youtube.com/watch?v=SbvgoYqvUzQ",
+   "date": "2026-12-09T05:53:26.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "furukawa"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/SbvgoYqvUzQ/hqdefault.jpg",
+   "description": "【チームみらい】幹事長 古川あおいによる記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼",
+   "firstSeen": "2026-12-10T03:06:04.564Z"
+  },
+  {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-09T03:22:43.000Z",
+   "date": "2026-12-09T04:21:40.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -9436,12 +9461,12 @@
    "mention": "body"
   },
   {
-   "title": "【チームみらい】第2回 AI時代のサイバーセキュリティを考える勉強会 (2026年11月26日11:00〜開始予定） #安野貴博",
-   "link": "https://www.youtube.com/watch?v=PkK5_ULFc4c",
+   "title": "YouTube「第2回 AI時代のサイバーセキュリティを考える勉強会」",
+   "link": "https://youtu.be/PkK5_ULFc4c",
    "date": "2026-11-26T15:33:03.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
