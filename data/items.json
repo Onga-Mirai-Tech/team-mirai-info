@@ -1,18 +1,29 @@
 {
- "updatedAt": "2026-12-10T08:06:07.652Z",
- "lastAttempt": "2026-12-10T08:06:07.652Z",
+ "updatedAt": "2026-12-10T09:06:08.305Z",
+ "lastAttempt": "2026-12-10T09:06:08.305Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
    "title": "衆議院憲法審査会 今国会の議論総括と今後のテーマめぐり討議",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLcXB2WE92Yk5NaF84WmdOVTRTR29DYnVfLUtUT1oyb2NIOXZIa2NpQkJhM1Q3a3hlS3dreXNiMmdEbGtmdTg0c0pYRGI4T3pPVXBMbkFtR051OVd2QTNv?oc=5",
-   "date": "2026-12-10T07:47:19.000Z",
+   "date": "2026-12-10T07:47:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-10T08:06:07.652Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-10T06:15:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -29,17 +40,6 @@
    "thumb": "https://i4.ytimg.com/vi/3FQU_iSLwzM/hqdefault.jpg",
    "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼出演者▼ 「チームみらい」 ● 河合道雄（衆議院議員） X：https://twitter.com/michio_mirai Instagram：https://www.insta",
    "firstSeen": "2026-12-10T05:06:07.386Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-10T04:16:50.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "土地規制法案、午後採決へ 参院委、国籍に関係なく取引には許可制導入",
@@ -67,6 +67,17 @@
    "firstSeen": "2026-12-09T20:06:03.971Z"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-09T13:16:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "消費減税、自民が１１日の採決提案 立民拒否、会期延長の公算",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04WU93VTZOYVJpM2lhMmdHVFROa094SVRKSTBPZlFkU2dTNVg4MUViV3dpX0lOVTJmalN5LWdDR0lqV1d6V0l5Vy1jOVpsa1pqdmNqdWRqNHM3NFFTTUNIYkhpTQ?oc=5",
    "date": "2026-12-09T12:44:00.000Z",
@@ -75,17 +86,6 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-09T14:06:05.907Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-09T12:16:52.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
