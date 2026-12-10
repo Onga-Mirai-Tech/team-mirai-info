@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10T19:06:07.741Z",
- "lastAttempt": "2026-12-10T19:06:07.741Z",
+ "updatedAt": "2026-12-10T20:06:05.242Z",
+ "lastAttempt": "2026-12-10T20:06:05.242Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -13,6 +13,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-29T11:06:02.108Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-10T17:07:10.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -139,17 +150,6 @@
    "firstSeen": "2026-12-10T05:06:07.386Z"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-10T04:08:36.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "土地規制法案、午後採決へ 参院委、国籍に関係なく取引には許可制導入",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfXzFnbDVmcE5ENEwyd0RBR2hfVVNZYWdFNFl5YWFua2lDUFRSR1ZCaUhxWndURUhfNC1SRmpRMnhzb2RlazYxX3FydElqUWpyUXZKbHRhd3ppRUhtRk5wTlJlN1JLbVBELWdEWVlmSnN0OHdpTXc?oc=5",
    "date": "2026-12-10T02:39:58.000Z",
@@ -227,6 +227,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-09T10:06:11.451Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例代表 北関東【衆議院選挙】開票速報・結果 衆院選2026",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RLVc3TkJXdWI3WklMeFdUZmYzUS1mTGU4QTJlTHYzMVlrM2tCdlpzbW1tcGJyb2cxYnV0R0lfSFFhUVFWdi1oalcxSWFJMDhwb1JGQmZjdmlmWmhsdmtJTXlpWlFqR0RvRWJ6MHhyMA?oc=5",
+   "date": "2026-12-09T06:41:25.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-10T20:06:05.242Z",
    "mention": "body"
   },
   {
