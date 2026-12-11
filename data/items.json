@@ -1,12 +1,20 @@
 {
- "updatedAt": "2026-12-11T19:06:29.924Z",
- "lastAttempt": "2026-12-11T19:06:29.924Z",
+ "updatedAt": "2026-12-11T20:06:05.768Z",
+ "lastAttempt": "2026-12-11T20:06:05.768Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 テレビ東京",
-  "ニュース検索 古川あおい"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "消費減税法案の行方は 攻防大詰め あす会期末",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-11T15:22:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-11T02:06:06.123Z",
+   "mention": "body"
+  },
   {
    "title": "衆院本会議 今国会会期 23日まで11日間延長を議決",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xa21zeTctOTA2aGg5RzVGZGppVDljcXVkUjNPeGtiWHlVVjd6M0lCYlJJbS0zcjNMNWN4VjJBZXVaY1J2OWFfNEtOMldFQ0wwcEZmZUdFZHhucjBubmlF?oc=5",
@@ -31,17 +39,6 @@
    "thumb": "https://i4.ytimg.com/vi/SbvgoYqvUzQ/hqdefault.jpg",
    "description": "【チームみらい】幹事長 古川あおいによる記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼",
    "firstSeen": "2026-12-10T03:06:04.564Z"
-  },
-  {
-   "title": "消費減税法案の行方は 攻防大詰め あす会期末",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-11T13:24:20.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-11T02:06:06.123Z",
-   "mention": "body"
   },
   {
    "title": "【AI悪用】サイバー攻撃だけじゃない！ #安野貴博 #ai",
