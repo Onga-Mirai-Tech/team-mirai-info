@@ -1,11 +1,31 @@
 {
- "updatedAt": "2026-12-11T05:06:14.958Z",
- "lastAttempt": "2026-12-11T05:06:14.958Z",
+ "updatedAt": "2026-12-11T06:06:11.968Z",
+ "lastAttempt": "2026-12-11T06:06:11.968Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 高山聡史"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "倉田真由美さん 福岡県議の海外視察問題に「福岡出身の民として本当に情けなく思う。刷新してほしい」（スポニチ）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51LU5aT0tzb1NQQTVob3ItUFQ0WmNaNF9BbFdiNTl6RFgwalIyVFFPNlJrRTBmTDM2YmEyOGdIc3VUWWVwQ29pRmNqMWlTQk03cWtyaHNpa28tQllhdTc2YURpQXVlM3k5?oc=5",
+   "date": "2026-12-11T05:12:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-11T06:06:11.968Z",
+   "mention": "body"
+  },
+  {
+   "title": "重要土地改正法案が可決・成立 重要施設周辺の不動産取引は許可制に",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJc3VORS1CNGVnNTBaeGdra2Y0aXU1Zm5HVXZ4Vi1Ba3lrYmhkalRzY202SDBNOXF4eTBDSy1BQi1MSk5aZlVSbW0xWDB6dw?oc=5",
+   "date": "2026-12-11T05:12:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "フジテレビ",
+   "mediaId": "fuji",
+   "firstSeen": "2026-12-11T06:06:11.968Z",
+   "mention": "body"
+  },
   {
    "title": "チームみらい 定例会見 原稿（2026年12月11日）",
    "link": "https://note.com/team_mirai_jp/n/ne37dcc92a6f1",
@@ -4468,7 +4488,7 @@
   },
   {
    "title": "２５年収入、高市首相トップ２億６５３２万円 みらい安野氏、個人献金が倍増―党首比較・政治資金",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlZuNXVtRl80OWRQOVlKSzFZdWs5bTRyMlRiQ1hLTl9SZUZ4ZjNvSy1JV1hxX01PaEw3MlVKLXhhaUt5VFlRUXl1LWJaNEpZVzRXblRkNld0bnJKZXc5YjZwUEE2U2RLYm9sMktYOU9PZmJMVHZnZW1jSFJtTHYzRld3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BWjRxcEFUaXdYYTc1bjBkNWdsWDBaazB1MkcxZTg5WmJaaVNyTG5VZ0xYczhQUWc1SzZTSWNtTWxBZXFwMDZNdEk4RnRzWDZqWmdmOWxScGcyaGQ0MkFQaGFtRQ?oc=5",
    "date": "2026-12-04T08:05:00.000Z",
    "type": "media",
    "kind": "article",
