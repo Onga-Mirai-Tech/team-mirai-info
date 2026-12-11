@@ -1,8 +1,11 @@
 {
- "updatedAt": "2026-12-11T18:06:09.646Z",
- "lastAttempt": "2026-12-11T18:06:09.646Z",
+ "updatedAt": "2026-12-11T19:06:29.924Z",
+ "lastAttempt": "2026-12-11T19:06:29.924Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 テレビ東京",
+  "ニュース検索 古川あおい"
+ ],
  "items": [
   {
    "title": "衆院本会議 今国会会期 23日まで11日間延長を議決",
