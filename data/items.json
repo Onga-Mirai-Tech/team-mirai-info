@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-11T08:06:09.445Z",
- "lastAttempt": "2026-12-11T08:06:09.445Z",
+ "updatedAt": "2026-12-11T09:06:09.543Z",
+ "lastAttempt": "2026-12-11T09:06:09.543Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -82,6 +82,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-11T05:06:14.958Z",
+   "mention": "body"
+  },
+  {
+   "title": "首相 消費税減税法案“物価上昇が低所得世帯の大きな負担に”",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUWdWNXZ5SWJ4QV9acDhGcDdxWDlhTTUteTJmbHQ4d3FaV1hzbkMwZWhvSEtLN011SXF5OUE5RjFCOXNmbFVhMzNvdUlFUkwtWmc1S0M3MC0zT1ppZ3lB?oc=5",
+   "date": "2026-12-10T20:52:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-11T09:06:09.543Z",
    "mention": "body"
   },
   {
@@ -243,18 +254,19 @@
    "mention": "body"
   },
   {
-   "title": "【生配信】週刊チームみらいNEWS (2026年12月11日19:00頃開始予定) #河合道雄 #小林修平",
+   "title": "【生配信】週刊チームみらいNEWS (2026年12月11日18:30頃開始予定) #峰島侑也 #小林修平",
    "link": "https://www.youtube.com/watch?v=3FQU_iSLwzM",
    "date": "2026-12-10T04:39:43.000Z",
    "type": "official",
    "kind": "video",
    "source": "党公式 YouTube",
    "members": [
-    "kawai",
-    "kobayashi"
+    "kobayashi",
+    "mineshima",
+    "kawai"
    ],
    "thumb": "https://i4.ytimg.com/vi/3FQU_iSLwzM/hqdefault.jpg",
-   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際は、SNSにてご案内いたします。 ▼出演者▼ 「チームみらい」 ● 河合道雄（衆議",
+   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際は、SNSにてご案内いたします。 ▼出演者▼ 「チームみらい」 ● 峰島侑也（衆議",
    "firstSeen": "2026-12-10T05:06:07.386Z"
   },
   {
