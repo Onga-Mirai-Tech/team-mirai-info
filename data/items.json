@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-11T22:06:07.674Z",
- "lastAttempt": "2026-12-11T22:06:07.674Z",
+ "updatedAt": "2026-12-11T23:06:08.716Z",
+ "lastAttempt": "2026-12-11T23:06:08.716Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -165,17 +165,6 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-11T01:36:02.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "倉田真由美さん 福岡県議の海外視察問題に「福岡出身の民として本当に情けなく思う。刷新してほしい」（スポニチ）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51LU5aT0tzb1NQQTVob3ItUFQ0WmNaNF9BbFdiNTl6RFgwalIyVFFPNlJrRTBmTDM2YmEyOGdIc3VUWWVwQ29pRmNqMWlTQk03cWtyaHNpa28tQllhdTc2YURpQXVlM3k5?oc=5",
    "date": "2026-12-11T01:05:55.000Z",
@@ -199,6 +188,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/347853723/rectangle_large_type_2_e4cabeaa435033490fdef846fed578c0.jpeg?width=800",
    "description": "皆さま、本日はお忙しいところお集まりいただき、ありがとうございます。チームみらい幹事長の古川あおいです。 本日は、 続きをみる",
    "firstSeen": "2026-12-11T01:06:03.424Z"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-11T00:36:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
   },
   {
    "title": "消費税減税法案 与党 重ねて採決提案し継続協議 参院特別委",
