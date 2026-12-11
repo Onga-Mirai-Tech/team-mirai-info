@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-11T14:06:08.033Z",
- "lastAttempt": "2026-12-11T14:06:08.033Z",
+ "updatedAt": "2026-12-11T15:06:04.278Z",
+ "lastAttempt": "2026-12-11T15:06:04.278Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "衆院本会議 今国会会期 23日まで11日間延長を議決",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xa21zeTctOTA2aGg5RzVGZGppVDljcXVkUjNPeGtiWHlVVjd6M0lCYlJJbS0zcjNMNWN4VjJBZXVaY1J2OWFfNEtOMldFQ0wwcEZmZUdFZHhucjBubmlF?oc=5",
+   "date": "2026-12-11T14:58:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-11T15:06:04.278Z",
+   "mention": "body"
+  },
   {
    "title": "【チームみらい】定例会見 (2026年12月11日）開始予定10:00〜 #古川あおい",
    "link": "https://www.youtube.com/watch?v=SbvgoYqvUzQ",
