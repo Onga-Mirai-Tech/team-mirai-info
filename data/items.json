@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-11T15:06:04.278Z",
- "lastAttempt": "2026-12-11T15:06:04.278Z",
+ "updatedAt": "2026-12-11T16:06:11.922Z",
+ "lastAttempt": "2026-12-11T16:06:11.922Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 産経新聞"
+ ],
  "items": [
   {
    "title": "衆院本会議 今国会会期 23日まで11日間延長を議決",
@@ -193,6 +195,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-11T13:06:05.197Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費税減税法案 参院特別委で否決 与党側“本会議で成立を” | NHKニュース | 国会、消費税、参議院",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUWdWNXZ5SWJ4QV9acDhGcDdxWDlhTTUteTJmbHQ4d3FaV1hzbkMwZWhvSEtLN011SXF5OUE5RjFCOXNmbFVhMzNvdUlFUkwtWmc1S0M3MC0zT1ppZ3lB?oc=5",
+   "date": "2026-12-10T20:52:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-11T16:06:11.922Z",
    "mention": "body"
   },
   {
