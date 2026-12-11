@@ -1,9 +1,25 @@
 {
- "updatedAt": "2026-12-11T11:10:50.122Z",
- "lastAttempt": "2026-12-11T11:10:50.122Z",
+ "updatedAt": "2026-12-11T12:06:13.381Z",
+ "lastAttempt": "2026-12-11T12:06:13.381Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 林拓海"
+ ],
  "items": [
+  {
+   "title": "【AI悪用】サイバー攻撃だけじゃない！ #安野貴博 #ai",
+   "link": "https://www.youtube.com/shorts/nIksifx8hX8",
+   "date": "2026-12-11T11:15:03.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "安野貴博 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/nIksifx8hX8/hqdefault.jpg",
+   "description": "🎥本編はこちらから： ▶️https://youtu.be/sQ71JP2XA2c ================ ＜安野貴博 プロフィール＞ 「テクノロジーを通じて未来を描く」活動をしてきたエンジニア&起業家&SF作家。 1990年、",
+   "firstSeen": "2026-12-11T12:06:13.381Z"
+  },
   {
    "title": "【AI悪用】サイバー攻撃だけじゃない！AnthropicのAI悪用レポートを読む / フェイクニュースサイト / 通信監視システム / AIがミサイルやドローンを制御 / ウイルス研究に利用？",
    "link": "https://www.youtube.com/watch?v=sQ71JP2XA2c",
@@ -33,6 +49,17 @@
    "firstSeen": "2026-12-11T11:06:16.544Z"
   },
   {
+   "title": "日曜サロン【後藤祐一（民主改革の会国対委員長）重要法案の見通しは？】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUExjaW01NEdINjB2TmdlYkdKc2hqTkdXVEdvWEoydHBTNlhIT3o5cTdMT2lBQlZZcXZkejdlRHUxWk8tNEkwdC03aWxUczhoM0JYeTRRN3cybjRMNjhhUGs1X3A0dnNqVTNDdFJWV1dqRGViMmpVV3RQaC1XanNZV3Bjd1NveW5ubDM4SFdRaGp5Zw?oc=5",
+   "date": "2026-12-11T10:30:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-11T12:06:13.381Z",
+   "mention": "body"
+  },
+  {
    "title": "消費減税、参院委採決で合意 与野党：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ISkVZYVg0bGJxdjQ4WlNBU3ZwLWNJQlpOZFllQVJFenFYZ1N0Nm9LZWFPYkJzaUNTaU51UmUwQjhzSnhXSUlsRVpjTk1pazVSX3ZNT3dMYW9jUkJlT0duUWd6aw?oc=5",
    "date": "2026-12-11T09:22:00.000Z",
@@ -41,17 +68,6 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-11T10:06:06.881Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-11T08:56:40.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -182,6 +198,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-29T11:06:02.108Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-10T15:53:10.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
