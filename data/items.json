@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-11T12:06:13.381Z",
- "lastAttempt": "2026-12-11T12:06:13.381Z",
+ "updatedAt": "2026-12-11T13:06:05.197Z",
+ "lastAttempt": "2026-12-11T13:06:05.197Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 林拓海"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "【AI悪用】サイバー攻撃だけじゃない！ #安野貴博 #ai",
@@ -68,6 +66,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-11T10:06:06.881Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-11T08:51:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -151,6 +160,17 @@
    "mention": "body"
   },
   {
+   "title": "消費税減税法案 参院特別委で否決 与党側“本会議で成立を”",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUWdWNXZ5SWJ4QV9acDhGcDdxWDlhTTUteTJmbHQ4d3FaV1hzbkMwZWhvSEtLN011SXF5OUE5RjFCOXNmbFVhMzNvdUlFUkwtWmc1S0M3MC0zT1ppZ3lB?oc=5",
+   "date": "2026-12-10T20:52:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-11T13:06:05.197Z",
+   "mention": "body"
+  },
+  {
    "title": "【全文】衆議院 憲法審査会 発言／幹事長・古川あおい（2026年12月10日）",
    "link": "https://note.com/team_mirai_log/n/nbba453f10ade",
    "date": "2026-12-10T20:40:49.000Z",
@@ -198,17 +218,6 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-29T11:06:02.108Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-10T15:53:10.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
