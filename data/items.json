@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-11T13:06:05.197Z",
- "lastAttempt": "2026-12-11T13:06:05.197Z",
+ "updatedAt": "2026-12-11T14:06:08.033Z",
+ "lastAttempt": "2026-12-11T14:06:08.033Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【チームみらい】定例会見 (2026年12月11日）開始予定10:00〜 #古川あおい",
+   "link": "https://www.youtube.com/watch?v=SbvgoYqvUzQ",
+   "date": "2026-12-11T13:40:59.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "furukawa"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/SbvgoYqvUzQ/hqdefault.jpg",
+   "description": "【チームみらい】幹事長 古川あおいによる記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼",
+   "firstSeen": "2026-12-10T03:06:04.564Z"
+  },
   {
    "title": "【AI悪用】サイバー攻撃だけじゃない！ #安野貴博 #ai",
    "link": "https://www.youtube.com/shorts/nIksifx8hX8",
@@ -58,6 +72,17 @@
    "mention": "body"
   },
   {
+   "title": "消費減税法案の行方は 攻防大詰め あす会期末",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-11T09:31:17.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-11T02:06:06.123Z",
+   "mention": "body"
+  },
+  {
    "title": "消費減税、参院委採決で合意 与野党：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ISkVZYVg0bGJxdjQ4WlNBU3ZwLWNJQlpOZFllQVJFenFYZ1N0Nm9LZWFPYkJzaUNTaU51UmUwQjhzSnhXSUlsRVpjTk1pazVSX3ZNT3dMYW9jUkJlT0duUWd6aw?oc=5",
    "date": "2026-12-11T09:22:00.000Z",
@@ -69,17 +94,6 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-11T08:51:21.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "重要土地改正法案が可決・成立 重要施設周辺の不動産取引は許可制に",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJc3VORS1CNGVnNTBaeGdra2Y0aXU1Zm5HVXZ4Vi1Ba3lrYmhkalRzY202SDBNOXF4eTBDSy1BQi1MSk5aZlVSbW0xWDB6dw?oc=5",
    "date": "2026-12-11T05:12:00.000Z",
@@ -88,17 +102,6 @@
    "source": "フジテレビ",
    "mediaId": "fuji",
    "firstSeen": "2026-12-11T06:06:11.968Z",
-   "mention": "body"
-  },
-  {
-   "title": "消費減税法案の行方は 攻防大詰め あす会期末",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-11T03:34:22.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-11T02:06:06.123Z",
    "mention": "body"
   },
   {
@@ -125,6 +128,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/347853723/rectangle_large_type_2_e4cabeaa435033490fdef846fed578c0.jpeg?width=800",
    "description": "皆さま、本日はお忙しいところお集まりいただき、ありがとうございます。チームみらい幹事長の古川あおいです。 本日は、 続きをみる",
    "firstSeen": "2026-12-11T01:06:03.424Z"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-11T00:49:34.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
   },
   {
    "title": "消費税減税法案 与党 重ねて採決提案し継続協議 参院特別委",
@@ -434,20 +448,6 @@
    "mediaId": "yomiuri",
    "firstSeen": "2026-12-10T20:06:05.242Z",
    "mention": "body"
-  },
-  {
-   "title": "【チームみらい】定例会見 (2026年12月11日）開始予定10:00〜 #古川あおい",
-   "link": "https://www.youtube.com/watch?v=SbvgoYqvUzQ",
-   "date": "2026-12-09T05:53:26.000Z",
-   "type": "official",
-   "kind": "video",
-   "source": "党公式 YouTube",
-   "members": [
-    "furukawa"
-   ],
-   "thumb": "https://i4.ytimg.com/vi/SbvgoYqvUzQ/hqdefault.jpg",
-   "description": "【チームみらい】幹事長 古川あおいによる記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼",
-   "firstSeen": "2026-12-10T03:06:04.564Z"
   },
   {
    "title": "高市総理「満額なら28万円」 中低所得者向け支援金",
