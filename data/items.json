@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-11T04:06:06.560Z",
- "lastAttempt": "2026-12-11T04:06:06.560Z",
+ "updatedAt": "2026-12-11T05:06:14.958Z",
+ "lastAttempt": "2026-12-11T05:06:14.958Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 高山聡史"
+ ],
  "items": [
   {
    "title": "チームみらい 定例会見 原稿（2026年12月11日）",
@@ -19,6 +21,17 @@
    "firstSeen": "2026-12-11T01:06:03.424Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-11T00:01:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "消費減税法案の行方は 攻防大詰め あす会期末",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
    "date": "2026-12-10T21:38:34.000Z",
@@ -27,6 +40,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-11T02:06:06.123Z",
+   "mention": "body"
+  },
+  {
+   "title": "食料品の消費税減税法案 午後の採決でぎりぎりの調整続く",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUWdWNXZ5SWJ4QV9acDhGcDdxWDlhTTUteTJmbHQ4d3FaV1hzbkMwZWhvSEtLN011SXF5OUE5RjFCOXNmbFVhMzNvdUlFUkwtWmc1S0M3MC0zT1ppZ3lB?oc=5",
+   "date": "2026-12-10T20:52:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-11T05:06:14.958Z",
    "mention": "body"
   },
   {
@@ -185,17 +209,6 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-10T08:06:07.652Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-10T06:01:25.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
