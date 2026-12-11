@@ -1,9 +1,33 @@
 {
- "updatedAt": "2026-12-11T20:06:05.768Z",
- "lastAttempt": "2026-12-11T20:06:05.768Z",
+ "updatedAt": "2026-12-11T21:06:10.411Z",
+ "lastAttempt": "2026-12-11T21:06:10.411Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 武藤かず子"
+ ],
  "items": [
+  {
+   "title": "日曜サロン【後藤祐一（民主改革の会国対委員長）…「高市総理は見極めが甘い」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUExjaW01NEdINjB2TmdlYkdKc2hqTkdXVEdvWEoydHBTNlhIT3o5cTdMT2lBQlZZcXZkejdlRHUxWk8tNEkwdC03aWxUczhoM0JYeTRRN3cybjRMNjhhUGs1X3A0dnNqVTNDdFJWV1dqRGViMmpVV3RQaC1XanNZV3Bjd1NveW5ubDM4SFdRaGp5Zw?oc=5",
+   "date": "2026-12-11T20:06:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-11T21:06:10.411Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市首相の悲願の減税法案、特別委否決 自民も「いまだかつてない」",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zaDZCS1ZudGZDZ2F1VnZSNE1tS1ExZkRoU2lQZzh4UFppcGJrMVhPbWF4V3ZRYjJDZWVfZVA0amZzSy14TDAtVElUbDdfVlNLaG8wRE1WWWpjOHA2LVNOTFNCQnNUZU0?oc=5",
+   "date": "2026-12-11T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "朝日新聞",
+   "mediaId": "asahi",
+   "firstSeen": "2026-12-11T21:06:10.411Z",
+   "mention": "body"
+  },
   {
    "title": "消費減税法案の行方は 攻防大詰め あす会期末",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
@@ -141,6 +165,17 @@
    "firstSeen": "2026-12-11T01:06:03.424Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-11T00:37:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "消費税減税法案 与党 重ねて採決提案し継続協議 参院特別委",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUWdWNXZ5SWJ4QV9acDhGcDdxWDlhTTUteTJmbHQ4d3FaV1hzbkMwZWhvSEtLN011SXF5OUE5RjFCOXNmbFVhMzNvdUlFUkwtWmc1S0M3MC0zT1ppZ3lB?oc=5",
    "date": "2026-12-10T20:52:27.000Z",
@@ -193,17 +228,6 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-11T16:06:11.922Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-10T20:44:23.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
