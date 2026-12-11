@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-11T09:06:09.543Z",
- "lastAttempt": "2026-12-11T09:06:09.543Z",
+ "updatedAt": "2026-12-11T10:06:06.881Z",
+ "lastAttempt": "2026-12-11T10:06:06.881Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "消費減税、参院委採決で合意 与野党：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ISkVZYVg0bGJxdjQ4WlNBU3ZwLWNJQlpOZFllQVJFenFYZ1N0Nm9LZWFPYkJzaUNTaU51UmUwQjhzSnhXSUlsRVpjTk1pazVSX3ZNT3dMYW9jUkJlT0duUWd6aw?oc=5",
+   "date": "2026-12-11T09:22:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-11T10:06:06.881Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-11T08:56:40.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
   {
    "title": "重要土地改正法案が可決・成立 重要施設周辺の不動産取引は許可制に",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJc3VORS1CNGVnNTBaeGdra2Y0aXU1Zm5HVXZ4Vi1Ba3lrYmhkalRzY202SDBNOXF4eTBDSy1BQi1MSk5aZlVSbW0xWDB6dw?oc=5",
@@ -50,17 +72,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/347853723/rectangle_large_type_2_e4cabeaa435033490fdef846fed578c0.jpeg?width=800",
    "description": "皆さま、本日はお忙しいところお集まりいただき、ありがとうございます。チームみらい幹事長の古川あおいです。 本日は、 続きをみる",
    "firstSeen": "2026-12-11T01:06:03.424Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-11T00:58:26.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "消費税減税法案 与党 重ねて採決提案し継続協議 参院特別委",
@@ -266,7 +277,7 @@
     "kawai"
    ],
    "thumb": "https://i4.ytimg.com/vi/3FQU_iSLwzM/hqdefault.jpg",
-   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際は、SNSにてご案内いたします。 ▼出演者▼ 「チームみらい」 ● 峰島侑也（衆議",
+   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際は、SNSにてご案内いたします。 ▼衆院定数削減法案 ・ note｜衆議院 本会議",
    "firstSeen": "2026-12-10T05:06:07.386Z"
   },
   {
