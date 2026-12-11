@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-11T03:06:20.705Z",
- "lastAttempt": "2026-12-11T03:06:20.705Z",
+ "updatedAt": "2026-12-11T04:06:06.560Z",
+ "lastAttempt": "2026-12-11T04:06:06.560Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -56,6 +56,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/347779590/rectangle_large_type_2_a8597bbc4c6f9aa5392b3c899ae155ce.jpeg?width=800",
    "description": "2026年12月9日に衆議院 沖縄及び北方問題に関する特別委員会で行われた質疑における、チームみらい 宇佐美登の質問と、各答弁者による答弁を全文書き起こしたものです。 質問者＝チームみらい 宇佐美登 答弁者＝矢作 政府参考人、葉梨康弘 内閣",
    "firstSeen": "2026-12-10T21:06:07.236Z"
+  },
+  {
+   "title": "「自分で何とかしなければ」が5割超…「見えないホームレス」が助けを求められない現実",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54SFpfelQzVUNKYXBuQnNidVVySUdjbUJPR0FmcGZ6T2g3VFlmS0U1OGtWRjN2OE5mWllrQnhTczFydFVSNDJnd0cyQnhWM3hMVkFn?oc=5",
+   "date": "2026-12-10T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "東京新聞",
+   "mediaId": "tokyo",
+   "firstSeen": "2026-12-11T04:06:06.560Z",
+   "mention": "body"
   },
   {
    "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
