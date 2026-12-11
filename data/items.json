@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-11T01:06:03.424Z",
- "lastAttempt": "2026-12-11T01:06:03.424Z",
+ "updatedAt": "2026-12-11T02:06:06.123Z",
+ "lastAttempt": "2026-12-11T02:06:06.123Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -17,6 +17,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/347853723/rectangle_large_type_2_e4cabeaa435033490fdef846fed578c0.jpeg?width=800",
    "description": "皆さま、本日はお忙しいところお集まりいただき、ありがとうございます。チームみらい幹事長の古川あおいです。 本日は、 続きをみる",
    "firstSeen": "2026-12-11T01:06:03.424Z"
+  },
+  {
+   "title": "消費減税法案の行方は 攻防大詰め あす会期末",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-10T21:38:34.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-11T02:06:06.123Z",
+   "mention": "body"
   },
   {
    "title": "【全文】衆議院 憲法審査会 発言／幹事長・古川あおい（2026年12月10日）",
@@ -181,17 +192,6 @@
    "firstSeen": "2026-12-10T05:06:07.386Z"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-10T04:02:31.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "土地規制法案、午後採決へ 参院委、国籍に関係なく取引には許可制導入",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfXzFnbDVmcE5ENEwyd0RBR2hfVVNZYWdFNFl5YWFua2lDUFRSR1ZCaUhxWndURUhfNC1SRmpRMnhzb2RlazYxX3FydElqUWpyUXZKbHRhd3ppRUhtRk5wTlJlN1JLbVBELWdEWVlmSnN0OHdpTXc?oc=5",
    "date": "2026-12-10T02:39:58.000Z",
@@ -200,6 +200,17 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-10T03:06:04.564Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-10T02:04:12.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
