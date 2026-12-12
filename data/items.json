@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T04:06:05.758Z",
- "lastAttempt": "2026-12-12T04:06:05.758Z",
+ "updatedAt": "2026-12-12T05:06:05.100Z",
+ "lastAttempt": "2026-12-12T05:06:05.100Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -49,6 +49,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-11T22:35:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月11日18:30頃開始予定) #峰島侑也 #小林修平",
    "link": "https://www.youtube.com/watch?v=3FQU_iSLwzM",
    "date": "2026-12-11T22:03:44.000Z",
@@ -63,17 +74,6 @@
    "thumb": "https://i4.ytimg.com/vi/3FQU_iSLwzM/hqdefault.jpg",
    "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際は、SNSにてご案内いたします。 ▼衆院定数削減法案 ・ note｜衆議院 本会議",
    "firstSeen": "2026-12-10T05:06:07.386Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-11T21:35:13.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "高市首相の悲願の減税法案、特別委否決 自民も「いまだかつてない」",
