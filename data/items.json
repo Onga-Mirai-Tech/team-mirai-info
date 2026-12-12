@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-12T01:06:14.116Z",
- "lastAttempt": "2026-12-12T01:06:14.116Z",
+ "updatedAt": "2026-12-12T02:06:07.979Z",
+ "lastAttempt": "2026-12-12T02:06:07.979Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【AI暴走を予言した2014年の本】今井翔太が読み解く『スーパーインテリジェンス』／人類の価値観とズレた超知能は手段を選ばない／AI時代に読むべき3冊／読書で身につく「見えない力」【AI QUEST】",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81N0N5MDVSR1dzcmJGZzlIOXNZWUNoZThFSFBXYnVoMlhYb3dBSXgzeFNZMUFpSk9mY29lRVVncVBPMHF6WDNHUGhhNEREckdCcG4zQ2hFLXUzdl9pODZXaWdiMW5yZjJsdmc2d1lqcUt4Sms0?oc=5",
+   "date": "2026-12-12T02:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-12T02:06:07.979Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
+   "date": "2026-12-11T23:51:11.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-29T11:06:02.108Z",
+   "mention": "body"
+  },
   {
    "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月11日18:30頃開始予定) #峰島侑也 #小林修平",
    "link": "https://www.youtube.com/watch?v=3FQU_iSLwzM",
@@ -33,24 +55,13 @@
   },
   {
    "title": "高市首相の悲願の減税法案、特別委否決 自民も「いまだかつてない」",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zaDZCS1ZudGZDZ2F1VnZSNE1tS1ExZkRoU2lQZzh4UFppcGJrMVhPbWF4V3ZRYjJDZWVfZVA0amZzSy14TDAtVElUbDdfVlNLaG8wRE1WWWpjOHA2LVNOTFNCQnNUZU0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzNlWXVlaXZfbUtHa3c1Unl6RlNDbkZqYnk4VHhScmZ3YlBoblRHR09VWVRRR1owcTFlLUYyYUh4Z2IxT2pmZ2JQNC1ydzFGaVBQNWgwRml4SmRGbWdrRFdWYW1HUFZnNjBTVnVacll5ZnktOXQwaXpPbUxNbkllcW15SkNOOE0?oc=5",
    "date": "2026-12-11T20:00:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "朝日新聞",
    "mediaId": "asahi",
    "firstSeen": "2026-12-11T21:06:10.411Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率 2ポイント減の60％ 関文科大臣の任命 「不適切」64％ テレ東・日経 11月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KOHRiS0x6ZTFlZ3pWWlR2Rktrd2FYcmpRd2lHTElsZ2s2UkJLUUM4SlF5R2FBM3RZeHdUREtMUjRhdm42V19XdWpySktvcV9tWWhKNg?oc=5",
-   "date": "2026-12-11T19:19:46.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-29T11:06:02.108Z",
    "mention": "body"
   },
   {
