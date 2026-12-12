@@ -1,9 +1,22 @@
 {
- "updatedAt": "2026-12-12T02:06:07.979Z",
- "lastAttempt": "2026-12-12T02:06:07.979Z",
+ "updatedAt": "2026-12-12T03:06:10.934Z",
+ "lastAttempt": "2026-12-12T03:06:10.934Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 テレビ朝日"
+ ],
  "items": [
+  {
+   "title": "日曜サロン【後藤祐一（民主改革の会国対委員長）…「高市総理は見極めが甘い」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUExjaW01NEdINjB2TmdlYkdKc2hqTkdXVEdvWEoydHBTNlhIT3o5cTdMT2lBQlZZcXZkejdlRHUxWk8tNEkwdC03aWxUczhoM0JYeTRRN3cybjRMNjhhUGs1X3A0dnNqVTNDdFJWV1dqRGViMmpVV3RQaC1XanNZV3Bjd1NveW5ubDM4SFdRaGp5Zw?oc=5",
+   "date": "2026-12-12T02:06:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-11T21:06:10.411Z",
+   "mention": "body"
+  },
   {
    "title": "【AI暴走を予言した2014年の本】今井翔太が読み解く『スーパーインテリジェンス』／人類の価値観とズレた超知能は手段を選ばない／AI時代に読むべき3冊／読書で身につく「見えない力」【AI QUEST】",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81N0N5MDVSR1dzcmJGZzlIOXNZWUNoZThFSFBXYnVoMlhYb3dBSXgzeFNZMUFpSk9mY29lRVVncVBPMHF6WDNHUGhhNEREckdCcG4zQ2hFLXUzdl9pODZXaWdiMW5yZjJsdmc2d1lqcUt4Sms0?oc=5",
@@ -41,17 +54,6 @@
    "thumb": "https://i4.ytimg.com/vi/3FQU_iSLwzM/hqdefault.jpg",
    "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際は、SNSにてご案内いたします。 ▼衆院定数削減法案 ・ note｜衆議院 本会議",
    "firstSeen": "2026-12-10T05:06:07.386Z"
-  },
-  {
-   "title": "日曜サロン【後藤祐一（民主改革の会国対委員長）…「高市総理は見極めが甘い」】",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUExjaW01NEdINjB2TmdlYkdKc2hqTkdXVEdvWEoydHBTNlhIT3o5cTdMT2lBQlZZcXZkejdlRHUxWk8tNEkwdC03aWxUczhoM0JYeTRRN3cybjRMNjhhUGs1X3A0dnNqVTNDdFJWV1dqRGViMmpVV3RQaC1XanNZV3Bjd1NveW5ubDM4SFdRaGp5Zw?oc=5",
-   "date": "2026-12-11T20:06:59.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-11T21:06:10.411Z",
-   "mention": "body"
   },
   {
    "title": "高市首相の悲願の減税法案、特別委否決 自民も「いまだかつてない」",
