@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T10:06:03.736Z",
- "lastAttempt": "2026-12-12T10:06:03.736Z",
+ "updatedAt": "2026-12-12T11:06:12.726Z",
+ "lastAttempt": "2026-12-12T11:06:12.726Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -18,12 +18,23 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-12T05:25:34.000Z",
+   "date": "2026-12-12T07:22:01.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費減税法案の行方は 攻防大詰め あす会期末",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-12T06:03:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-11T02:06:06.123Z",
    "mention": "body"
   },
   {
@@ -84,17 +95,6 @@
    "source": "朝日新聞",
    "mediaId": "asahi",
    "firstSeen": "2026-12-11T21:06:10.411Z",
-   "mention": "body"
-  },
-  {
-   "title": "消費減税法案の行方は 攻防大詰め あす会期末",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-11T19:17:57.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-11T02:06:06.123Z",
    "mention": "body"
   },
   {
