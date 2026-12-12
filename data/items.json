@@ -1,11 +1,20 @@
 {
- "updatedAt": "2026-12-12T03:06:10.934Z",
- "lastAttempt": "2026-12-12T03:06:10.934Z",
+ "updatedAt": "2026-12-12T04:06:05.758Z",
+ "lastAttempt": "2026-12-12T04:06:05.758Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 テレビ朝日"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-12T02:32:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
   {
    "title": "日曜サロン【後藤祐一（民主改革の会国対委員長）…「高市総理は見極めが甘い」】",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUExjaW01NEdINjB2TmdlYkdKc2hqTkdXVEdvWEoydHBTNlhIT3o5cTdMT2lBQlZZcXZkejdlRHUxWk8tNEkwdC03aWxUczhoM0JYeTRRN3cybjRMNjhhUGs1X3A0dnNqVTNDdFJWV1dqRGViMmpVV3RQaC1XanNZV3Bjd1NveW5ubDM4SFdRaGp5Zw?oc=5",
@@ -54,6 +63,17 @@
    "thumb": "https://i4.ytimg.com/vi/3FQU_iSLwzM/hqdefault.jpg",
    "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際は、SNSにてご案内いたします。 ▼衆院定数削減法案 ・ note｜衆議院 本会議",
    "firstSeen": "2026-12-10T05:06:07.386Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-11T21:35:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "高市首相の悲願の減税法案、特別委否決 自民も「いまだかつてない」",
@@ -175,17 +195,6 @@
    "source": "フジテレビ",
    "mediaId": "fuji",
    "firstSeen": "2026-12-11T06:06:11.968Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-11T03:36:21.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -424,17 +433,6 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-10T03:06:04.564Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-09T23:10:09.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
