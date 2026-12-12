@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T18:06:04.948Z",
- "lastAttempt": "2026-12-12T18:06:04.948Z",
+ "updatedAt": "2026-12-12T19:06:15.119Z",
+ "lastAttempt": "2026-12-12T19:06:15.119Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -18,7 +18,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-12T15:10:04.000Z",
+   "date": "2026-12-12T14:11:36.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -26526,6 +26526,17 @@
    "source": "TBS",
    "mediaId": "tbs",
    "firstSeen": "2026-11-25T03:06:05.338Z",
+   "mention": "body"
+  },
+  {
+   "title": "小選挙区・れいわ新選組 | 2026 衆議院選挙 特設サイト・開票結果",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yTzE1VW1Wc3pkeG14Y3FiSnhJWVU2cjlIQmV5UEFlWUlPaUJxTXR3bVE1SGtsUnIzdlRnZ2lmYWcyTld0VEZVT3Y1UTJqelJmMnhkTU1EYVNEaVpVNzctX1Z3TkU1bDZncV9j?oc=5",
+   "date": "2026-02-08T16:34:20.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-12T19:06:15.119Z",
    "mention": "body"
   },
   {
