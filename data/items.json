@@ -1,13 +1,19 @@
 {
- "updatedAt": "2026-12-12T05:06:05.100Z",
- "lastAttempt": "2026-12-12T05:06:05.100Z",
+ "updatedAt": "2026-12-12T06:06:15.008Z",
+ "lastAttempt": "2026-12-12T06:06:15.008Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 党公式",
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史"
+ ],
  "items": [
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-12T02:32:55.000Z",
+   "date": "2026-12-12T02:29:12.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -3835,12 +3841,12 @@
    "mention": "body"
   },
   {
-   "title": "障害児福祉の所得制限撤廃へ法案提出｜政治資金報告は2年遅れ？｜週刊チームみらいNEWS (2026年12月4日) #高山聡史 #林拓海",
-   "link": "https://www.youtube.com/watch?v=a5eo7duqxjs",
+   "title": "YouTube「週刊チームみらいNEWS」（12月4日）",
+   "link": "https://youtu.be/a5eo7duqxjs",
    "date": "2026-12-04T22:44:07.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "takayama",
     "hayashi"
@@ -5375,12 +5381,12 @@
    "mention": "body"
   },
   {
-   "title": "【チームみらい】47都道府県完走！全国キャラバン2026 振り返り生配信（12月3日19時～）",
-   "link": "https://www.youtube.com/watch?v=bZ7N6SHw_H4",
+   "title": "YouTube 47都道府県完走！全国キャラバン2026 振り返り生配信",
+   "link": "https://youtu.be/bZ7N6SHw_H4",
    "date": "2026-12-03T22:44:17.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "kobayashi",
     "yamada"
@@ -5701,12 +5707,12 @@
    "mention": "body"
   },
   {
-   "title": "【全国キャラバン2026京都編】小学生も挑戦！どんなアプリを作った？AI体験会＆国政報告 #チームみらい",
-   "link": "https://www.youtube.com/watch?v=6e1LnwRTug8",
+   "title": "YouTube【全国キャラバン2026京都編】AI体験会＆国政報告",
+   "link": "https://youtu.be/6e1LnwRTug8",
    "date": "2026-12-03T11:00:06.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "thumb": "https://i3.ytimg.com/vi/6e1LnwRTug8/hqdefault.jpg",
    "description": "チームみらい全国キャラバン2026、9月20日に開催した京都会場の様子をお届けします。 ▷ 国会の今を毎週お届け｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirma",
    "firstSeen": "2026-12-03T11:06:05.693Z"
@@ -7021,12 +7027,12 @@
    "mention": "body"
   },
   {
-   "title": "【チみラジ】#07「ビジネスパーソンが政治家になるってどういうことですか？」ゲスト：野村高文氏【安野貴博×石井玄｜ポッドキャスト】",
-   "link": "https://www.youtube.com/watch?v=t210sOQBKIY",
+   "title": "ポッドキャスト「チみラジ」#07 配信",
+   "link": "https://youtu.be/t210sOQBKIY",
    "date": "2026-12-01T13:00:09.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -9080,12 +9086,12 @@
    "mention": "body"
   },
   {
-   "title": "【サイバー犯罪の今】サイバー版「耐震基準」？AI時代に企業と国が打つべき手をセキュリティリサーチャー・瀬治山豊氏に聞く【後編】#チームみらい #安野貴博",
-   "link": "https://www.youtube.com/watch?v=tx6dQFizuNI",
+   "title": "YouTube【サイバー犯罪の今】AI時代に企業と国が打つべき手を瀬治山豊氏に聞く（後編）",
+   "link": "https://youtu.be/tx6dQFizuNI",
    "date": "2026-11-28T09:00:30.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
