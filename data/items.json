@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T15:06:06.235Z",
- "lastAttempt": "2026-12-12T15:06:06.235Z",
+ "updatedAt": "2026-12-12T16:06:04.693Z",
+ "lastAttempt": "2026-12-12T16:06:04.693Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -1850,6 +1850,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-06T04:06:02.421Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費税減税法案めぐり与野党意見交わす NHK日曜討論 与党「成立向け協力を」 野党「負担軽減策が不明確」",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtcnhLZmx0TENBRUVIb1J4TlRxVXQ1N3ZKMm83TlRISnA5N2VsUEZ1b2tWSFZXNEJ6Y050cWdhZ0o2U3FRUFJDVmMtemJhc1JCdkdhSEZaVkwyOVVaRElz?oc=5",
+   "date": "2026-12-06T03:50:31.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-12T16:06:04.693Z",
    "mention": "body"
   },
   {
