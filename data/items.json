@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T17:06:09.120Z",
- "lastAttempt": "2026-12-12T17:06:09.120Z",
+ "updatedAt": "2026-12-12T18:06:04.948Z",
+ "lastAttempt": "2026-12-12T18:06:04.948Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -13,6 +13,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-23T07:06:11.652Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-12T15:10:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -42,17 +53,6 @@
    "thumb": "https://i1.ytimg.com/vi/XIJGErA1wwo/hqdefault.jpg",
    "description": "AI失業対策提言の解説生配信に寄せられた質問・ご意見に、安野貴博がお答えします。 ▷ AIで政治はどう変わる？｜チャンネル登録はこちらhttps://www.youtube.com/@team_mirai_jp?sub_confirmati",
    "firstSeen": "2026-12-12T14:06:09.141Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-12T12:14:51.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "日曜サロン【後藤祐一（民主改革の会国対委員長）…「高市総理は見極めが甘い」】",
@@ -28510,6 +28510,17 @@
    "source": "読売新聞",
    "mediaId": "yomiuri",
    "firstSeen": "2026-11-18T13:35:37.133Z",
+   "mention": "body"
+  },
+  {
+   "title": "青森 選挙区【衆議院選挙】開票速報・結果 衆院選2026",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lT3FPMERib29qOGlrTDJMOHgtMGxSWHc4dnBZU0lzU3Q5elBMbzNZUWYxREcxdVpMYURCX0pNaTNGVDJsbGZzR3E5NWpBTFIzcmpLSlZuMVcxYl8wWktOaS11UURPaWx3YXlsNUVORQ?oc=5",
+   "date": "2026-01-28T03:38:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-12T18:06:04.948Z",
    "mention": "body"
   },
   {
