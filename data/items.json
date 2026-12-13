@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-13T14:06:06.680Z",
- "lastAttempt": "2026-12-13T14:06:06.680Z",
+ "updatedAt": "2026-12-13T15:06:09.944Z",
+ "lastAttempt": "2026-12-13T15:06:09.944Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 山田瑛理"
+ ],
  "items": [
   {
    "title": "脆弱性の届出制度って？ガボットの質疑も #チームみらい",
