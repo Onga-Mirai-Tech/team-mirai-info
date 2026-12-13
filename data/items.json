@@ -1,9 +1,24 @@
 {
- "updatedAt": "2026-12-13T09:06:03.001Z",
- "lastAttempt": "2026-12-13T09:06:03.001Z",
+ "updatedAt": "2026-12-13T10:06:09.283Z",
+ "lastAttempt": "2026-12-13T10:06:09.283Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "脆弱性の届出制度って？ガボットの質疑も #チームみらい",
+   "link": "https://www.youtube.com/shorts/72gN0kURozo",
+   "date": "2026-12-13T09:31:31.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "kobayashi",
+    "mineshima"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/72gN0kURozo/hqdefault.jpg",
+   "description": "チームみらい 2026年12月5日～12月11日の活動報告は、#峰島侑也 と #小林修平 がお届けします。本編をぜひご覧ください！ ※画像出典：Govbot（総務省）https://www.govbot.go.jp/",
+   "firstSeen": "2026-12-13T10:06:09.283Z"
+  },
   {
    "title": "元立憲民主党代表から“2人会派”へ 元立憲民主党代表・泉健太が激白 政権準備政党の中核を担う！",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OdWh4a0R5QWFaRHhXZXMtalgxRDB2Nml2cFltUjRzNmM4TXhmUkpGQ2NVY0k5c0x1RFpCOHV1ZTZiZkh3OGxvQXVic1VCQTdKc014MWl1NmlfMnRqcy1ZSkh3MDRZalRTbjNKQ3UwLTRaZw?oc=5",
@@ -143,7 +158,7 @@
    "mention": "body"
   },
   {
-   "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月11日18:30頃開始予定) #峰島侑也 #小林修平",
+   "title": "【見逃し配信】食料品消費税引き下げ法案｜Govbotの質疑｜脆弱性の届出制度って？｜週刊チームみらいNEWS (2026年12月11日) #峰島侑也 #小林修平",
    "link": "https://www.youtube.com/watch?v=3FQU_iSLwzM",
    "date": "2026-12-11T22:03:44.000Z",
    "type": "official",
