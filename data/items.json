@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-13T11:06:04.255Z",
- "lastAttempt": "2026-12-13T11:06:04.255Z",
+ "updatedAt": "2026-12-13T12:06:16.163Z",
+ "lastAttempt": "2026-12-13T12:06:16.163Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 河合道雄"
+ ],
  "items": [
   {
    "title": "脆弱性の届出制度って？ガボットの質疑も #チームみらい",
@@ -64,6 +66,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-12T14:52:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "ベーシックインカムの可能性は？ #チームみらい #安野貴博",
    "link": "https://www.youtube.com/shorts/by3grIpCIhA",
    "date": "2026-12-12T13:21:33.000Z",
@@ -111,17 +124,6 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-12-11T21:06:10.411Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-12T11:54:45.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
