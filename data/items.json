@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-13T13:54:45.698Z",
- "lastAttempt": "2026-12-13T13:54:45.698Z",
+ "updatedAt": "2026-12-13T14:06:06.680Z",
+ "lastAttempt": "2026-12-13T14:06:06.680Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -27167,6 +27167,17 @@
    "source": "フジテレビ",
    "mediaId": "fuji",
    "firstSeen": "2026-11-18T13:28:18.738Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例 北海道 ブロック",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DWHVuMWtvQ0tKY3IxY2RrS2dnMVFLVEdVejBJYW5RZ09JVm9WdGUxdDVwTllZRmRVR3hlRldxamtWbXVHMG81aUplVGd2R1RmUE5LRTFBcEZuSzZxMS1fYXNnVHQ?oc=5",
+   "date": "2026-02-08T07:40:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-13T14:06:06.680Z",
    "mention": "body"
   },
   {
