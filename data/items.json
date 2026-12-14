@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-14T12:06:07.072Z",
- "lastAttempt": "2026-12-14T12:06:07.072Z",
+ "updatedAt": "2026-12-14T13:06:08.945Z",
+ "lastAttempt": "2026-12-14T13:06:08.945Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "消費税減税法成立、消費税導入以降で初の税率引き下げ…高市首相「新たな挑戦」「必ずや後世代に評価いただける」",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzUU5XNTNnaVJyazFUUWIySl9UUUhmWFdIQzRtR3ZZdHpMbzFlUkM5QlozQk5DZmJDMEJiLU1PaG1lbnc2UTNQVFFrMXRBMGtDQThjQl9BcGI0Wm9tOGp2ckpVRFc0dw?oc=5",
+   "date": "2026-12-14T12:34:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-14T12:06:07.072Z",
+   "mention": "body"
+  },
   {
    "title": "【チームみらい】いい国会って、なんだろう？ 霞ヶ関1,000人超の本音と考える生配信。（2026年12月14日20時～開始予定）#古川あおい",
    "link": "https://www.youtube.com/watch?v=W-qJP6wahZo",
@@ -26,17 +37,6 @@
    "kind": "article",
    "source": "時事通信",
    "mediaId": "jiji",
-   "firstSeen": "2026-12-14T12:06:07.072Z",
-   "mention": "body"
-  },
-  {
-   "title": "消費税減税法成立、消費税導入以降で初の税率引き下げ…高市首相「新たな挑戦」「必ずや後世代に評価いただける」",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzUU5XNTNnaVJyazFUUWIySl9UUUhmWFdIQzRtR3ZZdHpMbzFlUkM5QlozQk5DZmJDMEJiLU1PaG1lbnc2UTNQVFFrMXRBMGtDQThjQl9BcGI0Wm9tOGp2ckpVRFc0dw?oc=5",
-   "date": "2026-12-14T11:24:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "読売新聞",
-   "mediaId": "yomiuri",
    "firstSeen": "2026-12-14T12:06:07.072Z",
    "mention": "body"
   },
@@ -157,7 +157,7 @@
    "mention": "body"
   },
   {
-   "title": "消費税減税法案の成立を受けて ぶら下がり取材全文／党首・安野貴博（2026年12月14日）",
+   "title": "消費税減税法の成立を受けて ぶら下がり取材全文／党首・安野貴博（2026年12月14日）",
    "link": "https://note.com/team_mirai_jp/n/n361fab20296d",
    "date": "2026-12-14T06:51:45.000Z",
    "type": "official",
@@ -166,7 +166,7 @@
    "members": [
     "anno"
    ],
-   "thumb": "https://assets.st-note.com/production/uploads/images/349523620/rectangle_large_type_2_1e5e979995a1f8b3ec9810aea597e70e.jpeg?width=800",
+   "thumb": "https://assets.st-note.com/production/uploads/images/349697381/rectangle_large_type_2_6b6de130723293670a283a1b7f7590f7.jpeg?width=800",
    "description": "2026年12月14日、飲食料品の消費税率を一時的に引き下げる「租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案」が、参議院本会議で可決・成立しました。チームみらい",
    "firstSeen": "2026-12-14T07:06:22.567Z"
   },
