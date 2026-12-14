@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-14T13:06:08.945Z",
- "lastAttempt": "2026-12-14T13:06:08.945Z",
+ "updatedAt": "2026-12-14T14:06:07.055Z",
+ "lastAttempt": "2026-12-14T14:06:07.055Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "消費税減税法の参院採決、無所属６人の賛否割れる…賛成の泉房穂氏「有権者との約束は守りたい」",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wWHdtVG9zQnVLaEtRdEI0bmJiMUI1d3FTMlFsbkhLTnVkTTRkZ2V3QW12QnV3T2dYSERzd3Z5RVpnSE81VzhCNGgyaGdzRWdzQkluM1AtOW5hWWJqd2JYNU5ZdUpidw?oc=5",
+   "date": "2026-12-14T12:57:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-14T10:06:06.663Z",
+   "mention": "body"
+  },
   {
    "title": "消費税減税法成立、消費税導入以降で初の税率引き下げ…高市首相「新たな挑戦」「必ずや後世代に評価いただける」",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzUU5XNTNnaVJyazFUUWIySl9UUUhmWFdIQzRtR3ZZdHpMbzFlUkM5QlozQk5DZmJDMEJiLU1PaG1lbnc2UTNQVFFrMXRBMGtDQThjQl9BcGI0Wm9tOGp2ckpVRFc0dw?oc=5",
@@ -63,7 +74,7 @@
    "mention": "body"
   },
   {
-   "title": "結婚後の苗字、どう決めたと思いますか？ #チームみらい",
+   "title": "結婚後の苗字、じゃんけんで決めました #チームみらい",
    "link": "https://www.youtube.com/shorts/5T28mWeK5iw",
    "date": "2026-12-14T10:26:50.000Z",
    "type": "member",
@@ -113,17 +124,6 @@
    "mention": "body"
   },
   {
-   "title": "消費税減税法の参院採決、無所属６人の賛否割れる…賛成の泉房穂氏「有権者との約束は守りたい」",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wWHdtVG9zQnVLaEtRdEI0bmJiMUI1d3FTMlFsbkhLTnVkTTRkZ2V3QW12QnV3T2dYSERzd3Z5RVpnSE81VzhCNGgyaGdzRWdzQkluM1AtOW5hWWJqd2JYNU5ZdUpidw?oc=5",
-   "date": "2026-12-14T09:47:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "読売新聞",
-   "mediaId": "yomiuri",
-   "firstSeen": "2026-12-14T10:06:06.663Z",
-   "mention": "body"
-  },
-  {
    "title": "【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと",
    "link": "https://note.com/team_mirai_jp/n/n15a343d6bf63",
    "date": "2026-12-14T09:00:00.000Z",
@@ -154,6 +154,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-14T09:06:04.782Z",
+   "mention": "body"
+  },
+  {
+   "title": "無所属議員４人が賛成 消費減税、みらい会派１人も：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBacHBMcmJBd3o4bjZwZFMwNzBqcXhvV3FtVzNBekVGbEIwTWw5clBmY1QxcGNHM1dLOEk1Rmc3cTBzbWVveTBpaUNJekxVeWZHSzRyWE84WnFLTE5ma1VJMEo5OA?oc=5",
+   "date": "2026-12-14T08:02:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-14T14:06:07.055Z",
    "mention": "body"
   },
   {
