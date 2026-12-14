@@ -1,19 +1,34 @@
 {
- "updatedAt": "2026-12-14T06:06:27.777Z",
- "lastAttempt": "2026-12-14T06:06:27.777Z",
+ "updatedAt": "2026-12-14T07:06:22.567Z",
+ "lastAttempt": "2026-12-14T07:06:22.567Z",
  "fetchOk": true,
  "failedSources": [
+  "YouTube 党公式",
+  "YouTube 安野貴博",
   "YouTube 古川あおい",
   "YouTube 小林修平",
   "YouTube 須田英太郎",
   "YouTube 高山聡史",
-  "YouTube 武藤かず子",
-  "ニュース検索 土橋章宏"
+  "YouTube 武藤かず子"
  ],
  "items": [
   {
+   "title": "消費税減税法案の成立を受けて ぶら下がり取材全文／党首・安野貴博（2026年12月14日）",
+   "link": "https://note.com/team_mirai_jp/n/n361fab20296d",
+   "date": "2026-12-14T06:51:45.000Z",
+   "type": "official",
+   "kind": "note",
+   "source": "党公式 note",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/349523620/rectangle_large_type_2_1e5e979995a1f8b3ec9810aea597e70e.jpeg?width=800",
+   "description": "2026年12月14日、飲食料品の消費税率を一時的に引き下げる「租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案」が、参議院本会議で可決・成立しました。チームみらい",
+   "firstSeen": "2026-12-14T07:06:22.567Z"
+  },
+  {
    "title": "消費税減税法が成立 初の引き下げ、来年４月に食品１％―参院４７年ぶり「逆転可決」",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0Nqei1ueURqVndUdGRLWUtPUTNWY1h0NjhxcURtWktERWRHejZ4WWhBVHkyNDhXQjY0alNEc1dfaHNXU3JTLWdEZWxKbXZGX2dRdnprdjlrUjl6YzlVS1JGSzY1MlBhSlowUXM0NW5rTXBIQ2h1ZGdxbjA2VzhkOHJB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NRVVyRWZ1VW1LZXhQak5KWjZCRV9DdDBodXdsZDUxY2ZlcmFoQ1d0ZWhKMFFkaDNwb0V4YjN1N3QyWlo0Ni1TNEZyRFhiTVNJazVXZ2t4NHVfaDBId29Tc3JJZw?oc=5",
    "date": "2026-12-14T05:36:00.000Z",
    "type": "media",
    "kind": "article",
@@ -24,7 +39,7 @@
   },
   {
    "title": "消費減税法が成立：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kY2pUWk5aTHR6X2owTXZ1RVgyYTBZSVR0MEx1QkZ4UHhHR0JFZmZ4NGthM3A4aERqRUI1TW4zUF9NWk5SWFliWkxUWDQ3NGlRdVdhMjJ6WmlyYklmMUVSZVlzOA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZOUE4ZGoxMjluaEpac0FuMUNUUlFiYzBkamQ4ekpOVGNlcGtYNzY1Tm1YTkRxV0JHSHNFNmxzbTRxZWVmVWRCbFFHTFdLZWREV0xJblpQRm1zRDJRRU9qTUVscw?oc=5",
    "date": "2026-12-14T05:13:00.000Z",
    "type": "media",
    "kind": "article",
@@ -3962,12 +3977,12 @@
    "mention": "body"
   },
   {
-   "title": "障害児福祉の所得制限撤廃へ法案提出｜政治資金報告は2年遅れ？｜週刊チームみらいNEWS (2026年12月4日) #高山聡史 #林拓海",
-   "link": "https://www.youtube.com/watch?v=a5eo7duqxjs",
+   "title": "YouTube「週刊チームみらいNEWS」（12月4日）",
+   "link": "https://youtu.be/a5eo7duqxjs",
    "date": "2026-12-04T22:44:07.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "takayama",
     "hayashi"
@@ -5502,12 +5517,12 @@
    "mention": "body"
   },
   {
-   "title": "【チームみらい】47都道府県完走！全国キャラバン2026 振り返り生配信（12月3日19時～）",
-   "link": "https://www.youtube.com/watch?v=bZ7N6SHw_H4",
+   "title": "YouTube 47都道府県完走！全国キャラバン2026 振り返り生配信",
+   "link": "https://youtu.be/bZ7N6SHw_H4",
    "date": "2026-12-03T22:44:17.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "kobayashi",
     "yamada"
@@ -5828,12 +5843,12 @@
    "mention": "body"
   },
   {
-   "title": "【全国キャラバン2026京都編】小学生も挑戦！どんなアプリを作った？AI体験会＆国政報告 #チームみらい",
-   "link": "https://www.youtube.com/watch?v=6e1LnwRTug8",
+   "title": "YouTube【全国キャラバン2026京都編】AI体験会＆国政報告",
+   "link": "https://youtu.be/6e1LnwRTug8",
    "date": "2026-12-03T11:00:06.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "thumb": "https://i3.ytimg.com/vi/6e1LnwRTug8/hqdefault.jpg",
    "description": "チームみらい全国キャラバン2026、9月20日に開催した京都会場の様子をお届けします。 ▷ 国会の今を毎週お届け｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirma",
    "firstSeen": "2026-12-03T11:06:05.693Z"
@@ -7148,12 +7163,12 @@
    "mention": "body"
   },
   {
-   "title": "【チみラジ】#07「ビジネスパーソンが政治家になるってどういうことですか？」ゲスト：野村高文氏【安野貴博×石井玄｜ポッドキャスト】",
-   "link": "https://www.youtube.com/watch?v=t210sOQBKIY",
+   "title": "ポッドキャスト「チみラジ」#07 配信",
+   "link": "https://youtu.be/t210sOQBKIY",
    "date": "2026-12-01T13:00:09.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
