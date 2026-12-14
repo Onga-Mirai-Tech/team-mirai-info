@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-14T04:06:06.513Z",
- "lastAttempt": "2026-12-14T04:06:06.513Z",
+ "updatedAt": "2026-12-14T05:06:10.350Z",
+ "lastAttempt": "2026-12-14T05:06:10.350Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-14T01:34:11.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
   {
    "title": "昨年夏「食料品消費税ゼロ」訴えた議員らは…泉房穂氏は賛成姿勢、減税のカギ握る無所属",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTDdhTHNiR2hWOThrUmZZNk5wcjROSGVHRWpGSkdHT1FPQ0xXOGg0bUE0dmZfTWc0OVBtR1UtYlpzcjNPaHZhSFM3TXZ0RFYzazZ3SWx4WTFaRVRnRHhXYUtBcXM2NzZ0alJmTEU3SmZGMk1MMGxva1lwVmFkYkxKNEJfcTBQSFA3UFdqNA?oc=5",
@@ -16,20 +27,9 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-14T00:36:01.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-13T22:35:55.000Z",
+   "date": "2026-12-13T23:34:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
