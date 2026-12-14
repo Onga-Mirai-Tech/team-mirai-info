@@ -1,31 +1,9 @@
 {
- "updatedAt": "2026-12-14T14:06:07.055Z",
- "lastAttempt": "2026-12-14T14:06:07.055Z",
+ "updatedAt": "2026-12-14T15:06:07.092Z",
+ "lastAttempt": "2026-12-14T15:06:07.092Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
-  {
-   "title": "消費税減税法の参院採決、無所属６人の賛否割れる…賛成の泉房穂氏「有権者との約束は守りたい」",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wWHdtVG9zQnVLaEtRdEI0bmJiMUI1d3FTMlFsbkhLTnVkTTRkZ2V3QW12QnV3T2dYSERzd3Z5RVpnSE81VzhCNGgyaGdzRWdzQkluM1AtOW5hWWJqd2JYNU5ZdUpidw?oc=5",
-   "date": "2026-12-14T12:57:37.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "読売新聞",
-   "mediaId": "yomiuri",
-   "firstSeen": "2026-12-14T10:06:06.663Z",
-   "mention": "body"
-  },
-  {
-   "title": "消費税減税法成立、消費税導入以降で初の税率引き下げ…高市首相「新たな挑戦」「必ずや後世代に評価いただける」",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzUU5XNTNnaVJyazFUUWIySl9UUUhmWFdIQzRtR3ZZdHpMbzFlUkM5QlozQk5DZmJDMEJiLU1PaG1lbnc2UTNQVFFrMXRBMGtDQThjQl9BcGI0Wm9tOGp2ckpVRFc0dw?oc=5",
-   "date": "2026-12-14T12:34:43.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "読売新聞",
-   "mediaId": "yomiuri",
-   "firstSeen": "2026-12-14T12:06:07.072Z",
-   "mention": "body"
-  },
   {
    "title": "【チームみらい】いい国会って、なんだろう？ 霞ヶ関1,000人超の本音と考える生配信。（2026年12月14日20時～開始予定）#古川あおい",
    "link": "https://www.youtube.com/watch?v=W-qJP6wahZo",
@@ -42,12 +20,23 @@
   },
   {
    "title": "野党「逆転可決」を批判 減税効果も疑問視―消費税",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xanA1T2lkVkVjWkc1LWtrVWxvc0F4Tndsb0VqYXRqYlE5YjJjU2hVdGdqUzNXNTVNeHV3OURXdk9QZ2JibEpmSjFubU40bUN1ZUo0VktxQTBBQjlrUkttVXFONA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LRVk2NkphdUV2Vzc0eDZuZmxpY1FCRjV3c3JRTXBnTllWLWdCdUxaejNPWEtuRjhRcElUQUxheWFyWndWVkZuQ2xHVjk1ai1nMkdmb3dFOTNZZzRjQ0U4VHJWSQ?oc=5",
    "date": "2026-12-14T11:35:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "時事通信",
    "mediaId": "jiji",
+   "firstSeen": "2026-12-14T12:06:07.072Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費税減税法成立、消費税導入以降で初の税率引き下げ…高市首相「新たな挑戦」「必ずや後世代に評価いただける」",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzUU5XNTNnaVJyazFUUWIySl9UUUhmWFdIQzRtR3ZZdHpMbzFlUkM5QlozQk5DZmJDMEJiLU1PaG1lbnc2UTNQVFFrMXRBMGtDQThjQl9BcGI0Wm9tOGp2ckpVRFc0dw?oc=5",
+   "date": "2026-12-14T11:24:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
    "firstSeen": "2026-12-14T12:06:07.072Z",
    "mention": "body"
   },
@@ -124,6 +113,17 @@
    "mention": "body"
   },
   {
+   "title": "消費税減税法の参院採決、無所属６人の賛否割れる…賛成の泉房穂氏「有権者との約束は守りたい」",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wWHdtVG9zQnVLaEtRdEI0bmJiMUI1d3FTMlFsbkhLTnVkTTRkZ2V3QW12QnV3T2dYSERzd3Z5RVpnSE81VzhCNGgyaGdzRWdzQkluM1AtOW5hWWJqd2JYNU5ZdUpidw?oc=5",
+   "date": "2026-12-14T09:47:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-14T10:06:06.663Z",
+   "mention": "body"
+  },
+  {
    "title": "【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと",
    "link": "https://note.com/team_mirai_jp/n/n15a343d6bf63",
    "date": "2026-12-14T09:00:00.000Z",
@@ -137,7 +137,7 @@
   {
    "title": "消費税減税関連法 参院本会議で可決・成立",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0MElzVU5ydEc5UUxLX2J0YVI5NU1qMW1kdElrOE9oS1dmc25INllNRzlMNF9PWi1ZbTJ3bHltcmhweU85OUpLT0JrMTJvREo5SzFzSWVBV0p4ZHZQXzRJ?oc=5",
-   "date": "2026-12-14T08:36:57.000Z",
+   "date": "2026-12-14T08:36:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "NHK",
@@ -205,7 +205,7 @@
   },
   {
    "title": "消費減税法が成立：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZOUE4ZGoxMjluaEpac0FuMUNUUlFiYzBkamQ4ekpOVGNlcGtYNzY1Tm1YTkRxV0JHSHNFNmxzbTRxZWVmVWRCbFFHTFdLZWREV0xJblpQRm1zRDJRRU9qTUVscw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kY2pUWk5aTHR6X2owTXZ1RVgyYTBZSVR0MEx1QkZ4UHhHR0JFZmZ4NGthM3A4aERqRUI1TW4zUF9NWk5SWFliWkxUWDQ3NGlRdVdhMjJ6WmlyYklmMUVSZVlzOA?oc=5",
    "date": "2026-12-14T05:13:00.000Z",
    "type": "media",
    "kind": "article",
