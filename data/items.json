@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-14T19:06:08.593Z",
- "lastAttempt": "2026-12-14T19:06:08.593Z",
+ "updatedAt": "2026-12-14T20:06:07.527Z",
+ "lastAttempt": "2026-12-14T20:06:07.527Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -49,6 +49,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-14T12:06:07.072Z",
+   "mention": "body"
+  },
+  {
+   "title": "野党「逆転可決」を批判 減税効果も疑問視―消費税：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xanA1T2lkVkVjWkc1LWtrVWxvc0F4Tndsb0VqYXRqYlE5YjJjU2hVdGdqUzNXNTVNeHV3OURXdk9QZ2JibEpmSjFubU40bUN1ZUo0VktxQTBBQjlrUkttVXFONA?oc=5",
+   "date": "2026-12-14T11:35:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-14T20:06:07.527Z",
    "mention": "body"
   },
   {
@@ -216,7 +227,7 @@
   },
   {
    "title": "消費減税法が成立：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZOUE4ZGoxMjluaEpac0FuMUNUUlFiYzBkamQ4ekpOVGNlcGtYNzY1Tm1YTkRxV0JHSHNFNmxzbTRxZWVmVWRCbFFHTFdLZWREV0xJblpQRm1zRDJRRU9qTUVscw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kY2pUWk5aTHR6X2owTXZ1RVgyYTBZSVR0MEx1QkZ4UHhHR0JFZmZ4NGthM3A4aERqRUI1TW4zUF9NWk5SWFliWkxUWDQ3NGlRdVdhMjJ6WmlyYklmMUVSZVlzOA?oc=5",
    "date": "2026-12-14T05:13:00.000Z",
    "type": "media",
    "kind": "article",
