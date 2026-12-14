@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-14T21:06:10.895Z",
- "lastAttempt": "2026-12-14T21:06:10.895Z",
+ "updatedAt": "2026-12-14T22:06:05.433Z",
+ "lastAttempt": "2026-12-14T22:06:05.433Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-14T18:12:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
   {
    "title": "消費減税法成立 来年4月、飲食料品1％ 勤労者6割に給付",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BMGJCbkdHYjBUYk1zOVdyVlhfQUNiNXhwclF5QVk3NFd1bG1faEFlNHJGZm5WMzJUZGdGVlQ3SmpwWmg2X0ZvXzAyb3ViZUpVcE0yVUdCZnBxV2gwbk1WT0JIVW5GOGdF?oc=5",
@@ -13,17 +24,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-14T18:06:09.345Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-14T15:16:34.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -227,7 +227,7 @@
   },
   {
    "title": "消費減税法が成立：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kY2pUWk5aTHR6X2owTXZ1RVgyYTBZSVR0MEx1QkZ4UHhHR0JFZmZ4NGthM3A4aERqRUI1TW4zUF9NWk5SWFliWkxUWDQ3NGlRdVdhMjJ6WmlyYklmMUVSZVlzOA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZOUE4ZGoxMjluaEpac0FuMUNUUlFiYzBkamQ4ekpOVGNlcGtYNzY1Tm1YTkRxV0JHSHNFNmxzbTRxZWVmVWRCbFFHTFdLZWREV0xJblpQRm1zRDJRRU9qTUVscw?oc=5",
    "date": "2026-12-14T05:13:00.000Z",
    "type": "media",
    "kind": "article",
