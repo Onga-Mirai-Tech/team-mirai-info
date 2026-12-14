@@ -1,9 +1,70 @@
 {
- "updatedAt": "2026-12-14T10:06:06.663Z",
- "lastAttempt": "2026-12-14T10:06:06.663Z",
+ "updatedAt": "2026-12-14T11:06:14.638Z",
+ "lastAttempt": "2026-12-14T11:06:14.638Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "消費減税法成立 1989年導入以降初の減税へ、財源は明示せず",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42ZXVjRzZ5M2Nva0l2Tnd1OHN4SzlhbTZ4anNiNkJabHYtcWthbkUyMkIxV0F6R0ZYZWgtY0JMamZMczNTeENHZmVyei01MHZOdDlfa1B3TlAzSVI2SG5VLWxzd1NHVlFm?oc=5",
+   "date": "2026-12-14T10:52:09.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-14T11:06:14.638Z",
+   "mention": "body"
+  },
+  {
+   "title": "「委員会軽視」「財源の懸念払拭できていない」消費税減税法の成立に野党各党が反発",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93OTNra3oyM1hwczZFUXlQVlFOcURVR3MxekFON0xvU25WOWpPN1l2NWZ2VUtfV2twYk9zYzJPVHlHeWdnam5ibmxDX0Z0MnJKRENjTjczSVJpMUZzYmVsanN2N29ud29tRTVvRUVTRmtxX1ZO?oc=5",
+   "date": "2026-12-14T10:36:25.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-14T11:06:14.638Z",
+   "mention": "body"
+  },
+  {
+   "title": "結婚後の苗字、どう決めたと思いますか？ #チームみらい",
+   "link": "https://www.youtube.com/shorts/5T28mWeK5iw",
+   "date": "2026-12-14T10:26:50.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "須田英太郎 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/5T28mWeK5iw/hqdefault.jpg",
+   "description": "結婚後の苗字、どう決めたと思いますか？ . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フ",
+   "firstSeen": "2026-12-14T11:06:14.638Z"
+  },
+  {
+   "title": "【峰島編】耳だけでゆるっとわかる!?デジタル民主主義解説してみた #チームみらい #峰島侑也",
+   "link": "https://www.youtube.com/watch?v=PwYW-8X_qok",
+   "date": "2026-12-14T10:20:35.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "mineshima"
+   ],
+   "thumb": "https://i1.ytimg.com/vi/PwYW-8X_qok/hqdefault.jpg",
+   "description": "「デジタル民主主義 解説してみた選手権」エントリーNo.1：衆議院議員 峰島侑也 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confir",
+   "firstSeen": "2026-12-14T11:06:14.638Z"
+  },
+  {
+   "title": "食料品の消費税1％へ “減税”法案が成立 47年ぶり“逆転可決” なぜ？委員会中心主義も「本会議」で可決【Nスタ解説】",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lRGZJWENBYzktd2taSTAwMVhhREg3cXlKYU8zUFo2SjRoNnhzbERib1J5UjhScmdHU05CNjUtYXc4TllFRU54b1NmRzRCSDFVdUJudUZfME1qaFY0eFBuN3pZaEk?oc=5",
+   "date": "2026-12-14T10:03:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-14T11:06:14.638Z",
+   "mention": "body"
+  },
   {
    "title": "各党支持率「自民党」34.9％「支持なし」39.8％ NHK世論調査",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Qd09HTGJUbjlnc0xDWGRaZmJCcUtsUU14SU1LSUkwNW9XTjBfUnRJN0NEemh6ZVNWd2lHMlJiZW9ybDhaVjQzSHJ0cVc2NEtIelY3YVh2Rmc3Y3g0M193?oc=5",
@@ -97,7 +158,7 @@
   },
   {
    "title": "消費減税法が成立：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kY2pUWk5aTHR6X2owTXZ1RVgyYTBZSVR0MEx1QkZ4UHhHR0JFZmZ4NGthM3A4aERqRUI1TW4zUF9NWk5SWFliWkxUWDQ3NGlRdVdhMjJ6WmlyYklmMUVSZVlzOA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZOUE4ZGoxMjluaEpac0FuMUNUUlFiYzBkamQ4ekpOVGNlcGtYNzY1Tm1YTkRxV0JHSHNFNmxzbTRxZWVmVWRCbFFHTFdLZWREV0xJblpQRm1zRDJRRU9qTUVscw?oc=5",
    "date": "2026-12-14T05:13:00.000Z",
    "type": "media",
    "kind": "article",
@@ -5915,12 +5976,12 @@
    "mention": "body"
   },
   {
-   "title": "【全国キャラバン2026京都編】小学生も挑戦！どんなアプリを作った？AI体験会＆国政報告 #チームみらい",
-   "link": "https://www.youtube.com/watch?v=6e1LnwRTug8",
+   "title": "YouTube【全国キャラバン2026京都編】AI体験会＆国政報告",
+   "link": "https://youtu.be/6e1LnwRTug8",
    "date": "2026-12-03T11:00:06.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "thumb": "https://i3.ytimg.com/vi/6e1LnwRTug8/hqdefault.jpg",
    "description": "チームみらい全国キャラバン2026、9月20日に開催した京都会場の様子をお届けします。 ▷ 国会の今を毎週お届け｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirma",
    "firstSeen": "2026-12-03T11:06:05.693Z"
