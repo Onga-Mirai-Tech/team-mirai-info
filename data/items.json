@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-14T09:06:04.782Z",
- "lastAttempt": "2026-12-14T09:06:04.782Z",
+ "updatedAt": "2026-12-14T10:06:06.663Z",
+ "lastAttempt": "2026-12-14T10:06:06.663Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "各党支持率「自民党」34.9％「支持なし」39.8％ NHK世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Qd09HTGJUbjlnc0xDWGRaZmJCcUtsUU14SU1LSUkwNW9XTjBfUnRJN0NEemh6ZVNWd2lHMlJiZW9ybDhaVjQzSHJ0cVc2NEtIelY3YVh2Rmc3Y3g0M193?oc=5",
+   "date": "2026-12-14T10:02:12.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-14T10:06:06.663Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費税減税法の参院採決、無所属６人の賛否割れる…賛成の泉房穂氏「有権者との約束は守りたい」",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wWHdtVG9zQnVLaEtRdEI0bmJiMUI1d3FTMlFsbkhLTnVkTTRkZ2V3QW12QnV3T2dYSERzd3Z5RVpnSE81VzhCNGgyaGdzRWdzQkluM1AtOW5hWWJqd2JYNU5ZdUpidw?oc=5",
+   "date": "2026-12-14T09:47:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-14T10:06:06.663Z",
+   "mention": "body"
+  },
   {
    "title": "【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと",
    "link": "https://note.com/team_mirai_jp/n/n15a343d6bf63",
@@ -63,6 +85,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-14T05:26:56.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "消費減税法が成立：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kY2pUWk5aTHR6X2owTXZ1RVgyYTBZSVR0MEx1QkZ4UHhHR0JFZmZ4NGthM3A4aERqRUI1TW4zUF9NWk5SWFliWkxUWDQ3NGlRdVdhMjJ6WmlyYklmMUVSZVlzOA?oc=5",
    "date": "2026-12-14T05:13:00.000Z",
@@ -74,14 +107,14 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-14T04:28:49.000Z",
+   "title": "【詳しく】消費税減税関連法 参議院本会議で可決・成立",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSbGhfY2hxalNvQTBOYV9VbzFQLUdxVUN5NVh6YTEzbEFRMS1RTVFpX2ItdUhWQlVSYnRRakZaSEtJOEN0NmtoNEE5RFduVmZiekpCNWtNXzY1VHJFUW1j?oc=5",
+   "date": "2026-12-14T02:54:36.000Z",
    "type": "media",
    "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-14T10:06:06.663Z",
    "mention": "body"
   },
   {
