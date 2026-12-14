@@ -1,13 +1,41 @@
 {
- "updatedAt": "2026-12-14T05:06:10.350Z",
- "lastAttempt": "2026-12-14T05:06:10.350Z",
+ "updatedAt": "2026-12-14T05:55:44.497Z",
+ "lastAttempt": "2026-12-14T05:55:44.497Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 安野貴博",
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史"
+ ],
  "items": [
+  {
+   "title": "消費税減税法が成立 初の引き下げ、来年４月に食品１％―参院４７年ぶり「逆転可決」",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0Nqei1ueURqVndUdGRLWUtPUTNWY1h0NjhxcURtWktERWRHejZ4WWhBVHkyNDhXQjY0alNEc1dfaHNXU3JTLWdEZWxKbXZGX2dRdnprdjlrUjl6YzlVS1JGSzY1MlBhSlowUXM0NW5rTXBIQ2h1ZGdxbjA2VzhkOHJB?oc=5",
+   "date": "2026-12-14T05:36:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-14T05:55:44.497Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費減税法が成立：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kY2pUWk5aTHR6X2owTXZ1RVgyYTBZSVR0MEx1QkZ4UHhHR0JFZmZ4NGthM3A4aERqRUI1TW4zUF9NWk5SWFliWkxUWDQ3NGlRdVdhMjJ6WmlyYklmMUVSZVlzOA?oc=5",
+   "date": "2026-12-14T05:13:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-14T05:55:44.497Z",
+   "mention": "body"
+  },
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-14T01:34:11.000Z",
+   "date": "2026-12-14T02:32:19.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -24,6 +52,17 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-14T01:06:04.798Z",
+   "mention": "body"
+  },
+  {
+   "title": "25年夏「食料品消費税ゼロ」訴えた議員らは…泉房穂氏は賛成姿勢、減税のカギ握る無所属",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTDdhTHNiR2hWOThrUmZZNk5wcjROSGVHRWpGSkdHT1FPQ0xXOGg0bUE0dmZfTWc0OVBtR1UtYlpzcjNPaHZhSFM3TXZ0RFYzazZ3SWx4WTFaRVRnRHhXYUtBcXM2NzZ0alJmTEU3SmZGMk1MMGxva1lwVmFkYkxKNEJfcTBQSFA3UFdqNA?oc=5",
+   "date": "2026-12-14T00:53:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-14T05:55:44.497Z",
    "mention": "body"
   },
   {
