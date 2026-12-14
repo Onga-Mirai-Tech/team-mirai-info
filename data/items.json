@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-14T17:06:23.798Z",
- "lastAttempt": "2026-12-14T17:06:23.798Z",
+ "updatedAt": "2026-12-14T18:06:09.345Z",
+ "lastAttempt": "2026-12-14T18:06:09.345Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "消費減税法成立 来年4月、飲食料品1％ 勤労者6割に給付",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BMGJCbkdHYjBUYk1zOVdyVlhfQUNiNXhwclF5QVk3NFd1bG1faEFlNHJGZm5WMzJUZGdGVlQ3SmpwWmg2X0ZvXzAyb3ViZUpVcE0yVUdCZnBxV2gwbk1WT0JIVW5GOGdF?oc=5",
+   "date": "2026-12-14T17:03:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-14T18:06:09.345Z",
+   "mention": "body"
+  },
   {
    "title": "【チームみらい】いい国会って、なんだろう？ 霞ヶ関1,000人超の本音と考える生配信。（2026年12月14日20時～開始予定）#古川あおい",
    "link": "https://www.youtube.com/watch?v=W-qJP6wahZo",
