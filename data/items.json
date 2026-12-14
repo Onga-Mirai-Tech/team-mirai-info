@@ -1,16 +1,8 @@
 {
- "updatedAt": "2026-12-14T07:06:22.567Z",
- "lastAttempt": "2026-12-14T07:06:22.567Z",
+ "updatedAt": "2026-12-14T08:06:07.924Z",
+ "lastAttempt": "2026-12-14T08:06:07.924Z",
  "fetchOk": true,
- "failedSources": [
-  "YouTube 党公式",
-  "YouTube 安野貴博",
-  "YouTube 古川あおい",
-  "YouTube 小林修平",
-  "YouTube 須田英太郎",
-  "YouTube 高山聡史",
-  "YouTube 武藤かず子"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "消費税減税法案の成立を受けて ぶら下がり取材全文／党首・安野貴博（2026年12月14日）",
@@ -28,7 +20,7 @@
   },
   {
    "title": "消費税減税法が成立 初の引き下げ、来年４月に食品１％―参院４７年ぶり「逆転可決」",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NRVVyRWZ1VW1LZXhQak5KWjZCRV9DdDBodXdsZDUxY2ZlcmFoQ1d0ZWhKMFFkaDNwb0V4YjN1N3QyWlo0Ni1TNEZyRFhiTVNJazVXZ2t4NHVfaDBId29Tc3JJZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSnlndDRRSzYtcTBKZVdUeVpTWE5NV25Qa09MajhsUjJHM1NPenQ5Y2JMY19qaTA3V015Z0lmY1RSLTE2eTlCOTlqcENQVU5wV1ZLbEllbWsxTEJhRVdNV1ZtZGxHUXB4ZDRuZG5JSmxZWEZSN1BZV0FEOHV5Z19mUGdR?oc=5",
    "date": "2026-12-14T05:36:00.000Z",
    "type": "media",
    "kind": "article",
@@ -39,7 +31,7 @@
   },
   {
    "title": "消費減税法が成立：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZOUE4ZGoxMjluaEpac0FuMUNUUlFiYzBkamQ4ekpOVGNlcGtYNzY1Tm1YTkRxV0JHSHNFNmxzbTRxZWVmVWRCbFFHTFdLZWREV0xJblpQRm1zRDJRRU9qTUVscw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kY2pUWk5aTHR6X2owTXZ1RVgyYTBZSVR0MEx1QkZ4UHhHR0JFZmZ4NGthM3A4aERqRUI1TW4zUF9NWk5SWFliWkxUWDQ3NGlRdVdhMjJ6WmlyYklmMUVSZVlzOA?oc=5",
    "date": "2026-12-14T05:13:00.000Z",
    "type": "media",
    "kind": "article",
@@ -51,12 +43,23 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-14T02:32:19.000Z",
+   "date": "2026-12-14T04:28:49.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-14T02:28:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -79,17 +82,6 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-14T05:55:44.497Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-13T23:34:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -189,6 +181,20 @@
    "mediaId": "tvtokyo",
    "firstSeen": "2026-12-11T21:06:10.411Z",
    "mention": "body"
+  },
+  {
+   "title": "【チームみらい】いい国会って、なんだろう？ 霞ヶ関1,000人超の本音と考える生配信。（2026年12月14日20時～開始予定）#古川あおい",
+   "link": "https://www.youtube.com/watch?v=W-qJP6wahZo",
+   "date": "2026-12-12T11:47:45.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "furukawa"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/W-qJP6wahZo/hqdefault.jpg",
+   "description": "▼出演者▼ 「チームみらい」 ● 古川あおい（幹事長・衆議院議員） X：https://twitter.com/AoiFurukawa Instagram：https://www.instagram.com/aoi.furukawa You",
+   "firstSeen": "2026-12-14T08:06:07.924Z"
   },
   {
    "title": "消費減税法案の行方は 攻防大詰め あす会期末",
@@ -3977,12 +3983,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube「週刊チームみらいNEWS」（12月4日）",
-   "link": "https://youtu.be/a5eo7duqxjs",
+   "title": "障害児福祉の所得制限撤廃へ法案提出｜政治資金報告は2年遅れ？｜週刊チームみらいNEWS (2026年12月4日) #高山聡史 #林拓海",
+   "link": "https://www.youtube.com/watch?v=a5eo7duqxjs",
    "date": "2026-12-04T22:44:07.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "takayama",
     "hayashi"
@@ -5517,12 +5523,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube 47都道府県完走！全国キャラバン2026 振り返り生配信",
-   "link": "https://youtu.be/bZ7N6SHw_H4",
+   "title": "【チームみらい】47都道府県完走！全国キャラバン2026 振り返り生配信（12月3日19時～）",
+   "link": "https://www.youtube.com/watch?v=bZ7N6SHw_H4",
    "date": "2026-12-03T22:44:17.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "kobayashi",
     "yamada"
@@ -5843,12 +5849,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube【全国キャラバン2026京都編】AI体験会＆国政報告",
-   "link": "https://youtu.be/6e1LnwRTug8",
+   "title": "【全国キャラバン2026京都編】小学生も挑戦！どんなアプリを作った？AI体験会＆国政報告 #チームみらい",
+   "link": "https://www.youtube.com/watch?v=6e1LnwRTug8",
    "date": "2026-12-03T11:00:06.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "thumb": "https://i3.ytimg.com/vi/6e1LnwRTug8/hqdefault.jpg",
    "description": "チームみらい全国キャラバン2026、9月20日に開催した京都会場の様子をお届けします。 ▷ 国会の今を毎週お届け｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirma",
    "firstSeen": "2026-12-03T11:06:05.693Z"
