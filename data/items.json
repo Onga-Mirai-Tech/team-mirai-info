@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-15T10:06:05.945Z",
- "lastAttempt": "2026-12-15T10:06:05.945Z",
+ "updatedAt": "2026-12-15T11:06:09.611Z",
+ "lastAttempt": "2026-12-15T11:06:09.611Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -16,6 +16,17 @@
    "firstSeen": "2026-12-15T10:06:05.945Z"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-15T05:07:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "日本の世論2026 主な質問と回答",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwWElqLWFIaEJLVXJxWWo1U0FId3ZJZnhZbm1JYXBpZUdFc1ctcjJqa19QckRvYWxIYnJzV3VoQm1BNGs2NGxoLURubENpc1pnM25HLXBvZGo1cFVWV0t2UTR4dTA2VjZ2?oc=5",
    "date": "2026-12-15T01:00:00.000Z",
@@ -24,17 +35,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-15T02:06:09.336Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-14T19:11:53.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
