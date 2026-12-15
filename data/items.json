@@ -1,13 +1,11 @@
 {
- "updatedAt": "2026-12-15T06:06:22.707Z",
- "lastAttempt": "2026-12-15T06:06:22.707Z",
+ "updatedAt": "2026-12-15T07:06:25.985Z",
+ "lastAttempt": "2026-12-15T07:06:25.985Z",
  "fetchOk": true,
  "failedSources": [
-  "YouTube 党公式",
   "YouTube 安野貴博",
-  "YouTube 古川あおい",
   "YouTube 小林修平",
-  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
   "YouTube 武藤かず子"
  ],
  "items": [
@@ -4183,12 +4181,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube「週刊チームみらいNEWS」（12月4日）",
-   "link": "https://youtu.be/a5eo7duqxjs",
+   "title": "障害児福祉の所得制限撤廃へ法案提出｜政治資金報告は2年遅れ？｜週刊チームみらいNEWS (2026年12月4日) #高山聡史 #林拓海",
+   "link": "https://www.youtube.com/watch?v=a5eo7duqxjs",
    "date": "2026-12-04T22:44:07.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "takayama",
     "hayashi"
@@ -5723,12 +5721,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube 47都道府県完走！全国キャラバン2026 振り返り生配信",
-   "link": "https://youtu.be/bZ7N6SHw_H4",
+   "title": "【チームみらい】47都道府県完走！全国キャラバン2026 振り返り生配信（12月3日19時～）",
+   "link": "https://www.youtube.com/watch?v=bZ7N6SHw_H4",
    "date": "2026-12-03T22:44:17.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "kobayashi",
     "yamada"
