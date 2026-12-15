@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-15T09:06:05.504Z",
- "lastAttempt": "2026-12-15T09:06:05.504Z",
+ "updatedAt": "2026-12-15T10:06:05.945Z",
+ "lastAttempt": "2026-12-15T10:06:05.945Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【平編】ある時/ない時でわかる!?デジタル民主主義解説してみた #チームみらい #平りさこ",
+   "link": "https://www.youtube.com/shorts/bGw0Is1Lc4c",
+   "date": "2026-12-15T09:00:06.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "thumb": "https://i3.ytimg.com/vi/bGw0Is1Lc4c/hqdefault.jpg",
+   "description": "「デジタル民主主義 解説してみた選手権」エントリーNo.2：広報本部 平りさこ チームみらいが推進する新しい政治参加のカタチ「デジタル民主主義」。この仕組みや可能性をわかりやすくお伝えしたい！ そんな思いから、メンバーそれぞれが解説を考えた",
+   "firstSeen": "2026-12-15T10:06:05.945Z"
+  },
   {
    "title": "日本の世論2026 主な質問と回答",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwWElqLWFIaEJLVXJxWWo1U0FId3ZJZnhZbm1JYXBpZUdFc1ctcjJqa19QckRvYWxIYnJzV3VoQm1BNGs2NGxoLURubENpc1pnM25HLXBvZGo1cFVWV0t2UTR4dTA2VjZ2?oc=5",
@@ -5716,12 +5727,12 @@
    "mention": "body"
   },
   {
-   "title": "【チームみらい】47都道府県完走！全国キャラバン2026 振り返り生配信（12月3日19時～）",
-   "link": "https://www.youtube.com/watch?v=bZ7N6SHw_H4",
+   "title": "YouTube 47都道府県完走！全国キャラバン2026 振り返り生配信",
+   "link": "https://youtu.be/bZ7N6SHw_H4",
    "date": "2026-12-03T22:44:17.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "kobayashi",
     "yamada"
