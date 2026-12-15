@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-14T23:06:14.253Z",
- "lastAttempt": "2026-12-14T23:06:14.253Z",
+ "updatedAt": "2026-12-15T00:06:09.624Z",
+ "lastAttempt": "2026-12-15T00:06:09.624Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 武藤かず子"
+ ],
  "items": [
   {
    "title": "進化するAI 可能性とリスクは…",
@@ -18,7 +20,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-14T18:12:54.000Z",
+   "date": "2026-12-14T19:11:13.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
