@@ -1,27 +1,9 @@
 {
- "updatedAt": "2026-12-16T07:06:24.739Z",
- "lastAttempt": "2026-12-16T07:06:24.739Z",
+ "updatedAt": "2026-12-16T08:06:04.036Z",
+ "lastAttempt": "2026-12-16T08:06:04.036Z",
  "fetchOk": true,
- "failedSources": [
-  "YouTube 党公式",
-  "YouTube 古川あおい",
-  "YouTube 小林修平",
-  "YouTube 須田英太郎",
-  "YouTube 高山聡史",
-  "YouTube 武藤かず子"
- ],
+ "failedSources": [],
  "items": [
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-16T01:29:48.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
   {
    "title": "チームみらいにおける地域活動についての考え方",
    "link": "https://note.com/team_mirai_jp/n/nd797867f5bd4",
@@ -36,7 +18,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-15T14:51:03.000Z",
+   "date": "2026-12-15T16:48:34.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -81,6 +63,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-15T12:06:17.289Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-15T09:28:35.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -4255,12 +4248,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube「週刊チームみらいNEWS」（12月4日）",
-   "link": "https://youtu.be/a5eo7duqxjs",
+   "title": "障害児福祉の所得制限撤廃へ法案提出｜政治資金報告は2年遅れ？｜週刊チームみらいNEWS (2026年12月4日) #高山聡史 #林拓海",
+   "link": "https://www.youtube.com/watch?v=a5eo7duqxjs",
    "date": "2026-12-04T22:44:07.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "takayama",
     "hayashi"
