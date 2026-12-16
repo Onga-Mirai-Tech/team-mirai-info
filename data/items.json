@@ -1,8 +1,15 @@
 {
- "updatedAt": "2026-12-16T06:06:13.497Z",
- "lastAttempt": "2026-12-16T06:06:13.497Z",
+ "updatedAt": "2026-12-16T07:06:24.739Z",
+ "lastAttempt": "2026-12-16T07:06:24.739Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 党公式",
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
+ ],
  "items": [
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
@@ -4248,12 +4255,12 @@
    "mention": "body"
   },
   {
-   "title": "障害児福祉の所得制限撤廃へ法案提出｜政治資金報告は2年遅れ？｜週刊チームみらいNEWS (2026年12月4日) #高山聡史 #林拓海",
-   "link": "https://www.youtube.com/watch?v=a5eo7duqxjs",
+   "title": "YouTube「週刊チームみらいNEWS」（12月4日）",
+   "link": "https://youtu.be/a5eo7duqxjs",
    "date": "2026-12-04T22:44:07.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "takayama",
     "hayashi"
