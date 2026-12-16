@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-16T20:07:39.778Z",
- "lastAttempt": "2026-12-16T20:07:39.778Z",
+ "updatedAt": "2026-12-16T21:06:35.964Z",
+ "lastAttempt": "2026-12-16T21:06:35.964Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "発表！２０２６年読者が選んだ日本１０大ニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NUldnRVFQMTNoc2sxRHR5MHZfU3VsQU1wdEdRQmRFb0RtWkZacFdOYjN0eDdUTzdYOEdYbnBpcjN3SkVySG1TTWh0Z2dQUF9KYnRWVWFuekI4R1NwSV9KbjQxZVc3dXd4QzUzNlZ0WmV1dw?oc=5",
+   "date": "2026-12-16T20:20:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-16T21:06:35.964Z",
+   "mention": "body"
+  },
   {
    "title": "【チームみらい】定例会見（2026年12月18日）開始予定13:00〜 #古川あおい",
    "link": "https://www.youtube.com/watch?v=k3IvY_oNXBM",
