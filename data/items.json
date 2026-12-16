@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-16T13:06:04.737Z",
- "lastAttempt": "2026-12-16T13:06:04.737Z",
+ "updatedAt": "2026-12-16T14:06:38.990Z",
+ "lastAttempt": "2026-12-16T14:06:38.990Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【チームみらい】定例会見（2026年12月18日）開始予定13:00〜 #古川あおい",
+   "link": "https://www.youtube.com/watch?v=k3IvY_oNXBM",
+   "date": "2026-12-16T13:40:09.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "furukawa"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/k3IvY_oNXBM/hqdefault.jpg",
+   "description": "【チームみらい】幹事長 古川あおいによる記者会見となります。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ▼",
+   "firstSeen": "2026-12-16T14:06:38.990Z"
+  },
   {
    "title": "【佐藤編】カレーとラーメンでわかる!?デジタル民主主義解説してみた #チームみらい 古川あおい秘書 #佐藤寛也",
    "link": "https://www.youtube.com/watch?v=BWVcsPrjABY",
@@ -19,17 +33,6 @@
    "firstSeen": "2026-12-16T10:06:08.974Z"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-16T07:45:28.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "チームみらいにおける地域活動についての考え方",
    "link": "https://note.com/team_mirai_jp/n/nd797867f5bd4",
    "date": "2026-12-16T01:00:00.000Z",
@@ -39,6 +42,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/350412244/rectangle_large_type_2_0289a8b652b4062139795d8d2a6e2579.jpeg?width=800",
    "description": "2026年、チームみらいは全国キャラバンなどさまざまな活動を通じて、各地の皆さまとお会いすることができました。 こうした機会は、結党当初から地域での活動を支えてくださった皆さまのおかげで実現しました。心から感謝申し上げます。 続きをみる",
    "firstSeen": "2026-12-16T01:06:05.793Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-15T21:46:17.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
