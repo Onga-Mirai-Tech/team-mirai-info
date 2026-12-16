@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-16T18:06:15.326Z",
- "lastAttempt": "2026-12-16T18:06:15.326Z",
+ "updatedAt": "2026-12-16T19:06:11.345Z",
+ "lastAttempt": "2026-12-16T19:06:11.345Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 須田英太郎"
+ ],
  "items": [
   {
    "title": "【チームみらい】定例会見（2026年12月18日）開始予定13:00〜 #古川あおい",
