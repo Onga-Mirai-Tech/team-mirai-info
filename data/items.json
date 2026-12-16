@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-16T21:24:38.419Z",
- "lastAttempt": "2026-12-16T21:24:38.419Z",
+ "updatedAt": "2026-12-16T22:06:09.251Z",
+ "lastAttempt": "2026-12-16T22:06:09.251Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 小林修平"
+ ],
  "items": [
   {
    "title": "発表！２０２６年読者が選んだ日本１０大ニュース",
@@ -46,7 +48,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-16T06:35:56.000Z",
+   "date": "2026-12-16T08:32:22.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
