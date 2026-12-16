@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-16T14:06:38.990Z",
- "lastAttempt": "2026-12-16T14:06:38.990Z",
+ "updatedAt": "2026-12-16T15:06:25.641Z",
+ "lastAttempt": "2026-12-16T15:06:25.641Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 須田英太郎"
+ ],
  "items": [
   {
    "title": "【チームみらい】定例会見（2026年12月18日）開始予定13:00〜 #古川あおい",
@@ -46,7 +48,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-15T21:46:17.000Z",
+   "date": "2026-12-15T23:44:02.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
