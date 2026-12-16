@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-16T15:06:25.641Z",
- "lastAttempt": "2026-12-16T15:06:25.641Z",
+ "updatedAt": "2026-12-16T16:06:07.056Z",
+ "lastAttempt": "2026-12-16T16:06:07.056Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 須田英太郎"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "【チームみらい】定例会見（2026年12月18日）開始予定13:00〜 #古川あおい",
@@ -35,6 +33,17 @@
    "firstSeen": "2026-12-16T10:06:08.974Z"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-16T01:42:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "チームみらいにおける地域活動についての考え方",
    "link": "https://note.com/team_mirai_jp/n/nd797867f5bd4",
    "date": "2026-12-16T01:00:00.000Z",
@@ -46,20 +55,9 @@
    "firstSeen": "2026-12-16T01:06:05.793Z"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-15T23:44:02.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-15T16:24:33.000Z",
+   "date": "2026-12-15T20:22:42.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -325,6 +323,17 @@
    "mention": "body"
   },
   {
+   "title": "消費税減税法が成立 初の引き下げ、来年４月に食品１％―参院４７年ぶり「逆転可決」",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NRVVyRWZ1VW1LZXhQak5KWjZCRV9DdDBodXdsZDUxY2ZlcmFoQ1d0ZWhKMFFkaDNwb0V4YjN1N3QyWlo0Ni1TNEZyRFhiTVNJazVXZ2t4NHVfaDBId29Tc3JJZw?oc=5",
+   "date": "2026-12-14T07:36:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-14T05:55:44.497Z",
+   "mention": "body"
+  },
+  {
    "title": "消費税減税法の成立を受けて ぶら下がり取材全文／党首・安野貴博（2026年12月14日）",
    "link": "https://note.com/team_mirai_jp/n/n361fab20296d",
    "date": "2026-12-14T06:51:45.000Z",
@@ -337,17 +346,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/349697381/rectangle_large_type_2_6b6de130723293670a283a1b7f7590f7.jpeg?width=800",
    "description": "2026年12月14日、飲食料品の消費税率を一時的に引き下げる「租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案」が、参議院本会議で可決・成立しました。チームみらい",
    "firstSeen": "2026-12-14T07:06:22.567Z"
-  },
-  {
-   "title": "消費税減税法が成立 初の引き下げ、来年４月に食品１％―参院４７年ぶり「逆転可決」",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSnlndDRRSzYtcTBKZVdUeVpTWE5NV25Qa09MajhsUjJHM1NPenQ5Y2JMY19qaTA3V015Z0lmY1RSLTE2eTlCOTlqcENQVU5wV1ZLbEllbWsxTEJhRVdNV1ZtZGxHUXB4ZDRuZG5JSmxZWEZSN1BZV0FEOHV5Z19mUGdR?oc=5",
-   "date": "2026-12-14T05:36:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "時事通信",
-   "mediaId": "jiji",
-   "firstSeen": "2026-12-14T05:55:44.497Z",
-   "mention": "body"
   },
   {
    "title": "消費減税法が成立：時事ドットコム",
@@ -531,7 +529,7 @@
   },
   {
    "title": "高市首相の悲願の減税法案、特別委否決 自民も「いまだかつてない」",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzNlWXVlaXZfbUtHa3c1Unl6RlNDbkZqYnk4VHhScmZ3YlBoblRHR09VWVRRR1owcTFlLUYyYUh4Z2IxT2pmZ2JQNC1ydzFGaVBQNWgwRml4SmRGbWdrRFdWYW1HUFZnNjBTVnVacll5ZnktOXQwaXpPbUxNbkllcW15SkNOOE0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zaDZCS1ZudGZDZ2F1VnZSNE1tS1ExZkRoU2lQZzh4UFppcGJrMVhPbWF4V3ZRYjJDZWVfZVA0amZzSy14TDAtVElUbDdfVlNLaG8wRE1WWWpjOHA2LVNOTFNCQnNUZU0?oc=5",
    "date": "2026-12-11T20:00:00.000Z",
    "type": "media",
    "kind": "article",
