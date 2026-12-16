@@ -1,11 +1,37 @@
 {
- "updatedAt": "2026-12-16T22:06:09.251Z",
- "lastAttempt": "2026-12-16T22:06:09.251Z",
+ "updatedAt": "2026-12-16T23:06:12.628Z",
+ "lastAttempt": "2026-12-16T23:06:12.628Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 小林修平"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "【全文】衆議院 農林水産委員会 質疑／林拓海（2026年12月15日）",
+   "link": "https://note.com/team_mirai_log/n/nefb0db34ee20",
+   "date": "2026-12-16T23:01:26.000Z",
+   "type": "official",
+   "kind": "diet",
+   "source": "党公式 note（国会記録）",
+   "members": [
+    "hayashi"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/350890131/rectangle_large_type_2_912ba9e9320b988d4d23cfd315424546.jpeg?width=800",
+   "description": "2026年12月15日に衆議院 農林水産委員会で行われた質疑における、チームみらい 林拓海の質問と、各答弁者による答弁を全文書き起こしたものです。 案件＝畜産問題等 質問者＝チームみらい 林拓海 答弁者＝武部新 農林水産大臣、小寺裕雄 農林",
+   "firstSeen": "2026-12-16T23:06:12.628Z"
+  },
+  {
+   "title": "【全文】衆議院 本会議 討論／国会対策委員長・高山聡史（2026年12月11日）",
+   "link": "https://note.com/team_mirai_log/n/n5cd7bf528f89",
+   "date": "2026-12-16T22:52:36.000Z",
+   "type": "official",
+   "kind": "diet",
+   "source": "党公式 note（国会記録）",
+   "members": [
+    "takayama"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/350887362/rectangle_large_type_2_b36ef1d2e011d8615d4aeef479edc48a.jpeg?width=800",
+   "description": "2026年12月11日の衆議院 本会議で、今国会の会期を11日間延長する件について行われた討論のうち、チームみらい 国会対策委員長・高山聡史の反対討論を全文書き起こしたものです。 案件＝会期延長の件 討論者＝チームみらい 国会対策委員長・高",
+   "firstSeen": "2026-12-16T23:06:12.628Z"
+  },
   {
    "title": "発表！２０２６年読者が選んだ日本１０大ニュース",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NUldnRVFQMTNoc2sxRHR5MHZfU3VsQU1wdEdRQmRFb0RtWkZacFdOYjN0eDdUTzdYOEdYbnBpcjN3SkVySG1TTWh0Z2dQUF9KYnRWVWFuekI4R1NwSV9KbjQxZVc3dXd4QzUzNlZ0WmV1dw?oc=5",
@@ -57,6 +83,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-16T02:14:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "チームみらいにおける地域活動についての考え方",
    "link": "https://note.com/team_mirai_jp/n/nd797867f5bd4",
    "date": "2026-12-16T01:00:00.000Z",
@@ -66,17 +103,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/350412244/rectangle_large_type_2_0289a8b652b4062139795d8d2a6e2579.jpeg?width=800",
    "description": "2026年、チームみらいは全国キャラバンなどさまざまな活動を通じて、各地の皆さまとお会いすることができました。 こうした機会は、結党当初から地域での活動を支えてくださった皆さまのおかげで実現しました。心から感謝申し上げます。 続きをみる",
    "firstSeen": "2026-12-16T01:06:05.793Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-15T20:22:42.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "#2【国会会期延長】結局何時からですか？",
@@ -11577,12 +11603,12 @@
    "firstSeen": "2026-11-23T00:06:17.802Z"
   },
   {
-   "title": "【全文】衆議院 災害対策特別委員会 質疑／山田瑛理（2026年11月19日）",
+   "title": "衆議院災害対策特別委員会にて山田瑛理が質疑",
    "link": "https://note.com/team_mirai_log/n/n17d1f87cffa6",
    "date": "2026-11-22T21:09:35.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "yamada"
    ],
@@ -11591,12 +11617,12 @@
    "firstSeen": "2026-11-22T22:06:07.738Z"
   },
   {
-   "title": "【全文】衆議院 総務委員会 質疑／山田瑛理（2026年11月19日）",
+   "title": "衆議院総務委員会にて山田瑛理が質疑",
    "link": "https://note.com/team_mirai_log/n/nfdaeb984dcd0",
    "date": "2026-11-22T21:01:36.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "yamada"
    ],
