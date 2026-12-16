@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T10:06:08.974Z",
- "lastAttempt": "2026-12-16T10:06:08.974Z",
+ "updatedAt": "2026-12-16T11:06:06.069Z",
+ "lastAttempt": "2026-12-16T11:06:06.069Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -32,7 +32,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-15T19:46:06.000Z",
+   "date": "2026-12-15T20:46:18.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -55,6 +55,17 @@
    "firstSeen": "2026-12-15T15:06:05.857Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-15T14:24:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "【チみラジ】#09「政治家は何ができる人ですか？」ゲスト：みよし こういち氏【安野貴博×石井玄｜ポッドキャスト】",
    "link": "https://www.youtube.com/watch?v=rQyYM1dHvhI",
    "date": "2026-12-15T13:00:26.000Z",
@@ -67,17 +78,6 @@
    "thumb": "https://i3.ytimg.com/vi/rQyYM1dHvhI/hqdefault.jpg",
    "description": "政治の「なんで？」を気軽に聞く逆インタビュー番組『#チみラジ』。ゲストは #みよしこういち さんです。 ▷ ポッドキャストは毎週火曜日22時公開！︎｜チャンネル登録はこちら https://www.youtube.com/@team_mir",
    "firstSeen": "2026-12-15T13:06:06.358Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-15T10:25:59.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "政府 オープンAIと覚書 AIの悪用情報や未公開の脆弱性を共有",
@@ -648,6 +648,20 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/347853723/rectangle_large_type_2_e4cabeaa435033490fdef846fed578c0.jpeg?width=800",
    "description": "皆さま、本日はお忙しいところお集まりいただき、ありがとうございます。チームみらい幹事長の古川あおいです。 本日は、 続きをみる",
    "firstSeen": "2026-12-11T01:06:03.424Z"
+  },
+  {
+   "title": "「議員定数の削減」は少数政党に影響 チームみらい・安野党首に聞く、合意に笑み…高市氏が初の“女性総理”を確実に 自民・維新が連立政権樹立へ【news23】",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiNXA3WHM3ZVhNcnphOVg2RGl5YU5zQVRpY3paMF9XSWFpcUlfQ1RKOGtJckpRTTBrdEJqei1aT2paQW1vSXBWUUN5MUtrNmY2VUl6b2NnMm5VQklsYVU0?oc=5",
+   "date": "2026-12-10T21:06:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-16T11:06:06.069Z",
+   "mention": "title"
   },
   {
    "title": "消費税減税法案 与党 重ねて採決提案し継続協議 参院特別委",
