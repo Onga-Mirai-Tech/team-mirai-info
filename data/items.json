@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T11:06:06.069Z",
- "lastAttempt": "2026-12-16T11:06:06.069Z",
+ "updatedAt": "2026-12-16T11:56:41.441Z",
+ "lastAttempt": "2026-12-16T11:56:41.441Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -32,12 +32,23 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-15T20:46:18.000Z",
+   "date": "2026-12-15T21:46:17.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-15T16:24:33.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -53,17 +64,6 @@
    "thumb": "https://i1.ytimg.com/vi/LgS2Q9_DLeI/hqdefault.jpg",
    "description": "今回は、金曜の夜10時半から衆議院の本会議に出席した話。 決まらない本会議の開始時刻、待ち時間の国会議員の過ごし方、妻との育児の分担、思いがけず捗った仕事、21分間の本会議、チームみらいが会期延長に反対した理由など、ゆるりとお話しします。 ",
    "firstSeen": "2026-12-15T15:06:05.857Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-15T14:24:08.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "【チみラジ】#09「政治家は何ができる人ですか？」ゲスト：みよし こういち氏【安野貴博×石井玄｜ポッドキャスト】",
@@ -892,7 +892,7 @@
   },
   {
    "title": "消費減税、自民が１１日の採決提案 立民拒否、会期延長の公算",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04WU93VTZOYVJpM2lhMmdHVFROa094SVRKSTBPZlFkU2dTNVg4MUViV3dpX0lOVTJmalN5LWdDR0lqV1d6V0l5Vy1jOVpsa1pqdmNqdWRqNHM3NFFTTUNIYkhpTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa1RScG5ZRjluQTVhakdrajZGajR2UFJvZERpUF9ScUFkWEs5eWp1UUhkSFZhcjYwZmlqZ2UxS216cHFOQjV1X1VEWElSbDVFNnZLS1hEVEs3NU9HaWVneHEwUGlXdG5YWmUzREY5RTFWbzhOTDFfbDE0SEY2dUlOMk53?oc=5",
    "date": "2026-12-09T12:44:00.000Z",
    "type": "media",
    "kind": "article",
