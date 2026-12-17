@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-17T11:06:20.425Z",
- "lastAttempt": "2026-12-17T11:06:20.425Z",
+ "updatedAt": "2026-12-17T12:06:11.201Z",
+ "lastAttempt": "2026-12-17T12:06:11.201Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 読売新聞"
+ ],
  "items": [
   {
    "title": "【生配信】週刊チームみらいNEWS (2026年12月18日19:00頃開始予定) #峰島侑也 #古川あおい",
