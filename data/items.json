@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-16T23:06:12.628Z",
- "lastAttempt": "2026-12-16T23:06:12.628Z",
+ "updatedAt": "2026-12-17T00:06:09.857Z",
+ "lastAttempt": "2026-12-17T00:06:09.857Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 林拓海"
+ ],
  "items": [
   {
    "title": "【全文】衆議院 農林水産委員会 質疑／林拓海（2026年12月15日）",
@@ -58,6 +60,17 @@
    "firstSeen": "2026-12-16T14:06:38.990Z"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-16T10:28:56.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "【佐藤編】カレーとラーメンでわかる!?デジタル民主主義解説してみた #チームみらい 古川あおい秘書 #佐藤寛也",
    "link": "https://www.youtube.com/watch?v=BWVcsPrjABY",
    "date": "2026-12-16T09:00:35.000Z",
@@ -70,17 +83,6 @@
    "thumb": "https://i3.ytimg.com/vi/BWVcsPrjABY/hqdefault.jpg",
    "description": "「デジタル民主主義 解説してみた」選手権 エントリーNo.3：古川あおい秘書 佐藤寛也 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_con",
    "firstSeen": "2026-12-16T10:06:08.974Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-16T08:32:22.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
