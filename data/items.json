@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-17T20:06:07.274Z",
- "lastAttempt": "2026-12-17T20:06:07.274Z",
+ "updatedAt": "2026-12-17T21:06:38.340Z",
+ "lastAttempt": "2026-12-17T21:06:38.340Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 朝日新聞"
+ ],
  "items": [
   {
    "title": "春秋（12月18日）5万円のクリスマスケーキ",
