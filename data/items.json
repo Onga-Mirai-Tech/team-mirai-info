@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T15:06:06.162Z",
- "lastAttempt": "2026-12-17T15:06:06.162Z",
+ "updatedAt": "2026-12-17T16:06:06.155Z",
+ "lastAttempt": "2026-12-17T16:06:06.155Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -616,6 +616,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-12-11T21:06:10.411Z",
+   "mention": "body"
+  },
+  {
+   "title": "「国民の声の切り捨て」議員定数削減で女性議員が大幅減？地方や少数派の声が届かなくなる懸念 与党側参考人も“否定”の異例事態【報道特集】",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lbWthZHBQTTJzNjhYYVdWdVhOVndTMHZxY1d6blYySUM4dzZMWGJYVEo1QU5ISFZhcTIzSUZraHEwZFBfTW9zdFNkRU5jLUw0U09Xalhxb1EwOWlwY0FSdQ?oc=5",
+   "date": "2026-12-12T11:50:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-17T16:06:06.155Z",
    "mention": "body"
   },
   {
