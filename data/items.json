@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T01:56:16.810Z",
- "lastAttempt": "2026-12-17T01:56:16.810Z",
+ "updatedAt": "2026-12-17T02:06:14.373Z",
+ "lastAttempt": "2026-12-17T02:06:14.373Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -31,6 +31,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/350887362/rectangle_large_type_2_b36ef1d2e011d8615d4aeef479edc48a.jpeg?width=800",
    "description": "2026年12月11日の衆議院 本会議で、今国会の会期を11日間延長する件について行われた討論のうち、チームみらい 国会対策委員長・高山聡史の反対討論を全文書き起こしたものです。 案件＝会期延長の件 討論者＝チームみらい 国会対策委員長・高",
    "firstSeen": "2026-12-16T23:06:12.628Z"
+  },
+  {
+   "title": "消費減税法が成立 食料品消費税1%に",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-16T21:31:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-17T02:06:14.373Z",
+   "mention": "body"
   },
   {
    "title": "進化するAI 可能性とリスクは…",
