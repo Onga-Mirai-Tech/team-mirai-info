@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-17T04:06:09.654Z",
- "lastAttempt": "2026-12-17T04:06:09.654Z",
+ "updatedAt": "2026-12-17T05:06:05.762Z",
+ "lastAttempt": "2026-12-17T05:06:05.762Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 山田瑛理"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "【レポート】ANOBAKA AI Day 2026 Winter開催！チームみらい 峰島侑也氏、Coalis 久保田雅也氏らが登壇、ピッチ優勝はリユース事業者向けAI OS「フクダス」のnook",
@@ -29,6 +27,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-17T00:03:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -108,17 +117,6 @@
    "thumb": "https://i3.ytimg.com/vi/BWVcsPrjABY/hqdefault.jpg",
    "description": "「デジタル民主主義 解説してみた」選手権 エントリーNo.3：古川あおい秘書 佐藤寛也 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_con",
    "firstSeen": "2026-12-16T10:06:08.974Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-16T02:14:13.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "チームみらいにおける地域活動についての考え方",
