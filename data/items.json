@@ -1,9 +1,34 @@
 {
- "updatedAt": "2026-12-17T14:06:09.104Z",
- "lastAttempt": "2026-12-17T14:06:09.104Z",
+ "updatedAt": "2026-12-17T15:06:06.162Z",
+ "lastAttempt": "2026-12-17T15:06:06.162Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "春秋（12月18日）5万円のクリスマスケーキ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94STQwbmdybTU1TlhmZDhoX1FYRkNHUTk2RkhOcG9vT1hvRFYtVVo3Q0pYbzdMMENCRDNWMWl0MEFjLVIzMGRUaDZkWkM1QTYxTWluZGk2eXVESmNiUUxsSWR1U1lRM2hOWnJibA?oc=5",
+   "date": "2026-12-17T15:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-17T15:06:06.162Z",
+   "mention": "body"
+  },
+  {
+   "title": "【レポート】ANOBAKA AI Day 2026 Winter開催！チームみらい 峰島侑也氏、Coalis 久保田雅也氏らが登壇、ピッチ優勝はリユース事業者向けAI OS「フクダス」のnook",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdDVEc0F0ZktXZ3pWUDFSLURkZWJ0TVI4ZHctb25XUkNKZ09YTlJRZU5VYUs2Q00yTURHVlRxclppd3pzNTJBbXNiWXMteGI2SzNPRkJzYVdsWG5JajZvYUJoSWhBdzI2bDBv?oc=5",
+   "date": "2026-12-17T13:10:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "members": [
+    "mineshima"
+   ],
+   "firstSeen": "2026-12-17T03:06:07.844Z",
+   "mention": "title"
+  },
   {
    "title": "【生配信】週刊チームみらいNEWS (2026年12月18日19:00頃開始予定) #峰島侑也 #古川あおい",
    "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
@@ -90,20 +115,6 @@
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
-  },
-  {
-   "title": "【レポート】ANOBAKA AI Day 2026 Winter開催！チームみらい 峰島侑也氏、Coalis 久保田雅也氏らが登壇、ピッチ優勝はリユース事業者向けAI OS「フクダス」のnook",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdDVEc0F0ZktXZ3pWUDFSLURkZWJ0TVI4ZHctb25XUkNKZ09YTlJRZU5VYUs2Q00yTURHVlRxclppd3pzNTJBbXNiWXMteGI2SzNPRkJzYVdsWG5JajZvYUJoSWhBdzI2bDBv?oc=5",
-   "date": "2026-12-17T02:16:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "時事通信",
-   "mediaId": "jiji",
-   "members": [
-    "mineshima"
-   ],
-   "firstSeen": "2026-12-17T03:06:07.844Z",
-   "mention": "title"
   },
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
