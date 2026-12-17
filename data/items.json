@@ -1,16 +1,40 @@
 {
- "updatedAt": "2026-12-17T06:06:25.891Z",
- "lastAttempt": "2026-12-17T06:06:25.891Z",
+ "updatedAt": "2026-12-17T07:06:23.223Z",
+ "lastAttempt": "2026-12-17T07:06:23.223Z",
  "fetchOk": true,
  "failedSources": [
-  "YouTube 党公式",
   "YouTube 安野貴博",
   "YouTube 古川あおい",
   "YouTube 小林修平",
-  "YouTube 須田英太郎",
-  "YouTube 高山聡史"
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
  ],
  "items": [
+  {
+   "title": "【開催レポート】木原誠二 衆議院議員×松江英夫 経済同友会 副代表幹事の「官民投資」対談が実現。与野党6党が協力、2027年の産業政策を議論「Policy Fes」",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUaVJzWFJwQnk4QlFVUmk0TVZaN0JqYTdWVWFwSmhXRzdTbVlXOFQzSDd4SmZLdkJ1RG5NVHVhcG1RLW8zRGF6R2JhV2s5MnRRYnpqbU8xMVJQSExGOC02eExBTWpoY2V4YVZz?oc=5",
+   "date": "2026-12-17T06:16:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-17T07:06:23.223Z",
+   "mention": "body"
+  },
+  {
+   "title": "朝日地球会議2026",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZzlWNTRmRVhNbGlDczJrOGtDd0U5Y2JOUFVYRU81bjZ2R2lUb21kZzYyLWhIVVZaSDVNV20wRWlhajUydm9CV1lFbWdZY0xuamlnaUNyelVWb2dGTUs5Y1VKTGZhS2lDVFVPZ1hJempHZi1yTHFDeUlhVnpuSTdPSnhXam5BQVJTX2c?oc=5",
+   "date": "2026-12-17T05:47:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "朝日新聞",
+   "mediaId": "asahi",
+   "members": [
+    "furukawa"
+   ],
+   "firstSeen": "2026-12-17T07:06:23.223Z",
+   "mention": "body"
+  },
   {
    "title": "【レポート】ANOBAKA AI Day 2026 Winter開催！チームみらい 峰島侑也氏、Coalis 久保田雅也氏らが登壇、ピッチ優勝はリユース事業者向けAI OS「フクダス」のnook",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdDVEc0F0ZktXZ3pWUDFSLURkZWJ0TVI4ZHctb25XUkNKZ09YTlJRZU5VYUs2Q00yTURHVlRxclppd3pzNTJBbXNiWXMteGI2SzNPRkJzYVdsWG5JajZvYUJoSWhBdzI2bDBv?oc=5",
@@ -39,7 +63,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-17T00:23:14.000Z",
+   "date": "2026-12-17T01:21:32.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
