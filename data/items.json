@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-17T03:06:07.844Z",
- "lastAttempt": "2026-12-17T03:06:07.844Z",
+ "updatedAt": "2026-12-17T04:06:09.654Z",
+ "lastAttempt": "2026-12-17T04:06:09.654Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 山田瑛理"
+ ],
  "items": [
   {
    "title": "【レポート】ANOBAKA AI Day 2026 Winter開催！チームみらい 峰島侑也氏、Coalis 久保田雅也氏らが登壇、ピッチ優勝はリユース事業者向けAI OS「フクダス」のnook",
@@ -17,6 +19,17 @@
    ],
    "firstSeen": "2026-12-17T03:06:07.844Z",
    "mention": "title"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-17T00:23:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "【全文】衆議院 農林水産委員会 質疑／林拓海（2026年12月15日）",
@@ -55,17 +68,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-17T02:06:14.373Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-16T21:27:32.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
