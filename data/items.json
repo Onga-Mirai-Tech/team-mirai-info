@@ -1,11 +1,23 @@
 {
- "updatedAt": "2026-12-17T21:06:38.340Z",
- "lastAttempt": "2026-12-17T21:06:38.340Z",
+ "updatedAt": "2026-12-17T22:06:11.355Z",
+ "lastAttempt": "2026-12-17T22:06:11.355Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 朝日新聞"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "【国会中継・ライブ】衆議院・安全保障委員会 小泉防衛大臣を追及 “私的訓練”での死亡事件 陸自OBら5人逮捕めぐり（2026年12月18日午前9時～ LIVE配信）",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82M19DNk01amh6cURlRVJCbnUwUGplQ0VOT1E1ck1rTzZ3T3FLeEtnazRvbjEwYjR1Sk1Gb1BmaVVUVko0WmRyal9ZcmdYdGdDakRMTjNrNGpxMmNkV1dpS196X2Q?oc=5",
+   "date": "2026-12-17T22:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "members": [
+    "usami"
+   ],
+   "firstSeen": "2026-12-17T22:06:11.355Z",
+   "mention": "body"
+  },
   {
    "title": "春秋（12月18日）5万円のクリスマスケーキ",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94STQwbmdybTU1TlhmZDhoX1FYRkNHUTk2RkhOcG9vT1hvRFYtVVo3Q0pYbzdMMENCRDNWMWl0MEFjLVIzMGRUaDZkWkM1QTYxTWluZGk2eXVESmNiUUxsSWR1U1lRM2hOWnJibA?oc=5",
