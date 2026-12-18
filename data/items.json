@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-18T12:06:22.047Z",
- "lastAttempt": "2026-12-18T12:06:22.047Z",
+ "updatedAt": "2026-12-18T13:06:22.084Z",
+ "lastAttempt": "2026-12-18T13:06:22.084Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 フジテレビ"
+ ],
  "items": [
   {
    "title": "小泉氏の責任、野党追及強める 究明要求、即時問責に否定的―自衛隊私的訓練",
@@ -24,6 +26,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-18T12:06:22.047Z",
+   "mention": "body"
+  },
+  {
+   "title": "“私的訓練”自衛官の死亡 小泉大臣「3回の報告はメールで確認」",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CNnZNTmJDbGRtZS1TWFdRaWRzVFI0X3IxS3pqOXRpVHNCOTNhWGY2blJQMEszaG80UTV4c19ZSjYwZ3hJTkZjcV9tamNhM2prYVNib0Vaa3R4cUZ6RkI0QWc1ZG8?oc=5",
+   "date": "2026-12-18T11:17:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-18T13:06:22.084Z",
    "mention": "body"
   },
   {
@@ -95,6 +108,28 @@
    "thumb": "https://i1.ytimg.com/vi/pZh3Q1qAbC8/hqdefault.jpg",
    "description": "「デジタル民主主義 解説してみた」選手権 エントリーNo.5 衆議院議員 須田英太郎 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_conf",
    "firstSeen": "2026-12-18T10:06:10.929Z"
+  },
+  {
+   "title": "政府 新たな安保3文書を閣議決定",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-18T08:55:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-18T13:06:22.084Z",
+   "mention": "body"
+  },
+  {
+   "title": "前橋市の小川晶市長 高橋光成の応援でアリゾナへ？「公費では行きにくい。お金を貯めて休みを取って」（スポニチ）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42aVExZDduRXVNdGJRaS1sYzFmeEI3VnNVZFR5X1lxRGdwS0tzdVY1d1F5dDdQSXVJcC1sb2xkQ083UXdOWkYycnk0WENUdWNWZ3AtRUdGSlE3emFQUzV3YWFLTlJMMXBh?oc=5",
+   "date": "2026-12-18T08:31:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-18T13:06:22.084Z",
+   "mention": "body"
   },
   {
    "title": "中道、政党交付金5億8千万円を受領 自民は38億4千万円",
@@ -285,7 +320,7 @@
    "mention": "title"
   },
   {
-   "title": "【生配信】週刊チームみらいNEWS (2026年12月18日19:00頃開始予定) #峰島侑也 #古川あおい",
+   "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月18日19:00頃開始予定) #峰島侑也 #古川あおい",
    "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
    "date": "2026-12-17T09:34:05.000Z",
    "type": "official",
