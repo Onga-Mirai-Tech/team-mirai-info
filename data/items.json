@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-18T15:06:18.913Z",
- "lastAttempt": "2026-12-18T15:06:18.913Z",
+ "updatedAt": "2026-12-18T16:06:19.797Z",
+ "lastAttempt": "2026-12-18T16:06:19.797Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 須田英太郎"
+ ],
  "items": [
   {
    "title": "財源、三原則論点に懸念 野党、３文書改定巡り",
@@ -273,7 +275,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-17T16:24:50.000Z",
+   "date": "2026-12-17T20:17:42.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
