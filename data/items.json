@@ -1,9 +1,38 @@
 {
- "updatedAt": "2026-12-18T22:06:35.704Z",
- "lastAttempt": "2026-12-18T22:06:35.704Z",
+ "updatedAt": "2026-12-18T23:06:10.580Z",
+ "lastAttempt": "2026-12-18T23:06:10.580Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【全文】衆議院 安全保障委員会 質疑／宇佐美登（2026年12月18日）",
+   "link": "https://note.com/team_mirai_log/n/naf8643c3d8ab",
+   "date": "2026-12-18T23:03:22.000Z",
+   "type": "official",
+   "kind": "diet",
+   "source": "党公式 note（国会記録）",
+   "members": [
+    "usami"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/351914164/rectangle_large_type_2_e5ef411b2dce1ae672a0c965c773674f.jpeg?width=800",
+   "description": "2026年12月18日に衆議院 安全保障委員会で行われた質疑における、チームみらい 宇佐美登の質問と、各答弁者による答弁を全文書き起こしたものです。 案件＝国の安全保障に関する件（陸上自衛隊員の私的活動に係る死亡事案等） 続きをみる",
+   "firstSeen": "2026-12-18T23:06:10.580Z"
+  },
+  {
+   "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月18日19:00頃開始予定) #峰島侑也 #古川あおい",
+   "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
+   "date": "2026-12-18T22:37:31.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "furukawa",
+    "mineshima"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/3TR2pm6gxSY/hqdefault.jpg",
+   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼消費税減税法 ・note｜【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと：https://note.com/team_mirai_jp/",
+   "firstSeen": "2026-12-17T10:06:13.450Z"
+  },
   {
    "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFSLVNiM1IxdWsza0NtQTRMNHo0WlhSLXdRcUYwWW5pQllrWnB6UFUxREtXNHI1c3RjMjdUOHAzejRqTzFrR1ZMRXoyWmxBM3M1YUZGLXJRc3hlZHVBWmpIV0M4NDMwWTVpLXpnc0VHOW9WdWd3dkRJNnZQeE5uTENveGFDSWpsMDE0NGg3amdqQQ?oc=5",
@@ -130,6 +159,17 @@
    "firstSeen": "2026-12-18T10:06:10.929Z"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-18T08:46:50.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "前橋市の小川晶市長 高橋光成の応援でアリゾナへ？「公費では行きにくい。お金を貯めて休みを取って」（スポニチ）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42aVExZDduRXVNdGJRaS1sYzFmeEI3VnNVZFR5X1lxRGdwS0tzdVY1d1F5dDdQSXVJcC1sb2xkQ083UXdOWkYycnk0WENUdWNWZ3AtRUdGSlE3emFQUzV3YWFLTlJMMXBh?oc=5",
    "date": "2026-12-18T08:31:43.000Z",
@@ -149,17 +189,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-18T09:06:10.311Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-18T07:46:27.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -327,21 +356,6 @@
    ],
    "firstSeen": "2026-12-17T03:06:07.844Z",
    "mention": "title"
-  },
-  {
-   "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月18日19:00頃開始予定) #峰島侑也 #古川あおい",
-   "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
-   "date": "2026-12-17T09:34:05.000Z",
-   "type": "official",
-   "kind": "video",
-   "source": "党公式 YouTube",
-   "members": [
-    "furukawa",
-    "mineshima"
-   ],
-   "thumb": "https://i4.ytimg.com/vi/3TR2pm6gxSY/hqdefault.jpg",
-   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼消費税減税法 ・note｜【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと：https://note.com/team_mirai_jp/",
-   "firstSeen": "2026-12-17T10:06:13.450Z"
   },
   {
    "title": "【高山編】ライブ会場でわかる!?デジタル民主主義解説してみた #チームみらい #高山聡史",
@@ -740,17 +754,6 @@
    "mention": "body"
   },
   {
-   "title": "消費税減税法が成立 初の引き下げ、来年４月に食品１％―参院４７年ぶり「逆転可決」",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NRVVyRWZ1VW1LZXhQak5KWjZCRV9DdDBodXdsZDUxY2ZlcmFoQ1d0ZWhKMFFkaDNwb0V4YjN1N3QyWlo0Ni1TNEZyRFhiTVNJazVXZ2t4NHVfaDBId29Tc3JJZw?oc=5",
-   "date": "2026-12-14T07:36:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "時事通信",
-   "mediaId": "jiji",
-   "firstSeen": "2026-12-14T05:55:44.497Z",
-   "mention": "body"
-  },
-  {
    "title": "消費税減税法の成立を受けて ぶら下がり取材全文／党首・安野貴博（2026年12月14日）",
    "link": "https://note.com/team_mirai_jp/n/n361fab20296d",
    "date": "2026-12-14T06:51:45.000Z",
@@ -763,6 +766,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/349697381/rectangle_large_type_2_6b6de130723293670a283a1b7f7590f7.jpeg?width=800",
    "description": "2026年12月14日、飲食料品の消費税率を一時的に引き下げる「租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案」が、参議院本会議で可決・成立しました。チームみらい",
    "firstSeen": "2026-12-14T07:06:22.567Z"
+  },
+  {
+   "title": "消費税減税法が成立 初の引き下げ、来年４月に食品１％―参院４７年ぶり「逆転可決」",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWZGb1VqdjNyekh1WTllbi1JRmZJUHZoRTVfdWpXQUlaNmJ0TzFuQUxINllVVGc3c2dmZzBfSFYwTkpHV0d3cGNvNEJjTGU4TnlHdk12SGQ2Qk9ldVRvanNVdmhvN2JVRnFHNzltSHdDbENLQVJHbXdMSUlsZmg2dkNR?oc=5",
+   "date": "2026-12-14T05:36:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-14T05:55:44.497Z",
+   "mention": "body"
   },
   {
    "title": "消費減税法が成立：時事ドットコム",
@@ -11840,12 +11854,12 @@
    "mention": "body"
   },
   {
-   "title": "【全文】衆議院 経済産業委員会 質疑／小林修平（2026年11月20日）",
+   "title": "衆議院経済産業委員会にて小林修平が質疑",
    "link": "https://note.com/team_mirai_log/n/na7b004115e7c",
    "date": "2026-11-24T03:18:52.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "kobayashi"
    ],
