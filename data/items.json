@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-18T20:11:28.698Z",
- "lastAttempt": "2026-12-18T20:11:28.698Z",
+ "updatedAt": "2026-12-18T21:06:16.976Z",
+ "lastAttempt": "2026-12-18T21:06:16.976Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFSLVNiM1IxdWsza0NtQTRMNHo0WlhSLXdRcUYwWW5pQllrWnB6UFUxREtXNHI1c3RjMjdUOHAzejRqTzFrR1ZMRXoyWmxBM3M1YUZGLXJRc3hlZHVBWmpIV0M4NDMwWTVpLXpnc0VHOW9WdWd3dkRJNnZQeE5uTENveGFDSWpsMDE0NGg3amdqQQ?oc=5",
+   "date": "2026-12-18T20:34:20.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-18T01:06:34.507Z",
+   "mention": "body"
+  },
   {
    "title": "政府 新たな安保3文書を閣議決定",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
@@ -174,6 +185,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-18T06:47:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "民改代表、防衛相指導力を疑問視 自衛隊私的訓練",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoMEF6ekYta3NySW1IajdOVmp6S0pYUkpndWRyRGdxY1hqT0RCbWtSSlNOWEFpVG16Qko2OWRYdGMyWG9HMHJXWExsYklaVnB3ajFFcGpEbUdGZ2hycUhFVk1KTQ?oc=5",
    "date": "2026-12-18T05:49:00.000Z",
@@ -182,17 +204,6 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-18T05:55:59.451Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-18T04:48:28.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -843,17 +854,6 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-23T07:06:11.652Z",
-   "mention": "body"
-  },
-  {
-   "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFSLVNiM1IxdWsza0NtQTRMNHo0WlhSLXdRcUYwWW5pQllrWnB6UFUxREtXNHI1c3RjMjdUOHAzejRqTzFrR1ZMRXoyWmxBM3M1YUZGLXJRc3hlZHVBWmpIV0M4NDMwWTVpLXpnc0VHOW9WdWd3dkRJNnZQeE5uTENveGFDSWpsMDE0NGg3amdqQQ?oc=5",
-   "date": "2026-12-12T16:10:12.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-18T01:06:34.507Z",
    "mention": "body"
   },
   {
