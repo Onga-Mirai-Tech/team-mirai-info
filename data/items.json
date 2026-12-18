@@ -1,13 +1,33 @@
 {
- "updatedAt": "2026-12-18T07:06:14.913Z",
- "lastAttempt": "2026-12-18T07:06:14.913Z",
+ "updatedAt": "2026-12-18T08:06:14.567Z",
+ "lastAttempt": "2026-12-18T08:06:14.567Z",
  "fetchOk": true,
  "failedSources": [
-  "YouTube 党公式",
-  "YouTube 安野貴博",
-  "YouTube 小林修平"
+  "ニュース検索 高山聡史"
  ],
  "items": [
+  {
+   "title": "政党交付金、１１党に７８億円：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QN0pxTHFGcU9xTFhsRUMxb21tNEpYSjJualZwZ2V2VHc4am1Xc2RYaDI4MzBpMWVZYkxVSmxyRW4zMnJRQVBUcUI1NFUzQTF4ZVQtMjVNd05iYkhKRjYwVk9uOA?oc=5",
+   "date": "2026-12-18T07:24:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-18T08:06:14.567Z",
+   "mention": "body"
+  },
+  {
+   "title": "中道改革連合、10月に続き5億8000万円受領 政党交付金、衆院選での負債返済に",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00dGtFZFRIYjRDNHVlTWQta1J4V0JVamFMTHRYaHNSdEtQX3ZNTl96UzB2d2t3Qnh2cXdfcG9wNWhWYXdSVlRyaHNYYXVLdkp5QUwtS3JkWTZueXpaRWU3cmJBQmxtMUNfVnlYaVNOVUh4Sl9JS3c?oc=5",
+   "date": "2026-12-18T07:22:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-18T08:06:14.567Z",
+   "mention": "body"
+  },
   {
    "title": "民改代表、防衛相指導力を疑問視 自衛隊私的訓練",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoMEF6ekYta3NySW1IajdOVmp6S0pYUkpndWRyRGdxY1hqT0RCbWtSSlNOWEFpVG16Qko2OWRYdGMyWG9HMHJXWExsYklaVnB3ajFFcGpEbUdGZ2hycUhFVk1KTQ?oc=5",
@@ -86,7 +106,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-17T16:56:12.000Z",
+   "date": "2026-12-17T17:56:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -135,6 +155,17 @@
    "firstSeen": "2026-12-17T10:06:13.450Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-17T09:29:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "【高山編】ライブ会場でわかる!?デジタル民主主義解説してみた #チームみらい #高山聡史",
    "link": "https://www.youtube.com/watch?v=rDRfHPzsIz4",
    "date": "2026-12-17T09:00:04.000Z",
@@ -157,17 +188,6 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-17T10:06:13.450Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-17T07:31:52.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -246,6 +266,17 @@
    "source": "読売新聞",
    "mediaId": "yomiuri",
    "firstSeen": "2026-12-16T21:06:35.964Z",
+   "mention": "body"
+  },
+  {
+   "title": "政党要件とは 国政選挙の行方は、ニュースと解説",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nYWQzR0ZfSkw3M0dheXg2TUMxd0JlWXhlTlZ3Ul9pa1k2akJWWE5YT0NYMDl4Z0Mtc2NmamJLRU9lbTdyNXdRQWlRcXA2Z2c?oc=5",
+   "date": "2026-12-16T09:09:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-18T08:06:14.567Z",
    "mention": "body"
   },
   {
