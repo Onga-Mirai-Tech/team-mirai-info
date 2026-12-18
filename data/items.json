@@ -1,9 +1,48 @@
 {
- "updatedAt": "2026-12-18T10:06:10.929Z",
- "lastAttempt": "2026-12-18T10:06:10.929Z",
+ "updatedAt": "2026-12-18T11:06:12.707Z",
+ "lastAttempt": "2026-12-18T11:06:12.707Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "国対委員長ってなにをする人？国会の裏側とチームみらいの考え方",
+   "link": "https://www.youtube.com/watch?v=DY-TuBZL3W0",
+   "date": "2026-12-18T10:51:25.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "高山聡史 YouTube",
+   "members": [
+    "takayama"
+   ],
+   "thumb": "https://i1.ytimg.com/vi/DY-TuBZL3W0/hqdefault.jpg",
+   "description": "「国対委員長」という役職をご存じですか？ 国会では、法律や予算の中身だけでなく、どのように議論を進めるかについても、政党間でさまざまな調整が行われています。 今回は、チームみらいの国会対策委員長を務める私から、国対委員長の仕事や国会運営の仕",
+   "firstSeen": "2026-12-18T11:06:12.707Z"
+  },
+  {
+   "title": "国会の本会議場、ついにタブレット解禁へ！ #shorts",
+   "link": "https://www.youtube.com/shorts/a6-Xa3cOv-s",
+   "date": "2026-12-18T10:28:53.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "高山聡史 YouTube",
+   "members": [
+    "takayama"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/a6-Xa3cOv-s/hqdefault.jpg",
+   "description": "国会の本会議場でも、ついにタブレットが使えるように！ これまでなぜ使えなかったのか、超党派でどのような議論を進めてきたのか。 国会のデジタル化に向けた動きについて、短く解説します。 #チームみらい #高山聡史 #国会 #国会DX #Shor",
+   "firstSeen": "2026-12-18T11:06:12.707Z"
+  },
+  {
+   "title": "小泉防衛相 陸自の「私的な訓練」来週特別防衛監察の状況確認",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01WEZISWlIdDRxOGt2VDJGUFJSRm5kWlhsUEV6bTA5dXFMaWxhTVh5Ql81RXVJYm5kbGhOakc1WmRSSk5MQTMwalN1Ni16NlhlUmx0SGJ5YktFMTZrWWY4?oc=5",
+   "date": "2026-12-18T10:06:58.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-18T09:06:10.311Z",
+   "mention": "body"
+  },
   {
    "title": "#3【京大の学園祭】冷笑なんかしてる場合じゃない",
    "link": "https://www.youtube.com/watch?v=97kcSR0NPYk",
@@ -130,17 +169,6 @@
    "firstSeen": "2026-12-18T04:06:34.272Z"
   },
   {
-   "title": "小泉防衛相 陸自の「私的な訓練」来週特別防衛監察の状況確認",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01WEZISWlIdDRxOGt2VDJGUFJSRm5kWlhsUEV6bTA5dXFMaWxhTVh5Ql81RXVJYm5kbGhOakc1WmRSSk5MQTMwalN1Ni16NlhlUmx0SGJ5YktFMTZrWWY4?oc=5",
-   "date": "2026-12-18T02:52:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "NHK",
-   "mediaId": "nhk",
-   "firstSeen": "2026-12-18T09:06:10.311Z",
-   "mention": "body"
-  },
-  {
    "title": "消費減税法が成立 食料品消費税1%に",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
    "date": "2026-12-18T00:03:32.000Z",
@@ -215,7 +243,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-17T10:26:22.000Z",
+   "date": "2026-12-17T12:25:11.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
