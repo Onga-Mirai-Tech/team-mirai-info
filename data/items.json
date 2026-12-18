@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-18T00:06:12.764Z",
- "lastAttempt": "2026-12-18T00:06:12.764Z",
+ "updatedAt": "2026-12-18T01:06:34.507Z",
+ "lastAttempt": "2026-12-18T01:06:34.507Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -591,6 +591,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-23T07:06:11.652Z",
+   "mention": "body"
+  },
+  {
+   "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFSLVNiM1IxdWsza0NtQTRMNHo0WlhSLXdRcUYwWW5pQllrWnB6UFUxREtXNHI1c3RjMjdUOHAzejRqTzFrR1ZMRXoyWmxBM3M1YUZGLXJRc3hlZHVBWmpIV0M4NDMwWTVpLXpnc0VHOW9WdWd3dkRJNnZQeE5uTENveGFDSWpsMDE0NGg3amdqQQ?oc=5",
+   "date": "2026-12-12T16:10:12.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-18T01:06:34.507Z",
    "mention": "body"
   },
   {
