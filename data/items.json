@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-18T11:06:12.707Z",
- "lastAttempt": "2026-12-18T11:06:12.707Z",
+ "updatedAt": "2026-12-18T12:06:22.047Z",
+ "lastAttempt": "2026-12-18T12:06:22.047Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "小泉氏の責任、野党追及強める 究明要求、即時問責に否定的―自衛隊私的訓練",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoMEF6ekYta3NySW1IajdOVmp6S0pYUkpndWRyRGdxY1hqT0RCbWtSSlNOWEFpVG16Qko2OWRYdGMyWG9HMHJXWExsYklaVnB3ajFFcGpEbUdGZ2hycUhFVk1KTQ?oc=5",
+   "date": "2026-12-18T11:49:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-18T12:06:22.047Z",
+   "mention": "body"
+  },
+  {
+   "title": "財源、三原則論点に懸念 野党、３文書改定巡り",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04QzRVSDc5cEtnSlVyQ0UyeERmWkluOHdDbEhWMDlhdkJsbTFjTnU0dDdWLWhSMjUyTzh2cWVIWFZiUXR6dTROczFpd1lDLXhnRDNpQUJFMlFGTkI3aWtmYk1sSQ?oc=5",
+   "date": "2026-12-18T11:29:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-18T12:06:22.047Z",
+   "mention": "body"
+  },
   {
    "title": "国対委員長ってなにをする人？国会の裏側とチームみらいの考え方",
    "link": "https://www.youtube.com/watch?v=DY-TuBZL3W0",
@@ -31,17 +53,6 @@
    "thumb": "https://i2.ytimg.com/vi/a6-Xa3cOv-s/hqdefault.jpg",
    "description": "国会の本会議場でも、ついにタブレットが使えるように！ これまでなぜ使えなかったのか、超党派でどのような議論を進めてきたのか。 国会のデジタル化に向けた動きについて、短く解説します。 #チームみらい #高山聡史 #国会 #国会DX #Shor",
    "firstSeen": "2026-12-18T11:06:12.707Z"
-  },
-  {
-   "title": "小泉防衛相 陸自の「私的な訓練」来週特別防衛監察の状況確認",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01WEZISWlIdDRxOGt2VDJGUFJSRm5kWlhsUEV6bTA5dXFMaWxhTVh5Ql81RXVJYm5kbGhOakc1WmRSSk5MQTMwalN1Ni16NlhlUmx0SGJ5YktFMTZrWWY4?oc=5",
-   "date": "2026-12-18T10:06:58.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "NHK",
-   "mediaId": "nhk",
-   "firstSeen": "2026-12-18T09:06:10.311Z",
-   "mention": "body"
   },
   {
    "title": "#3【京大の学園祭】冷笑なんかしてる場合じゃない",
@@ -94,6 +105,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-18T09:06:10.311Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市首相 安保3文書の決定受け“強い覚悟と責任を持って実行”",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xRnpFM3pxUGFuZVRVREJxWFRVRUNBV3drdDRJYTN1Q25HSVcwWjZBdWtfdmRBeHUxeFozQUJUVzBoMnBia0ZSYmFpOFMySDlqaERkeUstaUNvVjFwVFI0?oc=5",
+   "date": "2026-12-18T07:29:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-18T12:06:22.047Z",
    "mention": "body"
   },
   {
@@ -169,6 +191,17 @@
    "firstSeen": "2026-12-18T04:06:34.272Z"
   },
   {
+   "title": "小泉防衛相 陸自の「私的な訓練」来週特別防衛監察の状況確認",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01WEZISWlIdDRxOGt2VDJGUFJSRm5kWlhsUEV6bTA5dXFMaWxhTVh5Ql81RXVJYm5kbGhOakc1WmRSSk5MQTMwalN1Ni16NlhlUmx0SGJ5YktFMTZrWWY4?oc=5",
+   "date": "2026-12-18T02:52:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-18T09:06:10.311Z",
+   "mention": "body"
+  },
+  {
    "title": "消費減税法が成立 食料品消費税1%に",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
    "date": "2026-12-18T00:03:32.000Z",
@@ -202,6 +235,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-17T16:24:50.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -239,17 +283,6 @@
    ],
    "firstSeen": "2026-12-17T03:06:07.844Z",
    "mention": "title"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-17T12:25:11.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "【生配信】週刊チームみらいNEWS (2026年12月18日19:00頃開始予定) #峰島侑也 #古川あおい",
