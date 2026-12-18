@@ -1,11 +1,20 @@
 {
- "updatedAt": "2026-12-18T08:06:14.567Z",
- "lastAttempt": "2026-12-18T08:06:14.567Z",
+ "updatedAt": "2026-12-18T09:06:10.311Z",
+ "lastAttempt": "2026-12-18T09:06:10.311Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 高山聡史"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "中道、政党交付金5億8千万円を受領 自民は38億4千万円",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhOVItREdhanpFRVFHNFVJZmw3eGh5b3hVSUs3ejl2TzBQUlRpVjdBQkIxRDh3ZE0zWWxiblZjOXFfTnM5TFVUUXctTmhEOVdGZFJPTDlrWHNBSVFTR0NMTFFSMjE3Zm1rcXQ0VA?oc=5",
+   "date": "2026-12-18T08:19:12.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-18T09:06:10.311Z",
+   "mention": "body"
+  },
   {
    "title": "政党交付金、１１党に７８億円：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QN0pxTHFGcU9xTFhsRUMxb21tNEpYSjJualZwZ2V2VHc4am1Xc2RYaDI4MzBpMWVZYkxVSmxyRW4zMnJRQVBUcUI1NFUzQTF4ZVQtMjVNd05iYkhKRjYwVk9uOA?oc=5",
@@ -79,6 +88,17 @@
    "firstSeen": "2026-12-18T04:06:34.272Z"
   },
   {
+   "title": "小泉防衛相 陸自の「私的な訓練」来週特別防衛監察の状況確認",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01WEZISWlIdDRxOGt2VDJGUFJSRm5kWlhsUEV6bTA5dXFMaWxhTVh5Ql81RXVJYm5kbGhOakc1WmRSSk5MQTMwalN1Ni16NlhlUmx0SGJ5YktFMTZrWWY4?oc=5",
+   "date": "2026-12-18T02:52:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-18T09:06:10.311Z",
+   "mention": "body"
+  },
+  {
    "title": "消費減税法が成立 食料品消費税1%に",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
    "date": "2026-12-18T00:03:32.000Z",
@@ -112,6 +132,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "政府 安保3文書を閣議決定",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-17T16:00:18.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-18T09:06:10.311Z",
    "mention": "body"
   },
   {
