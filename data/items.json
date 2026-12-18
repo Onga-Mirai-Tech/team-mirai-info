@@ -1,11 +1,8 @@
 {
- "updatedAt": "2026-12-18T14:06:26.814Z",
- "lastAttempt": "2026-12-18T14:06:26.814Z",
+ "updatedAt": "2026-12-18T15:06:18.913Z",
+ "lastAttempt": "2026-12-18T15:06:18.913Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 TBS",
-  "ニュース検索 テレビ東京"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "財源、三原則論点に懸念 野党、３文書改定巡り",
@@ -69,6 +66,17 @@
    "mention": "body"
   },
   {
+   "title": "政府 新たな安保3文書を閣議決定",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-18T09:53:25.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-18T13:06:22.084Z",
+   "mention": "body"
+  },
+  {
    "title": "#3【京大の学園祭】冷笑なんかしてる場合じゃない",
    "link": "https://www.youtube.com/watch?v=97kcSR0NPYk",
    "date": "2026-12-18T09:45:02.000Z",
@@ -109,17 +117,6 @@
    "thumb": "https://i1.ytimg.com/vi/pZh3Q1qAbC8/hqdefault.jpg",
    "description": "「デジタル民主主義 解説してみた」選手権 エントリーNo.5 衆議院議員 須田英太郎 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_conf",
    "firstSeen": "2026-12-18T10:06:10.929Z"
-  },
-  {
-   "title": "政府 新たな安保3文書を閣議決定",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-18T08:55:08.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-18T13:06:22.084Z",
-   "mention": "body"
   },
   {
    "title": "前橋市の小川晶市長 高橋光成の応援でアリゾナへ？「公費では行きにくい。お金を貯めて休みを取って」（スポニチ）",
