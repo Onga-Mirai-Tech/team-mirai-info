@@ -1,9 +1,36 @@
 {
- "updatedAt": "2026-12-18T03:06:10.932Z",
- "lastAttempt": "2026-12-18T03:06:10.932Z",
+ "updatedAt": "2026-12-18T04:06:34.272Z",
+ "lastAttempt": "2026-12-18T04:06:34.272Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 共同通信"
+ ],
  "items": [
+  {
+   "title": "チームみらい 定例会見 原稿（2026年12月18日）",
+   "link": "https://note.com/team_mirai_jp/n/n29e9a5fba1c1",
+   "date": "2026-12-18T04:00:00.000Z",
+   "type": "official",
+   "kind": "note",
+   "source": "党公式 note",
+   "members": [
+    "furukawa"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/351392738/rectangle_large_type_2_40ab3da60a08058d563601e0b7d9292d.jpeg?width=800",
+   "description": "皆さま、本日はお忙しいところお集まりいただき、ありがとうございます。チームみらい幹事長の古川あおいです。 本日は、 続きをみる",
+   "firstSeen": "2026-12-18T04:06:34.272Z"
+  },
+  {
+   "title": "チームみらいが「目安箱」をつくる理由 いつでも、誰でも、声を届けられる政治へ",
+   "link": "https://note.com/team_mirai_jp/n/nf7470106d537",
+   "date": "2026-12-18T03:30:00.000Z",
+   "type": "official",
+   "kind": "note",
+   "source": "党公式 note",
+   "thumb": "https://assets.st-note.com/production/uploads/images/351474587/rectangle_large_type_2_484ce9e14f71ecc1830e2edbcd77d6ed.png?width=800",
+   "description": "本日2026年12月18日、チームみらいは「みらい目安箱」を公開しました。 みらい目安箱は、暮らしの困りごとや政策へのご意見を、AIに相談しながら言葉にして、チームみらいに届けられる場所です。11月30日からサポーターの皆さまに先行して使っ",
+   "firstSeen": "2026-12-18T04:06:34.272Z"
+  },
   {
    "title": "【国会中継・ライブ】衆議院・安全保障委員会 小泉防衛大臣を追及 “私的訓練”での死亡事件 陸自OBら5人逮捕めぐり（2026年12月18日午前9時～ LIVE配信）",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82M19DNk01amh6cURlRVJCbnUwUGplQ0VOT1E1ck1rTzZ3T3FLeEtnazRvbjEwYjR1Sk1Gb1BmaVVUVko0WmRyal9ZcmdYdGdDakRMTjNrNGpxMmNkV1dpS196X2Q?oc=5",
@@ -41,17 +68,6 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-17T13:59:05.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "【レポート】ANOBAKA AI Day 2026 Winter開催！チームみらい 峰島侑也氏、Coalis 久保田雅也氏らが登壇、ピッチ優勝はリユース事業者向けAI OS「フクダス」のnook",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdDVEc0F0ZktXZ3pWUDFSLURkZWJ0TVI4ZHctb25XUkNKZ09YTlJRZU5VYUs2Q00yTURHVlRxclppd3pzNTJBbXNiWXMteGI2SzNPRkJzYVdsWG5JajZvYUJoSWhBdzI2bDBv?oc=5",
    "date": "2026-12-17T13:10:00.000Z",
@@ -64,6 +80,17 @@
    ],
    "firstSeen": "2026-12-17T03:06:07.844Z",
    "mention": "title"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-17T13:00:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "【生配信】週刊チームみらいNEWS (2026年12月18日19:00頃開始予定) #峰島侑也 #古川あおい",
@@ -93,6 +120,17 @@
    "thumb": "https://i3.ytimg.com/vi/rDRfHPzsIz4/hqdefault.jpg",
    "description": "「デジタル民主主義 解説してみた」選手権 エントリーNo.4：衆議院議員 高山聡史 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confi",
    "firstSeen": "2026-12-17T10:06:13.450Z"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-17T08:33:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
   },
   {
    "title": "消費税減税「効果なし」５４％ 過半数が文科相辞任要求―内閣支持横ばい・時事世論調査：時事ドットコム",
@@ -131,15 +169,18 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-17T03:36:48.000Z",
+   "title": "【レポート】ANOBAKA AI Day 2026 Winter開催！チームみらい 峰島侑也氏、Coalis 久保田雅也氏らが登壇、ピッチ優勝はリユース事業者向けAI OS「フクダス」のnook",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXSFBZRG5VTTVoVHphODRzMEw1UjVCR0tmdkdHWnUtQjlOOU53OXJnYUF5UC1Rd0pGbEJPMFlCLVI0eHh6M0w4bmI3Nl9lbXNhWlo3WFdPQjdqS3Z4ZHBSa2N1ZnBZVnVNdlhoQlpoX2d4VHBJX0ZNMEVXWQ?oc=5",
+   "date": "2026-12-17T01:00:00.000Z",
    "type": "media",
    "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "members": [
+    "mineshima"
+   ],
+   "firstSeen": "2026-12-18T04:06:34.272Z",
+   "mention": "title"
   },
   {
    "title": "【全文】衆議院 農林水産委員会 質疑／林拓海（2026年12月15日）",
@@ -18076,12 +18117,12 @@
    "mention": "body"
   },
   {
-   "title": "【全文】衆議院選挙制度 現行制度の見直し案（座長案）への賛否表明 ぶら下がり取材／国会対策委員長・高山聡史（2026年10月26日）",
+   "title": "衆議院選挙制度見直し案への賛否を表明",
    "link": "https://note.com/team_mirai_jp/n/n7eb7336e6d1e",
    "date": "2026-10-27T04:44:43.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "takayama"
    ],
