@@ -1,8 +1,13 @@
 {
- "updatedAt": "2026-12-18T05:55:59.451Z",
- "lastAttempt": "2026-12-18T05:55:59.451Z",
+ "updatedAt": "2026-12-18T06:06:26.838Z",
+ "lastAttempt": "2026-12-18T06:06:26.838Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 党公式",
+  "YouTube 安野貴博",
+  "YouTube 古川あおい",
+  "YouTube 小林修平"
+ ],
  "items": [
   {
    "title": "民改代表、防衛相指導力を疑問視 自衛隊私的訓練",
@@ -131,6 +136,17 @@
    "firstSeen": "2026-12-17T10:06:13.450Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-17T09:31:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "【高山編】ライブ会場でわかる!?デジタル民主主義解説してみた #チームみらい #高山聡史",
    "link": "https://www.youtube.com/watch?v=rDRfHPzsIz4",
    "date": "2026-12-17T09:00:04.000Z",
@@ -143,17 +159,6 @@
    "thumb": "https://i3.ytimg.com/vi/rDRfHPzsIz4/hqdefault.jpg",
    "description": "「デジタル民主主義 解説してみた」選手権 エントリーNo.4：衆議院議員 高山聡史 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confi",
    "firstSeen": "2026-12-17T10:06:13.450Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-17T08:33:16.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "消費税減税「効果なし」５４％ 過半数が文科相辞任要求―内閣支持横ばい・時事世論調査：時事ドットコム",
