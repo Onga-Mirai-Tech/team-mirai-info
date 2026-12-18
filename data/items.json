@@ -1,9 +1,51 @@
 {
- "updatedAt": "2026-12-18T09:06:10.311Z",
- "lastAttempt": "2026-12-18T09:06:10.311Z",
+ "updatedAt": "2026-12-18T10:06:10.929Z",
+ "lastAttempt": "2026-12-18T10:06:10.929Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "#3【京大の学園祭】冷笑なんかしてる場合じゃない",
+   "link": "https://www.youtube.com/watch?v=97kcSR0NPYk",
+   "date": "2026-12-18T09:45:02.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "須田英太郎 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/97kcSR0NPYk/hqdefault.jpg",
+   "description": "今回は、京都大学の学園祭で登壇させていただいたときの話。 登壇者を決める調整、東大の五月祭と京大の11月祭、林芳正さんからの質問、30代半ばの私が感じるジェネレーションギャップ、授業をサボるのがかっこいいという風潮があった大学時代、そして本",
+   "firstSeen": "2026-12-18T10:06:10.929Z"
+  },
+  {
+   "title": "ぶっちゃけ政治に興味のない若者集まれ！ #チームみらい",
+   "link": "https://www.youtube.com/shorts/3YMU7Ahve_o",
+   "date": "2026-12-18T09:08:48.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "須田英太郎 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/3YMU7Ahve_o/hqdefault.jpg",
+   "description": "ぶっちゃけ政治に興味のない若者集まれ！ . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フ",
+   "firstSeen": "2026-12-18T10:06:10.929Z"
+  },
+  {
+   "title": "【須田編】文化祭の出し物決めでわかる!?デジタル民主主義解説してみた #チームみらい #須田英太郎",
+   "link": "https://www.youtube.com/watch?v=pZh3Q1qAbC8",
+   "date": "2026-12-18T09:01:03.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i1.ytimg.com/vi/pZh3Q1qAbC8/hqdefault.jpg",
+   "description": "「デジタル民主主義 解説してみた」選手権 エントリーNo.5 衆議院議員 須田英太郎 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_conf",
+   "firstSeen": "2026-12-18T10:06:10.929Z"
+  },
   {
    "title": "中道、政党交付金5億8千万円を受領 自民は38億4千万円",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhOVItREdhanpFRVFHNFVJZmw3eGh5b3hVSUs3ejl2TzBQUlRpVjdBQkIxRDh3ZE0zWWxiblZjOXFfTnM5TFVUUXctTmhEOVdGZFJPTDlrWHNBSVFTR0NMTFFSMjE3Zm1rcXQ0VA?oc=5",
@@ -126,7 +168,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-17T17:56:00.000Z",
+   "date": "2026-12-17T18:56:04.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -171,6 +213,17 @@
    "mention": "title"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-17T10:26:22.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "【生配信】週刊チームみらいNEWS (2026年12月18日19:00頃開始予定) #峰島侑也 #古川あおい",
    "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
    "date": "2026-12-17T09:34:05.000Z",
@@ -182,19 +235,8 @@
     "mineshima"
    ],
    "thumb": "https://i4.ytimg.com/vi/3TR2pm6gxSY/hqdefault.jpg",
-   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼出演者▼ 「チームみらい」 ● 峰島侑也（衆議院議員） X：https://twitter.com/mineshima_mirai Instagram：https://www.in",
+   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼消費税減税法 ・note｜【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと：https://note.com/team_mirai_jp/",
    "firstSeen": "2026-12-17T10:06:13.450Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-17T09:29:59.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "【高山編】ライブ会場でわかる!?デジタル民主主義解説してみた #チームみらい #高山聡史",
