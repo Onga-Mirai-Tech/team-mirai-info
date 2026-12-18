@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-18T16:06:19.797Z",
- "lastAttempt": "2026-12-18T16:06:19.797Z",
+ "updatedAt": "2026-12-18T17:06:16.667Z",
+ "lastAttempt": "2026-12-18T17:06:16.667Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 須田英太郎"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "財源、三原則論点に懸念 野党、３文書改定巡り",
@@ -561,7 +559,7 @@
   },
   {
    "title": "野党「逆転可決」を批判 減税効果も疑問視―消費税",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LRVk2NkphdUV2Vzc0eDZuZmxpY1FCRjV3c3JRTXBnTllWLWdCdUxaejNPWEtuRjhRcElUQUxheWFyWndWVkZuQ2xHVjk1ai1nMkdmb3dFOTNZZzRjQ0U4VHJWSQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Lc2NhREVCZnlpZzNkY3hqWGllSGpVRzJ2NU0tLV9VMHY3aC13dndSeHRMQlBCVHY0T2NiZzEyYzFpNjMzTHhKVmV5MXFtS0VsWHlBZURDQjVlWE5wRmxKT3Vqaw?oc=5",
    "date": "2026-12-14T11:35:00.000Z",
    "type": "media",
    "kind": "article",
