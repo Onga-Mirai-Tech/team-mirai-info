@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-19T00:54:50.011Z",
- "lastAttempt": "2026-12-19T00:54:50.011Z",
+ "updatedAt": "2026-12-19T01:06:18.624Z",
+ "lastAttempt": "2026-12-19T01:06:18.624Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 高山聡史"
+ ],
  "items": [
   {
    "title": "【全文】参議院 総務委員会 質疑／党首・安野貴博（2026年12月17日）",
