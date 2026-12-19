@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-19T22:06:11.785Z",
- "lastAttempt": "2026-12-19T22:06:11.785Z",
+ "updatedAt": "2026-12-19T23:06:32.441Z",
+ "lastAttempt": "2026-12-19T23:06:32.441Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -239,6 +239,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-18T12:06:22.047Z",
+   "mention": "body"
+  },
+  {
+   "title": "小泉氏の責任、野党追及強める 究明要求、即時問責に否定的―自衛隊私的訓練：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoMEF6ekYta3NySW1IajdOVmp6S0pYUkpndWRyRGdxY1hqT0RCbWtSSlNOWEFpVG16Qko2OWRYdGMyWG9HMHJXWExsYklaVnB3ajFFcGpEbUdGZ2hycUhFVk1KTQ?oc=5",
+   "date": "2026-12-18T10:28:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-19T23:06:32.441Z",
    "mention": "body"
   },
   {
