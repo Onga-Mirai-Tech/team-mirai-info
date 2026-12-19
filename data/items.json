@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-19T11:06:07.221Z",
- "lastAttempt": "2026-12-19T11:06:07.221Z",
+ "updatedAt": "2026-12-19T12:06:12.222Z",
+ "lastAttempt": "2026-12-19T12:06:12.222Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 高山聡史"
+ ],
  "items": [
   {
    "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
@@ -14,6 +16,48 @@
    "mediaId": "tvtokyo",
    "firstSeen": "2026-12-18T01:06:34.507Z",
    "mention": "body"
+  },
+  {
+   "title": "【答え合わせ】安野の2026年のAI予想は当たったのか？ / AI秘書のDotsやMuseが登場 / 採用に影響 / ドラマで生成AI映像は / 小さいモデルが再注目 / 論文数は増加しているか",
+   "link": "https://www.youtube.com/watch?v=UrRnpXR1hho",
+   "date": "2026-12-19T11:00:38.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "安野貴博 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/UrRnpXR1hho/hqdefault.jpg",
+   "description": "🕐チャプターリスト（目次） 00:17: 2026年のAI予想は当たった？ 00:41 予想① AI秘書元年 02:36 予想② 日本企業の採用に影響 04:25 予想③ 生成AI含むドラマヒット 06:13 予想④ SLMが再注目 08",
+   "firstSeen": "2026-12-19T12:06:12.222Z"
+  },
+  {
+   "title": "【答え合わせ】安野の2026年のAI予想は当たったのか？ #安野貴博 #ai",
+   "link": "https://www.youtube.com/shorts/yOpk1VgWqIM",
+   "date": "2026-12-19T11:00:38.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "安野貴博 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/yOpk1VgWqIM/hqdefault.jpg",
+   "description": "本編はこちらから： ▶️https://youtu.be/UrRnpXR1hho ================ ＜安野貴博 プロフィール＞ 「テクノロジーを通じて未来を描く」活動をしてきたエンジニア&起業家&SF作家。 1990年、東京",
+   "firstSeen": "2026-12-19T12:06:12.222Z"
+  },
+  {
+   "title": "【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？データベース運営・西田尚史氏が忖度なしで評価【前編】#チームみらい #峰島侑也",
+   "link": "https://www.youtube.com/watch?v=wrVhWAuBJ00",
+   "date": "2026-12-19T11:00:05.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "mineshima"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/wrVhWAuBJ00/hqdefault.jpg",
+   "description": "西田尚史氏に聞く、政治のお金が見えにくい理由と、『まる見え政治資金』への評価【前編】 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_conf",
+   "firstSeen": "2026-12-19T12:06:12.222Z"
   },
   {
    "title": "【角野編】アニメーションでわかる!?デジタル民主主義解説してみた #チームみらい #角野為耶",
@@ -97,7 +141,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-18T14:40:52.000Z",
+   "date": "2026-12-18T13:42:39.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
