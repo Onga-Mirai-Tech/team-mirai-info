@@ -1,11 +1,22 @@
 {
- "updatedAt": "2026-12-19T01:06:18.624Z",
- "lastAttempt": "2026-12-19T01:06:18.624Z",
+ "updatedAt": "2026-12-19T02:06:14.896Z",
+ "lastAttempt": "2026-12-19T02:06:14.896Z",
  "fetchOk": true,
  "failedSources": [
-  "ニュース検索 高山聡史"
+  "ニュース検索 古川あおい"
  ],
  "items": [
+  {
+   "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFSLVNiM1IxdWsza0NtQTRMNHo0WlhSLXdRcUYwWW5pQllrWnB6UFUxREtXNHI1c3RjMjdUOHAzejRqTzFrR1ZMRXoyWmxBM3M1YUZGLXJRc3hlZHVBWmpIV0M4NDMwWTVpLXpnc0VHOW9WdWd3dkRJNnZQeE5uTENveGFDSWpsMDE0NGg3amdqQQ?oc=5",
+   "date": "2026-12-19T00:46:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-18T01:06:34.507Z",
+   "mention": "body"
+  },
   {
    "title": "【全文】参議院 総務委員会 質疑／党首・安野貴博（2026年12月17日）",
    "link": "https://note.com/team_mirai_log/n/n897a1f1a9eaf",
@@ -48,17 +59,6 @@
    "thumb": "https://i4.ytimg.com/vi/3TR2pm6gxSY/hqdefault.jpg",
    "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼消費税減税法 ・note｜【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと：https://note.com/team_mirai_jp/",
    "firstSeen": "2026-12-17T10:06:13.450Z"
-  },
-  {
-   "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFSLVNiM1IxdWsza0NtQTRMNHo0WlhSLXdRcUYwWW5pQllrWnB6UFUxREtXNHI1c3RjMjdUOHAzejRqTzFrR1ZMRXoyWmxBM3M1YUZGLXJRc3hlZHVBWmpIV0M4NDMwWTVpLXpnc0VHOW9WdWd3dkRJNnZQeE5uTENveGFDSWpsMDE0NGg3amdqQQ?oc=5",
-   "date": "2026-12-18T20:34:20.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-18T01:06:34.507Z",
-   "mention": "body"
   },
   {
    "title": "政府 新たな安保3文書を閣議決定",
