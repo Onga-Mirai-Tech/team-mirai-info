@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-19T21:06:17.106Z",
- "lastAttempt": "2026-12-19T21:06:17.106Z",
+ "updatedAt": "2026-12-19T22:06:11.785Z",
+ "lastAttempt": "2026-12-19T22:06:11.785Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 安野貴博"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
@@ -427,6 +425,20 @@
    "mention": "body"
   },
   {
+   "title": "【レポート】ANOBAKA AI Day 2026 Winter開催！チームみらい 峰島侑也氏、Coalis 久保田雅也氏らが登壇、ピッチ優勝はリユース事業者向けAI OS「フクダス」のnook",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdDVEc0F0ZktXZ3pWUDFSLURkZWJ0TVI4ZHctb25XUkNKZ09YTlJRZU5VYUs2Q00yTURHVlRxclppd3pzNTJBbXNiWXMteGI2SzNPRkJzYVdsWG5JajZvYUJoSWhBdzI2bDBv?oc=5",
+   "date": "2026-12-17T19:10:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "members": [
+    "mineshima"
+   ],
+   "firstSeen": "2026-12-17T03:06:07.844Z",
+   "mention": "title"
+  },
+  {
    "title": "政府 安保3文書を閣議決定",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
    "date": "2026-12-17T16:00:18.000Z",
@@ -447,20 +459,6 @@
    "mediaId": "nikkei",
    "firstSeen": "2026-12-17T15:06:06.162Z",
    "mention": "body"
-  },
-  {
-   "title": "【レポート】ANOBAKA AI Day 2026 Winter開催！チームみらい 峰島侑也氏、Coalis 久保田雅也氏らが登壇、ピッチ優勝はリユース事業者向けAI OS「フクダス」のnook",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdDVEc0F0ZktXZ3pWUDFSLURkZWJ0TVI4ZHctb25XUkNKZ09YTlJRZU5VYUs2Q00yTURHVlRxclppd3pzNTJBbXNiWXMteGI2SzNPRkJzYVdsWG5JajZvYUJoSWhBdzI2bDBv?oc=5",
-   "date": "2026-12-17T13:10:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "時事通信",
-   "mediaId": "jiji",
-   "members": [
-    "mineshima"
-   ],
-   "firstSeen": "2026-12-17T03:06:07.844Z",
-   "mention": "title"
   },
   {
    "title": "【高山編】ライブ会場でわかる!?デジタル民主主義解説してみた #チームみらい #高山聡史",
