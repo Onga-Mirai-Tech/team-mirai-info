@@ -1,15 +1,13 @@
 {
- "updatedAt": "2026-12-19T02:06:14.896Z",
- "lastAttempt": "2026-12-19T02:06:14.896Z",
+ "updatedAt": "2026-12-19T03:06:13.702Z",
+ "lastAttempt": "2026-12-19T03:06:13.702Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 古川あおい"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFSLVNiM1IxdWsza0NtQTRMNHo0WlhSLXdRcUYwWW5pQllrWnB6UFUxREtXNHI1c3RjMjdUOHAzejRqTzFrR1ZMRXoyWmxBM3M1YUZGLXJRc3hlZHVBWmpIV0M4NDMwWTVpLXpnc0VHOW9WdWd3dkRJNnZQeE5uTENveGFDSWpsMDE0NGg3amdqQQ?oc=5",
-   "date": "2026-12-19T00:46:01.000Z",
+   "date": "2026-12-19T02:34:20.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ東京",
@@ -59,17 +57,6 @@
    "thumb": "https://i4.ytimg.com/vi/3TR2pm6gxSY/hqdefault.jpg",
    "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼消費税減税法 ・note｜【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと：https://note.com/team_mirai_jp/",
    "firstSeen": "2026-12-17T10:06:13.450Z"
-  },
-  {
-   "title": "政府 新たな安保3文書を閣議決定",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-18T13:48:30.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-18T13:06:22.084Z",
-   "mention": "body"
   },
   {
    "title": "財源、三原則論点に懸念 野党、３文書改定巡り",
@@ -241,6 +228,28 @@
    "mention": "body"
   },
   {
+   "title": "政府 新たな安保3文書を閣議決定",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-18T06:45:35.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-18T13:06:22.084Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-18T06:03:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "民改代表、防衛相指導力を疑問視 自衛隊私的訓練",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoMEF6ekYta3NySW1IajdOVmp6S0pYUkpndWRyRGdxY1hqT0RCbWtSSlNOWEFpVG16Qko2OWRYdGMyWG9HMHJXWExsYklaVnB3ajFFcGpEbUdGZ2hycUhFVk1KTQ?oc=5",
    "date": "2026-12-18T05:49:00.000Z",
@@ -289,17 +298,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/351474587/rectangle_large_type_2_484ce9e14f71ecc1830e2edbcd77d6ed.png?width=800",
    "description": "本日2026年12月18日、チームみらいは「みらい目安箱」を公開しました。 みらい目安箱は、暮らしの困りごとや政策へのご意見を、AIに相談しながら言葉にして、チームみらいに届けられる場所です。11月30日からサポーターの皆さまに先行して使っ",
    "firstSeen": "2026-12-18T04:06:34.272Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-18T03:08:37.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "小泉防衛相 陸自の「私的な訓練」来週特別防衛監察の状況確認",
