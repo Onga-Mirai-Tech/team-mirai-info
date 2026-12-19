@@ -1,9 +1,29 @@
 {
- "updatedAt": "2026-12-19T05:06:10.679Z",
- "lastAttempt": "2026-12-19T05:06:10.679Z",
+ "updatedAt": "2026-12-19T06:06:27.694Z",
+ "lastAttempt": "2026-12-19T06:06:27.694Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 党公式",
+  "YouTube 古川あおい",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
+ ],
  "items": [
+  {
+   "title": "会期延長と寝かしつけ【国会と赤ちゃん｜生後10ヶ月】",
+   "link": "https://note.com/btaros/n/n3a9ddebaabc9",
+   "date": "2026-12-19T05:40:28.000Z",
+   "type": "member",
+   "kind": "note",
+   "source": "須田英太郎 note",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/352076361/rectangle_large_type_2_005f9d5dc38696fc22738d3a6b9b2df2.png?width=800",
+   "description": "本会議場の時計が23時をまわるころ、議長が散会を宣言してその日の国会が終わった。 娘の通常保育が始まって11日目。夜のお風呂と寝かしつけは僕の担当だけど、この日は妻に任せて深夜まで国会で過ごしていた。 続きをみる",
+   "firstSeen": "2026-12-19T06:06:27.694Z"
+  },
   {
    "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFSLVNiM1IxdWsza0NtQTRMNHo0WlhSLXdRcUYwWW5pQllrWnB6UFUxREtXNHI1c3RjMjdUOHAzejRqTzFrR1ZMRXoyWmxBM3M1YUZGLXJRc3hlZHVBWmpIV0M4NDMwWTVpLXpnc0VHOW9WdWd3dkRJNnZQeE5uTENveGFDSWpsMDE0NGg3amdqQQ?oc=5",
