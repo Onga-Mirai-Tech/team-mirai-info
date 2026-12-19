@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-19T09:06:11.188Z",
- "lastAttempt": "2026-12-19T09:06:11.188Z",
+ "updatedAt": "2026-12-19T09:39:33.031Z",
+ "lastAttempt": "2026-12-19T09:39:33.031Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
-   "title": "【角野編】アニメーションでわかる!?デジタル民主主義解説してみた #チームみらい",
+   "title": "【角野編】アニメーションでわかる!?デジタル民主主義解説してみた #チームみらい #角野為耶",
    "link": "https://www.youtube.com/shorts/qCZe-69EqKk",
    "date": "2026-12-19T09:00:16.000Z",
    "type": "official",
@@ -93,6 +93,17 @@
    "thumb": "https://i4.ytimg.com/vi/3TR2pm6gxSY/hqdefault.jpg",
    "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼消費税減税法 ・note｜【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと：https://note.com/team_mirai_jp/",
    "firstSeen": "2026-12-17T10:06:13.450Z"
+  },
+  {
+   "title": "政府 新たな安保3文書を閣議決定",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-18T12:40:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-18T13:06:22.084Z",
+   "mention": "body"
   },
   {
    "title": "財源、三原則論点に懸念 野党、３文書改定巡り",
@@ -272,17 +283,6 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-18T08:06:14.567Z",
-   "mention": "body"
-  },
-  {
-   "title": "政府 新たな安保3文書を閣議決定",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-18T06:45:35.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-18T13:06:22.084Z",
    "mention": "body"
   },
   {
