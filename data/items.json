@@ -1,11 +1,20 @@
 {
- "updatedAt": "2026-12-20T00:06:23.507Z",
- "lastAttempt": "2026-12-20T00:06:23.507Z",
+ "updatedAt": "2026-12-20T01:06:14.572Z",
+ "lastAttempt": "2026-12-20T01:06:14.572Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 日本テレビ"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "【投票開始！】「デジタル民主主義 解説してみた」選手権、いちばん伝わった解説はどれだ！？",
+   "link": "https://note.com/team_mirai_jp/n/n7c1eb48362ee",
+   "date": "2026-12-20T01:00:00.000Z",
+   "type": "official",
+   "kind": "note",
+   "source": "党公式 note",
+   "thumb": "https://assets.st-note.com/production/uploads/images/352217769/rectangle_large_type_2_c254f3fb3cc2884d50781e4634ab7473.png?width=800",
+   "description": "チームみらいが結党以来、実現を目指している 「デジタル民主主義」 。 テクノロジーの力で、みなさんの声をもっと政治に届きやすくし、届いた声がどう扱われたのかをもっと見えやすくする。そんな新しい政治参加のカタチです。 続きをみる",
+   "firstSeen": "2026-12-20T01:06:14.572Z"
+  },
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
@@ -18333,12 +18342,12 @@
    "mention": "body"
   },
   {
-   "title": "チームみらい 定例会見 原稿（2026年10月28日）",
+   "title": "定例会見を実施",
    "link": "https://note.com/team_mirai_jp/n/nb716674ecf8a",
    "date": "2026-10-28T01:00:00.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "furukawa"
    ],
