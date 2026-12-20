@@ -1,9 +1,26 @@
 {
- "updatedAt": "2026-12-20T11:06:13.315Z",
- "lastAttempt": "2026-12-20T11:06:13.315Z",
+ "updatedAt": "2026-12-20T12:06:15.594Z",
+ "lastAttempt": "2026-12-20T12:06:15.594Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 峰島侑也",
+  "ニュース検索 武藤かず子"
+ ],
  "items": [
+  {
+   "title": "【政治とカネ】データ×AIで政治資金の透明化はどう進む？国会・政党・有権者の次の一手を西田尚史氏に聞く【後編】#チームみらい #峰島侑也",
+   "link": "https://www.youtube.com/watch?v=KMgLU94JOTk",
+   "date": "2026-12-20T11:00:38.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "mineshima"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/KMgLU94JOTk/hqdefault.jpg",
+   "description": "「政治とカネ」を終わらせる！西田尚史氏へのインタビュー【後編】 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ",
+   "firstSeen": "2026-12-20T12:06:15.594Z"
+  },
   {
    "title": "文民統制「揺らぐ」66%、原潜保有に反対51% 共同通信世論調査",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IN25vVmMtVzJEZkpfZmVXeVdhZTVSVDVfajJ4bGdzTUZkdnJFT3lSNlFzYXdhb2Y3RTZua2x1ZF9vVXhvdmh3Wm1fb0JkSnViQnV2OW42UlJIdHVDRmExZTloc0oyZmZGSUVucA?oc=5",
@@ -24,17 +41,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-20T10:06:07.027Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率2ポイント減の58％ 陸自隊員死亡事件 小泉大臣の対応「問題があるとは思わない」51％ テレ東・日経 12月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82dEpYenZQTkRJZlBQdnRzaWRWVGZxclFwRTlhZnhWMmwwXzVNeGFNc0ZPSWJMVUUwM0JWVjk1TjBoenVEMXlDQ0ZwU094czFvcU8yZQ?oc=5",
-   "date": "2026-12-20T10:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-20T11:06:13.315Z",
    "mention": "body"
   },
   {
@@ -80,7 +86,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-19T14:47:52.000Z",
+   "date": "2026-12-19T16:46:15.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -387,6 +393,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-18T09:06:10.311Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率2ポイント減の58％ 陸自隊員死亡事件 小泉大臣の対応「問題があるとは思わない」51％ テレ東・日経 12月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82dEpYenZQTkRJZlBQdnRzaWRWVGZxclFwRTlhZnhWMmwwXzVNeGFNc0ZPSWJMVUUwM0JWVjk1TjBoenVEMXlDQ0ZwU094czFvcU8yZQ?oc=5",
+   "date": "2026-12-18T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-20T11:06:13.315Z",
    "mention": "body"
   },
   {
