@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-20T21:06:10.688Z",
- "lastAttempt": "2026-12-20T21:06:10.688Z",
+ "updatedAt": "2026-12-20T22:06:31.963Z",
+ "lastAttempt": "2026-12-20T22:06:31.963Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -103,6 +103,17 @@
    "firstSeen": "2026-12-20T08:06:09.668Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-20T01:39:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "【投票開始！】「デジタル民主主義 解説してみた」選手権、いちばん伝わった解説はどれだ！？",
    "link": "https://note.com/team_mirai_jp/n/n7c1eb48362ee",
    "date": "2026-12-20T01:00:00.000Z",
@@ -112,17 +123,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/352217769/rectangle_large_type_2_c254f3fb3cc2884d50781e4634ab7473.png?width=800",
    "description": "チームみらいが結党以来、実現を目指している 「デジタル民主主義」 。 テクノロジーの力で、みなさんの声をもっと政治に届きやすくし、届いた声がどう扱われたのかをもっと見えやすくする。そんな新しい政治参加のカタチです。 続きをみる",
    "firstSeen": "2026-12-20T01:06:14.572Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-20T00:39:52.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
