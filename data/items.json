@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-20T19:36:17.283Z",
- "lastAttempt": "2026-12-20T19:36:17.283Z",
+ "updatedAt": "2026-12-20T20:06:06.917Z",
+ "lastAttempt": "2026-12-20T20:06:06.917Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "２０２６年１２月 電話全国世論調査 質問と回答",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWM3U5MS11V2p2bVM5Y19YZFRNTXhpaFZncF9xN0VLS2FlaXhEd0dCRWtIMWlDY1lHU3VJWmQ3NHVhU2dEVWJyUGsxa3lqcTEyVmpzSEJhaWt5Nm1ZejFXTHJjMy1KUmdwTnlYb2E4Um9IWVpsZ3c?oc=5",
+   "date": "2026-12-20T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-20T20:06:06.917Z",
+   "mention": "body"
+  },
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
