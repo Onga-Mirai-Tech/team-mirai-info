@@ -1,8 +1,11 @@
 {
- "updatedAt": "2026-12-19T23:06:32.441Z",
- "lastAttempt": "2026-12-19T23:06:32.441Z",
+ "updatedAt": "2026-12-20T00:02:29.656Z",
+ "lastAttempt": "2026-12-20T00:02:29.656Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 党名",
+  "ニュース検索 TBS"
+ ],
  "items": [
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
