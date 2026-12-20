@@ -1,13 +1,16 @@
 {
- "updatedAt": "2026-12-20T06:06:24.717Z",
- "lastAttempt": "2026-12-20T06:06:24.717Z",
+ "updatedAt": "2026-12-20T07:06:25.378Z",
+ "lastAttempt": "2026-12-20T07:06:25.378Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
   "YouTube 安野貴博",
   "YouTube 古川あおい",
   "YouTube 小林修平",
-  "YouTube 高山聡史"
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子",
+  "ニュース検索 TBS"
  ],
  "items": [
   {
@@ -20,6 +23,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/352217769/rectangle_large_type_2_c254f3fb3cc2884d50781e4634ab7473.png?width=800",
    "description": "チームみらいが結党以来、実現を目指している 「デジタル民主主義」 。 テクノロジーの力で、みなさんの声をもっと政治に届きやすくし、届いた声がどう扱われたのかをもっと見えやすくする。そんな新しい政治参加のカタチです。 続きをみる",
    "firstSeen": "2026-12-20T01:06:14.572Z"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-19T11:51:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
   },
   {
    "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
@@ -73,17 +87,6 @@
    "thumb": "https://i4.ytimg.com/vi/wrVhWAuBJ00/hqdefault.jpg",
    "description": "西田尚史氏に聞く、政治のお金が見えにくい理由と、『まる見え政治資金』への評価【前編】 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_conf",
    "firstSeen": "2026-12-19T12:06:12.222Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-19T10:17:35.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "【角野編】アニメーションでわかる!?デジタル民主主義解説してみた #チームみらい #角野為耶",
