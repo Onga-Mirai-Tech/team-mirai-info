@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-20T22:06:31.963Z",
- "lastAttempt": "2026-12-20T22:06:31.963Z",
+ "updatedAt": "2026-12-20T23:06:13.967Z",
+ "lastAttempt": "2026-12-20T23:06:13.967Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -74,6 +74,17 @@
    "mention": "body"
   },
   {
+   "title": "高市内閣支持率2ポイント減の58％ 陸自隊員死亡事件 小泉大臣の対応「問題があるとは思わない」51％ テレ東・日経 12月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82dEpYenZQTkRJZlBQdnRzaWRWVGZxclFwRTlhZnhWMmwwXzVNeGFNc0ZPSWJMVUUwM0JWVjk1TjBoenVEMXlDQ0ZwU094czFvcU8yZQ?oc=5",
+   "date": "2026-12-20T10:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-20T11:06:13.315Z",
+   "mention": "body"
+  },
+  {
    "title": "毎日、毎週、毎月やること #チームみらい",
    "link": "https://www.youtube.com/shorts/gdgOlOSFIJo",
    "date": "2026-12-20T09:24:38.000Z",
@@ -105,7 +116,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-20T01:39:54.000Z",
+   "date": "2026-12-20T03:40:01.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -412,17 +423,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-18T09:06:10.311Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率2ポイント減の58％ 陸自隊員死亡事件 小泉大臣の対応「問題があるとは思わない」51％ テレ東・日経 12月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82dEpYenZQTkRJZlBQdnRzaWRWVGZxclFwRTlhZnhWMmwwXzVNeGFNc0ZPSWJMVUUwM0JWVjk1TjBoenVEMXlDQ0ZwU094czFvcU8yZQ?oc=5",
-   "date": "2026-12-18T08:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-20T11:06:13.315Z",
    "mention": "body"
   },
   {
