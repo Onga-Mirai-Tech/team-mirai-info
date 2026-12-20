@@ -1,8 +1,16 @@
 {
- "updatedAt": "2026-12-20T15:06:12.134Z",
- "lastAttempt": "2026-12-20T15:06:12.134Z",
+ "updatedAt": "2026-12-20T16:06:34.775Z",
+ "lastAttempt": "2026-12-20T16:06:34.775Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "note @team_mirai_jp",
+  "note @team_mirai_log",
+  "note 安野貴博",
+  "note 古川あおい",
+  "note 須田英太郎",
+  "note 土橋章宏",
+  "note 峰島侑也"
+ ],
  "items": [
   {
    "title": "高市内閣の支持率56％ 政権発足以降、最低タイ【NNN・読売新聞 世論調査】（2026年12月20日掲載）",
@@ -38,6 +46,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-20T11:06:13.315Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-20T10:16:50.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -77,17 +96,6 @@
    "firstSeen": "2026-12-20T10:06:07.027Z"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-20T09:18:37.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "会期延長の国会で何が決まった？ #チームみらい",
    "link": "https://www.youtube.com/shorts/EH2K5Dgw300",
    "date": "2026-12-20T07:02:18.000Z",
@@ -116,7 +124,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-19T18:44:32.000Z",
+   "date": "2026-12-19T20:41:15.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -1010,6 +1018,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-14T10:06:06.663Z",
+   "mention": "body"
+  },
+  {
+   "title": "【詳しく】消費税減税関連法 参議院本会議で可決・成立 来年4月から2年間 食料品の税率1％に 今後どうなる",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSbGhfY2hxalNvQTBOYV9VbzFQLUdxVUN5NVh6YTEzbEFRMS1RTVFpX2ItdUhWQlVSYnRRakZaSEtJOEN0NmtoNEE5RFduVmZiekpCNWtNXzY1VHJFUW1j?oc=5",
+   "date": "2026-12-14T02:54:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-20T16:06:34.775Z",
    "mention": "body"
   },
   {
@@ -4534,12 +4553,12 @@
    "mention": "body"
   },
   {
-   "title": "「特別児童扶養手当等の支給に関する法律の一部を改正する法律案」を共同提出しました（法案全文）",
+   "title": "「特別児童扶養手当等の支給に関する法律の一部を改正する法律案」を共同提出",
    "link": "https://note.com/team_mirai_jp/n/n441dc2d36b06",
    "date": "2026-12-05T02:08:54.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -5862,12 +5881,12 @@
    "mention": "body"
   },
   {
-   "title": "2027年統一地方選挙・公認候補予定者発表会見（品川区議会議員選挙 公認候補予定者 平りさこ）",
+   "title": "2027年統一地方選挙・公認候補予定者発表会見（品川区議会議員選挙 平りさこ）",
    "link": "https://note.com/team_mirai_jp/n/n282bd3c9127a",
    "date": "2026-12-04T06:21:14.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "thumb": "https://assets.st-note.com/production/uploads/images/344587209/rectangle_large_type_2_0e703326643af0cbc759324f0c319fcc.jpeg?width=800",
    "description": "12月4日、チームみらいの定例会見を行いました。本稿は会見後半に行われた「2027年統一地方選挙・公認候補予定者の発表」の平りさこ（品川区議会議員選挙 公認候補予定者）による挨拶全文を書き起こしたものです。 会見前半の書き起こしはこちら 続",
    "firstSeen": "2026-12-04T07:06:05.585Z"
@@ -5953,23 +5972,23 @@
    "mention": "body"
   },
   {
-   "title": "チームみらいの国会改革案を、衆議院の国会改革小委員会に提出しました",
+   "title": "チームみらいの国会改革案を、衆議院の国会改革小委員会に提出",
    "link": "https://note.com/team_mirai_jp/n/n23007fcca7e8",
    "date": "2026-12-04T05:00:00.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "thumb": "https://assets.st-note.com/production/uploads/images/344515428/rectangle_large_type_2_8f01cb171d2c1ca9d472f48a3eab52b7.jpeg?width=800",
    "description": "12月4日、チームみらいとして「衆議院の国会改革に関する取組（案）」を、衆議院 議院運営委員会の国会改革小委員会に提出しました。 社会も技術も大きく変わる中で、国会がやるべき仕事は増え続けています。いまある法律や制度の総点検に加えて、AIを",
    "firstSeen": "2026-12-04T06:06:10.218Z"
   },
   {
-   "title": "チームみらい 定例会見 原稿（2026年12月4日）",
+   "title": "定例会見を実施",
    "link": "https://note.com/team_mirai_jp/n/n0a7b6538857e",
    "date": "2026-12-04T05:00:00.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -7041,12 +7060,12 @@
    "mention": "body"
   },
   {
-   "title": "まだ出会っていない人に、会いに行く──全国キャラバン47都道府県完走の舞台裏",
+   "title": "note「まだ出会っていない人に、会いに行く──全国キャラバン47都道府県完走の舞台裏」",
    "link": "https://note.com/team_mirai_jp/n/n9e2e162c5534",
    "date": "2026-12-03T07:39:08.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "thumb": "https://assets.st-note.com/production/uploads/images/344170060/rectangle_large_type_2_f3824f8637d8f1a16cdb847649214384.jpeg?width=800",
    "description": "2026年7月30日の札幌から、11月22日の熊本まで。チームみらいは「全国キャラバン」で、全47都道府県を訪れました。 キャラバンで目指したのは、まだチームみらいに出会っていない人に、会いに行くことです。 続きをみる",
    "firstSeen": "2026-12-03T08:06:04.346Z"
@@ -8268,12 +8287,12 @@
    "mention": "body"
   },
   {
-   "title": "抜本改革に向けて、引き続き議論を 定数削減法案の衆院通過を経て ぶら下がり取材全文／広報本部長・峰島侑也（2026年12月1日）",
+   "title": "note 定数削減法案の衆院通過を経て ぶら下がり取材全文（峰島侑也）",
    "link": "https://note.com/team_mirai_jp/n/ned742e3e54e1",
    "date": "2026-12-01T07:31:20.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
@@ -10236,12 +10255,12 @@
    "mention": "body"
   },
   {
-   "title": "スマート農業は「数百万円」からしか始められないのか｜北海道むかわ町、LINEと生成AIの100ha農場を訪ねて",
+   "title": "note スマート農業は「数百万円」からしか始められないのか｜北海道むかわ町、LINEと生成AIの100ha農場を訪ねて",
    "link": "https://note.com/team_mirai_jp/n/n4d942497ef29",
    "date": "2026-11-27T23:00:15.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "hayashi"
    ],
@@ -10816,12 +10835,12 @@
    "mention": "body"
   },
   {
-   "title": "【全文】衆議院 憲法審査会 発言／幹事長・古川あおい（2026年11月26日）",
+   "title": "衆議院憲法審査会にて古川あおいが発言",
    "link": "https://note.com/team_mirai_log/n/n13603e6da6c5",
    "date": "2026-11-26T20:13:15.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "furukawa"
    ],
@@ -10968,12 +10987,12 @@
    "firstSeen": "2026-11-23T05:06:04.887Z"
   },
   {
-   "title": "【全文】衆議院 北朝鮮による拉致問題等に関する特別委員会 質疑／宇佐美登（2026年11月25日）",
+   "title": "衆議院北朝鮮による拉致問題等に関する特別委員会にて宇佐美登が質疑",
    "link": "https://note.com/team_mirai_log/n/ned7433ec3f41",
    "date": "2026-11-26T11:54:02.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "usami"
    ],
@@ -11059,12 +11078,12 @@
    "mention": "body"
   },
   {
-   "title": "チームみらい 定例会見 原稿（2026年11月26日）",
+   "title": "定例会見を実施",
    "link": "https://note.com/team_mirai_jp/n/n417b2ae693f2",
    "date": "2026-11-26T06:30:00.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "furukawa"
    ],
@@ -11263,12 +11282,12 @@
    "mention": "body"
   },
   {
-   "title": "【全文】衆議院 内閣委員会 質疑／国会対策委員長・高山聡史（2026年11月25日）",
+   "title": "衆議院内閣委員会にて高山聡史が質疑",
    "link": "https://note.com/team_mirai_log/n/n04d60170be77",
    "date": "2026-11-25T22:02:53.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "takayama"
    ],
@@ -11288,12 +11307,12 @@
    "mention": "body"
   },
   {
-   "title": "【全文】衆議院 経済産業委員会 質疑／小林修平（2026年11月25日）",
+   "title": "衆議院経済産業委員会にて小林修平が質疑",
    "link": "https://note.com/team_mirai_log/n/n3f96c5148eac",
    "date": "2026-11-25T21:58:38.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "kobayashi"
    ],
@@ -11313,12 +11332,12 @@
    "mention": "body"
   },
   {
-   "title": "【全文】衆議院 国土交通委員会 質疑／組織活動本部長・須田英太郎（2026年11月25日）",
+   "title": "衆議院国土交通委員会にて須田英太郎が質疑",
    "link": "https://note.com/team_mirai_log/n/n9e75b6f227ae",
    "date": "2026-11-25T21:51:52.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "suda"
    ],
@@ -11327,12 +11346,12 @@
    "firstSeen": "2026-11-25T22:06:04.191Z"
   },
   {
-   "title": "【全文】衆議院 東日本大震災復興及び原子力問題調査特別委員会 質疑／政調会長・河合道雄（2026年11月24日）",
+   "title": "衆議院東日本大震災復興及び原子力問題調査特別委員会にて河合道雄が質疑",
    "link": "https://note.com/team_mirai_log/n/na96db9eb6ac1",
    "date": "2026-11-25T21:45:30.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "kawai"
    ],
@@ -11341,12 +11360,12 @@
    "firstSeen": "2026-11-25T22:06:04.191Z"
   },
   {
-   "title": "【全文】衆議院 政治改革に関する特別委員会 質疑／広報本部長・峰島侑也（2026年11月20日）",
+   "title": "衆議院政治改革に関する特別委員会にて峰島侑也が質疑",
    "link": "https://note.com/team_mirai_log/n/n9c4ce56c22e2",
    "date": "2026-11-25T21:34:06.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
@@ -11355,12 +11374,12 @@
    "firstSeen": "2026-11-25T22:06:04.191Z"
   },
   {
-   "title": "【全文】衆議院 内閣委員会 質疑／国会対策委員長・高山聡史（2026年11月20日）",
+   "title": "衆議院内閣委員会にて高山聡史が質疑",
    "link": "https://note.com/team_mirai_log/n/n0257293c0473",
    "date": "2026-11-25T21:23:46.000Z",
    "type": "official",
    "kind": "diet",
-   "source": "党公式 note（国会記録）",
+   "source": "党公式サイト",
    "members": [
     "takayama"
    ],
@@ -14135,12 +14154,12 @@
    "firstSeen": "2026-11-20T03:06:06.401Z"
   },
   {
-   "title": "チームみらい 定例会見 原稿（2026年11月20日）",
+   "title": "定例会見を実施",
    "link": "https://note.com/team_mirai_jp/n/n9f2bb8a873ee",
    "date": "2026-11-20T02:00:00.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -14149,23 +14168,23 @@
    "firstSeen": "2026-11-20T02:06:16.390Z"
   },
   {
-   "title": "「まる見え政治資金」正式版を公開。2026年分の調研費の公開も開始",
+   "title": "note「まる見え政治資金」正式版を公開。2026年分の調研費の公開も開始",
    "link": "https://note.com/team_mirai_jp/n/na4db4abee5c8",
    "date": "2026-11-20T02:00:00.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "thumb": "https://assets.st-note.com/production/uploads/images/337248529/rectangle_large_type_2_14aea06c0ecead0411379f8fc4788390.png?width=800",
    "description": "本日11月20日、チームみらいは「まる見え政治資金」の正式版を公開しました。 2025年10月のβ版公開から1年あまり、皆さまからいただいたご意見をもとに改善を重ね、今回、正式版への移行にあわせてデザインを一新しました。名称も「みらい まる",
    "firstSeen": "2026-11-20T02:06:16.390Z"
   },
   {
-   "title": "チームみらい 調研費の使い方ガイドライン",
+   "title": "note「チームみらい 調研費の使い方ガイドライン」",
    "link": "https://note.com/team_mirai_jp/n/n9ec9166d0e1e",
    "date": "2026-11-20T02:00:00.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "thumb": "https://assets.st-note.com/production/uploads/images/336736586/rectangle_large_type_2_b544e4a93c98c9af37a7ddbf8dc5ff2a.jpeg?width=800",
    "description": "このページは、チームみらい所属議員の調研費（調査研究広報滞在費）の使い方のガイドラインをまとめたものです。 調研費は、国会議員一人ひとりに月100万円支給されるお金で、原資は税金です。2025年8月から、使い道の公開と、使わなかった分の返還",
    "firstSeen": "2026-11-20T02:06:16.390Z"
@@ -16570,12 +16589,12 @@
    "mention": "body"
   },
   {
-   "title": "「障害のある方の暮らしの節目」AIインタビューでいただいた声と、これから ― 卒業後の居場所、親なき後の住まい、所得制限、仕事",
+   "title": "note「障害のある方の暮らしの節目」AIインタビューでいただいた声と、これから",
    "link": "https://note.com/team_mirai_jp/n/n7ec2b11f47e8",
    "date": "2026-11-13T08:58:31.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "thumb": "https://assets.st-note.com/production/uploads/images/335626878/rectangle_large_type_2_d0755c26f6a303aaf566df6dbcad38f0.jpg?width=800",
    "description": "はじめに チームみらい政務調査会です。 障害のある方の暮らしの節目 (18 歳・ 65 歳・親なき後 ) に関するインタビュー にご協力いただいた皆さん、本当にありがとうございました。 続きをみる",
    "firstSeen": "2026-11-18T13:28:18.738Z"
@@ -16595,12 +16614,12 @@
    "firstSeen": "2026-11-18T13:28:18.738Z"
   },
   {
-   "title": "発足から2ヶ月 広聴本部に寄せられた「声」に答えます！",
+   "title": "note「発足から2ヶ月 広聴本部に寄せられた「声」に答えます！」",
    "link": "https://note.com/team_mirai_jp/n/nab7280f54ae4",
    "date": "2026-11-13T07:35:51.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "thumb": "https://assets.st-note.com/production/uploads/images/335598693/rectangle_large_type_2_c87dafbc16a3a8cc72ae1ed340864bb7.png?width=800",
    "description": "2026年9月、チームみらいに新しい部署「広聴本部」ができました。 広報ではなく「広聴」。行政や政治が市民の声を広く聞き、政策や活動に活かす取り組みです。 続きをみる",
    "firstSeen": "2026-11-18T13:28:18.738Z"
@@ -16705,12 +16724,12 @@
    "mention": "body"
   },
   {
-   "title": "チームみらい 定例会見 原稿（2026年11月13日）",
+   "title": "定例会見を実施",
    "link": "https://note.com/team_mirai_jp/n/n3fd703c9d2a6",
    "date": "2026-11-13T01:00:00.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "furukawa"
    ],
@@ -17062,12 +17081,12 @@
    "mention": "body"
   },
   {
-   "title": "「民主主義はまだ始まってもいない」グレン・ワイル氏×安野貴博 超党派勉強会レポート（後編）",
+   "title": "note グレン・ワイル氏×安野貴博 超党派勉強会レポート（後編）「民主主義はまだ始まってもいない」",
    "link": "https://note.com/team_mirai_jp/n/n8f471c263382",
    "date": "2026-11-11T03:11:31.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -17076,12 +17095,12 @@
    "firstSeen": "2026-11-18T13:28:18.738Z"
   },
   {
-   "title": "「AIは民主主義をどう変えるか ― 社会の備えと、日本の好機」 グレン・ワイル氏 超党派勉強会レポート（前編）",
+   "title": "note グレン・ワイル氏 超党派勉強会レポート（前編）「AIは民主主義をどう変えるか」",
    "link": "https://note.com/team_mirai_jp/n/n8364cfd5a683",
    "date": "2026-11-11T03:10:14.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "thumb": "https://assets.st-note.com/production/uploads/images/334767405/rectangle_large_type_2_1c6352be2d8ce352d80a04a5c47b5ab2.jpeg?width=800",
    "description": "2026年10月2日、チームみらいは国会内で超党派勉強会「AIは民主主義をどう変えるか ― 社会の備えと、日本の好機」を開催しました。 講師にお迎えしたのは、オードリー・タンさんとの共著『PLURALITY』で知られる経済学者、グレン・ワイ",
    "firstSeen": "2026-11-18T13:28:18.738Z"
@@ -17417,12 +17436,12 @@
    "mention": "body"
   },
   {
-   "title": "チームみらい 定例会見 原稿（2026年11月6日）",
+   "title": "定例会見を実施",
    "link": "https://note.com/team_mirai_jp/n/n7c4b8677b5f1",
    "date": "2026-11-06T23:45:04.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
