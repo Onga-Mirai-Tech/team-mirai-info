@@ -1,9 +1,45 @@
 {
- "updatedAt": "2026-12-21T03:06:12.510Z",
- "lastAttempt": "2026-12-21T03:06:12.510Z",
+ "updatedAt": "2026-12-21T04:06:25.341Z",
+ "lastAttempt": "2026-12-21T04:06:25.341Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 党公式",
+  "YouTube 安野貴博",
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
+ ],
  "items": [
+  {
+   "title": "高齢者のスマホの中で起きる消費者被害――AIやデジタル技術で早期発見できないか",
+   "link": "https://note.com/dobassie/n/nabfefa3a7999",
+   "date": "2026-12-21T03:19:55.000Z",
+   "type": "member",
+   "kind": "note",
+   "source": "土橋章宏 note",
+   "members": [
+    "dobashi"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/353137656/rectangle_large_type_2_eaf272a710049e721d09fb6a3bc04fb6.png?width=800",
+   "description": "12月2日、衆議院の消費者問題に関する特別委員会で質問に立ちました。サブスクの解約問題に続いて取り上げたのは、高齢者の消費者被害を早期に発見するための仕組みについてです。 ■ スマホの中で起きているトラブルは見えにくい 続きをみる",
+   "firstSeen": "2026-12-21T04:06:25.341Z"
+  },
+  {
+   "title": "やめにくいサブスクに国はどこまでルールをつくるのか",
+   "link": "https://note.com/dobassie/n/ndfb51f6fab5b",
+   "date": "2026-12-21T03:15:17.000Z",
+   "type": "member",
+   "kind": "note",
+   "source": "土橋章宏 note",
+   "members": [
+    "dobashi"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/353136091/rectangle_large_type_2_c3320c717c732ea3fb9c039215356658.png?width=800",
+   "description": "＜国会質疑報告＞ 申し込むのは簡単なのに、解約できない！ サブスクの解約ルールについて国会で質問しました 12月2日、衆議院の消費者問題に関する特別委員会で質問に立ちました。 今回取り上げたのは、サブスクリプションサービス（定額制サービス）",
+   "firstSeen": "2026-12-21T04:06:25.341Z"
+  },
   {
    "title": "日本映画監督協会を訪問――映画がヒットしても監督に利益が還元されない？",
    "link": "https://note.com/dobassie/n/ned25574615cb",
@@ -42,9 +78,20 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-20T17:37:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-20T15:14:11.000Z",
+   "date": "2026-12-20T16:12:51.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -89,17 +136,6 @@
    "firstSeen": "2026-12-20T12:06:15.594Z"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-20T10:38:53.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "文民統制「揺らぐ」66%、原潜保有に反対51% 共同通信世論調査",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IN25vVmMtVzJEZkpfZmVXeVdhZTVSVDVfajJ4bGdzTUZkdnJFT3lSNlFzYXdhb2Y3RTZua2x1ZF9vVXhvdmh3Wm1fb0JkSnViQnV2OW42UlJIdHVDRmExZTloc0oyZmZGSUVucA?oc=5",
    "date": "2026-12-20T10:30:54.000Z",
@@ -107,6 +143,17 @@
    "kind": "article",
    "source": "日本経済新聞",
    "mediaId": "nikkei",
+   "firstSeen": "2026-12-20T11:06:13.315Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率2ポイント減の58％ 陸自隊員死亡事件 小泉大臣の対応「問題があるとは思わない」51％ テレ東・日経 12月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82dEpYenZQTkRJZlBQdnRzaWRWVGZxclFwRTlhZnhWMmwwXzVNeGFNc0ZPSWJMVUUwM0JWVjk1TjBoenVEMXlDQ0ZwU094czFvcU8yZQ?oc=5",
+   "date": "2026-12-20T10:05:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
    "firstSeen": "2026-12-20T11:06:13.315Z",
    "mention": "body"
   },
@@ -449,17 +496,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-18T09:06:10.311Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率2ポイント減の58％ 陸自隊員死亡事件 小泉大臣の対応「問題があるとは思わない」51％ テレ東・日経 12月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82dEpYenZQTkRJZlBQdnRzaWRWVGZxclFwRTlhZnhWMmwwXzVNeGFNc0ZPSWJMVUUwM0JWVjk1TjBoenVEMXlDQ0ZwU094czFvcU8yZQ?oc=5",
-   "date": "2026-12-18T08:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-20T11:06:13.315Z",
    "mention": "body"
   },
   {
