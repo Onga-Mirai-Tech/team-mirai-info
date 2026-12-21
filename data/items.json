@@ -1,10 +1,12 @@
 {
- "updatedAt": "2026-12-21T06:23:28.636Z",
- "lastAttempt": "2026-12-21T06:23:28.636Z",
+ "updatedAt": "2026-12-21T07:06:27.238Z",
+ "lastAttempt": "2026-12-21T07:06:27.238Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
-  "YouTube 須田英太郎",
+  "YouTube 安野貴博",
+  "YouTube 小林修平",
+  "YouTube 高山聡史",
   "YouTube 武藤かず子"
  ],
  "items": [
@@ -59,6 +61,17 @@
    ],
    "description": "12月18日、日本映画監督協会を訪問し、映画監督の報酬や権利、制作現場の課題についてヒアリングを行いました。 続きをみる",
    "firstSeen": "2026-12-21T03:06:12.510Z"
+  },
+  {
+   "title": "民主改革の会の支持率0.0％ 中道改革連合の分裂で立憲民主党出身議員が結党 野党トップは参政党の4.1％ FNN世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84Q0xKeWlCN0RaOG50TmVaV0Z0Y0xVR2JoR21vYUJuMDE5a0ZNRXc5YnktRDZhZVJHWkh2RThaYmtNaEFYQ21pTjY2b2dHWkw3WmJ6SXRaMGJEUzI1WkVUcXJmTmZySVM5?oc=5",
+   "date": "2026-12-21T02:37:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "フジテレビ",
+   "mediaId": "fuji",
+   "firstSeen": "2026-12-21T07:06:27.238Z",
+   "mention": "body"
   },
   {
    "title": "国会質疑報告（外務委員会 12月2日）",
@@ -214,6 +227,17 @@
    "thumb": "https://i2.ytimg.com/vi/EH2K5Dgw300/hqdefault.jpg",
    "description": "チームみらい 2026年12月12日～12月18日の活動報告は、#峰島侑也 と #古川あおい がお届けします。本編をぜひご覧ください！",
    "firstSeen": "2026-12-20T08:06:09.668Z"
+  },
+  {
+   "title": "高市内閣支持率が急落 10ポイント減の58％ テレ東・日経 7月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BYUowLXVwbEtOaUc4OEVTRF9ldE9FOVZfel83dzRhRUI1ZVNxdURERGRTUHFpa2Z1azJ0dl9lWS1oajJpRFpyUVNQa0FPN1RGTS1kdA?oc=5",
+   "date": "2026-12-20T05:28:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-18T13:28:18.738Z",
+   "mention": "body"
   },
   {
    "title": "【投票開始！】「デジタル民主主義 解説してみた」選手権、いちばん伝わった解説はどれだ！？",
@@ -5267,17 +5291,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-05T11:06:07.574Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率が急落 10ポイント減の58％ テレ東・日経 7月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BYUowLXVwbEtOaUc4OEVTRF9ldE9FOVZfel83dzRhRUI1ZVNxdURERGRTUHFpa2Z1azJ0dl9lWS1oajJpRFpyUVNQa0FPN1RGTS1kdA?oc=5",
-   "date": "2026-12-04T17:44:26.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "body"
   },
   {
