@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-21T18:06:13.377Z",
- "lastAttempt": "2026-12-21T18:06:13.377Z",
+ "updatedAt": "2026-12-21T19:06:10.272Z",
+ "lastAttempt": "2026-12-21T19:06:10.272Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "なんで勉強しなくちゃいけないの？",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
+   "date": "2026-12-21T18:12:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-21T19:06:10.272Z",
+   "mention": "body"
+  },
   {
    "title": "92歳・田原総一朗氏、老人ホームでも“朝生”さながらの議論？「色々話しが出来て面白いです！」（スポニチ）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6aFFrckdyRXpjN3A0ZFNNMVJxMmhhSkx1NXBGMVF4a2VHam93UnV3QW1iUl9pN1A3MzBVcERFN1B2Q2UtdDZaNzRXR21JOFFuS2hzcTh6ZjM0RnZMRVNKaWJDUDNhS3hw?oc=5",
