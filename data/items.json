@@ -1,12 +1,11 @@
 {
- "updatedAt": "2026-12-21T05:06:28.366Z",
- "lastAttempt": "2026-12-21T05:06:28.366Z",
+ "updatedAt": "2026-12-21T06:06:20.966Z",
+ "lastAttempt": "2026-12-21T06:06:20.966Z",
  "fetchOk": true,
  "failedSources": [
-  "YouTube 古川あおい",
-  "YouTube 須田英太郎",
+  "YouTube 安野貴博",
   "YouTube 高山聡史",
-  "ニュース検索 安野貴博"
+  "YouTube 武藤かず子"
  ],
  "items": [
   {
@@ -64,6 +63,17 @@
    "firstSeen": "2026-12-21T03:06:12.510Z"
   },
   {
+   "title": "政府 新たな安保3文書を閣議決定",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-20T20:09:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-18T13:06:22.084Z",
+   "mention": "body"
+  },
+  {
    "title": "２０２６年１２月 電話全国世論調査 質問と回答",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWM3U5MS11V2p2bVM5Y19YZFRNTXhpaFZncF9xN0VLS2FlaXhEd0dCRWtIMWlDY1lHU3VJWmQ3NHVhU2dEVWJyUGsxa3lqcTEyVmpzSEJhaWt5Nm1ZejFXTHJjMy1KUmdwTnlYb2E4Um9IWVpsZ3c?oc=5",
    "date": "2026-12-20T20:00:00.000Z",
@@ -75,17 +85,6 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-20T17:37:13.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
    "date": "2026-12-20T16:12:51.000Z",
@@ -94,6 +93,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-20T14:34:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -336,17 +346,6 @@
    "thumb": "https://i4.ytimg.com/vi/3TR2pm6gxSY/hqdefault.jpg",
    "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼消費税減税法 ・note｜【総括】消費減税・支援金法案｜集まった3,000件超の声と、チームみらいが国会で訴えたこと：https://note.com/team_mirai_jp/",
    "firstSeen": "2026-12-17T10:06:13.450Z"
-  },
-  {
-   "title": "政府 新たな安保3文書を閣議決定",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-18T12:40:36.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-18T13:06:22.084Z",
-   "mention": "body"
   },
   {
    "title": "財源、三原則論点に懸念 野党、３文書改定巡り",
