@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-21T16:16:27.046Z",
- "lastAttempt": "2026-12-21T16:16:27.046Z",
+ "updatedAt": "2026-12-21T17:06:16.039Z",
+ "lastAttempt": "2026-12-21T17:06:16.039Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 TBS"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "92歳・田原総一朗氏、老人ホームでも“朝生”さながらの議論？「色々話しが出来て面白いです！」（スポニチ）",
@@ -62,7 +60,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-21T04:29:06.000Z",
+   "date": "2026-12-21T05:27:43.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
