@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-21T16:06:32.980Z",
- "lastAttempt": "2026-12-21T16:06:32.980Z",
+ "updatedAt": "2026-12-21T16:16:27.046Z",
+ "lastAttempt": "2026-12-21T16:16:27.046Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 TBS"
+ ],
  "items": [
   {
    "title": "92歳・田原総一朗氏、老人ホームでも“朝生”さながらの議論？「色々話しが出来て面白いです！」（スポニチ）",
@@ -56,6 +58,17 @@
    "thumb": "https://i1.ytimg.com/vi/l4BqKZLkjfs/hqdefault.jpg",
    "description": "「ギュられる」は始まっている？AIと仕事について考える前編です。 ▷ AIで政治はどう変わる？｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 三省",
    "firstSeen": "2026-12-21T10:06:09.418Z"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-21T04:29:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
   },
   {
    "title": "【全問と回答】高市内閣支持率が初めて50％台に 消費減税2年後「経済状況次第で1％維持すべき」が最多【FNN世論調査 2026年12月】",
@@ -133,17 +146,6 @@
    ],
    "description": "①台湾をめぐる日本の立場を確かめる 12月2日に衆議院の外務委員会で質問に立ちました。取り上げたテーマは3つあるので、テーマごとに記事を分けます。この記事は一つ目の日中関係と台湾についてです。 1．質問の背景 続きをみる",
    "firstSeen": "2026-12-21T03:06:12.510Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-21T01:31:56.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "政府 新たな安保3文書を閣議決定",
