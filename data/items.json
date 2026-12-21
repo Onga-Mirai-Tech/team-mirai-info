@@ -1,13 +1,24 @@
 {
- "updatedAt": "2026-12-21T06:06:20.966Z",
- "lastAttempt": "2026-12-21T06:06:20.966Z",
+ "updatedAt": "2026-12-21T06:23:28.636Z",
+ "lastAttempt": "2026-12-21T06:23:28.636Z",
  "fetchOk": true,
  "failedSources": [
-  "YouTube 安野貴博",
-  "YouTube 高山聡史",
+  "YouTube 党公式",
+  "YouTube 須田英太郎",
   "YouTube 武藤かず子"
  ],
  "items": [
+  {
+   "title": "【全問と回答】高市内閣支持率が初めて50％台に 消費減税2年後「経済状況次第で1％維持すべき」が最多【FNN世論調査 2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLRmdvd3Q5aGQyTnhEeVhfX1JlcDc4bXBYNEd2WkN0R2JLVGZuczRjX3l6aU5RVG1UclhwQ1RaM1J1VGpieXR0eUQ2LVplY3B2clVWY0dLb2czS1Q2Rjh0a0htTWg5Yk5Z?oc=5",
+   "date": "2026-12-21T03:44:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "フジテレビ",
+   "mediaId": "fuji",
+   "firstSeen": "2026-12-21T06:23:28.636Z",
+   "mention": "body"
+  },
   {
    "title": "高齢者のスマホの中で起きる消費者被害――AIやデジタル技術で早期発見できないか",
    "link": "https://note.com/dobassie/n/nabfefa3a7999",
