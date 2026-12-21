@@ -1,9 +1,35 @@
 {
- "updatedAt": "2026-12-21T02:06:26.082Z",
- "lastAttempt": "2026-12-21T02:06:26.082Z",
+ "updatedAt": "2026-12-21T03:06:12.510Z",
+ "lastAttempt": "2026-12-21T03:06:12.510Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "日本映画監督協会を訪問――映画がヒットしても監督に利益が還元されない？",
+   "link": "https://note.com/dobassie/n/ned25574615cb",
+   "date": "2026-12-21T02:49:26.000Z",
+   "type": "member",
+   "kind": "note",
+   "source": "土橋章宏 note",
+   "members": [
+    "dobashi"
+   ],
+   "description": "12月18日、日本映画監督協会を訪問し、映画監督の報酬や権利、制作現場の課題についてヒアリングを行いました。 続きをみる",
+   "firstSeen": "2026-12-21T03:06:12.510Z"
+  },
+  {
+   "title": "国会質疑報告（外務委員会 12月2日）",
+   "link": "https://note.com/dobassie/n/n980b5d97475b",
+   "date": "2026-12-21T02:35:33.000Z",
+   "type": "member",
+   "kind": "note",
+   "source": "土橋章宏 note",
+   "members": [
+    "dobashi"
+   ],
+   "description": "①台湾をめぐる日本の立場を確かめる 12月2日に衆議院の外務委員会で質問に立ちました。取り上げたテーマは3つあるので、テーマごとに記事を分けます。この記事は一つ目の日中関係と台湾についてです。 1．質問の背景 続きをみる",
+   "firstSeen": "2026-12-21T03:06:12.510Z"
+  },
   {
    "title": "２０２６年１２月 電話全国世論調査 質問と回答",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWM3U5MS11V2p2bVM5Y19YZFRNTXhpaFZncF9xN0VLS2FlaXhEd0dCRWtIMWlDY1lHU3VJWmQ3NHVhU2dEVWJyUGsxa3lqcTEyVmpzSEJhaWt5Nm1ZejFXTHJjMy1KUmdwTnlYb2E4Um9IWVpsZ3c?oc=5",
@@ -93,17 +119,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-20T10:06:07.027Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率2ポイント減の58％ 陸自隊員死亡事件 小泉大臣の対応「問題があるとは思わない」51％ テレ東・日経 12月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82dEpYenZQTkRJZlBQdnRzaWRWVGZxclFwRTlhZnhWMmwwXzVNeGFNc0ZPSWJMVUUwM0JWVjk1TjBoenVEMXlDQ0ZwU094czFvcU8yZQ?oc=5",
-   "date": "2026-12-20T10:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-20T11:06:13.315Z",
    "mention": "body"
   },
   {
@@ -434,6 +449,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-18T09:06:10.311Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率2ポイント減の58％ 陸自隊員死亡事件 小泉大臣の対応「問題があるとは思わない」51％ テレ東・日経 12月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82dEpYenZQTkRJZlBQdnRzaWRWVGZxclFwRTlhZnhWMmwwXzVNeGFNc0ZPSWJMVUUwM0JWVjk1TjBoenVEMXlDQ0ZwU094czFvcU8yZQ?oc=5",
+   "date": "2026-12-18T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-20T11:06:13.315Z",
    "mention": "body"
   },
   {
