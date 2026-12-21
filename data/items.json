@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-21T14:06:16.438Z",
- "lastAttempt": "2026-12-21T14:06:16.438Z",
+ "updatedAt": "2026-12-21T15:06:17.405Z",
+ "lastAttempt": "2026-12-21T15:06:17.405Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "92歳・田原総一朗氏、老人ホームでも“朝生”さながらの議論？「色々話しが出来て面白いです！」（スポニチ）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6aFFrckdyRXpjN3A0ZFNNMVJxMmhhSkx1NXBGMVF4a2VHam93UnV3QW1iUl9pN1A3MzBVcERFN1B2Q2UtdDZaNzRXR21JOFFuS2hzcTh6ZjM0RnZMRVNKaWJDUDNhS3hw?oc=5",
+   "date": "2026-12-21T12:43:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-21T15:06:17.405Z",
+   "mention": "body"
+  },
   {
    "title": "自動運転1万台。でも運転手は必要？",
    "link": "https://www.youtube.com/shorts/B-6iaTVbpCw",
@@ -165,6 +176,17 @@
    "source": "読売新聞",
    "mediaId": "yomiuri",
    "firstSeen": "2026-12-20T20:06:06.917Z",
+   "mention": "body"
+  },
+  {
+   "title": "衆院選の投票先 自民40%でトップ 中道13％ 内閣支持率は8ポイント低下 テレ東・日経 1月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53MEwtZUVpUVRVdG9jckhBMDNrZ09vcTB2ZHJ5ZVA0MWkxaTRRcEpyRS1PVG0xU0lfR3VqLXJUZ055UmdFTFI2Nm5FTlVPQ0JUd3V4dQ?oc=5",
+   "date": "2026-12-20T13:50:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "body"
   },
   {
@@ -30384,17 +30406,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/246395046/rectangle_large_type_2_0a77a53edae0c93c66a40871e8003e88.png?width=800",
    "description": "本記事は、2026年1月24日に公開した YouTube動画 を元に構成・編集をしたものです。 続きをみる",
    "firstSeen": "2026-11-18T13:28:18.738Z"
-  },
-  {
-   "title": "衆院選の投票先 自民40%でトップ 中道13％ 内閣支持率は8ポイント低下 テレ東・日経 1月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53MEwtZUVpUVRVdG9jckhBMDNrZ09vcTB2ZHJ5ZVA0MWkxaTRRcEpyRS1PVG0xU0lfR3VqLXJUZ055UmdFTFI2Nm5FTlVPQ0JUd3V4dQ?oc=5",
-   "date": "2026-01-25T08:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-18T13:28:18.738Z",
-   "mention": "body"
   },
   {
    "title": "政治の動きを写真で：政治の動きを写真で「1月24日」 「ニコニコ生放送」で党首討論会 [写真特集1/12]",
