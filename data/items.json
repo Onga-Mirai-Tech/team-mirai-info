@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T11:06:12.334Z",
- "lastAttempt": "2026-12-21T11:06:12.334Z",
+ "updatedAt": "2026-12-21T12:06:10.385Z",
+ "lastAttempt": "2026-12-21T12:06:10.385Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -124,6 +124,17 @@
    "firstSeen": "2026-12-21T03:06:12.510Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-21T01:31:56.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "政府 新たな安保3文書を閣議決定",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
    "date": "2026-12-21T00:09:37.000Z",
@@ -143,17 +154,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-20T23:33:28.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -801,6 +801,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/350890131/rectangle_large_type_2_912ba9e9320b988d4d23cfd315424546.jpeg?width=800",
    "description": "2026年12月15日に衆議院 農林水産委員会で行われた質疑における、チームみらい 林拓海の質問と、各答弁者による答弁を全文書き起こしたものです。 案件＝畜産問題等 質問者＝チームみらい 林拓海 答弁者＝武部新 農林水産大臣、小寺裕雄 農林",
    "firstSeen": "2026-12-16T23:06:12.628Z"
+  },
+  {
+   "title": "〈社説〉衆院比例31削減 女性の代表を奪うのか",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DWjltWDg4bjJsOFpNWFNKd3JPUzJpLUlVOVdFeThQRjRQd0EyT25aYWZOa2hwbG96Ui10bWFCY0ZBMFpkZHBGblFRVGUyZTZtZEtr?oc=5",
+   "date": "2026-12-16T22:57:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "東京新聞",
+   "mediaId": "tokyo",
+   "firstSeen": "2026-12-21T12:06:10.385Z",
+   "mention": "body"
   },
   {
    "title": "【全文】衆議院 本会議 討論／国会対策委員長・高山聡史（2026年12月11日）",
