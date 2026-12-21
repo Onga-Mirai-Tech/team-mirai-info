@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T15:06:17.405Z",
- "lastAttempt": "2026-12-21T15:06:17.405Z",
+ "updatedAt": "2026-12-21T16:06:32.980Z",
+ "lastAttempt": "2026-12-21T16:06:32.980Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -310,6 +310,17 @@
    "firstSeen": "2026-12-20T01:06:14.572Z"
   },
   {
+   "title": "FNNプライムオンライン",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNEV5cHMxMUNDYW1UT0dnUHJCcFlhNDU3Wl9QcjdjeGtiT0tmcXk3YUVNNktRRi03aE4zNHFKUmNOcTJGcjVWdy1UZmdfZUpUWm9QYS14X0dZdjd2a0VrTDZWZ0xXN3NlN0t1NDNkcmVlUC1rYkdSWUxubklJcnMxaDB4N1I?oc=5",
+   "date": "2026-12-19T14:47:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "フジテレビ",
+   "mediaId": "fuji",
+   "firstSeen": "2026-12-19T09:06:11.188Z",
+   "mention": "body"
+  },
+  {
    "title": "日曜サロン【久保文明（東大名誉教授）…「トランプ氏は中ロがつけ込みやすい」】",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFSLVNiM1IxdWsza0NtQTRMNHo0WlhSLXdRcUYwWW5pQllrWnB6UFUxREtXNHI1c3RjMjdUOHAzejRqTzFrR1ZMRXoyWmxBM3M1YUZGLXJRc3hlZHVBWmpIV0M4NDMwWTVpLXpnc0VHOW9WdWd3dkRJNnZQeE5uTENveGFDSWpsMDE0NGg3amdqQQ?oc=5",
    "date": "2026-12-19T11:02:05.000Z",
@@ -374,17 +385,6 @@
    "firstSeen": "2026-12-19T09:06:11.188Z"
   },
   {
-   "title": "FNNプライムオンライン",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUhqZThCcnRDMGhfMjZ0cHU2blFqWExUTHN4MWw1Q0xHMmJOeTRWakdmSTNWWG9SellwM0w5VnFGMlFJZEdwNjBvOGN0ODdQRElqaEdNRmY3YkF4RUtaZ1hsS2YzRHFuaEktMzNKZXlucWluYmdtU29IbjI0VkN3OEx0MVM?oc=5",
-   "date": "2026-12-19T07:44:46.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "フジテレビ",
-   "mediaId": "fuji",
-   "firstSeen": "2026-12-19T09:06:11.188Z",
-   "mention": "body"
-  },
-  {
    "title": "会期延長と寝かしつけ【国会と赤ちゃん｜生後10ヶ月】",
    "link": "https://note.com/btaros/n/n3a9ddebaabc9",
    "date": "2026-12-19T05:40:28.000Z",
@@ -427,7 +427,7 @@
    "firstSeen": "2026-12-18T23:06:10.580Z"
   },
   {
-   "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月18日19:00頃開始予定) #峰島侑也 #古川あおい",
+   "title": "【見逃し配信】結局どうなった？消費減税｜国会会期延長｜週刊チームみらいNEWS (2026年12月18日) #峰島侑也 #古川あおい",
    "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
    "date": "2026-12-18T22:37:31.000Z",
    "type": "official",
