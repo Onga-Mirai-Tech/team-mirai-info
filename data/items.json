@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T01:06:09.121Z",
- "lastAttempt": "2026-12-21T01:06:09.121Z",
+ "updatedAt": "2026-12-21T02:06:26.082Z",
+ "lastAttempt": "2026-12-21T02:06:26.082Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -18,7 +18,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-20T13:14:03.000Z",
+   "date": "2026-12-20T15:14:11.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -38,6 +38,17 @@
    "mention": "body"
   },
   {
+   "title": "高市内閣の支持率56％ 政権発足以降、最低タイ【NNN・読売新聞 世論調査】（2026年12月20日掲載）｜日テレNEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzd0ROQkVLaWt2U2l2dWVLNEdWUUczQnpOQVhqRmplR1BUMGpYYXBhd1NfSGVrcUFNVUZPelZUVmxPNHZhQzNIVVcxWWRORXl4RkdBMEFsTS1oY1ZNejU1S2VzRzRGRGo0ZTJDZURfOFFYUUQzcU1Lenh5X21jZw?oc=5",
+   "date": "2026-12-20T13:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本テレビ",
+   "mediaId": "ntv",
+   "firstSeen": "2026-12-21T02:06:26.082Z",
+   "mention": "body"
+  },
+  {
    "title": "【政治とカネ】データ×AIで政治資金の透明化はどう進む？国会・政党・有権者の次の一手を西田尚史氏に聞く【後編】#チームみらい #峰島侑也",
    "link": "https://www.youtube.com/watch?v=KMgLU94JOTk",
    "date": "2026-12-20T11:00:38.000Z",
@@ -50,6 +61,17 @@
    "thumb": "https://i4.ytimg.com/vi/KMgLU94JOTk/hqdefault.jpg",
    "description": "「政治とカネ」を終わらせる！西田尚史氏へのインタビュー【後編】 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 ",
    "firstSeen": "2026-12-20T12:06:15.594Z"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-20T10:38:53.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
   },
   {
    "title": "文民統制「揺らぐ」66%、原潜保有に反対51% 共同通信世論調査",
@@ -112,17 +134,6 @@
    "thumb": "https://i2.ytimg.com/vi/EH2K5Dgw300/hqdefault.jpg",
    "description": "チームみらい 2026年12月12日～12月18日の活動報告は、#峰島侑也 と #古川あおい がお届けします。本編をぜひご覧ください！",
    "firstSeen": "2026-12-20T08:06:09.668Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-20T04:40:11.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "【投票開始！】「デジタル民主主義 解説してみた」選手権、いちばん伝わった解説はどれだ！？",
