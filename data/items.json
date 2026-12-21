@@ -1,9 +1,51 @@
 {
- "updatedAt": "2026-12-21T09:06:09.828Z",
- "lastAttempt": "2026-12-21T09:06:09.828Z",
+ "updatedAt": "2026-12-21T10:06:09.418Z",
+ "lastAttempt": "2026-12-21T10:06:09.418Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "自動運転1万台。でも運転手は必要？",
+   "link": "https://www.youtube.com/shorts/B-6iaTVbpCw",
+   "date": "2026-12-21T10:04:47.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "須田英太郎 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/B-6iaTVbpCw/hqdefault.jpg",
+   "description": "自動運転1万台 でも、運転手は必要？ . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フォ",
+   "firstSeen": "2026-12-21T10:06:09.418Z"
+  },
+  {
+   "title": "チームみらいの「ギュられ」体験 #安野貴博 #ギュられる",
+   "link": "https://www.youtube.com/shorts/xAtxtWjMYQ0",
+   "date": "2026-12-21T09:38:37.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i1.ytimg.com/vi/xAtxtWjMYQ0/hqdefault.jpg",
+   "description": "三省堂「今年の新語2026」で大賞に選ばれた「ギュられる」。AIに仕事や役割を取って代わられることを指すこの言葉をきっかけに、党首・安野貴博、山根有紀也、エディが、この1年で仕事の現場に起きた変化を語ります。また、チームみらいが実施したAI",
+   "firstSeen": "2026-12-21T10:06:09.418Z"
+  },
+  {
+   "title": "【ギュられる。】AIに仕事を奪われる？受注減・採用停止…現場の実感と496件の声から考えるAI失業【前編】#チームみらい #安野貴博 #ベーシックインカム",
+   "link": "https://www.youtube.com/watch?v=l4BqKZLkjfs",
+   "date": "2026-12-21T09:30:26.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i1.ytimg.com/vi/l4BqKZLkjfs/hqdefault.jpg",
+   "description": "「ギュられる」は始まっている？AIと仕事について考える前編です。 ▷ AIで政治はどう変わる？｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 三省",
+   "firstSeen": "2026-12-21T10:06:09.418Z"
+  },
   {
    "title": "【全問と回答】高市内閣支持率が初めて50％台に 消費減税2年後「経済状況次第で1％維持すべき」が最多【FNN世論調査 2026年12月】",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLRmdvd3Q5aGQyTnhEeVhfX1JlcDc4bXBYNEd2WkN0R2JLVGZuczRjX3l6aU5RVG1UclhwQ1RaM1J1VGpieXR0eUQ2LVplY3B2clVWY0dLb2czS1Q2Rjh0a0htTWg5Yk5Z?oc=5",
@@ -82,6 +124,28 @@
    "firstSeen": "2026-12-21T03:06:12.510Z"
   },
   {
+   "title": "政府 新たな安保3文書を閣議決定",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-21T00:09:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-18T13:06:22.084Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-20T23:07:35.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
    "date": "2026-12-20T22:33:28.000Z",
@@ -93,17 +157,6 @@
    "mention": "body"
   },
   {
-   "title": "政府 新たな安保3文書を閣議決定",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-20T21:09:18.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-18T13:06:22.084Z",
-   "mention": "body"
-  },
-  {
    "title": "２０２６年１２月 電話全国世論調査 質問と回答",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWM3U5MS11V2p2bVM5Y19YZFRNTXhpaFZncF9xN0VLS2FlaXhEd0dCRWtIMWlDY1lHU3VJWmQ3NHVhU2dEVWJyUGsxa3lqcTEyVmpzSEJhaWt5Nm1ZejFXTHJjMy1KUmdwTnlYb2E4Um9IWVpsZ3c?oc=5",
    "date": "2026-12-20T20:00:00.000Z",
@@ -112,17 +165,6 @@
    "source": "読売新聞",
    "mediaId": "yomiuri",
    "firstSeen": "2026-12-20T20:06:06.917Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-20T16:12:51.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
