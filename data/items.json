@@ -1,8 +1,16 @@
 {
- "updatedAt": "2026-12-22T03:06:20.461Z",
- "lastAttempt": "2026-12-22T03:06:20.461Z",
+ "updatedAt": "2026-12-22T04:06:29.962Z",
+ "lastAttempt": "2026-12-22T04:06:29.962Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 党公式",
+  "YouTube 安野貴博",
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
+ ],
  "items": [
   {
    "title": "【2027/3/2(火)～３/5(金)】参議院議員 安野貴博氏、スザンヌ氏登壇！累計25万人突破、業界最大級のオンライン展示会「ITトレンドEXPO2027 Spring」開催決定！",
