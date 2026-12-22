@@ -1,13 +1,35 @@
 {
- "updatedAt": "2026-12-22T08:06:13.147Z",
- "lastAttempt": "2026-12-22T08:06:13.147Z",
+ "updatedAt": "2026-12-22T09:06:13.870Z",
+ "lastAttempt": "2026-12-22T09:06:13.870Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
+   "title": "「船渡多難」や「期間減税」「相談AI手」 世相を反映 今年の“創作”四字熟語",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HVjlpemZjeHlMSms4Ny1HZWRpTm9oUld5Y2toX0NxdlR3ZVJ1TWVqdVZ2Q25pSC1yMTlqV0ZmRm5vRFctamdGWE1lazh3VjFSd2EzTzhpVWFXaDBlZmRIeG9DX1lKTzY0dk1ybzVHT2hFZw?oc=5",
+   "date": "2026-12-22T04:00:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-22T09:06:13.870Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-22T03:50:19.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-22T01:22:15.000Z",
+   "date": "2026-12-22T02:21:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -95,17 +117,6 @@
    "thumb": "https://i1.ytimg.com/vi/l4BqKZLkjfs/hqdefault.jpg",
    "description": "「ギュられる」は始まっている？AIと仕事について考える前編です。 ▷ AIで政治はどう変わる？｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 三省",
    "firstSeen": "2026-12-21T10:06:09.418Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-21T07:50:41.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "【全問と回答】高市内閣支持率が初めて50％台に 消費減税2年後「経済状況次第で1％維持すべき」が最多【FNN世論調査 2026年12月】",
