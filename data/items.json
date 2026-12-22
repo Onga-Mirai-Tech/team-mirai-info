@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-22T12:06:16.514Z",
- "lastAttempt": "2026-12-22T12:06:16.514Z",
+ "updatedAt": "2026-12-22T13:06:10.689Z",
+ "lastAttempt": "2026-12-22T13:06:10.689Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-22T07:47:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "政府 新たな安保3文書を閣議決定",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-22T06:49:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-18T13:06:22.084Z",
+   "mention": "body"
+  },
   {
    "title": "「船渡多難」や「期間減税」「相談AI手」 世相を反映 今年の“創作”四字熟語",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HVjlpemZjeHlMSms4Ny1HZWRpTm9oUld5Y2toX0NxdlR3ZVJ1TWVqdVZ2Q25pSC1yMTlqV0ZmRm5vRFctamdGWE1lazh3VjFSd2EzTzhpVWFXaDBlZmRIeG9DX1lKTzY0dk1ybzVHT2hFZw?oc=5",
@@ -13,17 +35,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-22T09:06:13.870Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-22T03:50:19.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -205,17 +216,6 @@
    ],
    "description": "①台湾をめぐる日本の立場を確かめる 12月2日に衆議院の外務委員会で質問に立ちました。取り上げたテーマは3つあるので、テーマごとに記事を分けます。この記事は一つ目の日中関係と台湾についてです。 1．質問の背景 続きをみる",
    "firstSeen": "2026-12-21T03:06:12.510Z"
-  },
-  {
-   "title": "政府 新たな安保3文書を閣議決定",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-21T00:09:37.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-18T13:06:22.084Z",
-   "mention": "body"
   },
   {
    "title": "高市内閣支持率、横ばい62％ 経済閣僚の留任 「適切」65%テレ東・日経 9月世論調査",
@@ -27956,6 +27956,17 @@
    "mediaId": "tbs",
    "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "title"
+  },
+  {
+   "title": "小選挙区・東京7区 | 2026 衆議院選挙 特設サイト・開票結果",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yaDMxakJwb19QTVBiZ1Y3NTJINVdyWWZFanNMM1FKN0MzSk0yc1V2dnJnTjBKM0ZGeF9aNHZQUkR0Wm5vaTV0Tlh5T3BtTWYtWExsTWFqUTZ0V2FxVjZrN1hMTnk?oc=5",
+   "date": "2026-02-08T11:26:20.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-22T13:06:10.689Z",
+   "mention": "body"
   },
   {
    "title": "政党一覧 | 2026 衆議院選挙 特設サイト・開票結果",
