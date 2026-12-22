@@ -1,20 +1,9 @@
 {
- "updatedAt": "2026-12-22T11:06:14.032Z",
- "lastAttempt": "2026-12-22T11:06:14.032Z",
+ "updatedAt": "2026-12-22T12:06:16.514Z",
+ "lastAttempt": "2026-12-22T12:06:16.514Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-22T04:18:30.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
   {
    "title": "「船渡多難」や「期間減税」「相談AI手」 世相を反映 今年の“創作”四字熟語",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HVjlpemZjeHlMSms4Ny1HZWRpTm9oUld5Y2toX0NxdlR3ZVJ1TWVqdVZ2Q25pSC1yMTlqV0ZmRm5vRFctamdGWE1lazh3VjFSd2EzTzhpVWFXaDBlZmRIeG9DX1lKTzY0dk1ybzVHT2hFZw?oc=5",
@@ -85,6 +74,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-21T15:06:17.405Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-21T11:16:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
