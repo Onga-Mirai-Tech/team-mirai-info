@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-23T14:06:13.954Z",
- "lastAttempt": "2026-12-23T14:06:13.954Z",
+ "updatedAt": "2026-12-23T15:06:15.606Z",
+ "lastAttempt": "2026-12-23T15:06:15.606Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
    "title": "臨時国会が閉会 政府・与党の国会運営に野党からは批判相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rX3ltbkk2QTJ0aWJRak9DS1ZmaDF0UDgtMGNzTVIzWFNQaW1sd0RjMnFEejd5Wmc2TkdWakpYRGtiRGs0dFpNM201c1hGQ05KajBST3ZDX2IyX0NxSUF2eEpXWGxrRS1laVZNcDhhRnlhbjBh?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ia2RsNlY0QV9JZ1ByRjFfTG1wcjBzSDU5RVgwQUV5RnpwQ1N2ZmpBN0ZCWFgxMnVFUE1fZmJpVThBVDhMNzF0RTh5WEhQYUhxb21XaGROODNhZkREOFZnMXd3RkQ?oc=5",
    "date": "2026-12-23T12:49:21.000Z",
    "type": "media",
    "kind": "article",
@@ -24,6 +24,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-23T13:06:16.305Z",
+   "mention": "body"
+  },
+  {
+   "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zWUd6QjJ2Q1pra2RGNjRVR1p2SlVGbEhJbjNYN3ozeDlNY0d6SUNzOVRqa1ZRbkM1MHpMcUdwOFRBRzh5eHRFcWZBdmI5Ukt0N1JRX3FHanVtTkZ5U2M0?oc=5",
+   "date": "2026-12-23T12:42:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-23T15:06:15.606Z",
    "mention": "body"
   },
   {
@@ -539,6 +550,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-12-23T13:06:16.305Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市内閣支持率、横ばい62％ 効果のある物価高対策「食料品消費税減税」が54% テレ東・日経10月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6eFlrMGpWZTRZNHpBclBjN2NRWEsxNHRFeEItS0tPWW4ySGl4OGhNQS1ZaEhyVjVSRUxKcUUyaFdIQ1IzVFBPcEVsUXgxWXZHaHlyWA?oc=5",
+   "date": "2026-12-20T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-25T20:06:04.307Z",
    "mention": "body"
   },
   {
@@ -7913,17 +7935,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-08T22:06:06.694Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市内閣支持率、横ばい62％ 効果のある物価高対策「食料品消費税減税」が54% テレ東・日経10月世論調査",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6eFlrMGpWZTRZNHpBclBjN2NRWEsxNHRFeEItS0tPWW4ySGl4OGhNQS1ZaEhyVjVSRUxKcUUyaFdIQ1IzVFBPcEVsUXgxWXZHaHlyWA?oc=5",
-   "date": "2026-12-02T18:41:01.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-25T20:06:04.307Z",
    "mention": "body"
   },
   {
