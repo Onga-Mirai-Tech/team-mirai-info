@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T13:06:16.305Z",
- "lastAttempt": "2026-12-23T13:06:16.305Z",
+ "updatedAt": "2026-12-23T14:06:13.954Z",
+ "lastAttempt": "2026-12-23T14:06:13.954Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -12,6 +12,17 @@
    "kind": "article",
    "source": "TBS",
    "mediaId": "tbs",
+   "firstSeen": "2026-12-23T13:06:16.305Z",
+   "mention": "body"
+  },
+  {
+   "title": "定数削減「あるまじき暴挙」 野党が一斉批判：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1maUxPb3pTaTlKMGxqaDh5TTZSRDJXTWVvSTZvYUFKNWRwNkhnMExncnQ4cFB2NnVYNlBneFNEZWFzVDlDckdfd1J2R3Y2TkZ0clBrdWp0dEk2VVplREtTWVY0TQ?oc=5",
+   "date": "2026-12-23T12:43:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
    "firstSeen": "2026-12-23T13:06:16.305Z",
    "mention": "body"
   },
@@ -28,28 +39,6 @@
    "thumb": "https://i2.ytimg.com/vi/AANEiEZQuYc/hqdefault.jpg",
    "description": "臨時国会が閉会しました。 . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フォローして最新",
    "firstSeen": "2026-12-23T13:06:16.305Z"
-  },
-  {
-   "title": "衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lNW0tazZwVGpWcllubEFhRXpod29tQWhmQmFlTWljemJmWDZRU2EyWmoxbVZXZmpQTW4xQWp3T2FYanBiOUdEeHhzTVpjakNUQUFjSlI2RzhYaVJrR1RN?oc=5",
-   "date": "2026-12-23T12:05:59.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "NHK",
-   "mediaId": "nhk",
-   "firstSeen": "2026-12-23T13:06:16.305Z",
-   "mention": "body"
-  },
-  {
-   "title": "定数削減「あるまじき暴挙」 野党が一斉批判：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1maUxPb3pTaTlKMGxqaDh5TTZSRDJXTWVvSTZvYUFKNWRwNkhnMExncnQ4cFB2NnVYNlBneFNEZWFzVDlDckdfd1J2R3Y2TkZ0clBrdWp0dEk2VVplREtTWVY0TQ?oc=5",
-   "date": "2026-12-23T12:05:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "時事通信",
-   "mediaId": "jiji",
-   "firstSeen": "2026-12-23T13:06:16.305Z",
-   "mention": "body"
   },
   {
    "title": "衆院選挙制度「抜本改革」欠かせず 有識者が議論、中選挙区も選択肢",
@@ -89,6 +78,17 @@
    ],
    "firstSeen": "2026-12-23T06:06:30.174Z",
    "mention": "title"
+  },
+  {
+   "title": "衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lNW0tazZwVGpWcllubEFhRXpod29tQWhmQmFlTWljemJmWDZRU2EyWmoxbVZXZmpQTW4xQWp3T2FYanBiOUdEeHhzTVpjakNUQUFjSlI2RzhYaVJrR1RN?oc=5",
+   "date": "2026-12-23T03:15:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-23T13:06:16.305Z",
+   "mention": "body"
   },
   {
    "title": "【議員定数】日本の国会議員は多い？少ない？政治学者・竹中治堅教授×峰島侑也 【完全ノーカット】｜チームみらい（動画書き起こし）",
