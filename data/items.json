@@ -1,9 +1,13 @@
 {
- "updatedAt": "2026-12-23T03:06:37.988Z",
- "lastAttempt": "2026-12-23T03:06:37.988Z",
+ "updatedAt": "2026-12-23T04:06:40.546Z",
+ "lastAttempt": "2026-12-23T04:06:40.546Z",
  "fetchOk": true,
  "failedSources": [
-  "ニュース検索 朝日新聞"
+  "YouTube 党公式",
+  "YouTube 安野貴博",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
  ],
  "items": [
   {
