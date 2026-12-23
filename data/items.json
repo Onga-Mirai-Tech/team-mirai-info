@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T16:06:24.896Z",
- "lastAttempt": "2026-12-23T16:06:24.896Z",
+ "updatedAt": "2026-12-23T17:06:13.007Z",
+ "lastAttempt": "2026-12-23T17:06:13.007Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -100,6 +100,20 @@
    "mediaId": "nhk",
    "firstSeen": "2026-12-23T13:06:16.305Z",
    "mention": "body"
+  },
+  {
+   "title": "【チームみらい 安野貴博氏が登壇。】人手不足の日本はフィジカルAIの「先進国」になれるかを語る「Physical AI CROSS」＠3月2日開催",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VX2FLWE5ETFJlTlBSU2dRZENqdGhMRmFRZmFHQmpXcFJtQ19IbE1kN183X2QtbHBpUi1lSFQybVZhdVhqVVFXLXBSc2o5YWVBMWVtWnVjNHc5RThKcWtpaHNjc1JVZVpFelBqWmtGcTNJNHYtRk9lWUVhRQ?oc=5",
+   "date": "2026-12-23T02:50:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-23T17:06:13.007Z",
+   "mention": "title"
   },
   {
    "title": "【議員定数】日本の国会議員は多い？少ない？政治学者・竹中治堅教授×峰島侑也 【完全ノーカット】｜チームみらい（動画書き起こし）",
