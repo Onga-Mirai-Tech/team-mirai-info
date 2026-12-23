@@ -1,9 +1,8 @@
 {
- "updatedAt": "2026-12-23T06:06:30.174Z",
- "lastAttempt": "2026-12-23T06:06:30.174Z",
+ "updatedAt": "2026-12-23T07:06:28.181Z",
+ "lastAttempt": "2026-12-23T07:06:28.181Z",
  "fetchOk": true,
  "failedSources": [
-  "YouTube 党公式",
   "YouTube 安野貴博",
   "YouTube 古川あおい",
   "YouTube 小林修平",
@@ -12,6 +11,20 @@
   "YouTube 武藤かず子"
  ],
  "items": [
+  {
+   "title": "【チームみらい 安野貴博氏が登壇。】人手不足の日本はフィジカルAIの「先進国」になれるかを語る「Physical AI CROSS」＠3月2日開催",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MSmxweG42d0lGRFBaM0JWb0VUVXpIMkFiUlU3RE5WU0ZyWW1yV1ZfSndrTUhtTVZ0T3NIN1hOdm93WlVUSkRyZmg0RGF1Mmg2bTU4MUNBeFJLOU53N2tBdFo3TkZJZlA2RTZr?oc=5",
+   "date": "2026-12-23T05:45:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-23T07:06:28.181Z",
+   "mention": "title"
+  },
   {
    "title": "プレスリリース：［チームみらい 安野貴博氏が登壇。］人手不足の日本はフィジカルAIの「先進国」になれるかを語る「Physical AI CROSS」＠3月2日開催（PR TIMES）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50eGRxZlNxdFBwUmFXYy1ad0ZydFNvUFZNX29udUdoM0J1c3kySVBZdF9TenVvRnhwUm0wdzF6OFl1aVpoQ25SU3duSms2TGFISEJPOUNWbEMwSV9FUFU2RnZRR0VfNVVR?oc=5",
@@ -442,6 +455,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-30T07:06:04.956Z",
+   "mention": "body"
+  },
+  {
+   "title": "石破内閣支持32％で発足後最低を更新 日米関税交渉「評価」47％ テレ東・日経 7月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lNHNSenlxV1NEN1RTQ2cwV3RfUDJqZHhlanZhRjRzMHhDTl9sTEY3OS10dGR3dFFVRnF3Y0VSb2JUYVhWR2hXQ2x2SDNkejRkQ0NHYw?oc=5",
+   "date": "2026-12-20T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-23T07:06:28.181Z",
    "mention": "body"
   },
   {
