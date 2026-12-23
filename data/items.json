@@ -1,9 +1,25 @@
 {
- "updatedAt": "2026-12-23T02:06:20.822Z",
- "lastAttempt": "2026-12-23T02:06:20.822Z",
+ "updatedAt": "2026-12-23T03:06:37.988Z",
+ "lastAttempt": "2026-12-23T03:06:37.988Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 朝日新聞"
+ ],
  "items": [
+  {
+   "title": "【議員定数】日本の国会議員は多い？少ない？政治学者・竹中治堅教授×峰島侑也 【完全ノーカット】｜チームみらい（動画書き起こし）",
+   "link": "https://note.com/ymineshima_mirai/n/n78c750194786",
+   "date": "2026-12-23T02:14:26.000Z",
+   "type": "member",
+   "kind": "note",
+   "source": "峰島侑也 note",
+   "members": [
+    "mineshima"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/353421648/rectangle_large_type_2_fd4050e263d142582293ea3f15f2521f.png?width=800",
+   "description": "本記事は、2026年12月17日（木）に峰島侑也＠チームみらいYouTubeチャンネルで公開した以下の動画の内容の書き起こしです。 続きをみる",
+   "firstSeen": "2026-12-23T03:06:37.988Z"
+  },
   {
    "title": "【チェコ視察②】透明口座・海賊党・偽情報対策～チェコで専門家たちと語った民主主義の課題｜Forum 2000とプラハ訪問報告（動画書き起こし）",
    "link": "https://note.com/ymineshima_mirai/n/n71b8f6b4ea48",
@@ -20734,7 +20750,7 @@
    "firstSeen": "2026-11-18T13:28:18.738Z"
   },
   {
-   "title": "【徹底解説】高市総理に問う！消費税減税 vs 所得連動型給付",
+   "title": "【徹底解説】高市総理に問う！消費税減税 vs 所得連動型給付（動画書き起こし）",
    "link": "https://note.com/ymineshima_mirai/n/n0bbefe2b27cb",
    "date": "2026-10-05T15:17:52.000Z",
    "type": "member",
