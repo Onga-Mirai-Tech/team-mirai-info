@@ -1,12 +1,31 @@
 {
- "updatedAt": "2026-12-23T05:06:24.284Z",
- "lastAttempt": "2026-12-23T05:06:24.284Z",
+ "updatedAt": "2026-12-23T06:06:30.174Z",
+ "lastAttempt": "2026-12-23T06:06:30.174Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
+  "YouTube 安野貴博",
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
   "YouTube 武藤かず子"
  ],
  "items": [
+  {
+   "title": "プレスリリース：［チームみらい 安野貴博氏が登壇。］人手不足の日本はフィジカルAIの「先進国」になれるかを語る「Physical AI CROSS」＠3月2日開催（PR TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50eGRxZlNxdFBwUmFXYy1ad0ZydFNvUFZNX29udUdoM0J1c3kySVBZdF9TenVvRnhwUm0wdzF6OFl1aVpoQ25SU3duSms2TGFISEJPOUNWbEMwSV9FUFU2RnZRR0VfNVVR?oc=5",
+   "date": "2026-12-23T05:22:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-23T06:06:30.174Z",
+   "mention": "title"
+  },
   {
    "title": "【議員定数】日本の国会議員は多い？少ない？政治学者・竹中治堅教授×峰島侑也 【完全ノーカット】｜チームみらい（動画書き起こし）",
    "link": "https://note.com/ymineshima_mirai/n/n78c750194786",
@@ -412,6 +431,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-21T05:06:03.142Z",
+   "mention": "body"
+  },
+  {
+   "title": "特製「政党ギモン図鑑」 各党の特徴や主張がひと目でわかります【参院選“100のギモン”番外編】",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEVGlHLXRnS2NwQndxZ3VjSlhORGRzaFJXNHYxdU9NRnZvcnFSeUM5M1dEcEY2ZkZBWm1Gc09ZenRPSF9PbzdhM2tkRUFwVWZKZDlEcQ?oc=5",
+   "date": "2026-12-20T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-11-30T07:06:04.956Z",
    "mention": "body"
   },
   {
@@ -10382,17 +10412,6 @@
    "thumb": "https://i2.ytimg.com/vi/EjgQoNvrIpc/hqdefault.jpg",
    "description": "チームみらい党首 #安野貴博 が「AIにはAIを」の考え方を解説します。 AIの進歩で、システムの脆弱性を見つけて攻撃するハードルが大きく下がっています。人間だけで守り続けるのは、もう限界です。チームみらいは2026年10月23日、古川俊治",
    "firstSeen": "2026-11-29T08:06:08.030Z"
-  },
-  {
-   "title": "特製「政党ギモン図鑑」 各党の特徴や主張がひと目でわかります【参院選“100のギモン”番外編】",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEVGlHLXRnS2NwQndxZ3VjSlhORGRzaFJXNHYxdU9NRnZvcnFSeUM5M1dEcEY2ZkZBWm1Gc09ZenRPSF9PbzdhM2tkRUFwVWZKZDlEcQ?oc=5",
-   "date": "2026-11-29T05:18:08.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-11-30T07:06:04.956Z",
-   "mention": "body"
   },
   {
    "title": "アイナ・ジ・エンド、本番直前に体の異変…「40分ぐらいうずくまってた！」",
@@ -28026,6 +28045,17 @@
    "mediaId": "tbs",
    "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "title"
+  },
+  {
+   "title": "比例・東海ブロック・中道改革連合 | 2026 衆議院選挙 特設サイト・開票結果",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qemtPclNtV2hUZVp3LVpodjVZc0V5YXhYYkNUako5QmkxSldxcmh0WFVmZzNlS3VGcThMSmZhMHMtTzRkNEhXTlM4Y21DcHA0eTdScUhqMVk0eHFKa3lmMXJzUWZUdmtWQmJrY3Q1c0pGdw?oc=5",
+   "date": "2026-02-08T11:26:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-23T06:06:30.174Z",
+   "mention": "body"
   },
   {
    "title": "小選挙区・東京7区 | 2026 衆議院選挙 特設サイト・開票結果",
