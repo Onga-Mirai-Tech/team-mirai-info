@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T01:46:06.957Z",
- "lastAttempt": "2026-12-23T01:46:06.957Z",
+ "updatedAt": "2026-12-23T02:06:20.822Z",
+ "lastAttempt": "2026-12-23T02:06:20.822Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -27920,6 +27920,17 @@
    "source": "TBS",
    "mediaId": "tbs",
    "firstSeen": "2026-11-25T12:06:04.538Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例・近畿ブロック・中道改革連合 | 2026 衆議院選挙 特設サイト・開票結果",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhUUdEeVJpOGJiQUhJT3hIZ2NJU2tuejYteEprZ29oSWlXNzl5YklJMHlEcTRSbEVUdGdMTGFCRGN0N0lmOW5LbGdJazRGenVCTkZPOGNvUEs4R2FaNFFtbklfbm9FNUtVYWc2ZkYzWmdxdw?oc=5",
+   "date": "2026-02-08T15:18:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-23T02:06:20.822Z",
    "mention": "body"
   },
   {
