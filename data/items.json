@@ -1,9 +1,56 @@
 {
- "updatedAt": "2026-12-23T12:06:13.676Z",
- "lastAttempt": "2026-12-23T12:06:13.676Z",
+ "updatedAt": "2026-12-23T13:06:16.305Z",
+ "lastAttempt": "2026-12-23T13:06:16.305Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "臨時国会が閉会 政府・与党の国会運営に野党からは批判相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rX3ltbkk2QTJ0aWJRak9DS1ZmaDF0UDgtMGNzTVIzWFNQaW1sd0RjMnFEejd5Wmc2TkdWakpYRGtiRGs0dFpNM201c1hGQ05KajBST3ZDX2IyX0NxSUF2eEpXWGxrRS1laVZNcDhhRnlhbjBh?oc=5",
+   "date": "2026-12-23T12:49:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-23T13:06:16.305Z",
+   "mention": "body"
+  },
+  {
+   "title": "臨時国会が閉会しました。 #チームみらい",
+   "link": "https://www.youtube.com/shorts/AANEiEZQuYc",
+   "date": "2026-12-23T12:29:00.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "須田英太郎 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/AANEiEZQuYc/hqdefault.jpg",
+   "description": "臨時国会が閉会しました。 . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フォローして最新",
+   "firstSeen": "2026-12-23T13:06:16.305Z"
+  },
+  {
+   "title": "衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lNW0tazZwVGpWcllubEFhRXpod29tQWhmQmFlTWljemJmWDZRU2EyWmoxbVZXZmpQTW4xQWp3T2FYanBiOUdEeHhzTVpjakNUQUFjSlI2RzhYaVJrR1RN?oc=5",
+   "date": "2026-12-23T12:05:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-23T13:06:16.305Z",
+   "mention": "body"
+  },
+  {
+   "title": "定数削減「あるまじき暴挙」 野党が一斉批判：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1maUxPb3pTaTlKMGxqaDh5TTZSRDJXTWVvSTZvYUFKNWRwNkhnMExncnQ4cFB2NnVYNlBneFNEZWFzVDlDckdfd1J2R3Y2TkZ0clBrdWp0dEk2VVplREtTWVY0TQ?oc=5",
+   "date": "2026-12-23T12:05:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-23T13:06:16.305Z",
+   "mention": "body"
+  },
   {
    "title": "衆院選挙制度「抜本改革」欠かせず 有識者が議論、中選挙区も選択肢",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEZ2NvYnJYT0tyNDhpZzZGd3RKM1VJR19GVU55MVM4NEFBLUZCWmtYMnlWaDd3T25PR2swZVFJN05lYXZqN2thdE12OXJMYm1FNmpYbzFyZUhsME5RdXQ1WV9JbkVzTUpURVBMcg?oc=5",
@@ -481,6 +528,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-12-18T01:06:34.507Z",
+   "mention": "body"
+  },
+  {
+   "title": "石破内閣支持10ポイント増の42％ 半年ぶりに4割台回復 総裁選「前倒しすべきでない」52％ テレ東・日経 8月世論調査",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yS0xadnV0Uzc3VW1JMU1FNmhUWEU5QXlDUGlrMkljaXEwcm5zVDdKV1NPbkptSHRYN1V1TTJjVUFQbjZqVmxGMGVWOXNzT1Bmc3dPQQ?oc=5",
+   "date": "2026-12-20T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-23T13:06:16.305Z",
    "mention": "body"
   },
   {
