@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-24T11:06:35.476Z",
- "lastAttempt": "2026-12-24T11:06:35.476Z",
+ "updatedAt": "2026-12-24T12:06:16.608Z",
+ "lastAttempt": "2026-12-24T12:06:16.608Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 小林修平",
+  "ニュース検索 高山聡史"
+ ],
  "items": [
+  {
+   "title": "いのち、参院会派を解散 ４人が離党届、大島氏は自由党へ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51cTBTcUtwUk94aTBVdjIyWlRLcWdzMEVTOGlwNWd3UGhyQ1pQZm9EdHd0UEZXeXB0OG5NR1N5QnRLNnhXTU5ZOFNEQzh2YXNzNkoxYkdxcWtuOXNxRFU2ZnlHYw?oc=5",
+   "date": "2026-12-24T10:56:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-24T12:06:16.608Z",
+   "mention": "body"
+  },
   {
    "title": "サイバー攻撃から身を守るには？ #チームみらい #安野貴博",
    "link": "https://www.youtube.com/shorts/S0euBl8i7jQ",
@@ -30,6 +44,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-24T07:19:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "部屋の模様替え #チームみらい",
    "link": "https://www.youtube.com/shorts/zPuIs0ZAI5g",
    "date": "2026-12-24T04:37:27.000Z",
@@ -42,17 +67,6 @@
    "thumb": "https://i3.ytimg.com/vi/zPuIs0ZAI5g/hqdefault.jpg",
    "description": "部屋の模様替え . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フォローして最新の投稿もご",
    "firstSeen": "2026-12-24T08:06:33.464Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-24T04:19:17.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "子どものSNS「一律禁止」73％が賛成も、「日本は独自対策」支持が61％",
@@ -112,6 +126,17 @@
    "firstSeen": "2026-12-24T09:06:20.161Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-23T14:45:11.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "臨時国会が閉会 政府・与党の国会運営に野党からは批判相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ia2RsNlY0QV9JZ1ByRjFfTG1wcjBzSDU5RVgwQUV5RnpwQ1N2ZmpBN0ZCWFgxMnVFUE1fZmJpVThBVDhMNzF0RTh5WEhQYUhxb21XaGROODNhZkREOFZnMXd3RkQ?oc=5",
    "date": "2026-12-23T12:49:21.000Z",
@@ -167,17 +192,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-23T10:55:57.350Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-23T10:45:09.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -699,6 +713,20 @@
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "body"
+  },
+  {
+   "title": "【生配信】「デジタル民主主義 解説してみた」選手権 開票ライブ！12月25日(金)19:30～予定 #チームみらい #安野貴博",
+   "link": "https://www.youtube.com/watch?v=rLy-H_bE5dE",
+   "date": "2026-12-20T02:25:04.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/rLy-H_bE5dE/hqdefault.jpg",
+   "description": "「デジタル民主主義 解説してみた」選手権、いちばん“伝わる”解説がついに決定！開票の様子を生配信でお届けします。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mir",
+   "firstSeen": "2026-12-24T12:06:16.608Z"
   },
   {
    "title": "【投票開始！】「デジタル民主主義 解説してみた」選手権、いちばん伝わった解説はどれだ！？",
@@ -1266,12 +1294,12 @@
    "mention": "body"
   },
   {
-   "title": "【佐藤編】カレーとラーメンでわかる!?デジタル民主主義解説してみた #チームみらい 古川あおい秘書 #佐藤寛也",
-   "link": "https://www.youtube.com/watch?v=BWVcsPrjABY",
+   "title": "YouTube【佐藤編】カレーとラーメンでわかる!?デジタル民主主義解説してみた",
+   "link": "https://youtu.be/BWVcsPrjABY",
    "date": "2026-12-16T09:00:35.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "furukawa"
    ],
