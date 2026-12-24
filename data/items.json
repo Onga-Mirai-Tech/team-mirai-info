@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T08:06:33.464Z",
- "lastAttempt": "2026-12-24T08:06:33.464Z",
+ "updatedAt": "2026-12-24T09:06:20.161Z",
+ "lastAttempt": "2026-12-24T09:06:20.161Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -63,6 +63,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-24T02:18:53.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！12月23日(水)21時頃開始予定 ※時間変更あり",
    "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
    "date": "2026-12-24T02:04:33.000Z",
@@ -77,15 +88,14 @@
    "firstSeen": "2026-12-23T01:06:21.877Z"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-24T01:19:23.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
+   "title": "第2回党大会を開催いたします",
+   "link": "https://team-mir.ai/news/20261224",
+   "date": "2026-12-23T15:00:00.000Z",
+   "dateOnly": true,
+   "type": "official",
+   "kind": "news",
+   "source": "党公式サイト",
+   "firstSeen": "2026-12-24T09:06:20.161Z"
   },
   {
    "title": "臨時国会が閉会 政府・与党の国会運営に野党からは批判相次ぐ",
@@ -148,7 +158,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-23T10:44:47.000Z",
+   "date": "2026-12-23T09:45:05.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -1324,12 +1334,12 @@
    "mention": "body"
   },
   {
-   "title": "【チームみらい】いい国会って、なんだろう？ 霞ヶ関1,000人超の本音と考える生配信。（2026年12月14日20時～開始予定）#古川あおい",
-   "link": "https://www.youtube.com/watch?v=W-qJP6wahZo",
+   "title": "YouTube いい国会って、なんだろう？ 霞ヶ関1,000人超の本音と考える生配信",
+   "link": "https://youtu.be/W-qJP6wahZo",
    "date": "2026-12-14T12:04:21.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "furukawa"
    ],
@@ -1407,12 +1417,12 @@
    "firstSeen": "2026-12-14T11:06:14.638Z"
   },
   {
-   "title": "【峰島編】耳だけでゆるっとわかる!?デジタル民主主義解説してみた #チームみらい #峰島侑也",
-   "link": "https://www.youtube.com/watch?v=PwYW-8X_qok",
+   "title": "YouTube【峰島編】耳だけでゆるっとわかる!?デジタル民主主義解説してみた",
+   "link": "https://youtu.be/PwYW-8X_qok",
    "date": "2026-12-14T10:20:35.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
@@ -1651,12 +1661,12 @@
    "firstSeen": "2026-12-12T14:06:09.141Z"
   },
   {
-   "title": "【視聴者Q&A】AI失業にどう備える？ベーシックインカム、若者の雇用…寄せられた疑問や不安に #安野貴博 が答えます【チームみらい】",
-   "link": "https://www.youtube.com/watch?v=XIJGErA1wwo",
+   "title": "YouTube【視聴者Q&A】AI失業にどう備える？寄せられた疑問や不安に安野貴博が回答",
+   "link": "https://youtu.be/XIJGErA1wwo",
    "date": "2026-12-12T12:58:22.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -1709,12 +1719,12 @@
    "mention": "body"
   },
   {
-   "title": "【見逃し配信】食料品消費税引き下げ法案｜Govbotの質疑｜脆弱性の届出制度って？｜週刊チームみらいNEWS (2026年12月11日) #峰島侑也 #小林修平",
-   "link": "https://www.youtube.com/watch?v=3FQU_iSLwzM",
+   "title": "YouTube「週刊チームみらいNEWS」（食料品消費税引き下げ法案／Govbotの質疑／脆弱性の届出制度）",
+   "link": "https://youtu.be/3FQU_iSLwzM",
    "date": "2026-12-11T22:03:44.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "kobayashi",
     "mineshima",
@@ -2041,12 +2051,12 @@
    "firstSeen": "2026-12-10T10:06:21.402Z"
   },
   {
-   "title": "【子育てにもっと味方を】3児の母×テクノロジー×伝える力 #平りさこ が品川区議会を目指す理由【チームみらい】",
-   "link": "https://www.youtube.com/watch?v=klJ_wP-eSDw",
+   "title": "YouTube【子育てにもっと味方を】3児の母×テクノロジー×伝える力 平りさこが品川区議会を目指す理由",
+   "link": "https://youtu.be/klJ_wP-eSDw",
    "date": "2026-12-10T09:00:03.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -2182,12 +2192,12 @@
    "firstSeen": "2026-12-08T16:06:03.191Z"
   },
   {
-   "title": "【チみラジ】#08「政治家の発言を世間はどう見てると思いますか？」ゲスト：野村高文氏【安野貴博×石井玄｜ポッドキャスト】",
-   "link": "https://www.youtube.com/watch?v=mpmr2aFbeA4",
+   "title": "ポッドキャスト「チみラジ」#08 配信",
+   "link": "https://youtu.be/mpmr2aFbeA4",
    "date": "2026-12-08T13:00:20.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -3155,12 +3165,12 @@
    "mention": "body"
   },
   {
-   "title": "【ダイジェスト版】Govbotの課題、生成AIで解決できる？安野貴博が行政チャットボットをライブコーディング！ #チームみらい",
-   "link": "https://www.youtube.com/watch?v=LwMT67eNkyg",
+   "title": "YouTube【ダイジェスト版】Govbotの課題、生成AIで解決できる？安野貴博が行政チャットボットをライブコーディング",
+   "link": "https://youtu.be/LwMT67eNkyg",
    "date": "2026-12-06T11:30:15.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
