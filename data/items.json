@@ -1,11 +1,8 @@
 {
- "updatedAt": "2026-12-24T12:06:16.608Z",
- "lastAttempt": "2026-12-24T12:06:16.608Z",
+ "updatedAt": "2026-12-24T13:06:33.919Z",
+ "lastAttempt": "2026-12-24T13:06:33.919Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 小林修平",
-  "ニュース検索 高山聡史"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "いのち、参院会派を解散 ４人が離党届、大島氏は自由党へ",
@@ -46,7 +43,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-24T07:19:49.000Z",
+   "date": "2026-12-24T06:19:32.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -116,6 +113,17 @@
    "firstSeen": "2026-12-23T01:06:21.877Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-23T15:44:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "第2回党大会を開催いたします",
    "link": "https://team-mir.ai/news/20261224",
    "date": "2026-12-23T15:00:00.000Z",
@@ -124,17 +132,6 @@
    "kind": "news",
    "source": "党公式サイト",
    "firstSeen": "2026-12-24T09:06:20.161Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-23T14:45:11.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "臨時国会が閉会 政府・与党の国会運営に野党からは批判相次ぐ",
