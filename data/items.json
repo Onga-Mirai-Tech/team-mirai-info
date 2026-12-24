@@ -1,17 +1,34 @@
 {
- "updatedAt": "2026-12-24T07:06:30.922Z",
- "lastAttempt": "2026-12-24T07:06:30.922Z",
+ "updatedAt": "2026-12-24T08:06:33.464Z",
+ "lastAttempt": "2026-12-24T08:06:33.464Z",
  "fetchOk": true,
- "failedSources": [
-  "YouTube 党公式",
-  "YouTube 安野貴博",
-  "YouTube 古川あおい",
-  "YouTube 小林修平",
-  "YouTube 須田英太郎",
-  "YouTube 高山聡史",
-  "YouTube 武藤かず子"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "いのちの党、参院会派を解散 臨時国会採決そろわず",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VZGc1dThDM0tMMmdQd0tPUmJQYXd1NGkxRDc3ejRwYm0zU0h0b3I3UTEzLUhxd3MtOVVPVUMyeFl2NUFwMUxFTm9qYU1UUVJVZ3Fob3FfcnVFZkFUQzgyeGlpeGpXSTEyeTFvZg?oc=5",
+   "date": "2026-12-24T07:57:47.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-24T08:06:33.464Z",
+   "mention": "body"
+  },
+  {
+   "title": "部屋の模様替え #チームみらい",
+   "link": "https://www.youtube.com/shorts/zPuIs0ZAI5g",
+   "date": "2026-12-24T04:37:27.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "須田英太郎 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/zPuIs0ZAI5g/hqdefault.jpg",
+   "description": "部屋の模様替え . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フォローして最新の投稿もご",
+   "firstSeen": "2026-12-24T08:06:33.464Z"
+  },
   {
    "title": "子どものSNS「一律禁止」73％が賛成も、「日本は独自対策」支持が61％",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScVBVNktkVEIyWDAtcWdZYjltZ0Rvd3E1NU5uUXAxSnNjQlVtMWJlNWdqUFhaaHJrWmNWNDFXb3hyTFR2aENrOWhSUF9MUjJSelJwYUZwcV8wOXRRd2dnYVVqU3lsOUhMYmo4?oc=5",
@@ -46,9 +63,23 @@
    "mention": "body"
   },
   {
+   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！12月23日(水)21時頃開始予定 ※時間変更あり",
+   "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
+   "date": "2026-12-24T02:04:33.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/mgfBgEYy0YE/hqdefault.jpg",
+   "description": "党首・安野貴博が「2026年プラン」の結果を発表する、年末生配信スペシャルです。 19時40分追記：配信開始は21時前後になる見込みです。 ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際",
+   "firstSeen": "2026-12-23T01:06:21.877Z"
+  },
+  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-23T23:20:51.000Z",
+   "date": "2026-12-24T01:19:23.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -219,20 +250,6 @@
    "thumb": "https://i2.ytimg.com/vi/iYDBTXLpyQA/hqdefault.jpg",
    "description": "政治の「なんで？」を気軽に聞く逆インタビュー番組『#チみラジ』。ゲストは #みよしこういち さんです。 ▷ ポッドキャストは毎週火曜日22時公開！︎｜チャンネル登録はこちら https://www.youtube.com/@team_mir",
    "firstSeen": "2026-12-22T14:06:16.584Z"
-  },
-  {
-   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！12月23日(水)21時頃開始予定 ※時間変更あり",
-   "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
-   "date": "2026-12-22T11:43:04.000Z",
-   "type": "official",
-   "kind": "video",
-   "source": "党公式 YouTube",
-   "members": [
-    "anno"
-   ],
-   "thumb": "https://i2.ytimg.com/vi/mgfBgEYy0YE/hqdefault.jpg",
-   "description": "党首・安野貴博が「2026年プラン」の結果を発表する、年末生配信スペシャルです。 19時40分追記：配信開始は21時前後になる見込みです。 ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際",
-   "firstSeen": "2026-12-23T01:06:21.877Z"
   },
   {
    "title": "政府 新たな安保3文書を閣議決定",
