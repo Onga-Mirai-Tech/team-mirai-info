@@ -1,9 +1,25 @@
 {
- "updatedAt": "2026-12-24T01:06:16.231Z",
- "lastAttempt": "2026-12-24T01:06:16.231Z",
+ "updatedAt": "2026-12-24T01:56:03.006Z",
+ "lastAttempt": "2026-12-24T01:56:03.006Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 安野貴博",
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "ニュース検索 武藤かず子"
+ ],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-23T21:21:56.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "臨時国会が閉会 政府・与党の国会運営に野党からは批判相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ia2RsNlY0QV9JZ1ByRjFfTG1wcjBzSDU5RVgwQUV5RnpwQ1N2ZmpBN0ZCWFgxMnVFUE1fZmJpVThBVDhMNzF0RTh5WEhQYUhxb21XaGROODNhZkREOFZnMXd3RkQ?oc=5",
@@ -142,17 +158,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/352150291/rectangle_large_type_2_ce3574296ad15b890b4ed9df2bc22fca.png?width=800",
    "description": "本記事は、2026年12月9日（水）に峰島侑也＠チームみらいYouTubeチャンネルで公開した以下の動画の内容の書き起こしです。 続きをみる",
    "firstSeen": "2026-12-23T01:46:06.957Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-22T18:34:49.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
