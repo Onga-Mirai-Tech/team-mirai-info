@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T22:06:13.428Z",
- "lastAttempt": "2026-12-24T22:06:13.428Z",
+ "updatedAt": "2026-12-24T23:06:12.471Z",
+ "lastAttempt": "2026-12-24T23:06:12.471Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -16,6 +16,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-24T16:17:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "子どものSNS「一律禁止」73％が賛成も、「日本は独自対策」支持が61％",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScVBVNktkVEIyWDAtcWdZYjltZ0Rvd3E1NU5uUXAxSnNjQlVtMWJlNWdqUFhaaHJrWmNWNDFXb3hyTFR2aENrOWhSUF9MUjJSelJwYUZwcV8wOXRRd2dnYVVqU3lsOUhMYmo4?oc=5",
    "date": "2026-12-24T14:40:00.000Z",
@@ -24,17 +35,6 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-24T05:06:31.102Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-24T14:18:47.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -887,6 +887,9 @@
    "kind": "article",
    "source": "時事通信",
    "mediaId": "jiji",
+   "members": [
+    "furukawa"
+   ],
    "firstSeen": "2026-12-19T08:06:08.472Z",
    "mention": "body"
   },
