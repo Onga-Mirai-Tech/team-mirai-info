@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T17:06:10.294Z",
- "lastAttempt": "2026-12-24T17:06:10.294Z",
+ "updatedAt": "2026-12-24T18:06:11.878Z",
+ "lastAttempt": "2026-12-24T18:06:11.878Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -13,6 +13,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-24T05:06:31.102Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-24T11:19:58.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -39,17 +50,6 @@
    "thumb": "https://i4.ytimg.com/vi/S0euBl8i7jQ/hqdefault.jpg",
    "description": "サイバー攻撃から自分の情報を守るための、3つの約束を安野貴博がお伝えします！",
    "firstSeen": "2026-12-24T10:56:47.420Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-24T10:19:48.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "いのちの党、参院会派を解散 臨時国会採決そろわず",
