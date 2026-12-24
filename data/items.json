@@ -1,16 +1,28 @@
 {
- "updatedAt": "2026-12-24T04:06:28.101Z",
- "lastAttempt": "2026-12-24T04:06:28.101Z",
+ "updatedAt": "2026-12-24T05:06:31.102Z",
+ "lastAttempt": "2026-12-24T05:06:31.102Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
   "YouTube 安野貴博",
   "YouTube 古川あおい",
+  "YouTube 小林修平",
   "YouTube 須田英太郎",
   "YouTube 高山聡史",
   "YouTube 武藤かず子"
  ],
  "items": [
+  {
+   "title": "子どものSNS「一律禁止」73％が賛成も、「日本は独自対策」支持が61％",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScVBVNktkVEIyWDAtcWdZYjltZ0Rvd3E1NU5uUXAxSnNjQlVtMWJlNWdqUFhaaHJrWmNWNDFXb3hyTFR2aENrOWhSUF9MUjJSelJwYUZwcV8wOXRRd2dnYVVqU3lsOUhMYmo4?oc=5",
+   "date": "2026-12-24T03:45:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-24T05:06:31.102Z",
+   "mention": "body"
+  },
   {
    "title": "いのち、参院会派を解散：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51cTBTcUtwUk94aTBVdjIyWlRLcWdzMEVTOGlwNWd3UGhyQ1pQZm9EdHd0UEZXeXB0OG5NR1N5QnRLNnhXTU5ZOFNEQzh2YXNzNkoxYkdxcWtuOXNxRFU2ZnlHYw?oc=5",
@@ -23,9 +35,20 @@
    "mention": "body"
   },
   {
+   "title": "子どものSNS「一律禁止」73％が賛成も、「日本は独自対策」支持が61％",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAySjBlM1d1b1hFV2YxcHJDMVJTV0JEaTRqZzlBN3JxblFSdW1TSzBYVGdyRnI3QTRYSG8taXJXZDhmTjF4Y25UeEZPakpfNmVqSUFiYUQwUDctRzBfN0R2VVVaTjVFY2ZSVWtMVklBYXFndHE2Zmg5aERtbw?oc=5",
+   "date": "2026-12-24T02:32:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-24T05:06:31.102Z",
+   "mention": "body"
+  },
+  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-23T21:20:26.000Z",
+   "date": "2026-12-23T23:20:51.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -36,7 +59,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-23T20:48:01.000Z",
+   "date": "2026-12-23T22:46:42.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
