@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-24T15:06:11.175Z",
- "lastAttempt": "2026-12-24T15:06:11.175Z",
+ "updatedAt": "2026-12-24T16:06:42.628Z",
+ "lastAttempt": "2026-12-24T16:06:42.628Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 毎日新聞"
+ ],
  "items": [
   {
    "title": "いのち、参院会派を解散 ４人が離党届、大島氏は自由党へ",
@@ -30,6 +32,17 @@
    "firstSeen": "2026-12-24T10:56:47.420Z"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-24T09:19:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "いのちの党、参院会派を解散 臨時国会採決そろわず",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VZGc1dThDM0tMMmdQd0tPUmJQYXd1NGkxRDc3ejRwYm0zU0h0b3I3UTEzLUhxd3MtOVVPVUMyeFl2NUFwMUxFTm9qYU1UUVJVZ3Fob3FfcnVFZkFUQzgyeGlpeGpXSTEyeTFvZg?oc=5",
    "date": "2026-12-24T07:57:47.000Z",
@@ -38,17 +51,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-24T08:06:33.464Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-24T07:20:11.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -115,7 +117,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-23T17:44:59.000Z",
+   "date": "2026-12-23T19:44:08.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
