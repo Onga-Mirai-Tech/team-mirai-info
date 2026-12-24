@@ -1,11 +1,20 @@
 {
- "updatedAt": "2026-12-24T16:06:42.628Z",
- "lastAttempt": "2026-12-24T16:06:42.628Z",
+ "updatedAt": "2026-12-24T17:06:10.294Z",
+ "lastAttempt": "2026-12-24T17:06:10.294Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 毎日新聞"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "子どものSNS「一律禁止」73％が賛成も、「日本は独自対策」支持が61％",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScVBVNktkVEIyWDAtcWdZYjltZ0Rvd3E1NU5uUXAxSnNjQlVtMWJlNWdqUFhaaHJrWmNWNDFXb3hyTFR2aENrOWhSUF9MUjJSelJwYUZwcV8wOXRRd2dnYVVqU3lsOUhMYmo4?oc=5",
+   "date": "2026-12-24T14:40:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "firstSeen": "2026-12-24T05:06:31.102Z",
+   "mention": "body"
+  },
   {
    "title": "いのち、参院会派を解散 ４人が離党届、大島氏は自由党へ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51cTBTcUtwUk94aTBVdjIyWlRLcWdzMEVTOGlwNWd3UGhyQ1pQZm9EdHd0UEZXeXB0OG5NR1N5QnRLNnhXTU5ZOFNEQzh2YXNzNkoxYkdxcWtuOXNxRFU2ZnlHYw?oc=5",
@@ -34,7 +43,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-24T09:19:45.000Z",
+   "date": "2026-12-24T10:19:48.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -66,17 +75,6 @@
    "thumb": "https://i3.ytimg.com/vi/zPuIs0ZAI5g/hqdefault.jpg",
    "description": "部屋の模様替え . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フォローして最新の投稿もご",
    "firstSeen": "2026-12-24T08:06:33.464Z"
-  },
-  {
-   "title": "子どものSNS「一律禁止」73％が賛成も、「日本は独自対策」支持が61％",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScVBVNktkVEIyWDAtcWdZYjltZ0Rvd3E1NU5uUXAxSnNjQlVtMWJlNWdqUFhaaHJrWmNWNDFXb3hyTFR2aENrOWhSUF9MUjJSelJwYUZwcV8wOXRRd2dnYVVqU3lsOUhMYmo4?oc=5",
-   "date": "2026-12-24T03:46:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "時事通信",
-   "mediaId": "jiji",
-   "firstSeen": "2026-12-24T05:06:31.102Z",
-   "mention": "body"
   },
   {
    "title": "いのち、参院会派を解散：時事ドットコム",
@@ -117,7 +115,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-23T19:44:08.000Z",
+   "date": "2026-12-23T18:43:59.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -28205,6 +28203,17 @@
    "source": "TBS",
    "mediaId": "tbs",
    "firstSeen": "2026-12-23T02:06:20.822Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例・南関東ブロック・中道改革連合 | 2026 衆議院選挙 特設サイト・開票結果",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pdUdZbTV1bVozNTFYWHZvQWRBdzItRkpDX3RpNzZMTUpaLXNnNHVLdzRGdmpBNUs1VjdGdGJwNEV2b0J2VEM2N01QRDllRndhZnIzaWlNZ3BYZDJJZXNXZFp4ZktmX1FwVlVKMkl5ejVpQQ?oc=5",
+   "date": "2026-02-08T15:14:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-24T17:06:10.294Z",
    "mention": "body"
   },
   {
