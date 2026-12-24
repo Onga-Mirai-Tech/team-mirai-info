@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-24T19:15:45.143Z",
- "lastAttempt": "2026-12-24T19:15:45.143Z",
+ "updatedAt": "2026-12-24T20:06:16.750Z",
+ "lastAttempt": "2026-12-24T20:06:16.750Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "記者振り返る2026年政治 衆院選与党4分の3、「政冷」続く日中",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YSFlNUExuN1lRZExRQ1dlRVdwOUVkZU51ZW9hbGZpTnRCUXhNcm51Z2hLdFZOck9BdHpfUWFnSURzbm56NlVwbGp0SnJYOVRtRG1KMVZ5c250Q2V1TUJrN1JBRjZjVFVxTnFNWg?oc=5",
+   "date": "2026-12-24T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-24T20:06:16.750Z",
+   "mention": "body"
+  },
   {
    "title": "子どものSNS「一律禁止」73％が賛成も、「日本は独自対策」支持が61％",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScVBVNktkVEIyWDAtcWdZYjltZ0Rvd3E1NU5uUXAxSnNjQlVtMWJlNWdqUFhaaHJrWmNWNDFXb3hyTFR2aENrOWhSUF9MUjJSelJwYUZwcV8wOXRRd2dnYVVqU3lsOUhMYmo4?oc=5",
@@ -115,7 +126,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-23T18:43:59.000Z",
+   "date": "2026-12-23T23:42:37.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
