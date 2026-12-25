@@ -1,9 +1,24 @@
 {
- "updatedAt": "2026-12-25T22:06:11.401Z",
- "lastAttempt": "2026-12-25T22:06:11.401Z",
+ "updatedAt": "2026-12-25T23:06:30.826Z",
+ "lastAttempt": "2026-12-25T23:06:30.826Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【生配信】週刊チームみらいNEWS (2026年12月25日19:00～開始予定) #安野貴博 #峰島侑也",
+   "link": "https://www.youtube.com/watch?v=1XIraw6FT2U",
+   "date": "2026-12-25T22:31:13.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno",
+    "mineshima"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/1XIraw6FT2U/hqdefault.jpg",
+   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼定数削減法の成立 ・ 安野貴博のXポスト（12/23 定数削減法の成立を受けて）：https://x.com/takahiroanno/status/213569003174256",
+   "firstSeen": "2026-12-24T10:06:13.061Z"
+  },
   {
    "title": "消費税減税が生んだ参政党・共産党の接近 イデオロギーより生活の時代に",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QeW9PYm14U1FGaGw3ZUdScmdrbGM3eGhaOE53ZTY5OXRhZ2FwR01ENlVCT3VEVmpfN2JIWG1aQUtDakNKTllsQnR2ejdxNVFCMzJBQkVrblprRkNkdzBsd2ZDb3h4OGNNQWZkOQ?oc=5",
@@ -353,21 +368,6 @@
    "mediaId": "nikkei",
    "firstSeen": "2026-12-23T10:55:57.350Z",
    "mention": "body"
-  },
-  {
-   "title": "【生配信】週刊チームみらいNEWS (2026年12月25日19:00～開始予定) #安野貴博 #峰島侑也",
-   "link": "https://www.youtube.com/watch?v=1XIraw6FT2U",
-   "date": "2026-12-23T09:35:43.000Z",
-   "type": "official",
-   "kind": "video",
-   "source": "党公式 YouTube",
-   "members": [
-    "anno",
-    "mineshima"
-   ],
-   "thumb": "https://i2.ytimg.com/vi/1XIraw6FT2U/hqdefault.jpg",
-   "description": "チームみらいの直近の活動報告をライブ配信でお届けします！ ▼定数削減法の成立 ・ 安野貴博のXポスト（12/23 定数削減法の成立を受けて）：https://x.com/takahiroanno/status/213569003174256",
-   "firstSeen": "2026-12-24T10:06:13.061Z"
   },
   {
    "title": "【チームみらい 安野貴博氏が登壇。】人手不足の日本はフィジカルAIの「先進国」になれるかを語る「Physical AI CROSS」＠3月2日開催",
