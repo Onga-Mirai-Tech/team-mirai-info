@@ -1,11 +1,23 @@
 {
- "updatedAt": "2026-12-25T10:06:42.147Z",
- "lastAttempt": "2026-12-25T10:06:42.147Z",
+ "updatedAt": "2026-12-25T11:06:08.362Z",
+ "lastAttempt": "2026-12-25T11:06:08.362Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 東京新聞"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "【生配信】「デジタル民主主義 解説してみた」選手権 開票ライブ！12月25日(金)19:30～予定 #チームみらい #安野貴博",
+   "link": "https://www.youtube.com/watch?v=rLy-H_bE5dE",
+   "date": "2026-12-25T11:00:07.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/rLy-H_bE5dE/hqdefault.jpg",
+   "description": "「デジタル民主主義 解説してみた」選手権、いちばん“伝わる”解説がついに決定！開票の様子を生配信でお届けします。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mir",
+   "firstSeen": "2026-12-24T12:06:16.608Z"
+  },
   {
    "title": "会派「自由党」結成 参院が発表 青木、木戸口、羽田、森、横沢。大島の各氏入会",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ybElkYm1HVGxmVDZLNTFodFZqV3NEVE1pdnBYbHRZOEd4cnAtbkpUbFpzSklMQmd1SDNNT3IwRFJ1cUFVWWsya3NzQmg0bnBpZWgzSUE1elNNRFBuNlFKUnZ5UGpvYUdXODhRQWVJM1o5UGVQckE?oc=5",
@@ -761,20 +773,6 @@
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "body"
-  },
-  {
-   "title": "【生配信】「デジタル民主主義 解説してみた」選手権 開票ライブ！12月25日(金)19:30～予定 #チームみらい #安野貴博",
-   "link": "https://www.youtube.com/watch?v=rLy-H_bE5dE",
-   "date": "2026-12-20T02:25:04.000Z",
-   "type": "official",
-   "kind": "video",
-   "source": "党公式 YouTube",
-   "members": [
-    "anno"
-   ],
-   "thumb": "https://i3.ytimg.com/vi/rLy-H_bE5dE/hqdefault.jpg",
-   "description": "「デジタル民主主義 解説してみた」選手権、いちばん“伝わる”解説がついに決定！開票の様子を生配信でお届けします。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mir",
-   "firstSeen": "2026-12-24T12:06:16.608Z"
   },
   {
    "title": "【投票開始！】「デジタル民主主義 解説してみた」選手権、いちばん伝わった解説はどれだ！？",
