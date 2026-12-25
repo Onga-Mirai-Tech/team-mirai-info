@@ -1,16 +1,36 @@
 {
- "updatedAt": "2026-12-25T07:06:31.916Z",
- "lastAttempt": "2026-12-25T07:06:31.916Z",
+ "updatedAt": "2026-12-25T08:06:24.000Z",
+ "lastAttempt": "2026-12-25T08:06:24.000Z",
  "fetchOk": true,
- "failedSources": [
-  "YouTube 党公式",
-  "YouTube 安野貴博",
-  "YouTube 古川あおい",
-  "YouTube 小林修平",
-  "YouTube 須田英太郎",
-  "YouTube 武藤かず子"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "会派「自由党」結成 参院が発表 青木、木戸口、羽田、森、横沢。大島の各氏入会",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ybElkYm1HVGxmVDZLNTFodFZqV3NEVE1pdnBYbHRZOEd4cnAtbkpUbFpzSklMQmd1SDNNT3IwRFJ1cUFVWWsya3NzQmg0bnBpZWgzSUE1elNNRFBuNlFKUnZ5UGpvYUdXODhRQWVJM1o5UGVQckE?oc=5",
+   "date": "2026-12-25T07:48:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-25T08:06:24.000Z",
+   "mention": "body"
+  },
+  {
+   "title": "【沖縄視察報告】なぜOISTに世界の研究者が集まるのか／沖縄高専の実践教育と課題 高山聡史×河合道雄×峰島侑也｜チームみらい",
+   "link": "https://note.com/ymineshima_mirai/n/n96cc86a31961",
+   "date": "2026-12-25T07:45:25.000Z",
+   "type": "member",
+   "kind": "note",
+   "source": "峰島侑也 note",
+   "members": [
+    "mineshima",
+    "kawai",
+    "takayama"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/354207014/rectangle_large_type_2_f4c50de7faacb7f647b74a01928314c6.png?width=800",
+   "description": "本記事は、2026年12月21日（月）に峰島侑也＠チームみらいYouTubeチャンネルで公開した以下の動画の内容の書き起こしです。 続きをみる",
+   "firstSeen": "2026-12-25T08:06:24.000Z"
+  },
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
@@ -128,12 +148,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表",
-   "link": "https://youtu.be/mgfBgEYy0YE",
+   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！12月23日(水)21時頃開始予定 ※時間変更あり",
+   "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
    "date": "2026-12-24T02:04:33.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "anno"
    ],
@@ -306,12 +326,12 @@
    "firstSeen": "2026-12-23T01:46:06.957Z"
   },
   {
-   "title": "ポッドキャスト「チみラジ」#10 配信",
-   "link": "https://youtu.be/iYDBTXLpyQA",
+   "title": "【チみラジ】#10「安野さんは友達はいるんですか？」ゲスト：みよし こういち氏【安野貴博×石井玄｜ポッドキャスト】",
+   "link": "https://www.youtube.com/watch?v=iYDBTXLpyQA",
    "date": "2026-12-22T13:00:29.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "anno"
    ],
@@ -420,12 +440,12 @@
    "firstSeen": "2026-12-21T10:06:09.418Z"
   },
   {
-   "title": "YouTube【ギュられる。】AIに仕事を奪われる？現場の実感と496件の声から考えるAI失業（前編）",
-   "link": "https://youtu.be/l4BqKZLkjfs",
+   "title": "【ギュられる。】AIに仕事を奪われる？受注減・採用停止…現場の実感と496件の声から考えるAI失業【前編】#チームみらい #安野貴博 #ベーシックインカム",
+   "link": "https://www.youtube.com/watch?v=l4BqKZLkjfs",
    "date": "2026-12-21T09:30:26.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "anno"
    ],
@@ -566,12 +586,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube【政治とカネ】データ×AIで政治資金の透明化はどう進む？西田尚史氏に聞く（後編）",
-   "link": "https://youtu.be/KMgLU94JOTk",
+   "title": "【政治とカネ】データ×AIで政治資金の透明化はどう進む？国会・政党・有権者の次の一手を西田尚史氏に聞く【後編】#チームみらい #峰島侑也",
+   "link": "https://www.youtube.com/watch?v=KMgLU94JOTk",
    "date": "2026-12-20T11:00:38.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "mineshima"
    ],
@@ -794,12 +814,12 @@
    "firstSeen": "2026-12-19T12:06:12.222Z"
   },
   {
-   "title": "YouTube【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？西田尚史氏が忖度なしで評価（前編）",
-   "link": "https://youtu.be/wrVhWAuBJ00",
+   "title": "【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？データベース運営・西田尚史氏が忖度なしで評価【前編】#チームみらい #峰島侑也",
+   "link": "https://www.youtube.com/watch?v=wrVhWAuBJ00",
    "date": "2026-12-19T11:00:05.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "mineshima"
    ],
@@ -861,12 +881,12 @@
    "firstSeen": "2026-12-18T23:06:10.580Z"
   },
   {
-   "title": "YouTube「週刊チームみらいNEWS」（結局どうなった？消費減税／国会会期延長）",
-   "link": "https://youtu.be/3TR2pm6gxSY",
+   "title": "【見逃し配信】結局どうなった？消費減税｜国会会期延長｜週刊チームみらいNEWS (2026年12月18日) #峰島侑也 #古川あおい",
+   "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
    "date": "2026-12-18T22:37:31.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "furukawa",
     "mineshima"
@@ -996,12 +1016,12 @@
    "firstSeen": "2026-12-18T10:06:10.929Z"
   },
   {
-   "title": "YouTube【須田編】文化祭の出し物決めでわかる!?デジタル民主主義解説してみた",
-   "link": "https://youtu.be/pZh3Q1qAbC8",
+   "title": "【須田編】文化祭の出し物決めでわかる!?デジタル民主主義解説してみた #チームみらい #須田英太郎",
+   "link": "https://www.youtube.com/watch?v=pZh3Q1qAbC8",
    "date": "2026-12-18T09:01:03.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "suda"
    ],
@@ -1187,12 +1207,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube【高山編】ライブ会場でわかる!?デジタル民主主義解説してみた",
-   "link": "https://youtu.be/rDRfHPzsIz4",
+   "title": "【高山編】ライブ会場でわかる!?デジタル民主主義解説してみた #チームみらい #高山聡史",
+   "link": "https://www.youtube.com/watch?v=rDRfHPzsIz4",
    "date": "2026-12-17T09:00:04.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "takayama"
    ],
