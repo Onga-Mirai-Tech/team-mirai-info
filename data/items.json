@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T23:06:12.471Z",
- "lastAttempt": "2026-12-24T23:06:12.471Z",
+ "updatedAt": "2026-12-25T00:06:14.489Z",
+ "lastAttempt": "2026-12-25T00:06:14.489Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -88,6 +88,17 @@
    "firstSeen": "2026-12-24T08:06:33.464Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-24T03:42:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "いのち、参院会派を解散：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51cTBTcUtwUk94aTBVdjIyWlRLcWdzMEVTOGlwNWd3UGhyQ1pQZm9EdHd0UEZXeXB0OG5NR1N5QnRLNnhXTU5ZOFNEQzh2YXNzNkoxYkdxcWtuOXNxRFU2ZnlHYw?oc=5",
    "date": "2026-12-24T02:48:00.000Z",
@@ -122,17 +133,6 @@
    "thumb": "https://i2.ytimg.com/vi/mgfBgEYy0YE/hqdefault.jpg",
    "description": "党首・安野貴博が「2026年プラン」の結果を発表する、年末生配信スペシャルです。 19時40分追記：配信開始は21時前後になる見込みです。 ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際",
    "firstSeen": "2026-12-23T01:06:21.877Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-23T23:42:37.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "第2回党大会を開催いたします",
