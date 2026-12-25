@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T06:06:27.345Z",
- "lastAttempt": "2026-12-25T06:06:27.345Z",
+ "updatedAt": "2026-12-25T07:06:31.916Z",
+ "lastAttempt": "2026-12-25T07:06:31.916Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
@@ -8,14 +8,13 @@
   "YouTube 古川あおい",
   "YouTube 小林修平",
   "YouTube 須田英太郎",
-  "YouTube 高山聡史",
   "YouTube 武藤かず子"
  ],
  "items": [
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-24T22:39:59.000Z",
+   "date": "2026-12-24T23:40:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -28236,6 +28235,17 @@
    "source": "TBS",
    "mediaId": "tbs",
    "firstSeen": "2026-12-24T17:06:10.294Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例・東北ブロック・中道改革連合 | 2026 衆議院選挙 特設サイト・開票結果",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80S3ZBS25HTGdvZ0FDU0hZeXNkeG9oWWt4cGVfNXpzTjJ1MVFCTHR2OFUtVUNRMFVCdDBPUHhKUE5ETEVuUFNqeGJtbUhlZzg0QWkxY25hOEt1bzc1SEp4b3Q4V0J5M2VlRG9GcDNUYkFhdw?oc=5",
+   "date": "2026-02-08T15:11:17.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-25T07:06:31.916Z",
    "mention": "body"
   },
   {
