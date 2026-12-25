@@ -1,11 +1,51 @@
 {
- "updatedAt": "2026-12-25T11:07:05.927Z",
- "lastAttempt": "2026-12-25T11:07:05.927Z",
+ "updatedAt": "2026-12-25T12:06:15.972Z",
+ "lastAttempt": "2026-12-25T12:06:15.972Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 土橋章宏"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "政治家はいつのまにか志がなくなる…？ #チみラジ #安野貴博 #チームみらい",
+   "link": "https://www.youtube.com/shorts/ndzllTT2vTY",
+   "date": "2026-12-25T11:54:23.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/ndzllTT2vTY/hqdefault.jpg",
+   "description": "政治の「なんで？」を気軽に聞く逆インタビュー番組『チみラジ』。ポッドキャストは毎週火曜日22時公開！︎ #2のゲストはラジオプロヂューサーの石井玄さんです。続きは本編にて",
+   "firstSeen": "2026-12-25T12:06:15.972Z"
+  },
+  {
+   "title": "ライブコーディング解説 #安野貴博 #ai",
+   "link": "https://www.youtube.com/shorts/P9y9TcbENb4",
+   "date": "2026-12-25T11:15:05.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "安野貴博 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i1.ytimg.com/vi/P9y9TcbENb4/hqdefault.jpg",
+   "description": "🎥本編はこちら： ▶️https://youtu.be/-U6MLDHV348 ================ ＜安野貴博 プロフィール＞ 「テクノロジーを通じて未来を描く」活動をしてきたエンジニア&起業家&SF作家。 1990年、東京",
+   "firstSeen": "2026-12-25T12:06:15.972Z"
+  },
+  {
+   "title": "【バイブコーディング超入門講座実践】1時間チャットボットライブ開発で何をしていたのか分かりやすく解説 / ソフトウェアファクトリーとは？ / 生配信のコメントをAIが実装 / pstackもおすすめ",
+   "link": "https://www.youtube.com/watch?v=-U6MLDHV348",
+   "date": "2026-12-25T11:00:34.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "安野貴博 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/-U6MLDHV348/hqdefault.jpg",
+   "description": "🕐チャプターリスト（目次） 00:00 オープニング 00:20 今回のテーマ：ライブコーディング解説 00:35 何をした？ 01:02 使ったもの①：Claude Desktop経由でClaude Code 02:21 使ったもの②：",
+   "firstSeen": "2026-12-25T12:06:15.972Z"
+  },
   {
    "title": "【生配信】「デジタル民主主義 解説してみた」選手権 開票ライブ！12月25日(金)19:30～予定 #チームみらい #安野貴博",
    "link": "https://www.youtube.com/watch?v=rLy-H_bE5dE",
@@ -788,17 +828,6 @@
    "firstSeen": "2026-12-20T01:06:14.572Z"
   },
   {
-   "title": "FNNプライムオンライン",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNEV5cHMxMUNDYW1UT0dnUHJCcFlhNDU3Wl9QcjdjeGtiT0tmcXk3YUVNNktRRi03aE4zNHFKUmNOcTJGcjVWdy1UZmdfZUpUWm9QYS14X0dZdjd2a0VrTDZWZ0xXN3NlN0t1NDNkcmVlUC1rYkdSWUxubklJcnMxaDB4N1I?oc=5",
-   "date": "2026-12-19T14:47:59.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "フジテレビ",
-   "mediaId": "fuji",
-   "firstSeen": "2026-12-19T09:06:11.188Z",
-   "mention": "body"
-  },
-  {
    "title": "【答え合わせ】安野の2026年のAI予想は当たったのか？ / AI秘書のDotsやMuseが登場 / 採用に影響 / ドラマで生成AI映像は / 小さいモデルが再注目 / 論文数は増加しているか",
    "link": "https://www.youtube.com/watch?v=UrRnpXR1hho",
    "date": "2026-12-19T11:00:38.000Z",
@@ -850,6 +879,17 @@
    "thumb": "https://i2.ytimg.com/vi/qCZe-69EqKk/hqdefault.jpg",
    "description": "「デジタル民主主義 解説してみた選手権」エントリーNo.6：永田町エンジニアチーム 角野為耶 チームみらいが推進する新しい政治参加のカタチ「デジタル民主主義」。この仕組みや可能性をわかりやすくお伝えしたい！ そんな思いから、メンバーそれぞれ",
    "firstSeen": "2026-12-19T09:06:11.188Z"
+  },
+  {
+   "title": "FNNプライムオンライン",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUhqZThCcnRDMGhfMjZ0cHU2blFqWExUTHN4MWw1Q0xHMmJOeTRWakdmSTNWWG9SellwM0w5VnFGMlFJZEdwNjBvOGN0ODdQRElqaEdNRmY3YkF4RUtaZ1hsS2YzRHFuaEktMzNKZXlucWluYmdtU29IbjI0VkN3OEx0MVM?oc=5",
+   "date": "2026-12-19T07:44:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "フジテレビ",
+   "mediaId": "fuji",
+   "firstSeen": "2026-12-19T09:06:11.188Z",
+   "mention": "body"
   },
   {
    "title": "会期延長と寝かしつけ【国会と赤ちゃん｜生後10ヶ月】",
@@ -1220,12 +1260,12 @@
    "mention": "body"
   },
   {
-   "title": "【高山編】ライブ会場でわかる!?デジタル民主主義解説してみた #チームみらい #高山聡史",
-   "link": "https://www.youtube.com/watch?v=rDRfHPzsIz4",
+   "title": "YouTube【高山編】ライブ会場でわかる!?デジタル民主主義解説してみた",
+   "link": "https://youtu.be/rDRfHPzsIz4",
    "date": "2026-12-17T09:00:04.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "takayama"
    ],
