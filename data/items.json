@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-25T15:06:28.312Z",
- "lastAttempt": "2026-12-25T15:06:28.312Z",
+ "updatedAt": "2026-12-25T16:06:37.797Z",
+ "lastAttempt": "2026-12-25T16:06:37.797Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 党名"
+ ],
  "items": [
   {
    "title": "キーボードなしでメールの返信をしています。 #チームみらい",
