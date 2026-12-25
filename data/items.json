@@ -1,11 +1,20 @@
 {
- "updatedAt": "2026-12-25T16:06:37.797Z",
- "lastAttempt": "2026-12-25T16:06:37.797Z",
+ "updatedAt": "2026-12-25T17:06:14.071Z",
+ "lastAttempt": "2026-12-25T17:06:14.071Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 党名"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "事実上“骨抜き”表現で決着 高齢者の医療費窓口負担の3割拡大めぐる自民･維新の舞台裏 越年協議へ…消えたもう一枚の「改革工程表」",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yTE5kdkd2b0dESGFpZmNsWTRaV1ZINzd3dERmTEZVbXdfU1lqcjFwY29yb3N3X1d0aE14dENqRFdpRjA4N0g4SS01WlkxNEM4alFvRXJSaEpuTlhjZzlDWg?oc=5",
+   "date": "2026-12-25T13:17:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-25T17:06:14.071Z",
+   "mention": "body"
+  },
   {
    "title": "キーボードなしでメールの返信をしています。 #チームみらい",
    "link": "https://www.youtube.com/shorts/MiueZzzdgjU",
@@ -481,6 +490,20 @@
     "anno"
    ],
    "firstSeen": "2026-12-21T19:06:10.272Z",
+   "mention": "body"
+  },
+  {
+   "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
+   "date": "2026-12-21T18:12:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-25T17:06:14.071Z",
    "mention": "body"
   },
   {
