@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T05:06:32.479Z",
- "lastAttempt": "2026-12-25T05:06:32.479Z",
+ "updatedAt": "2026-12-25T06:06:27.345Z",
+ "lastAttempt": "2026-12-25T06:06:27.345Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
@@ -12,6 +12,17 @@
   "YouTube 武藤かず子"
  ],
  "items": [
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-24T22:39:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
   {
    "title": "記者振り返る2026年政治 衆院選与党4分の3、「政冷」続く日中",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YSFlNUExuN1lRZExRQ1dlRVdwOUVkZU51ZW9hbGZpTnRCUXhNcm51Z2hLdFZOck9BdHpfUWFnSURzbm56NlVwbGp0SnJYOVRtRG1KMVZ5c250Q2V1TUJrN1JBRjZjVFVxTnFNWg?oc=5",
@@ -94,17 +105,6 @@
    "thumb": "https://i3.ytimg.com/vi/zPuIs0ZAI5g/hqdefault.jpg",
    "description": "部屋の模様替え . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フォローして最新の投稿もご",
    "firstSeen": "2026-12-24T08:06:33.464Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-24T03:42:06.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "いのち、参院会派を解散：時事ドットコム",
