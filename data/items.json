@@ -1,11 +1,8 @@
 {
- "updatedAt": "2026-12-25T19:02:22.434Z",
- "lastAttempt": "2026-12-25T19:02:22.434Z",
+ "updatedAt": "2026-12-25T19:06:07.982Z",
+ "lastAttempt": "2026-12-25T19:06:07.982Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 日本テレビ",
-  "ニュース検索 小林修平"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "事実上“骨抜き”表現で決着 高齢者の医療費窓口負担の3割拡大めぐる自民･維新の舞台裏 越年協議へ…消えたもう一枚の「改革工程表」",
@@ -129,7 +126,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-25T02:44:00.000Z",
+   "date": "2026-12-25T03:24:41.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
