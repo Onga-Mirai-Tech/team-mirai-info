@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T21:06:12.227Z",
- "lastAttempt": "2026-12-25T21:06:12.227Z",
+ "updatedAt": "2026-12-25T22:06:11.401Z",
+ "lastAttempt": "2026-12-25T22:06:11.401Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -165,6 +165,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-24T20:06:16.750Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市自民圧勝、記者が見た舞台裏 2027年の政治・外交はどうなる",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YSFlNUExuN1lRZExRQ1dlRVdwOUVkZU51ZW9hbGZpTnRCUXhNcm51Z2hLdFZOck9BdHpfUWFnSURzbm56NlVwbGp0SnJYOVRtRG1KMVZ5c250Q2V1TUJrN1JBRjZjVFVxTnFNWg?oc=5",
+   "date": "2026-12-24T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-25T22:06:11.401Z",
    "mention": "body"
   },
   {
