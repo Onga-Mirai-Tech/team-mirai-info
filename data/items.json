@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T20:06:32.766Z",
- "lastAttempt": "2026-12-25T20:06:32.766Z",
+ "updatedAt": "2026-12-25T21:06:12.227Z",
+ "lastAttempt": "2026-12-25T21:06:12.227Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -13,6 +13,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-25T20:06:32.766Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費税減税が生んだ参政・共産の接近 イデオロギーより生活の時代に",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QeW9PYm14U1FGaGw3ZUdScmdrbGM3eGhaOE53ZTY5OXRhZ2FwR01ENlVCT3VEVmpfN2JIWG1aQUtDakNKTllsQnR2ejdxNVFCMzJBQkVrblprRkNkdzBsd2ZDb3h4OGNNQWZkOQ?oc=5",
+   "date": "2026-12-25T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-25T21:06:12.227Z",
    "mention": "body"
   },
   {
