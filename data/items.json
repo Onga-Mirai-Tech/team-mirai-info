@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-26T16:06:30.488Z",
- "lastAttempt": "2026-12-26T16:06:30.488Z",
+ "updatedAt": "2026-12-26T17:06:14.627Z",
+ "lastAttempt": "2026-12-26T17:06:14.627Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "チームみらい、AI文字起こしで「国会超速報」 審議内容を迅速に公開",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnSGc5SFh0TEl4UkFDaUR2bVdGempHSS0ySWhtdzhMTHk1aEd6Q1hYbGlzWWlhMnAyUXFUX1ZxX3VxTGJtSkkxejl1V0JRQy1VeU1ick1haDhibm15NmNaLUxBcHp5cmE1SXJzVg?oc=5",
+   "date": "2026-12-26T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-26T17:06:14.627Z",
+   "mention": "title"
+  },
   {
    "title": "【ギュられる。後編】「AI就職氷河期」は来る？暮らしはどう支える？国がやるべきことと、人に残る役割を考える #チームみらい #安野貴博 #ベーシックインカム",
    "link": "https://www.youtube.com/watch?v=gP8hK6s5jEI",
@@ -55,7 +69,7 @@
    "firstSeen": "2026-12-26T01:06:23.190Z"
   },
   {
-   "title": "【生配信】週刊チームみらいNEWS (2026年12月25日19:00～開始予定) #安野貴博 #峰島侑也",
+   "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月25日19:00～開始予定) #安野貴博 #峰島侑也",
    "link": "https://www.youtube.com/watch?v=1XIraw6FT2U",
    "date": "2026-12-25T22:31:13.000Z",
    "type": "official",
@@ -298,6 +312,9 @@
    "kind": "article",
    "source": "読売新聞",
    "mediaId": "yomiuri",
+   "members": [
+    "hayashi"
+   ],
    "firstSeen": "2026-12-26T16:06:30.488Z",
    "mention": "body"
   },
@@ -1056,7 +1073,7 @@
    "firstSeen": "2026-12-18T23:06:10.580Z"
   },
   {
-   "title": "【見逃し配信】結局どうなった？消費減税｜国会会期延長｜週刊チームみらいNEWS (2026年12月18日) #峰島侑也 #古川あおい",
+   "title": "結局どうなった？消費減税｜国会会期延長｜週刊チームみらいNEWS (2026年12月18日) #峰島侑也 #古川あおい",
    "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
    "date": "2026-12-18T22:37:31.000Z",
    "type": "official",
@@ -32222,6 +32239,17 @@
    "source": "読売新聞",
    "mediaId": "yomiuri",
    "firstSeen": "2026-12-04T23:06:02.894Z",
+   "mention": "body"
+  },
+  {
+   "title": "参院選当選者 誠真会比例名簿・候補者 選挙・開票結果",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2TmRGN3lCZ3o3WnAzMzhPNHJIZmg0QXVxSllJRTduN3FUQlptZzZMVmQxUzA1bGdZTTV4TlRmN1pEaWtaNm0taWc4UmhXd0Vqdk9nU0t6a0tFZjBHcUVYU0hFRXExMkpX?oc=5",
+   "date": "2025-07-03T02:57:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-26T17:06:14.627Z",
    "mention": "body"
   },
   {
