@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-26T02:06:15.208Z",
- "lastAttempt": "2026-12-26T02:06:15.208Z",
+ "updatedAt": "2026-12-26T03:06:21.751Z",
+ "lastAttempt": "2026-12-26T03:06:21.751Z",
  "fetchOk": true,
  "failedSources": [
-  "ニュース検索 土橋章宏"
+  "ニュース検索 安野貴博"
  ],
  "items": [
   {
@@ -16,6 +16,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/355497930/rectangle_large_type_2_29836a5d87e4da5d412c98665d7db6c7.jpeg?width=800",
    "description": "チームみらい政務調査会です。いま日本では、AIの規制をめぐる議論が活発化しています。AIが事故を起こしたときに備えて、何を決めておくべきか。先に動き出した米国の法律や法案を手がかりに整理してみます。 今年7月、OpenAIの社内試験で、AI",
    "firstSeen": "2026-12-26T01:06:23.190Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-26T00:12:24.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
   },
   {
    "title": "【生配信】週刊チームみらいNEWS (2026年12月25日19:00～開始予定) #安野貴博 #峰島侑也",
@@ -134,17 +145,6 @@
    "thumb": "https://i3.ytimg.com/vi/rLy-H_bE5dE/hqdefault.jpg",
    "description": "「デジタル民主主義 解説してみた」選手権、いちばん“伝わる”解説がついに決定！開票の様子を生配信でお届けします。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mir",
    "firstSeen": "2026-12-24T12:06:16.608Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-25T08:11:53.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "会派「自由党」結成 参院が発表 青木、木戸口、羽田、森、横沢。大島の各氏入会",
