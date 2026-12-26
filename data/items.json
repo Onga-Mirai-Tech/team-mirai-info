@@ -1,9 +1,15 @@
 {
- "updatedAt": "2026-12-26T03:06:21.751Z",
- "lastAttempt": "2026-12-26T03:06:21.751Z",
+ "updatedAt": "2026-12-26T04:06:28.807Z",
+ "lastAttempt": "2026-12-26T04:06:28.807Z",
  "fetchOk": true,
  "failedSources": [
-  "ニュース検索 安野貴博"
+  "YouTube 党公式",
+  "YouTube 安野貴博",
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
  ],
  "items": [
   {
@@ -301,12 +307,12 @@
    "mention": "body"
   },
   {
-   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！12月23日(水)21時頃開始予定 ※時間変更あり",
-   "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
+   "title": "YouTube【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表",
+   "link": "https://youtu.be/mgfBgEYy0YE",
    "date": "2026-12-24T02:04:33.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -464,12 +470,12 @@
    "firstSeen": "2026-12-23T01:46:06.957Z"
   },
   {
-   "title": "【チみラジ】#10「安野さんは友達はいるんですか？」ゲスト：みよし こういち氏【安野貴博×石井玄｜ポッドキャスト】",
-   "link": "https://www.youtube.com/watch?v=iYDBTXLpyQA",
+   "title": "ポッドキャスト「チみラジ」#10 配信",
+   "link": "https://youtu.be/iYDBTXLpyQA",
    "date": "2026-12-22T13:00:29.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -592,12 +598,12 @@
    "firstSeen": "2026-12-21T10:06:09.418Z"
   },
   {
-   "title": "【ギュられる。】AIに仕事を奪われる？受注減・採用停止…現場の実感と496件の声から考えるAI失業【前編】#チームみらい #安野貴博 #ベーシックインカム",
-   "link": "https://www.youtube.com/watch?v=l4BqKZLkjfs",
+   "title": "YouTube【ギュられる。】AIに仕事を奪われる？現場の実感と496件の声から考えるAI失業（前編）",
+   "link": "https://youtu.be/l4BqKZLkjfs",
    "date": "2026-12-21T09:30:26.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -738,12 +744,12 @@
    "mention": "body"
   },
   {
-   "title": "【政治とカネ】データ×AIで政治資金の透明化はどう進む？国会・政党・有権者の次の一手を西田尚史氏に聞く【後編】#チームみらい #峰島侑也",
-   "link": "https://www.youtube.com/watch?v=KMgLU94JOTk",
+   "title": "YouTube【政治とカネ】データ×AIで政治資金の透明化はどう進む？西田尚史氏に聞く（後編）",
+   "link": "https://youtu.be/KMgLU94JOTk",
    "date": "2026-12-20T11:00:38.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
@@ -941,12 +947,12 @@
    "firstSeen": "2026-12-19T12:06:12.222Z"
   },
   {
-   "title": "【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？データベース運営・西田尚史氏が忖度なしで評価【前編】#チームみらい #峰島侑也",
-   "link": "https://www.youtube.com/watch?v=wrVhWAuBJ00",
+   "title": "YouTube【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？西田尚史氏が忖度なしで評価（前編）",
+   "link": "https://youtu.be/wrVhWAuBJ00",
    "date": "2026-12-19T11:00:05.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
@@ -1019,12 +1025,12 @@
    "firstSeen": "2026-12-18T23:06:10.580Z"
   },
   {
-   "title": "【見逃し配信】結局どうなった？消費減税｜国会会期延長｜週刊チームみらいNEWS (2026年12月18日) #峰島侑也 #古川あおい",
-   "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
+   "title": "YouTube「週刊チームみらいNEWS」（結局どうなった？消費減税／国会会期延長）",
+   "link": "https://youtu.be/3TR2pm6gxSY",
    "date": "2026-12-18T22:37:31.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "furukawa",
     "mineshima"
@@ -1154,12 +1160,12 @@
    "firstSeen": "2026-12-18T10:06:10.929Z"
   },
   {
-   "title": "【須田編】文化祭の出し物決めでわかる!?デジタル民主主義解説してみた #チームみらい #須田英太郎",
-   "link": "https://www.youtube.com/watch?v=pZh3Q1qAbC8",
+   "title": "YouTube【須田編】文化祭の出し物決めでわかる!?デジタル民主主義解説してみた",
+   "link": "https://youtu.be/pZh3Q1qAbC8",
    "date": "2026-12-18T09:01:03.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "suda"
    ],
@@ -30506,6 +30512,17 @@
    ],
    "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "title"
+  },
+  {
+   "title": "高橋祐介 衆議院選挙・開票結果2026(共産 小選挙区)",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QTExvOW82N04tclNLcnpKQkdDSDRyeUhzXzFOV3Y0ZS1rZGhldmc0TVduYWxJNUJkWXZSRW9zaFViZFU5aUhqVXRUcEptaVVJaXR0NnhzMDhBTXZSN0R1UVV0LWdTMllWaGFqbEN1STJaUVpZdlpLZw?oc=5",
+   "date": "2026-01-27T08:40:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-26T04:06:28.807Z",
+   "mention": "body"
   },
   {
    "title": "チームみらいの公約 衆議院選挙2026",
