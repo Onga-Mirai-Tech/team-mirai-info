@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-26T01:47:16.102Z",
- "lastAttempt": "2026-12-26T01:47:16.102Z",
+ "updatedAt": "2026-12-26T02:06:15.208Z",
+ "lastAttempt": "2026-12-26T02:06:15.208Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 土橋章宏"
+ ],
  "items": [
   {
    "title": "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律と法案から考える",
