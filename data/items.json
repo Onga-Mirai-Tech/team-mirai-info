@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T15:06:09.508Z",
- "lastAttempt": "2026-12-26T15:06:09.508Z",
+ "updatedAt": "2026-12-26T16:06:30.488Z",
+ "lastAttempt": "2026-12-26T16:06:30.488Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -288,6 +288,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-24T08:06:33.464Z",
+   "mention": "body"
+  },
+  {
+   "title": "比例代表 東北【衆議院選挙】開票速報・結果 衆院選2026",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9POS1DU0N2eFJHRU5fSHVVeXA0OEFDTEhCYTdFQk1HSWNocEFyWXRfVmpiZjI4c3RmcTJqSW1VV3llQkRrelloNFZxcy04WVRNdVNjb2gyWUJwYXJmQ3JSUE5ZNGRVMXl3MlVoclQzQQ?oc=5",
+   "date": "2026-12-24T05:15:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-26T16:06:30.488Z",
    "mention": "body"
   },
   {
