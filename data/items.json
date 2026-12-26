@@ -1,11 +1,20 @@
 {
- "updatedAt": "2026-12-26T00:06:18.960Z",
- "lastAttempt": "2026-12-26T00:06:18.960Z",
+ "updatedAt": "2026-12-26T01:06:23.190Z",
+ "lastAttempt": "2026-12-26T01:06:23.190Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 高山聡史"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律と法案から考える",
+   "link": "https://note.com/team_mirai_jp/n/n709693a0e70b",
+   "date": "2026-12-26T01:04:02.000Z",
+   "type": "official",
+   "kind": "note",
+   "source": "党公式 note",
+   "thumb": "https://assets.st-note.com/production/uploads/images/355497930/rectangle_large_type_2_29836a5d87e4da5d412c98665d7db6c7.jpeg?width=800",
+   "description": "チームみらい政務調査会です。いま日本では、AIの規制をめぐる議論が活発化しています。AIが事故を起こしたときに備えて、何を決めておくべきか。先に動き出した米国の法律や法案を手がかりに整理してみます。 今年7月、OpenAIの社内試験で、AI",
+   "firstSeen": "2026-12-26T01:06:23.190Z"
+  },
   {
    "title": "【生配信】週刊チームみらいNEWS (2026年12月25日19:00～開始予定) #安野貴博 #峰島侑也",
    "link": "https://www.youtube.com/watch?v=1XIraw6FT2U",
