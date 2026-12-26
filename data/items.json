@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T13:06:31.867Z",
- "lastAttempt": "2026-12-26T13:06:31.867Z",
+ "updatedAt": "2026-12-26T14:06:17.233Z",
+ "lastAttempt": "2026-12-26T14:06:17.233Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -30403,6 +30403,17 @@
    "source": "読売新聞",
    "mediaId": "yomiuri",
    "firstSeen": "2026-11-18T13:35:37.133Z",
+   "mention": "body"
+  },
+  {
+   "title": "山形 選挙区【衆議院選挙】開票速報・結果 衆院選2026",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tcWVxSm9YbkJ3emZRVmxucHBsVVBtQkpQdF9DRVFRMUtTRXNoRElCTjZHQTluVHZVZ09ySHJuZ084dWlYckQzYnhrSFJaV1B0blNYRnRKNTVpVzdtU2NKeG1JbmJKVHI2b2Y4eWYxaw?oc=5",
+   "date": "2026-01-28T03:38:44.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-26T14:06:17.233Z",
    "mention": "body"
   },
   {
