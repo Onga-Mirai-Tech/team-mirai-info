@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T23:06:10.406Z",
- "lastAttempt": "2026-12-26T23:06:10.406Z",
+ "updatedAt": "2026-12-27T00:06:18.930Z",
+ "lastAttempt": "2026-12-27T00:06:18.930Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -432,6 +432,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-26T01:06:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律と法案から考える",
    "link": "https://note.com/team_mirai_jp/n/n709693a0e70b",
    "date": "2026-12-26T01:04:02.000Z",
@@ -451,17 +462,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T18:06:30.222Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-25T23:06:47.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -836,6 +836,17 @@
    "firstSeen": "2026-12-24T12:06:16.608Z"
   },
   {
+   "title": "山形市の未来ひらく提案、若者が市民に披露 魅力再発見など3分野",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RdXNibFdCeHphbHV5MFFwRldNVzhFcGJPVWFPSi1zbGxBN1NPOFF1eFoxUmFxR25HeXNLdnNvTW9idlhBeUlWMUlhdnhOTlROMmpJSU5ZaHRNN0ZsdTlqZ25tVDM5dXdxcTJYcA?oc=5",
+   "date": "2026-12-25T10:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T00:06:18.930Z",
+   "mention": "body"
+  },
+  {
    "title": "北海道帯広の国際農業機械展、出展料上げ来夏開催決定 コスト高影響",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ldERDSnd3cGFMaEhsV0ZZLWp5WUtsM203TEJvd0JkNUhLQTlOY0oyTDN5d2hsazNBOG9VNFZMdk42Ujc4M3hMY1dEZVoyTlFmLXg1YnVtNDhUQnJGMmdiWk1OOTYxUm5QTm8zbw?oc=5",
    "date": "2026-12-25T10:19:39.000Z",
@@ -1097,6 +1108,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "2027年1月電気代、東京電力など全10社値下げ 政府補助金増で",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfSlRGZ0NwZHMtdm9ab3RXVjU0LTR2dmgwemloQWJUeXJVODBCalNHR0pQR0JWdjY4ckRHZW82VXhxSWoyZWJ4eXFTTEtqVjZjM2loZ0l2Y2J0dS10T25aZ2R2aHlpUXhoelVZbA?oc=5",
+   "date": "2026-12-25T08:34:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T00:06:18.930Z",
    "mention": "body"
   },
   {
@@ -1545,6 +1567,17 @@
    "mention": "body"
   },
   {
+   "title": "11月の有効求人倍率1.20倍、2カ月ぶり上昇 失業率は2.5%に上昇",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wSlFuWEQ1S2ZoV2pTMTNac1o1akVUWXFUcTJFVXJkckhDejNRa2xUeWFmVDlmZnIxQlFDYnRxRW5XUTk4UzNFcHhJeDRQQkpLa3h2NVRkOUpMbG1FQjVSazBhWTM4X1JMR3loag?oc=5",
+   "date": "2026-12-24T23:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T00:06:18.930Z",
+   "mention": "body"
+  },
+  {
    "title": "OpenAIのアルトマン氏「AIの賢さ人間超え」 政府機関に能力規制訴え",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aVWlaQ3ZubVBCSnRCR3p2d3FwSTJ6VW9qS2NsWmRyV2pWejYzbmtwQXpCXzVmc1BvX0hBbHlHUzBWbDVORW5SdHJxeUlYZ09PaXpLZGlLUHdvR3MydktNRHlKbXN6a2hpSEc5bA?oc=5",
    "date": "2026-12-24T20:45:34.000Z",
@@ -1790,6 +1823,17 @@
    "mention": "body"
   },
   {
+   "title": "難病「もやもや病」、誤った免疫応答が原因か 京都産業大学など発見",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HMThTWlNYd1hobVVXLU1OWEFTdkdWSDJHNUdLX3RiVGRTR3A3clVpX2hMYkF2UlJIWkNPZWJwQ1o0dmNleWZ5TF9XVmlRenBFSXdUdUx3b0ZvMG1lOFdGSHVwenJTeGREcGZObQ?oc=5",
+   "date": "2026-12-24T10:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T00:06:18.930Z",
+   "mention": "body"
+  },
+  {
    "title": "オアシス、LINEヤフー陣営に保有株売却の再契約 カカクコムTOB",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KVEpzQ19ib0NvbGdtNVBfZUNUbWpjbWF5N0hZMEtRVEpMM3ExMVpNR1NpY1JkajVUQVBOYkFxTHBBQkZseE1ZNWtoVnlEZHFlSnFSekIxMlFnYmRnYi1LUC1jaHVXWkhpSGZHTw?oc=5",
    "date": "2026-12-24T09:50:21.000Z",
@@ -1845,6 +1889,17 @@
    "mention": "body"
   },
   {
+   "title": "任天堂、PUXを連結子会社に ゲーム開発基盤を強化",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYVm9IQWNCalo3Zm9NSUd3VHV0dTJPZ1Z6b0tyd0RiWVdSb2RvYkRDLWVWTVlPT1FLeHBBNVpzbTlNZ0ZSV21FUklSYjFDVFduTmJvOW5XTFl2MkVLSVZkLUxTZ3NNTXBpTzNGOQ?oc=5",
+   "date": "2026-12-24T08:56:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T00:06:18.930Z",
+   "mention": "body"
+  },
+  {
    "title": "東急、東横線の車両を刷新 車いす・ベビーカー向けスペース増設",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wWlNGR2ROc2RDY3BBQV9kdzR2UlZqZ2xfZEd0TGgxUG5oSlJ4UjJ1SjBjVktEME94bTZUdzAyeXNqOG8wNTJkOFFFVEpfYzJlV05YTF9VZHBsMGxmbkVQZDktQjhEeEY5X1owXw?oc=5",
    "date": "2026-12-24T08:51:07.000Z",
@@ -1889,6 +1944,17 @@
    "mention": "body"
   },
   {
+   "title": "「防災対策、長期的に大きな効果」 熊本地震受け政投銀が提言",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hdkVnLWhRSGZBRVRxTHZHZjdDdWh4QnRtMnJIa1BWdXVFUzBobF9fR1VCR1RsbWpuM2l1MC1oakJqTldERmplZWZXWGwtOWNTZUZkTmZyOVliRzd4eXg3NW9oeDVXa0MtcHd0Sw?oc=5",
+   "date": "2026-12-24T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T00:06:18.930Z",
+   "mention": "body"
+  },
+  {
    "title": "いのちの党、参院会派を解散 臨時国会採決そろわず",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VZGc1dThDM0tMMmdQd0tPUmJQYXd1NGkxRDc3ejRwYm0zU0h0b3I3UTEzLUhxd3MtOVVPVUMyeFl2NUFwMUxFTm9qYU1UUVJVZ3Fob3FfcnVFZkFUQzgyeGlpeGpXSTEyeTFvZg?oc=5",
    "date": "2026-12-24T07:57:47.000Z",
@@ -1908,6 +1974,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "IBJ、「婚活と親の距離感に関する意識調査」の結果を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hcmc5a0VNaFRoRVktdXlOZlRibjFsRklEQk9DM01NWndOcnBVc1NUUThOTmZDZF9INHJmS2oyTG9mYXBvRFVRLUtuTE1EbFNYc2JjZFVZUEp4ZEh6YUJORXRRVDEwbWE0bHZoWA?oc=5",
+   "date": "2026-12-24T07:29:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T00:06:18.930Z",
    "mention": "body"
   },
   {
@@ -2912,6 +2989,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T21:06:07.667Z",
+   "mention": "body"
+  },
+  {
+   "title": "年寄り扱いで認知症・介護リスク増 東京女子医大や千葉大などの研究",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96Ri1NNXlDQmlkNjg2eVJrYlNIcFg5WkdrV2hiVmpLamJET1dNWDZaU3JHTVRHZF9BeVJDbkZfRC0yb1dnUlFpTjlPcjV2SGVWaTJiTHFZUTllUFhycXpSUnBpQmNxeVZYWkhKSA?oc=5",
+   "date": "2026-12-21T05:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T00:06:18.930Z",
    "mention": "body"
   },
   {
