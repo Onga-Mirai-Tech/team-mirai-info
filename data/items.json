@@ -1,11 +1,42 @@
 {
- "updatedAt": "2026-12-27T14:06:20.598Z",
- "lastAttempt": "2026-12-27T14:06:20.598Z",
+ "updatedAt": "2026-12-27T15:06:12.270Z",
+ "lastAttempt": "2026-12-27T15:06:12.270Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 宇佐美登"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "経済",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DTVAyVXA4WGhGc09RZm1IRVhHQ2FuWjBkRjNXNkg3dVNBQlFzOEE2Zl9NcjhRaFNFaFNqNUQ2QS12QnZ1R1RXWkZKanVIOU9Rd2dTV0tUbVNUc2hTeE5BcjZZQ3dEVWFJNmdGWUtB?oc=5",
+   "date": "2026-12-27T15:03:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T15:06:12.270Z",
+   "mention": "body"
+  },
+  {
+   "title": "27日の高市首相の動静",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OaUkyUTNPSGNCakpydUtZdnVKNW56VEdZUzY4WHYtYUl6eng1UU9UN05XQXRCa3UzWVA3LXUwS2JfTTAtZnRKSEEySkpYMUZwa3g4LTRMRDBlYV9VQXdSRGtldk9scHI5aTREMg?oc=5",
+   "date": "2026-12-27T13:29:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T15:06:12.270Z",
+   "mention": "body"
+  },
+  {
+   "title": "NHKの通信制高校、生徒4244人分の個人情報が漏洩か 不正アクセスで",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1neHBaNnlLR3dORXRFUWlGdTlySktHU1FrTkRYNG1WOE5KdUxxdkNJMmtBd0thT2lOdV9uZUNkdjRlVlFQV2VKMUQwalBGRUVIQ2RDQ2c3bWRCVUhBTENPeW9lX2wzaHdLdkdwdg?oc=5",
+   "date": "2026-12-27T12:30:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T15:06:12.270Z",
+   "mention": "body"
+  },
   {
    "title": "マレーシア与党、離脱撤回 国王の留任勅令受け",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtdjV6ZUk2cHJxVW0yT1AxdG1LeXNodld5YTU1WlU1Y2ZhNWNnblJKUHNPbklzajgwcmNyVUtrU0VhSUZUMjVXUVlQR0JLRk1sQzJsUWtOcG9YWDEwczFCU3RWcURKNXRBU3hjdg?oc=5",
@@ -461,7 +492,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T15:00:54.000Z",
+   "date": "2026-12-26T16:00:51.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -2084,6 +2115,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、岡三ビジネス&テクノロジー証券",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDdFZvbVIxb2RneXV1aVZjdURGS3VrTFdPZEtiZW5Mc2pvczJ2RnpkUDY2VVlZaEdSZ0M2MWxONjlxQXpVLUc2enJUUFlMRjVUMTBNcnlHZi11azhhcWZxQVJpLU9odUNwRzFBbQ?oc=5",
+   "date": "2026-12-25T05:45:03.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T15:06:12.270Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、キオクシア",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NeGdVaXh1RGNzWTFaVEpVaHdSdlI3ZjNERU5RU0FhalFjZ2gzdHNERU9sdGhoRVlaSGRNY3ZVeFVLNU1NQVg0dzZRWXNUbTRkd1E4U3FxT2lrdFJ2LXFadHlGSG9udXVQd3lBYg?oc=5",
    "date": "2026-12-25T05:37:48.000Z",
@@ -2433,6 +2475,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:06:15.660Z",
+   "mention": "body"
+  },
+  {
+   "title": "EV補助金、12月25日登録車から再開 経産省が前倒しを発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LYmZ6aXVhNVdxN2N4eGJ3UUNzZG5HSUlCQVZSbFJ1cFlWMWQ1TjR3cF9JTUlsWWp4ZmZpYXJFbHU2R0dmTk0tWkg5dXE4MW45LVFzREg5eDlQS1prZmRxMG92Q2RGLWEtMjhfdg?oc=5",
+   "date": "2026-12-25T00:30:35.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T15:06:12.270Z",
    "mention": "body"
   },
   {
@@ -3151,6 +3204,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、住友不動産ハウジング",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lTEFWMHZuNUhiSTBJS0RoVEVRcFEyeFJWZlNEMWlPXzN3XzlRX1VGOUtNRFpjWkgtNF9uRjlqZElyaEFRSkFzNXN3QUlLT3pnVThmYXU1VGh2Z08tNWZ4ZnRMekUyQWp4N0hHVg?oc=5",
+   "date": "2026-12-24T06:47:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T15:06:12.270Z",
    "mention": "body"
   },
   {
@@ -4404,6 +4468,17 @@
    "mention": "body"
   },
   {
+   "title": "マクドナルド、マックポークを27年1月に販売終了 サラダも2月に終売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpQV9EYU81VWI0TEZrT3hNT3Nudy0yMUdSc3Y1VzR0OF9pN3dtMnVvVUNMZ0hUaUUycjBMUU80b2pvR0JEUnN2RmdXbnNYOWZrYWZGMlVxMTlTam5iZTdFTUJQdmxIbDcxaGcwMg?oc=5",
+   "date": "2026-12-22T01:48:50.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T15:06:12.270Z",
+   "mention": "body"
+  },
+  {
    "title": "木村勇気のニュース・発言など最新記事",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SSlAxczhxVGhubUkzcEFJNUU5S0FtZzVHNUFPR2NCYTlZZ1dlVFJOSFRQdFdVRXFuVkxlMUhuUWJjc0djTzlWbzVqMzFSb2ZlYkVKeC1ySXhfTDRfZkRZVlc3VjFRY3Juclhab2k2YUNQMk1KSkE?oc=5",
    "date": "2026-12-22T00:42:39.000Z",
@@ -4539,6 +4614,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:06:15.660Z",
+   "mention": "body"
+  },
+  {
+   "title": "北洋銀行・北海道銀行、普通預金金利0.6%に上げ 27年2月から",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TME9OaTMzZlVjcGxUdmFTb1JOVURNZ2U4TjRReV9ORnZCOEpPakRoWnpQeVNLTVZWeDBsZ1hwX0F5eG4tSTVLZVFBSjRlR1pVTTA2SW1BWWlqc2VPRS11d1JfV014NHROLTF4YQ?oc=5",
+   "date": "2026-12-21T10:40:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T15:06:12.270Z",
    "mention": "body"
   },
   {
