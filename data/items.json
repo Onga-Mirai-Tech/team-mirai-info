@@ -1,9 +1,45 @@
 {
- "updatedAt": "2026-12-27T12:06:08.803Z",
- "lastAttempt": "2026-12-27T12:06:08.803Z",
+ "updatedAt": "2026-12-27T13:06:11.228Z",
+ "lastAttempt": "2026-12-27T13:06:11.228Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "マレーシア与党、離脱撤回 国王の留任勅令受け",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtdjV6ZUk2cHJxVW0yT1AxdG1LeXNodld5YTU1WlU1Y2ZhNWNnblJKUHNPbklzajgwcmNyVUtrU0VhSUZUMjVXUVlQR0JLRk1sQzJsUWtOcG9YWDEwczFCU3RWcURKNXRBU3hjdg?oc=5",
+   "date": "2026-12-27T11:44:17.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
+   "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
+   "date": "2026-12-27T11:37:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-25T17:06:14.071Z",
+   "mention": "body"
+  },
+  {
+   "title": "宮崎県知事に東国原氏当選、現職ら2氏破る 16年ぶり復帰へ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fenVLd19samhZUkZmS1ZTdUFFZE5zT0hrX1ptN3VwTHMzYWFlekdmYjFYaU1oMHZpTVEwUkxwZVN4aW5aWHRsdUJQaTFhRU1KSDFubVFlQkd5V09UYnB1SGtsSXFJNnZxR1RYLQ?oc=5",
+   "date": "2026-12-27T11:10:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
   {
    "title": "故石川文洋さん作品2万点 沖縄県公文書館、公開準備 復帰前資料も",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jb1hoQm9NOHhndERpU2hqWUtsUEF1dEx1NFQtdXdpLUVZSVdKQzhEVGFQU0w1TXoyQ1kyQ2tpU1VpN0dXYmI0MUZYX0V5aHVSaVRjSTlOLVZUQWp5enZXS3d2SEgwNkRxN1RiWA?oc=5",
@@ -24,6 +60,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
+  },
+  {
+   "title": "［社説］米軍思いやり予算 同盟深化で国民の理解を",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIOTdPZk1MSktlY3g5eG4yV0NwVlh5NWYyTTE0Z3ZfQWJMTk56Z3lqUnJjcFd6NTVEQS04QlE5Um5SeDRYNlNxaGdfck5UNkVKSmVFVjlyNDROU1pFWDhwa0txNnBId00yZ0lYMA?oc=5",
+   "date": "2026-12-27T10:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
    "mention": "body"
   },
   {
@@ -71,6 +118,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
+   "title": "中国デフレ輸出で「紙冷え」危機 ティッシュ3割海外製、鉄鋼で前例",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sSDEtWlNNNk10X3BOZEJ2a3J5Y1dMaXFHWk5wS0xSYlFlSjU2ZXYyZFAzTk1odlg4c0h5alUtMmd1NXZaajdJMTQtWTV2V2NmWTk0emlINWlVWVl4ZG5IXzk3aC1tdjIzMGhIcA?oc=5",
+   "date": "2026-12-27T08:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
    "mention": "body"
   },
   {
@@ -275,6 +333,17 @@
    "mention": "body"
   },
   {
+   "title": "「AIは倫理を過小評価、長期視点が欠如」 国立情報学研・新井教授",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZRHBOM0NWcXBkV29xR1k2c2R5ZDNyYndjMnZuN1FMdTdiLWtUNWlPWDNYbzlxY0FwTS1paFFZbjZOYm5zcFdtZlNDZmJhSWFKWnliUDNPODJBdV91Y3BxVlBjckQwdW5lVE1HSw?oc=5",
+   "date": "2026-12-26T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
    "title": "パックンと動画で学ぶ「iDeCo拡充！12月から何が変わる？」",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VclJKZFFiaWlhcHdxam4xRjh4TzU0MDBUOEJ4UkJaQWZMNldDUndBVm5fbDh2V3Y2Y044Q1c5UENDU2dtWHMxaXM1Q0FRVU5neVU3Q1ZyWFFWRkVfUWZxeDdiNzh0N3VINFFhZg?oc=5",
    "date": "2026-12-26T19:00:00.000Z",
@@ -399,6 +468,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T13:00:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "新着ニュース一覧 (598ページ) | TBS CROSS DIG with Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MTGlCQ1diU3IxV1JYZ29fT1hmU0J5TGI3WU9wQ0lrM2J0azlMYm1fWVRaUXNTMHVXX1NsSGNoeXc0Y2JwVkVZNGxBWkRudnNqSHREY2lQdXRMRm5vQ0lOUVdhZ1ZkVGVqU2xDMmpGV2U0Q0k?oc=5",
    "date": "2026-12-26T12:20:47.000Z",
@@ -462,17 +542,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T10:00:23.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -1094,6 +1163,17 @@
    "mention": "body"
   },
   {
+   "title": "下関北九州道路、事業化へ27年度詳細調査で調整 国交省が予算化へ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZWhhcEstWGhxbHVuVGIySlVlcHFfQWNGeExiQ0g3M2NtM1ZQazlfR1dxNVRlMGRBbEFsdnk0SlhLTG1tNDZrc0RmNzJ0MUt6aWZiNGFVZjFqU1JBcGFjeUV3X1ExSDhEczFERg?oc=5",
+   "date": "2026-12-25T12:00:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
    "title": "政治家はいつのまにか志がなくなる…？ #チみラジ #安野貴博 #チームみらい",
    "link": "https://www.youtube.com/shorts/ndzllTT2vTY",
    "date": "2026-12-25T11:54:23.000Z",
@@ -1411,6 +1491,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
+   "title": "鳥取銀行と島根銀行、普通預金金利年0.6%に引き上げ 27年2月",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEQ1VwcGVjNXFBOWZDU0lFLU92ekFTRGltY3FOQ28yaW4wVUxYYmNnTzV1OVpUSFFoUF91V3E4OGcwbC1sMFR2eEFqMEZSOUVESXVrNjc0VUJ6NTg5MnB2VFRNWklBaVRfU3Q4Tw?oc=5",
+   "date": "2026-12-25T09:50:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
    "mention": "body"
   },
   {
@@ -2530,6 +2621,17 @@
    "mention": "body"
   },
   {
+   "title": "NHKエンタープライズとNHKプロモーション合併へ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUlBCNmdyZDVMMnR5U1RCVHpYeHhyM19FcWpfdlhsbEdfQWNxZWpVUlBqVG1TQlBjS0lLRm1lYmFKWEdjSHBVTVh0SmdtY3ZFaHp4VndKWVkyTTJSbU1NRVlLUjUxaWtEaE1HZg?oc=5",
+   "date": "2026-12-24T10:42:50.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
    "title": "片山財務相「長年の投資不足断ち切る」 年末エコノミスト懇親会",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41eHRvMjBSYWZuNURHYzdGUEtFRTdIZ3hKaFdOSE1tel9yQXEwSjA5MUxNSS1kTE0wemRlenVVUnY0dHpUSThqQ2hjNjBPWnBLVkdXN013U01uRk1nWHhpLVdsVmdza1JtYWtRVg?oc=5",
    "date": "2026-12-24T10:30:00.000Z",
@@ -2549,6 +2651,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T04:06:28.559Z",
+   "mention": "body"
+  },
+  {
+   "title": "三井E&S、加地テックの株式を譲渡へ TOB成立受け",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JcWFIc25yb2pyUzdfcTh2S29VeVZxd1dEQnkyekdjXzJQbDRuc1FCWUN0bDU3S1JJSjRiRzVoaFItV00tLVRMRjdVTmQ2UkpJT2dZLTQ1TkFsbGZRSmY5NWRqUE95VC1GVHZOZg?oc=5",
+   "date": "2026-12-24T10:20:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
    "mention": "body"
   },
   {
@@ -3028,6 +3141,17 @@
    "mention": "body"
   },
   {
+   "title": "テスラ、セブン店舗に急速充電器 富山や山口など3県に",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QeWV2SlNpUnpPRzBuYmVlTUJ3c3NhZmdIbTVyVUNyOVp5STQ2SmQzWFo4NjYxMjk2NWk0VkFFdUx3cWQxWS03NUZVVnA3SUtQV0o4QzBDb195QWlqeFoybVZlckc1UTBrOTlJbA?oc=5",
+   "date": "2026-12-24T06:26:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
    "title": "松井証券、単元未満株の取り扱い開始へ ネット大手全社対応",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5MTVIaWdJd0duZTdNejZpVmwxR1ZYaTdrWmdNaTdGTTBMUWhLcER1MmtpTklwSjVwTGh4N2Qtd2x4aGJMUGVYaVA4VU9xdno1dkhpZkJLNWRyMlAtSkhoMlhheU9WeGdmM1lhVg?oc=5",
    "date": "2026-12-24T06:00:00.000Z",
@@ -3244,6 +3368,17 @@
    "thumb": "https://i2.ytimg.com/vi/mgfBgEYy0YE/hqdefault.jpg",
    "description": "党首・安野貴博が「2026年プラン」の結果を発表する、年末生配信スペシャルです。 19時40分追記：配信開始は21時前後になる見込みです。 ※本会議の進行状況により、開始時刻が変更になる可能性がございます。あらかじめご了承ください。変更の際",
    "firstSeen": "2026-12-23T01:06:21.877Z"
+  },
+  {
+   "title": "エービーシー・マート、ブーツブランド「DANNER」が「WAIPER」と「STUMPTOWN」による別注モデルを発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yZ0d3c3otUUtoZ29wOEc0Rkt5ZmpteUduWW1Qb3RxMEI4VUVJRkVEUUVvc0UtZmdOdEt1TFRudlIwcXNoZ0dWb2xhU2NoejZXd1NZb2pGVXptUnVJVHF4aC1tYnJXM3lYTk1Fag?oc=5",
+   "date": "2026-12-24T01:39:12.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
   },
   {
    "title": "将棋王座戦・女流王座戦 対局結果と特集",
@@ -4058,6 +4193,17 @@
    "mention": "body"
   },
   {
+   "title": "熊本で地域コミュニティーの再建支援 県支援チーム、市町村とも連携",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wc0hrYXpuTUl1YjN0Z1RFMzV0SkVzdTFJYkdFd3c1ck41T3VPVkthb011TGtSdXpwcVZ0WDBVMmZLUC1DQlZnbDVFbFlCYkh4V2xYMm1IcHlmbEhSZnotVVY4bmhxb1ZOd3lsSA?oc=5",
+   "date": "2026-12-22T09:30:15.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
    "title": "佐藤広毅のニュース・発言など最新記事",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Nd1NGYmV2SkthRzY0UWlsajVaOVpVZk8xYUE3aEhSZzBlUXZ5d2xlYlhOajBJRTJVTlBmaEE2eHZ2R2xsLTVuQ2g1aHZTSy1Ka2JUMmtvMkhTb2Z2ZWNUbkZtM1VLdUREbHFzRy01TEdKazNWbEE?oc=5",
    "date": "2026-12-22T09:04:18.000Z",
@@ -4066,6 +4212,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T21:06:07.667Z",
+   "mention": "body"
+  },
+  {
+   "title": "横浜ゴム、メキシコ新工場開所 27年3月までに乗用車用タイヤ量産",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXR2dsbzIzV1pPLUdrQW5CNlNZTnhkWlIyQ1hiOFF5S1NDVmhoelZPY1ZDUlFOVEp5a2liWTNDeTB4Y19XYlk1WVdBajJ1M1VGanJ5ZnZsWGtWSFhURTdDdXpDYzBzSGRSLXpFNg?oc=5",
+   "date": "2026-12-22T08:20:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:06:11.228Z",
    "mention": "body"
   },
   {
@@ -4215,20 +4372,6 @@
     "anno"
    ],
    "firstSeen": "2026-12-21T19:06:10.272Z",
-   "mention": "body"
-  },
-  {
-   "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
-   "date": "2026-12-21T18:12:54.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "members": [
-    "anno"
-   ],
-   "firstSeen": "2026-12-25T17:06:14.071Z",
    "mention": "body"
   },
   {
