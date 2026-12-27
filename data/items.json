@@ -1,17 +1,45 @@
 {
- "updatedAt": "2026-12-27T07:06:27.834Z",
- "lastAttempt": "2026-12-27T07:06:27.834Z",
+ "updatedAt": "2026-12-27T08:06:23.013Z",
+ "lastAttempt": "2026-12-27T08:06:23.013Z",
  "fetchOk": true,
- "failedSources": [
-  "YouTube 党公式",
-  "YouTube 安野貴博",
-  "YouTube 古川あおい",
-  "YouTube 小林修平",
-  "YouTube 須田英太郎",
-  "YouTube 高山聡史",
-  "YouTube 武藤かず子"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "2026年振り返り #チームみらい",
+   "link": "https://www.youtube.com/shorts/cMbPHrnRkPo",
+   "date": "2026-12-27T06:36:26.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "須田英太郎 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i4.ytimg.com/vi/cMbPHrnRkPo/hqdefault.jpg",
+   "description": "2026年の振り返り . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フォローして最新の投",
+   "firstSeen": "2026-12-27T08:06:23.013Z"
+  },
+  {
+   "title": "トヨタ豊田章男会長チーム「ルーキー」、フィリピンにレーシング施設",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vTlpYRjh1b0FkVk9lOVJua2RiWFE1N0JCQTFyMkkzeWhQcHg4NjdzN2huYlNZU3hFOUVGTzBMai01ZHJqU1lKY2NHT28zRWJDT0FSTTNLU0RlSW14aUdsanhoQlEwbUp6ZGxEbA?oc=5",
+   "date": "2026-12-27T02:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
+   "title": "フィンランド領空侵犯疑いはロシア軍輸送機 南部沖合で2分間飛行",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90NmZnWnhhc1ZxSzBTeWhwY1dVU1VXMjlWR2JpbGRITzBxNWxGcVdxeXB3Qm4zQlF3Vi1WWXEwcC1lQ1hJdWNYUURvaC0tZVlWaW9NUTFmZ1djeGVSeWZHYVVaYlZZdWthQlRuSg?oc=5",
+   "date": "2026-12-27T01:14:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
   {
    "title": "日曜サロン 政治記者が引き出すゲストの本音、日本の未来図",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9Sem5IWXFPYWFtbXVNRU0yU3YwZFQxVXVwSFlEYWpYbklKSHBocXducE1BandlMmNkRzFtOTZQNmdsRUVCX0hGYTVoUjY2clYwbkZ6eVdST0xHM3B4ZUNHZ3B1RXFMLVNSVU4zVlRZOFF6dU14YXdOZXVtUWRPN0VJNTVxV1diZkRqVjRjSGpKUQ?oc=5",
@@ -43,6 +71,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
+   "title": "ロシア、ウクライナへ大規模攻撃準備 年末停戦前とゼレンスキー氏主張",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzVDJGVHBCNnVjbTBXRjZNMVNqTThVNnNsbUhUOVN2VnNuTFRNUmh2YnRlQmpHS1dLVHBDUHlIU0FqWW13OXhiOG9ZTzdfaFVXUjd6U2V4OU1qRlJJSmY5cUQzOEFaQjZOS3VPZg?oc=5",
+   "date": "2026-12-27T00:46:53.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
    "mention": "body"
   },
   {
@@ -134,6 +173,17 @@
    "mention": "body"
   },
   {
+   "title": "フレンチが勢い・高級焼鳥店に個性…注目レストランで見る2026年",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YTXFhTFo2SHBrV2hHUFZZdWRfaEdxaDgxa3V0cHo3d3lHVDFfdFdMMHdHVVVoMmQxVlVTQUlxWWJyX2N5U3Bfa3dBMHd5ZHdBcWVpdkJrR1Y3Ty1lNl9SZGM0SEpnSW5xcFNTRw?oc=5",
+   "date": "2026-12-26T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
    "title": "パックンと動画で学ぶ「iDeCo拡充！12月から何が変わる？」",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VclJKZFFiaWlhcHdxam4xRjh4TzU0MDBUOEJ4UkJaQWZMNldDUndBVm5fbDh2V3Y2Y044Q1c5UENDU2dtWHMxaXM1Q0FRVU5neVU3Q1ZyWFFWRkVfUWZxeDdiNzh0N3VINFFhZg?oc=5",
    "date": "2026-12-26T19:00:00.000Z",
@@ -211,6 +261,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T06:36:33.739Z",
+   "mention": "body"
+  },
+  {
+   "title": "人知超えるAI、迫る「知能爆発」 思考・判断を明け渡すな",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZEx5Uk41SWlwNnVvQWVqU1V1MEk4em9EQ3p0aG1VV0V2X2F3QVhkZ3phWVhMZVMyVncyZzIzQ0dkSWVkZWJjcndJbVdtTnZubGplM0Z2TndIa1YtMzhBUWlQc1FtUzROX1NYdA?oc=5",
+   "date": "2026-12-26T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
    "mention": "body"
   },
   {
@@ -407,6 +468,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T08:00:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "ベネッセ、全てのデジタルサービス停止 不正アクセスを受け詳細調査",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zc2xvN0M0ZHM1RzhpSHAyX0wwOEdYVUZPeGdUdndUa25BWXNzdGtxd1ZYMUNIZTY4V2lGRXBKUHc1X20yWnFocHkzSThBYTFQR2JxTm9tSTlmZ3o4WVFZa2hxMVVvUjZ5R0JOMw?oc=5",
    "date": "2026-12-26T07:44:03.000Z",
@@ -426,17 +498,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T07:00:37.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -738,6 +799,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T21:06:07.667Z",
+   "mention": "body"
+  },
+  {
+   "title": "就活日程「一律化より公表をルールに」 リクルート系上席主任研究員",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rN2poODVVRnFXOXF1bDRWR2htZTFIdVE0SzFWcXhVY1FIcjh5R3dnVUE5cjZxLWZ2MUVwT19OS0E2eEg5SmlJUDVoTHBRVktKTTg4R0ViRF96Z1hNRlI4VEhxcG5GenM5UmxPbQ?oc=5",
+   "date": "2026-12-25T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
    "mention": "body"
   },
   {
@@ -1152,6 +1224,17 @@
    "mention": "body"
   },
   {
+   "title": "北海道新幹線の建設費、過去最大の3910億円 政府27年度予算案",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93T3djY1Q0eXhJUldBZmIxVmN3VzVNTFZqV0dZUHdCQjlzeGFiRlpieTROTGNvdG9RangwcVVfQjk3cUxXeUpoUXFnN2VuVjUxTWs3U1QtS3pCRHdHLWRfQUpVWHRzQmpvMDQ3dA?oc=5",
+   "date": "2026-12-25T09:59:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
    "title": "FDAが松本―那覇便 27年7月就航、毎日1往復",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrVFVjVnd6VjhpSU1zam5rZkgycER5YlEyYnpHNTRUTlZtbUpWX2t0T1lnMkhzVGQ4SEtwLWFTT3BrLTNueVlwWnlPY2FLUXE0dFFMUW1oYWdVVThicjI1R1pWbHlGMC1sZVpKUw?oc=5",
    "date": "2026-12-25T09:48:31.000Z",
@@ -1325,6 +1408,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T18:06:30.222Z",
+   "mention": "body"
+  },
+  {
+   "title": "東和銀行、普通預金金利を0.6%に引き上げ 短プラは3.750%に",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Mc3N5ZDhoUDF4MWVQejctcVY2cmU0WjJkNTloTGthamwxdEhZcDVRaWVSMHhSOXh2OWQ2QzJ5RlNQTnV2SmVtYVptVHJRX0NXV1B6R2wzbzYwZC1LQ1RncFZHMVhJLUh3MzNNbQ?oc=5",
+   "date": "2026-12-25T08:40:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
    "mention": "body"
   },
   {
@@ -1671,6 +1765,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T17:51:24.453Z",
+   "mention": "body"
+  },
+  {
+   "title": "ドコモの3度の通信障害「再発防止徹底を」 厳重注意で総務相が見解",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wVEVQVndvX2ZBelYwRFNYWmdFdWpKTU9DaHM4WW0wdFhjb3EydzhtZ3lEXzhLNWd2N0RlT2tzcDU2YkI0SkJzWUJ0LU1lNU85MDAxQVFnQVZqMTlJUTlTM2VuZkoyNk1YM0lQZw?oc=5",
+   "date": "2026-12-25T04:21:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
    "mention": "body"
   },
   {
@@ -2381,6 +2486,17 @@
    "mention": "body"
   },
   {
+   "title": "MS&ADインターリスク総研、「リスク戦略研究所」が「2027年、日本が直面する10のリスク」を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OaUtZOFZHTWhfdUUwa3ZreXlQTmZaZjR5SzZsY2V5R3kzWGZfQm1kLTVvSFU3WmhuVzRzUEpabDNXRy1pNTQxV09hX1RQbXAyMlhpUTRVdHpsZGJ6U0xmb3ptSk45TEhMX2wyVA?oc=5",
+   "date": "2026-12-24T08:09:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
    "title": "「防災対策、長期的に大きな効果」 熊本地震受け政投銀が提言",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hdkVnLWhRSGZBRVRxTHZHZjdDdWh4QnRtMnJIa1BWdXVFUzBobF9fR1VCR1RsbWpuM2l1MC1oakJqTldERmplZWZXWGwtOWNTZUZkTmZyOVliRzd4eXg3NW9oeDVXa0MtcHd0Sw?oc=5",
    "date": "2026-12-24T08:00:00.000Z",
@@ -2629,12 +2745,23 @@
    "mention": "body"
   },
   {
-   "title": "YouTube【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表",
-   "link": "https://youtu.be/mgfBgEYy0YE",
+   "title": "博報堂DYHD、訪日アジア生活者の「意識」と訪日中の「行動」を組み合わせて分析するダッシュボードを開発",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ocUZoMjRWbVJ0Z3BqZ2Yza0g0MEtZbzNGS3V5Ny1EdGh6NGRXS0pTNXB2UHZEYU5oRG53TWcxOERkekJtSTV5SzRwaFo3ejg4Rjl6U1otdkNySHBnQl9INHNzdW1RV01vRkk4Qw?oc=5",
+   "date": "2026-12-24T02:17:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
+   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！12月23日(水)21時頃開始予定 ※時間変更あり",
+   "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
    "date": "2026-12-24T02:04:33.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "anno"
    ],
@@ -2717,6 +2844,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "ゆうちょ銀行、信用金庫に3万台のATM網開放 平日日中の手数料無料",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81R2dxR2tieXdobzJSZnFwdF9DY3M5MV9IRW9sN3VJVHhmeTgzeVgzbld6ZnVlNG5UV0FFcDBYTDd0aHRBcXVNNE9YRGNIeHVBVFloc2dEZmZOdlIyQUxkS25tZnJrYmZEdGE5dA?oc=5",
+   "date": "2026-12-23T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
    "mention": "body"
   },
   {
@@ -3154,6 +3292,17 @@
    "mention": "title"
   },
   {
+   "title": "スズキ、「スト6」コラボの大型バイク 297万円で限定30台",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkTlpFZGFZZlU5c0JRM2ozX2NlX1hKdjlZM1VKUjQtZ3M1M0VWbTd2TzVGd0pTdFRrdmpfSlc2NGd5R3FrcFIzaHVDQXk1NWlwZGxYUGpZTnI0SHZuRUY3QWsta1FuNkM4blJpeg?oc=5",
+   "date": "2026-12-23T05:42:33.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
    "title": "プレスリリース：［チームみらい 安野貴博氏が登壇。］人手不足の日本はフィジカルAIの「先進国」になれるかを語る「Physical AI CROSS」＠3月2日開催（PR TIMES）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50eGRxZlNxdFBwUmFXYy1ad0ZydFNvUFZNX29udUdoM0J1c3kySVBZdF9TenVvRnhwUm0wdzF6OFl1aVpoQ25SU3duSms2TGFISEJPOUNWbEMwSV9FUFU2RnZRR0VfNVVR?oc=5",
    "date": "2026-12-23T05:22:59.000Z",
@@ -3320,12 +3469,12 @@
    "mention": "body"
   },
   {
-   "title": "ポッドキャスト「チみラジ」#10 配信",
-   "link": "https://youtu.be/iYDBTXLpyQA",
+   "title": "【チみラジ】#10「安野さんは友達はいるんですか？」ゲスト：みよし こういち氏【安野貴博×石井玄｜ポッドキャスト】",
+   "link": "https://www.youtube.com/watch?v=iYDBTXLpyQA",
    "date": "2026-12-22T13:00:29.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "anno"
    ],
@@ -3364,6 +3513,28 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T21:06:07.667Z",
+   "mention": "body"
+  },
+  {
+   "title": "ANAHD、中堅2社持ち株会社の完全子会社化 契約締結1月中に延期",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZN1JPUi1VY2IwUzFmTUFqRTJRSUFXeWRTZkROa2w2cVVKTVFpR0NudTJtY1Q4UUpaTlNXWlFiaHZYSDN6c3V1SDA2RmUzWlBfMUh2YUdraWRxTEFVaEt0WVpfY1JXc3pUb3IyQg?oc=5",
+   "date": "2026-12-22T07:19:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
+   "title": "博報堂、Yoyogi Animation Groupとエンタメ新会社 IPでマーケ支援",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xSTZKa3FwSXRJU0Z2NlZaaU5MNDhmZThUZUc2SENyNGRYdVlGTWdVWXZ0YTZtajMzQ1gtT3BzVTVOcFM5U09XZmR1WS05YkRHSDN5UlNpNzBEVkpteVllUEFmNFpUa3JPeUxscw?oc=5",
+   "date": "2026-12-22T07:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T08:06:23.013Z",
    "mention": "body"
   },
   {
@@ -3602,12 +3773,12 @@
    "firstSeen": "2026-12-21T10:06:09.418Z"
   },
   {
-   "title": "YouTube【ギュられる。】AIに仕事を奪われる？現場の実感と496件の声から考えるAI失業（前編）",
-   "link": "https://youtu.be/l4BqKZLkjfs",
+   "title": "【ギュられる。】AIに仕事を奪われる？受注減・採用停止…現場の実感と496件の声から考えるAI失業【前編】#チームみらい #安野貴博 #ベーシックインカム",
+   "link": "https://www.youtube.com/watch?v=l4BqKZLkjfs",
    "date": "2026-12-21T09:30:26.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "anno"
    ],
@@ -3891,12 +4062,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube【政治とカネ】データ×AIで政治資金の透明化はどう進む？西田尚史氏に聞く（後編）",
-   "link": "https://youtu.be/KMgLU94JOTk",
+   "title": "【政治とカネ】データ×AIで政治資金の透明化はどう進む？国会・政党・有権者の次の一手を西田尚史氏に聞く【後編】#チームみらい #峰島侑也",
+   "link": "https://www.youtube.com/watch?v=KMgLU94JOTk",
    "date": "2026-12-20T11:00:38.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "mineshima"
    ],
@@ -4160,12 +4331,12 @@
    "firstSeen": "2026-12-19T12:06:12.222Z"
   },
   {
-   "title": "YouTube【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？西田尚史氏が忖度なしで評価（前編）",
-   "link": "https://youtu.be/wrVhWAuBJ00",
+   "title": "【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？データベース運営・西田尚史氏が忖度なしで評価【前編】#チームみらい #峰島侑也",
+   "link": "https://www.youtube.com/watch?v=wrVhWAuBJ00",
    "date": "2026-12-19T11:00:05.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "mineshima"
    ],
@@ -4238,12 +4409,12 @@
    "firstSeen": "2026-12-18T23:06:10.580Z"
   },
   {
-   "title": "YouTube「週刊チームみらいNEWS」（結局どうなった？消費減税／国会会期延長）",
-   "link": "https://youtu.be/3TR2pm6gxSY",
+   "title": "結局どうなった？消費減税｜国会会期延長｜週刊チームみらいNEWS (2026年12月18日) #峰島侑也 #古川あおい",
+   "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
    "date": "2026-12-18T22:37:31.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "furukawa",
     "mineshima"
