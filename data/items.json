@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-27T10:06:35.290Z",
- "lastAttempt": "2026-12-27T10:06:35.290Z",
+ "updatedAt": "2026-12-27T11:06:12.330Z",
+ "lastAttempt": "2026-12-27T11:06:12.330Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "［社説］株主提案権の制限 経営陣は規律と対話に背を向けるな",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ULXU1RGZicmFkMHdzOU5yZERoaDJUUXJVbDRVSEM1UFljTTFmTi15LXBXV0N5cWhfZDllTVE4RUlGQjRKd3Y5Z1BUTl9CMlVHd3BVd25JOWgydi1LR05pRnloZUU2TFJVV0lxTg?oc=5",
+   "date": "2026-12-27T10:05:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
+  },
   {
    "title": "革新的医薬品の供給確保に最大5割補助 経産省、ドラッグロス抑止",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XZUxBOEt1Ymh3ZFpKbkFmUDhKX09HZjhac0hBa0hSUEQ0NndSMzBzajZxTDdvdTQ4Um1hQmpMTWloR1hnRmpsRE5MMW5ETThvajdLSFBnT3NBR0lSRmJsUGtYblQtZ0o3SXVyXw?oc=5",
@@ -28,6 +39,17 @@
    "thumb": "https://i1.ytimg.com/vi/tvThbiMdcXE/hqdefault.jpg",
    "description": "政治の「なんで？」を気軽に聞く逆インタビュー番組『チみラジ』。ポッドキャストは毎週火曜日22時公開！︎ #2のゲストはラジオプロヂューサーの石井玄さんです。続きは本編にて",
    "firstSeen": "2026-12-27T09:06:33.055Z"
+  },
+  {
+   "title": "新谷仁海のニュース・発言など最新記事",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RejZxM0JUQUkwamp0RlV4WlVaMjZSYnMxYl9aQmJoVHNaejd3R0o3VGV4a1NTTk10ZzJxbmY2YS1pWnRJT1hTYjJmZGdRTTFfTmF2SkJuQ1gzWnBfT0FxdVktelpJdE9YeVdoaUQ2RzM5ZEZnWVE?oc=5",
+   "date": "2026-12-27T08:44:02.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
   },
   {
    "title": "除夜の鐘、一足先に 京都・知恩院で試し突き",
@@ -388,17 +410,6 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T11:00:05.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "出光興産、光通信速度2倍へ新素材 生成AI需要増で29年にも投入",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0Q3BJbzBYNGhpYjYwQnFKVDFIb3ZablItYmNZYTdfdzNIOEhpb0dxQmhtd3BVTnV0Ynd2UTUxdjZwbFN2Z0JQTkdtUGlBMEQzY3pTR0xoNUlKaFVkY2dhOUY4LU9ZMVgzN1JJaA?oc=5",
    "date": "2026-12-26T10:30:00.000Z",
@@ -440,6 +451,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T10:00:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -1172,6 +1194,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、コマツ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05OHExT3pkOFJfdjdlay1aMDdDTnJHQWJuZ0RpNDJuVFlwU09Fd2d3LThkOHdFM2dIbUJvSXNXR2xrZjR0OGF2UGVxZEZzYWtIMDV0NzhSYThudzRBMEk1MGRvVXQ4eUtPM2lsbA?oc=5",
+   "date": "2026-12-25T10:12:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、TONE",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LNm9TaEw5WjROYW9FZVVKenEzcGo3NENaWklIa056dHE5NDlWT1ZVakhWOVlkTWM3dVlQQXlnTG9GYU5fMjFJUk95OHIwT2RZTzNlZWdzc3JpZEh1T1BWeXlIRjdkVF9KWDRqQQ?oc=5",
    "date": "2026-12-25T10:11:31.000Z",
@@ -1326,6 +1359,17 @@
    "mention": "body"
   },
   {
+   "title": "中国銀行、マネーフォワード子会社に出資 デジタルの顧客接点を強化",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QTkxjZkEtT25DZjBBWVMzM2RHU29OaUFnbmREa09pbWJvNkgyRjF3MWx5TlpyRFd2a2ItaHRxa1ZfNnZhYklWZzhaQ25XUzFYNkkxVjBSdTdlZFh2NTVRWmJLb0hLMmlSVUY4MQ?oc=5",
+   "date": "2026-12-25T10:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
+  },
+  {
    "title": "北海道新幹線の建設費、過去最大の3910億円 政府27年度予算案",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93T3djY1Q0eXhJUldBZmIxVmN3VzVNTFZqV0dZUHdCQjlzeGFiRlpieTROTGNvdG9RangwcVVfQjk3cUxXeUpoUXFnN2VuVjUxTWs3U1QtS3pCRHdHLWRfQUpVWHRzQmpvMDQ3dA?oc=5",
    "date": "2026-12-25T09:59:46.000Z",
@@ -1367,6 +1411,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "便乗値上げ対策で価格把握、政府が年明けから 消費減税に備え",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TOV92SjBqdnpLYS1JV2hLUUZfc2hPWnc2dXpXaUg2bnJmam1qU3JweDh3MWhLSWRySGVKRWxySk8xX0w1SGtZQ0xncmVOMmo1YWpCdkJua0lKMWt3dkQ5a0xSSllzckdreVFldw?oc=5",
+   "date": "2026-12-25T09:42:24.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
    "mention": "body"
   },
   {
@@ -1727,6 +1782,17 @@
    "mention": "body"
   },
   {
+   "title": "トキエアが3333円セール ホリエモンこと取締役の堀江貴文氏「少しでも売り上げ上げる」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OQjBsUTJTUV9IRGVVaVZIMjRldkdqY1BEeU9CYVBFejZrM05WLXZPTmZ6OUdJNnlsbzJzclNER05qQWg5dW9hTG83ZVVONlB6RTNhaVg5QnI3TUJneE94bmk1Y2MzVDIzSkFtTA?oc=5",
+   "date": "2026-12-25T06:48:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
+  },
+  {
    "title": "ビットキー、独自の通信技術「bitkey｜wavemesh（ウェーブメッシュ）」を開発",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hY203TTQ1Z3RBaDdlaFhqRThnZ2RWR1BWZl9kTzNxemRmT1NTaXFVTFVwVkhLQnFuM0dBSE1UXzJhREFzSTdwLXZVaEkxY3pwSWVMLUZlOERjdEdsOEFjVWNmZDZHNlpZNmhrVQ?oc=5",
    "date": "2026-12-25T06:39:16.000Z",
@@ -2065,6 +2131,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、愛知製鋼",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9scHI1RmNyTmR4VjlXYWJZd0Q3WTJwVVdmLTdWU25JMWwwSnN6V2FDZG5CZ1lfb3VXNF9BbU40ZjF0d2ZHV3lVQVNEQXl5cVhPWmNVaGM0NGJycFhJV0FZeUdSbEVRRnJfRkE5Vw?oc=5",
+   "date": "2026-12-25T02:38:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
    "mention": "body"
   },
   {
@@ -2456,6 +2533,17 @@
    "mention": "body"
   },
   {
+   "title": "新潟経済同友会が新潟県と意見交換 花角知事「新潟の優位性伝える」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lMzdMNzZaQXFWQzVreE5kdUluQzdQVjVWa3lmVDV3YTJFVWkzVWd5ak9WR1R3OVFxOEcwNjEwVFBFb2FralR2M0h1THZwX1lXLWNrT2ZCMGNCejZLT0RvMDVqcGhyaUJBRWRZMQ?oc=5",
+   "date": "2026-12-24T10:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
+  },
+  {
    "title": "オアシス、LINEヤフー陣営に保有株売却の再契約 カカクコムTOB",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KVEpzQ19ib0NvbGdtNVBfZUNUbWpjbWF5N0hZMEtRVEpMM3ExMVpNR1NpY1JkajVUQVBOYkFxTHBBQkZseE1ZNWtoVnlEZHFlSnFSekIxMlFnYmRnYi1LUC1jaHVXWkhpSGZHTw?oc=5",
    "date": "2026-12-24T09:50:21.000Z",
@@ -2687,6 +2775,17 @@
    "mention": "body"
   },
   {
+   "title": "日本旅行の子会社、約2万人の個人情報流出か パスポート番号も",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkR3BXNkxxQ1Q4OFNIaWd4V3VLaWxZS2pUQUxFX1FBR1hBUFhzNlhKRTB4b3hpQzVldmtDbVhlbzBOdlpYYTd6R3J5UkgwWG9OeUpmeDk2Q09RZXgxWW8tdlRLQTVvQjkyMnNHWg?oc=5",
+   "date": "2026-12-24T08:17:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
+  },
+  {
    "title": "いのちの党の最新ニュースと解説",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBad09yN1Y1SEhQWDdwV2VlbWZRNnQxbkpSVWs2OGRsVzNhT3pFU2puTVlzS3V1UWN3YWJBcjZtdGIwZ3pVUnY2dGtuRmY4SEdHb2hjT0xTRjY?oc=5",
    "date": "2026-12-24T08:16:52.000Z",
@@ -2849,6 +2948,28 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
+   "title": "東京電力、柏崎刈羽原発7号機の再稼働に必要な施設の工事再開",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YWElnUXd3WWxQMF83Rzh5QmdQM2IzT3BwR2twaEhvcXJaczVhczNQNThOWFBXUmw0UGI0SHdRZ294ZS0zczVGT3Y1U1BGYUZLR1NUSlo2ZjVfSVdmOWx2eW1hMWNfYzVQMGRSeQ?oc=5",
+   "date": "2026-12-24T06:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、TAフロンティア",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qRmV6Vzh3bUZEZEg2NW5SOXBmbGtRcXpGNk5oYXdTSC1fRlJJQ2h0QnExc2UzWDg0ekgyd01FcWF0RG9iNHlEVHg3eDFKVXdjYzMtT195VjBQelNKVTdyRXlaNm1Hbk80UU9TTA?oc=5",
+   "date": "2026-12-24T05:43:40.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
    "mention": "body"
   },
   {
@@ -3604,6 +3725,17 @@
    ],
    "firstSeen": "2026-12-23T06:06:30.174Z",
    "mention": "title"
+  },
+  {
+   "title": "地域航空トキエア、民事再生手続き決定 計画案期限は27年3月15日",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwbmRYUlpwXzNZNmpwbVlrbC1kWTNkazhVR1E0cDdOTU8wVVhBelRvbjJGYWZvNHRfMUtSRE4wV1hhTGM3RHlna0ROQnY0Wi02ZTVnQkVNc3lhS1BLYUllNGhzTnVQQzk5akpNRA?oc=5",
+   "date": "2026-12-23T04:34:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
   },
   {
    "title": "秋田のシニアeスポーツチーム、格闘ゲームの体験会 新部門の選手発掘へ",
