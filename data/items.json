@@ -1,9 +1,34 @@
 {
- "updatedAt": "2026-12-27T08:06:23.013Z",
- "lastAttempt": "2026-12-27T08:06:23.013Z",
+ "updatedAt": "2026-12-27T09:06:33.055Z",
+ "lastAttempt": "2026-12-27T09:06:33.055Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "議員の評価を公開!? #チみラジ #チームみらい #安野貴博",
+   "link": "https://www.youtube.com/shorts/tvThbiMdcXE",
+   "date": "2026-12-27T08:45:21.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i1.ytimg.com/vi/tvThbiMdcXE/hqdefault.jpg",
+   "description": "政治の「なんで？」を気軽に聞く逆インタビュー番組『チみラジ』。ポッドキャストは毎週火曜日22時公開！︎ #2のゲストはラジオプロヂューサーの石井玄さんです。続きは本編にて",
+   "firstSeen": "2026-12-27T09:06:33.055Z"
+  },
+  {
+   "title": "除夜の鐘、一足先に 京都・知恩院で試し突き",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZUGFkMXRiazQzUFRWX0wzYW43SkV1MWJSXzg2bzVGS3ZoOXozbWs1SnhhNzVZb0N2SHk0V2Y3V2VlTm9KUlR3Sk5fU0NucmI5XzZTZDVTSnZfRFVPTlhhX0hiNGhabjJUcjgyNw?oc=5",
+   "date": "2026-12-27T08:36:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
   {
    "title": "2026年振り返り #チームみらい",
    "link": "https://www.youtube.com/shorts/cMbPHrnRkPo",
@@ -17,6 +42,17 @@
    "thumb": "https://i4.ytimg.com/vi/cMbPHrnRkPo/hqdefault.jpg",
    "description": "2026年の振り返り . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フォローして最新の投",
    "firstSeen": "2026-12-27T08:06:23.013Z"
+  },
+  {
+   "title": "電力自由化、AI普及で状況一変 「広域機関」肥大化に映る行き詰まり",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfcVljaExmZHUwVmlSbDgtaU4yWlpmQUhXd0J1VnJiSE5Qc0I5YW5OMnVrd2tQMFo5N1dteHF6Zks3YUg0THRjQlFPR200SUUtRFAzYkhTTTUtVDY3Rnl3VWI1U3lDengtZTlYWA?oc=5",
+   "date": "2026-12-27T02:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
   },
   {
    "title": "トヨタ豊田章男会長チーム「ルーキー」、フィリピンにレーシング施設",
@@ -104,6 +140,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
+   "title": "東―西日本、日本海側で大雪の恐れ 今冬一番の寒気が流入",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yRDNheUp1MFNONEpyWGFOeXlHX05FZERaUVBBbXBpY0R5b002WnozenZ4UGk5d3pUQnRFbzUwNEJzY0NCdGlwQzFPT0dmcU5ZZ3VvUG5UQTJvaC1IZEFVY2VCbTZaM2Q5YVhCdg?oc=5",
+   "date": "2026-12-26T23:24:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
    "mention": "body"
   },
   {
@@ -407,6 +454,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T09:00:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "【ギュられる。後編】「AI就職氷河期」は来る？暮らしはどう支える？国がやるべきことと、人に残る役割を考える #チームみらい #安野貴博 #ベーシックインカム",
    "link": "https://www.youtube.com/watch?v=gP8hK6s5jEI",
    "date": "2026-12-26T09:00:22.000Z",
@@ -465,17 +523,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T17:51:24.453Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T08:00:48.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -1510,6 +1557,17 @@
    "mention": "body"
   },
   {
+   "title": "26年の基本給、平均34万8500円 2.3%増で過去最高",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VS0hvNzVQVkFPbTFLcmt2eDgxNzAxSXhCdHVCN0tfa0V3RXZPcXFOS3NFNDJOdlc4aWhaQ3pMR21iRmt4SlRpRU5uazJBMkdFb2lVNlpCQ3N1RHdLUDM5dGhWYUgyUUEwbWpHTA?oc=5",
+   "date": "2026-12-25T07:48:44.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
    "title": "会派「自由党」結成 参院が発表 青木、木戸口、羽田、森、横沢。大島の各氏入会",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ybElkYm1HVGxmVDZLNTFodFZqV3NEVE1pdnBYbHRZOEd4cnAtbkpUbFpzSklMQmd1SDNNT3IwRFJ1cUFVWWsya3NzQmg0bnBpZWgzSUE1elNNRFBuNlFKUnZ5UGpvYUdXODhRQWVJM1o5UGVQckE?oc=5",
    "date": "2026-12-25T07:48:04.000Z",
@@ -1548,6 +1606,17 @@
    "firstSeen": "2026-12-25T08:06:24.000Z"
   },
   {
+   "title": "ジョイフル本田とアークランズ、経営統合に関する最終合意を締結し共同持株会社の社名及びコーポレートロゴを決定",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mc0pFSzlpYndGRmV5ajFFZURUalZfcTlnVzhwLW40Mk5OUlNrYjkyTDJ0amJ0YnROMjA0R0xtRFJvTE1xLXNaT3J2SFpTZkJ6S2J4dUstdXJNbnJOaDhZMnVUZWlKWUQ1MWtNTg?oc=5",
+   "date": "2026-12-25T07:35:39.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
    "title": "コクヨ、大卒初任給30万円に12%引き上げ 将来担う人材確保",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZ1I1MUE1N2ozaFVFMkRpbHFjWmNGTzZ1M0tNZDcwRl82VGJqamI0a0F6VGJ4R1F1dXpKZm84WXp5VjlyRDRWNGY5dkg2Sk5GUHhxVFpac1paa3lKSEdrWlVLTHRweE1XVWJCTQ?oc=5",
    "date": "2026-12-25T07:25:00.000Z",
@@ -1578,6 +1647,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "東京綱(5981)配当異動",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoMXB3VDVoRmViRFZpMFNROXBscnE2aXZMZjAxcTVxR3l5RjZqSF8yclZLM0NfUEVBMUk3YmJsdUFiZTBDWGI5YVl6V3RFSVV5dVhCRU5vM1hmYzFFdjU3OWt6MzFyTG1mTzNfQg?oc=5",
+   "date": "2026-12-25T06:55:02.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
    "mention": "body"
   },
   {
@@ -1732,6 +1812,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "電通社員過労自殺から11年、規制緩和「なぜ」反対表明 母が記者会見",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43SEJ0bkJyMFRnTGhkYnJiRWQ2YWhVcFhxeE5heGVzZTVVT24teDd2NU5WQWR4WVc4WnJudGQ3RlBTZUFKMkM0WDdHcEt5eTR6RkkxYlhSUVEzSkF0VWh6b25XQjBpV3JIeUNMdg?oc=5",
+   "date": "2026-12-25T05:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
    "mention": "body"
   },
   {
@@ -2244,6 +2335,17 @@
    "mention": "body"
   },
   {
+   "title": "地方税の偏在是正、愛媛県が51億円税収増の試算",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GRXhPZU44eGNyXzJZVVY2V2RKTU1QNXI0YUY4d0todkxuazNmZWZMbW0xb2RRY3ZqVmMtTTVXYmlobXZ2T3pHQmlUN2xMODRXTHVpalE4WUpONm56TWMzNERPVnpEamVRbnk4YQ?oc=5",
+   "date": "2026-12-24T10:05:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
    "title": "吉田至のニュース・発言など最新記事",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13M19BWTZadm03QVdIN0ZraFY3NGxtbVVMTlJnY3h5cE82UWloQUlPaXJaOUpraHVGalVzMVhKc211NEwwZDgwaGt4VmxEZG02dkhtdm92YV9STGdKTEpfMU1HT1JBclRIeEE?oc=5",
    "date": "2026-12-24T10:00:00.000Z",
@@ -2373,6 +2475,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T21:06:07.667Z",
+   "mention": "body"
+  },
+  {
+   "title": "JR西日本系、飲料スタートアップと提携 駅に次世代自販機",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4teVhsX3o3ZjhRbmdGNnpJWU9qNlpTVHVvcU01U0FUdFYxa1l1Q0ttY2g2dUZDTktpSmVZWnJKWDhaUUZEeHo3RGNFVTI2SDVWWUxlRThSY0xHeHZVV01VaFZQNWZHd25BbndUcA?oc=5",
+   "date": "2026-12-24T09:11:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
    "mention": "body"
   },
   {
@@ -2607,6 +2720,17 @@
    "mention": "body"
   },
   {
+   "title": "松井証券、単元未満株の取り扱い開始へ ネット大手全社対応",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5MTVIaWdJd0duZTdNejZpVmwxR1ZYaTdrWmdNaTdGTTBMUWhLcER1MmtpTklwSjVwTGh4N2Qtd2x4aGJMUGVYaVA4VU9xdno1dkhpZkJLNWRyMlAtSkhoMlhheU9WeGdmM1lhVg?oc=5",
+   "date": "2026-12-24T06:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、帝人",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VOV85R1JDWk5NNklHaGJ1cUpEQ2szOWZmYWtNQTdmbnZ1SXBUSEtPdzV3N1RXTFkwRlFXampIeERaczNMN3ZFemhDR1duX2k4OVp4TmlfWXVQS0ZvcFpYY3U3MVB4TWRvOHBzbQ?oc=5",
    "date": "2026-12-24T05:43:38.000Z",
@@ -2640,6 +2764,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
+   "title": "長野・山形村、産業団地進出6社を公表 東洋計器、マナテックなど",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zLV8wYkJDT1RudkgzeWVCZldvdnBMTVhGbzNpMlo3TGJfUWtmR3hKaEFVREd5WDgyaVIzTXZIdUNfMlpDTnAyTzkzYzNHNFQxRU9yQVByVVVCUkRWY2M4SkdVc2tvTGtNbGdUQw?oc=5",
+   "date": "2026-12-24T05:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
    "mention": "body"
   },
   {
@@ -2855,6 +2990,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
+   "title": "就職難の韓国学生、怒り爆発「弾劾は不公正」 AI時代で雇用厳しく",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YckJsME45QUF1T0dvYldhZ1pWMlRHTkVoV3IxS2NBNlZZZmV2cmRsLXQ4NmRtWW5XQVljZWthX2c1dUdrQTZZNDg5NkxZVEZDN3R3eGRPeVlxeDJpYmIxbzRRRFN0M3g1UVRKVw?oc=5",
+   "date": "2026-12-23T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
    "mention": "body"
   },
   {
@@ -3278,6 +3424,17 @@
    "mention": "body"
   },
   {
+   "title": "サンケイビル、「（仮称）江東区常盤二丁目賃貸レジデンス計画」の開発に着手",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SczBVRVM2NTB5MExjSlhpN2t6SmFlc3o3SFV2cGp6VEwxVW1ZUmxJNE8wM0xJV3FJanVCMTZfbnozY2oxbzJYM1NZR1FLYjlZcFFmTVd0LURSN2hMLUZycklvNjZMYnVCLU4yaw?oc=5",
+   "date": "2026-12-23T06:16:12.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
    "title": "【チームみらい 安野貴博氏が登壇。】人手不足の日本はフィジカルAIの「先進国」になれるかを語る「Physical AI CROSS」＠3月2日開催",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MSmxweG42d0lGRFBaM0JWb0VUVXpIMkFiUlU3RE5WU0ZyWW1yV1ZfSndrTUhtTVZ0T3NIN1hOdm93WlVUSkRyZmg0RGF1Mmg2bTU4MUNBeFJLOU53N2tBdFo3TkZJZlA2RTZr?oc=5",
    "date": "2026-12-23T05:46:00.000Z",
@@ -3401,6 +3558,28 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/352150291/rectangle_large_type_2_ce3574296ad15b890b4ed9df2bc22fca.png?width=800",
    "description": "本記事は、2026年12月9日（水）に峰島侑也＠チームみらいYouTubeチャンネルで公開した以下の動画の内容の書き起こしです。 続きをみる",
    "firstSeen": "2026-12-23T01:46:06.957Z"
+  },
+  {
+   "title": "スペースX株が高い、米時間外取引で 世界初ロケット完全回収に成功",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11REg3WnplTk15eGtoWWVlMmJpRVlnY3N2UG50MTNCSFZQSnN1d2NWLVlaR20wUEYyUkRhUGE5UXBGLXhpa2NhZlNvRG42Q251aGc3M1Q1c0thdjZmUWNEZWE4U09SMm5kSm5vVg?oc=5",
+   "date": "2026-12-23T00:21:53.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
+   "title": "レノバ、11月バイオマス売電量は計画比0.4%増に",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNU5HVDlONWh4enpySUthUEpGZ0xCZkhtY3FqZ1p6QzdOSUQ0Q25RVjIyeHFrV2xuTlpCY1FORmVTakp6cnpWUnNUQ0hKNG1LeWt3dHVXOHpDalI3OEg4dFFiRzBwYmZKOUEwZQ?oc=5",
+   "date": "2026-12-22T23:41:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
   },
   {
    "title": "「ラック」のニュース・最新情報",
@@ -3798,6 +3977,17 @@
    "mention": "body"
   },
   {
+   "title": "DeNA川崎ブレイブサンダースと京急電鉄、京急川崎駅の副駅名称を「川崎ブレイブサンダース駅」に設定",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uT0VLVXJKdHhGeHFwakJqNXgtNmdKWHhrSXhlb184blhvYXR6UTNyb21QUXhLbUk0N3Fpb09hb1NpVmdBQWJxY19YcEhQSU9vNWVjNWFwMmJ4M0J6NEtxRDVEdzFsdXo1Wl9RSA?oc=5",
+   "date": "2026-12-21T08:17:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
    "title": "樋口陽一さん死去 憲法学者、立憲主義訴え",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sQ0xhR1l2X0ttb0ZycnhTWFVyUVBERXAwN284aVp2d2QzVFJVeTJzNlo1MVUzS0pEMFIyUmUyRDBmR2xLcnB2ZlBWNVdpT1FsT3dZYUlxZk9RTGVNbTVvM19peWFvcktMNjdudg?oc=5",
    "date": "2026-12-21T08:10:32.000Z",
@@ -3941,6 +4131,17 @@
    "mention": "body"
   },
   {
+   "title": "大分県、VTuber白銀ノエルさんとコラボ 冬の誘客キャンペーン",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0em1rSlJva09jbVdjWXMzc214ZjZjZl9LR2VWSU9ZaEZRSUxjU29mM09aR1FJeU1sRjNOVUh6bkJUak5qWnFfc1pmOVdCNTNtM1Q3UmdyUWNQakdmWlpRdmlHaFNhTTNpeS00RQ?oc=5",
+   "date": "2026-12-21T01:31:32.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
    "title": "高市内閣支持率、横ばい62％ 経済閣僚の留任 「適切」65%テレ東・日経 9月世論調査",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGOGU5YnAyVzVOSm9STE9STGJGNXRNekNTLVNJeF95U3ZpWURhdE1ZekZfQnlwV2ZEYW5KT0VHTlhUc1phRDhtSHJCbXFIU2p2WU9oNA?oc=5",
    "date": "2026-12-20T22:06:03.000Z",
@@ -4026,6 +4227,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:27:04.290Z",
+   "mention": "body"
+  },
+  {
+   "title": "新興Yoani、100億円増資で企業価値600億円 「日本版HYBE」へ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Tc2VJbjZlU1lFSzlaSllQdjdueGp5MHlmRk1kY2hlckxZTUVSemtLVGxST0k0QVJKLTdTdGJjVGRmaFFNU1RUYUFGaEgyci11ZW80WW43S1pBUUhwanhINzllUG1qaUFjV19Xeg?oc=5",
+   "date": "2026-12-20T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
    "mention": "body"
   },
   {
@@ -4409,12 +4621,12 @@
    "firstSeen": "2026-12-18T23:06:10.580Z"
   },
   {
-   "title": "結局どうなった？消費減税｜国会会期延長｜週刊チームみらいNEWS (2026年12月18日) #峰島侑也 #古川あおい",
-   "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
+   "title": "YouTube「週刊チームみらいNEWS」（結局どうなった？消費減税／国会会期延長）",
+   "link": "https://youtu.be/3TR2pm6gxSY",
    "date": "2026-12-18T22:37:31.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "furukawa",
     "mineshima"
