@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T04:06:28.559Z",
- "lastAttempt": "2026-12-27T04:06:28.559Z",
+ "updatedAt": "2026-12-27T05:06:26.973Z",
+ "lastAttempt": "2026-12-27T05:06:26.973Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
@@ -43,6 +43,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-27T00:03:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -451,17 +462,6 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-26T03:04:54.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "脱線事故の京成押上線、全線で運転再開 原因の調査続く",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GaFZfMFlRdmhpeVJ1QVFzSDM3bWhQN0VGbnRxcXdBVlNXSWl4djNxQmRPb3dKNmJjU1huYloxamVBM2VaTy1QVUpQVDRiX2g3bFF1RDJRa1JJQ2l1MWRqejJLcVZHRWNZM0RpUQ?oc=5",
    "date": "2026-12-26T03:04:36.000Z",
@@ -860,6 +860,17 @@
    "mention": "body"
   },
   {
+   "title": "簗前農水相陣営巡る告発状受理 運動員買収疑惑で宇都宮地検",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tcWRDQTFPUmF5S3ptMVRRbGc2ZlVTNVFsVnFuYjRIbG1GTlRlWXRueW9jNDRjTzFiVF8tdDNPc0VSZmJ2MVgyMU9lTUNwMHVJOHJaclFFdGNKUUFqcmNfamNvSFFSNzVqM0RkZQ?oc=5",
+   "date": "2026-12-25T11:08:53.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
    "title": "福岡県議会の金銭授受疑惑、現職国会議員「噂も聞かず」 百条委で証言",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01UGpGRkc4WWNzTXh5M1Ixd3k3aVM0Z056ZlZBQVR6VDFFZ1FrbXFLbHZRMHd0YlJ2TEFjWVpPN0hwckVBQ2pmTzdiTkEwUFNsSFBMbFJ1UjliSDhSbTRDUGFxTmh3OEFPOTAxRQ?oc=5",
    "date": "2026-12-25T11:05:47.000Z",
@@ -1196,6 +1207,17 @@
    "mention": "body"
   },
   {
+   "title": "横須賀市長選挙、新たに中川早織市議が出馬表明",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BNGRzQ1JsT2cwWDVxR0ZQUDlPLXhia0VXUUZYaGw2dGM3UkxfdWtZbnB2MFVtYVV0NzFZX3kzU3lPUE9OWG5Cc2YtR2tCSS01WUNtbmZvdmJ5V3lLWUE0a3RGM095VUpEV1JzaA?oc=5",
+   "date": "2026-12-25T08:45:25.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
    "title": "自転車・宇都宮ジャパンカップ、今年の経済効果32億円 前年比1割減",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wLTROb2VBbEp6UndYV011dnI5bjRPUlZjYXZJNy1mQnhacXc5eXJ0V1NIVWtJVHBCMGV2WWNITy1KckQtWGdWdHpZRWZkeDdQMm9rTFRQQlY0NHI5VmZFOWNldXVPbXRyV09wTg?oc=5",
    "date": "2026-12-25T08:45:00.000Z",
@@ -1215,6 +1237,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "鹿児島銀行、鹿児島県枕崎市と連携協定 かつお節産業を支援",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZT21ndlBvRzY5Y3haTFkxd2E0LTcwOWhFTjNJWUxhQUxaUnEyZGkxaFhvVkZ4X19GcTFKS2ZDUXpQamlSYlZScnBjZC1oaFdfZDktUFR2dk42M0t2ZjZEX0s4TFJlUXdQbmI2SQ?oc=5",
+   "date": "2026-12-25T08:38:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
    "mention": "body"
   },
   {
@@ -2007,6 +2040,39 @@
    "mention": "body"
   },
   {
+   "title": "人事、プレシジョン・システム・サイエンス",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9weGhiemF4VEN1cTRvU05zd05kbWMwMlNmemZCUGJvaU9XR2xQal9kNDVqamdXMUdFMVhzSURtVGlYbEs0anFhZ2xzSnY2bFBydFNhY2VQTHF6OTdaSllqU0xHZG00Mnlnb3o3Zg?oc=5",
+   "date": "2026-12-24T09:48:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、日本CMK",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qaDRmRkxheE00aEZtUFBmTDdzOWVlV3YtNEx2VzNpWnBMUHZvS1BLOXJQNXdqNGM0SmtDRjBRZm0wQ1R3ZC1neGxHVXh6NzhfdDZiOE80YmdvYXhrT3lWR2t1RGJrSlNWQ0YtTw?oc=5",
+   "date": "2026-12-24T09:46:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、三菱化工機（新会社）",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ucXZaZkRZVDVtVW4zZGhsVmRXRS15S2pwSkdLdHJvVnl3QmIwMklkclJoSWpTaWVTRkFsRGFfVW9rU1lWa0VyRERYOEJlTGlUYnVxYmZJLUpPZEFZejlVT01Fb3FUVzZJWEkzeA?oc=5",
+   "date": "2026-12-24T09:45:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、月島ホールディングス",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fYkQtaDZiLUE4aU9rZXIxNkNfeHJPejVoZVI3UllPQVI1VFE0TG9JU3RPZm9xNlpGZVBNVjlKdWNpZ2NrTkdQN2ZVZE5FZ2liVWZlbzRfYXpWWHl4WWQtLVNhUW1ObDZOS1BiaA?oc=5",
    "date": "2026-12-24T09:45:38.000Z",
@@ -2015,6 +2081,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、アーク",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZ3J3ZmIyT2hVU2E1em5uQ2xra2R4bTRYeC1YOHJtRkpGRFNqR0FUMmdKWTdkaFBVLUVIck9QaTJiQXdsRG42RTNBR3NmZ3JCY3ZFdzdFTDljSTFIbDdqWHRabnFWOFFrV2NSNA?oc=5",
+   "date": "2026-12-24T09:44:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
    "mention": "body"
   },
   {
@@ -2051,6 +2128,17 @@
    "mention": "body"
   },
   {
+   "title": "第一ライフ、専門職の初任給45万円に デジタル人材確保へ3割増",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mckVKZHhnOG5rWjdnZlc1Y0UwazhPSVRxSmZ2eHhoR0Z6UGFPYkd5TUZzWkU1eU1zNzlnUlR4TnBaQnY3bDVGWEM2TF9aVVV4UmJpd1poTXBsMXBBbzRqRlNLcmwzXzYtU3k0bw?oc=5",
+   "date": "2026-12-24T09:05:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
    "title": "任天堂、PUXを連結子会社に ゲーム開発基盤を強化",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYVm9IQWNCalo3Zm9NSUd3VHV0dTJPZ1Z6b0tyd0RiWVdSb2RvYkRDLWVWTVlPT1FLeHBBNVpzbTlNZ0ZSV21FUklSYjFDVFduTmJvOW5XTFl2MkVLSVZkLUxTZ3NNTXBpTzNGOQ?oc=5",
    "date": "2026-12-24T08:56:30.000Z",
@@ -2070,6 +2158,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "フジテック、EQT傘下で初の新中計発表 30年に営業利益率15%目標",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rako5SGNCaUU5MmRwT1lwZ0U5cTA2UzhnaVNTNkI3Si1IcHBFZUo0UEVrb2VVNkxrQ3FiNkJPTWpTSkVKR3BLb0E4cklkdlBuWDFJYVAyN1cyNFFrbktFUkRUWWVoUlEtSXdfVg?oc=5",
+   "date": "2026-12-24T08:48:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
    "mention": "body"
   },
   {
@@ -2194,6 +2293,28 @@
    "mention": "body"
   },
   {
+   "title": "人事、日本バイリーン",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QVE5SbTVQck5lakZWdkZraENvZS16TzZNOHA0OTRFUXZSWmpxSkl5NUdsajYtcV9JazROd1NqYWdMZEVwTW9YQXNLdDVzOXhKWl9GYmUtTmltS1JhRVhqbTQ5U29VTUNpMHJGTQ?oc=5",
+   "date": "2026-12-24T06:47:22.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、富士電機",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1VlA5aU5HUTczY3ltMVZHVm1IOS1JM1FQQkdmQkd0d2ZHd2FaVzhyQnhtRmZIbWxGakpFZ1Q5LTJOWXNIU2V2N1htc0lFUUJVaVVwWlB6YndEZE9UU0g3TTRpX0ExUEYyZzJrTA?oc=5",
+   "date": "2026-12-24T06:27:35.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
    "title": "比例代表 東北【衆議院選挙】開票速報・結果 衆院選2026",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9POS1DU0N2eFJHRU5fSHVVeXA0OEFDTEhCYTdFQk1HSWNocEFyWXRfVmpiZjI4c3RmcTJqSW1VV3llQkRrelloNFZxcy04WVRNdVNjb2gyWUJwYXJmQ3JSUE5ZNGRVMXl3MlVoclQzQQ?oc=5",
    "date": "2026-12-24T05:15:05.000Z",
@@ -2205,6 +2326,17 @@
     "hayashi"
    ],
    "firstSeen": "2026-12-26T16:06:30.488Z",
+   "mention": "body"
+  },
+  {
+   "title": "国産ヒト型ロボ量産へ大手結集 アトムとルネサス、部品も「脱・中国」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hdWwya2hJbndqOEJwVzZBUndOS0t6eXc5R0ZVbUp2OXlLVG1laU9kU3pONUhLc2FCM1liZUptTmVYU21EYlNrUHRfN3k4QTRjbXJEVDlvTElJV0dBWHhJVlRqaXZNUDFxQVVhLQ?oc=5",
+   "date": "2026-12-24T05:08:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
    "mention": "body"
   },
   {
@@ -2263,6 +2395,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T04:06:28.559Z",
+   "mention": "body"
+  },
+  {
+   "title": "矢野経済研究所、コンデンサ市場に関する調査結果を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwRzZ1YWMzMTl5WWpxNUpQVXBLQ0hmZ2cwVXpEdVFtbGJhbmxwNWFId0VxcXVLX1NQcndLU05SdnVCSzFmbmtZVlNJcDh2RkExSnNHcWoyU0NJLUxIQjJDTGFienMwemRPZEMzRg?oc=5",
+   "date": "2026-12-24T03:08:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
    "mention": "body"
   },
   {
@@ -3060,6 +3203,17 @@
    ],
    "firstSeen": "2026-12-22T02:06:12.657Z",
    "mention": "title"
+  },
+  {
+   "title": "米のAI半導体輸出規制が成立の公算、下院可決 東京エレクやニコンに影",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FU1hLWlZCeERac2RVT1MwWENmYnpHa05aNE5YaTMzeGQ0TWo4bjdBTUFtLTZCRTlqUjcyMmhCVUJjWi11bWRIQkEyaU9UakZfNjBXcFBQZ2Y3cG5IN2RwMDJFZHB0dnFjUmlkcw?oc=5",
+   "date": "2026-12-21T21:18:17.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
   },
   {
    "title": "新着ニュース一覧 (581ページ) | TBS CROSS DIG with Bloomberg",
