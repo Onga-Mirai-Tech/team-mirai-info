@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-27T13:59:51.886Z",
- "lastAttempt": "2026-12-27T13:59:51.886Z",
+ "updatedAt": "2026-12-27T14:06:20.598Z",
+ "lastAttempt": "2026-12-27T14:06:20.598Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 宇佐美登"
+ ],
  "items": [
   {
    "title": "マレーシア与党、離脱撤回 国王の留任勅令受け",
@@ -38,6 +40,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
+   "title": "能登半島地震、大阪で広域避難者の団体発足 交流や情報共有",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90SXU2M0FRWWtjNWUxZzFaNzZHQXFwUlNGM09IN0NuTldsdmh1YXJBLVhDYzk1ZXczZW13ZzJDa19ydmwyOVI3R2JNWXJNOC1LZThIanhISTFwc2JqRkxoSjU0ZERKRHNFbG84cw?oc=5",
+   "date": "2026-12-27T11:01:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T14:06:20.598Z",
    "mention": "body"
   },
   {
@@ -187,6 +200,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-23T07:06:11.652Z",
+   "mention": "body"
+  },
+  {
+   "title": "北海道岩内町で住宅火災、5人と連絡取れず 焼け跡に4遺体",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWWkxvdWtsOThNbzl3cUotM2ZKTF9nYnFrVE5uOGE2VTQ0c1NWd2ZtOGtyX2dvbThORlI1YmdSMTUxcU5JblFBUFNRUVZPazlMeDJXWlhPTnBucnUtenozMFl5SGRFMjZ0dll0Mw?oc=5",
+   "date": "2026-12-27T01:00:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T14:06:20.598Z",
    "mention": "body"
   },
   {
@@ -435,6 +459,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T15:00:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "春秋（12月27日）リノベの精神",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mdkcySTJzdkpiNmdBeGpXdER6WjRVWDBmRXVaU2F5dnVrcWR4aUFaVVZ1bWlLRm16NE10UWJnMEVSNDU0em5SSHh0RnZCTXNTNWd1dmlkbEdTcHk0YWt0Z1djUWh6RzhVT2xVcA?oc=5",
    "date": "2026-12-26T15:00:00.000Z",
@@ -465,17 +500,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T18:06:30.222Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T13:00:23.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -3215,6 +3239,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、豊田自動織機",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwY1pOVUhTaWItenVlVU5Db3U0SW1STDlMdGVfMFoyRWxIRkljOE9nSzY4Q3NzLWI5VE9LbkZnNS0tNC1oTGtQUGlkMzRGZks2WHB5TkswZHg3cnkzc0tOd25LOWhJRXJuN0NSUg?oc=5",
+   "date": "2026-12-24T06:00:22.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T14:06:20.598Z",
    "mention": "body"
   },
   {
