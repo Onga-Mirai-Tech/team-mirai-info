@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T22:06:18.888Z",
- "lastAttempt": "2026-12-27T22:06:18.888Z",
+ "updatedAt": "2026-12-27T23:06:16.501Z",
+ "lastAttempt": "2026-12-27T23:06:16.501Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -90,6 +90,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T22:06:18.888Z",
+   "mention": "body"
+  },
+  {
+   "title": "コンクリートの声（8） メルクリ、ベルヴァルダー「ラ・コンジュンタ（彫刻の家）」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtYTh6SVhTQnRkN3g3TFM1dFE1dW5CRTJIRXNoSUlRdkRIMDI3bnBMV1p4dmpJUWlOaDlDbWFob1JGdklub2dDODEtOFpLOEY2bFJKWEhMZmRtOGVESXQtVG1QV0ZjTFIxR3lTbQ?oc=5",
+   "date": "2026-12-27T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T23:06:16.501Z",
    "mention": "body"
   },
   {
@@ -1514,6 +1525,28 @@
    "thumb": "https://i3.ytimg.com/vi/rLy-H_bE5dE/hqdefault.jpg",
    "description": "「デジタル民主主義 解説してみた」選手権、いちばん“伝わる”解説がついに決定！開票の様子を生配信でお届けします。 ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mir",
    "firstSeen": "2026-12-24T12:06:16.608Z"
+  },
+  {
+   "title": "政府、1月21日に通常国会召集と与党に伝達",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yb0w2bnNmR1lQVXFISFloellnZVNXeGxxcTNHd0llLWE0bGlTRVRoTmVjWWt5TFhEQWk3WGhSaGsweHZyOTNyRWJTemRXS2V0SFMwU2lKNkcySlowTkNncExTX25jSWRjSXpERA?oc=5",
+   "date": "2026-12-25T10:56:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T23:06:16.501Z",
+   "mention": "body"
+  },
+  {
+   "title": "青森の国スポ・障スポ経済波及効果1375億円 26年の一字は「煌」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIcm9jYTdWU3UycjFrUkNaaFc2MUZybnU1bG9qOFBMWEJTWXYzR3NXN1ZybWc2NXZRcFB2NDVoSjAtNUNMLUluSE9yTUFjTDFpOU5NY3Z1SFY5a3k1WlhRQjVjTXRNNHV2Yzdwdw?oc=5",
+   "date": "2026-12-25T10:55:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T23:06:16.501Z",
+   "mention": "body"
   },
   {
    "title": "山形市の未来ひらく提案、若者が市民に披露 魅力再発見など3分野",
@@ -3504,6 +3537,17 @@
    "mention": "body"
   },
   {
+   "title": "香川の事業所、BCP策定は36.5% 県「機運高まっている」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KdEhRekxSbkIxYnhxVlN3Q1VXSlBYUW5kX1R2eHdHSVQ3U0haVjIzSWJxYkdlLWgwZ1d5cVZVR08xeXNiM2dMR3BjdVZBQTJnU2lGb3piS2tfX0diaHZ0ZVcwQTRGMG05cGlDbw?oc=5",
+   "date": "2026-12-24T09:15:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T23:06:16.501Z",
+   "mention": "body"
+  },
+  {
    "title": "JR西日本系、飲料スタートアップと提携 駅に次世代自販機",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4teVhsX3o3ZjhRbmdGNnpJWU9qNlpTVHVvcU01U0FUdFYxa1l1Q0ttY2g2dUZDTktpSmVZWnJKWDhaUUZEeHo3RGNFVTI2SDVWWUxlRThSY0xHeHZVV01VaFZQNWZHd25BbndUcA?oc=5",
    "date": "2026-12-24T09:11:43.000Z",
@@ -3798,6 +3842,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
+   "title": "三菱自、11月の生産・販売・輸出実績を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sbzFyT1hadE9qYmlMNXNHN1dyYXNXOXdQZ2M4MDhKZV9YRmFucHVqUHdyVDBMS05kWWd5ZFhTZlFSOGYyYmdNbldRZnFvREFLb1l6Y0I1SjgtS0VsQWFOa01Ic0pXcFEtTkV3WQ?oc=5",
+   "date": "2026-12-24T06:45:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T23:06:16.501Z",
    "mention": "body"
   },
   {
@@ -4861,6 +4916,17 @@
    "firstSeen": "2026-12-23T01:46:06.957Z"
   },
   {
+   "title": "京成電鉄で脱線事故、5人けが 500メートル進んで車両停止か",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tTGxJNEJEUGFIRFZ1YXpRRnBmQUJpQmc0WGhOZVd6bUlRQ2VGTEZDNUQ2cktwM3RubFR6R3ZsX3JtdXJpcEZWM2ttYjF2RnBSMXhyUmJNSEFfbTF2cGJZeFhKZ291YloySmZiWg?oc=5",
+   "date": "2026-12-23T00:50:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T23:06:16.501Z",
+   "mention": "body"
+  },
+  {
    "title": "スペースX株が高い、米時間外取引で 世界初ロケット完全回収に成功",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11REg3WnplTk15eGtoWWVlMmJpRVlnY3N2UG50MTNCSFZQSnN1d2NWLVlaR20wUEYyUkRhUGE5UXBGLXhpa2NhZlNvRG42Q251aGc3M1Q1c0thdjZmUWNEZWE4U09SMm5kSm5vVg?oc=5",
    "date": "2026-12-23T00:21:53.000Z",
@@ -4902,6 +4968,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T01:06:31.190Z",
+   "mention": "body"
+  },
+  {
+   "title": "テスラ、複数のドイツ企業買収に意欲 ヒト型ロボット量産見据え",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQR2tmdjFqVUJXMmtuekxnSUpYQU81OWVESXgtMUdpa2x2M0JfTnJqRFY1RU1td2JnSEo4ZktRbXFnRjBGdmt5T2tsZldNWVpQSFAxell3VmpEdzRHUzIyZXpCOTdLZXU4X2RiXw?oc=5",
+   "date": "2026-12-22T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T23:06:16.501Z",
    "mention": "body"
   },
   {
