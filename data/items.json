@@ -1,13 +1,15 @@
 {
- "updatedAt": "2026-12-27T03:06:25.391Z",
- "lastAttempt": "2026-12-27T03:06:25.391Z",
+ "updatedAt": "2026-12-27T04:06:28.559Z",
+ "lastAttempt": "2026-12-27T04:06:28.559Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
+  "YouTube 安野貴博",
   "YouTube 古川あおい",
   "YouTube 小林修平",
   "YouTube 須田英太郎",
-  "YouTube 高山聡史"
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
  ],
  "items": [
   {
@@ -52,17 +54,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T02:06:12.745Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-26T21:06:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -449,6 +440,28 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T04:01:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-26T03:04:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "脱線事故の京成押上線、全線で運転再開 原因の調査続く",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GaFZfMFlRdmhpeVJ1QVFzSDM3bWhQN0VGbnRxcXdBVlNXSWl4djNxQmRPb3dKNmJjU1huYloxamVBM2VaTy1QVUpQVDRiX2g3bFF1RDJRa1JJQ2l1MWRqejJLcVZHRWNZM0RpUQ?oc=5",
    "date": "2026-12-26T03:04:36.000Z",
@@ -457,17 +470,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T18:06:30.222Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T03:02:50.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -1936,6 +1938,17 @@
    "mention": "body"
   },
   {
+   "title": "愛媛県、農水省に新かんきつ品種を出願 2030年ごろの品種登録を目指す",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFYWhldkxraTkyZFNJd3c2ejlpekFienZlVFdtMlVvV2d1eGZuNmJBSWExclctSlE4LW1VWnNKRWtCVy1HUWxzcGJENFQtWU9VSWtNLTdGelhjeUNCSVU5MHRjbG5aMElWWXNNWA?oc=5",
+   "date": "2026-12-24T10:25:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T04:06:28.559Z",
+   "mention": "body"
+  },
+  {
    "title": "サイバー攻撃から身を守るには？ #チームみらい #安野貴博",
    "link": "https://www.youtube.com/shorts/S0euBl8i7jQ",
    "date": "2026-12-24T10:20:16.000Z",
@@ -2242,6 +2255,17 @@
    "mention": "body"
   },
   {
+   "title": "日本郵船社長に伴野拓司専務執行役員 曽我氏は会長に、M&Aで収益基盤",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kdjEtaUtSSmpMZFRSWmlOc1BkYlJ0NUNESy1xbU94TVNtSndiNk5IcS1VVnhBR1lhekdORHdzTWJBS19xbXVpUDlKV3pZZ0lxN2E1OC1DeTJoZk5mRUpxeUY3cmg5RFgyYmhQQQ?oc=5",
+   "date": "2026-12-24T03:29:24.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T04:06:28.559Z",
+   "mention": "body"
+  },
+  {
    "title": "北大・東北大・海洋研究開発機構、海氷変動に伴う動物プランクトンの応答を解明",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fQjN3OC05S2hnb08xVlBZYTk0WWt1SU9XU2NuaGsyeXhGQWxhZlpYMWlfbVpKZVR1TGF4V19wYmxjSklOdm5NV3I4dDF5OGo3TEVoYTM1MkFBV19nWDBSM0dJUHpqQ3dlSzZWaw?oc=5",
    "date": "2026-12-24T02:49:55.000Z",
@@ -2478,6 +2502,17 @@
    "firstSeen": "2026-12-23T13:06:16.305Z"
   },
   {
+   "title": "ジャックス、個人情報3万2000件漏洩 学生証の画像データ176件も",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nekY4dW8zWVZkMklka1JVRF9CbzM0cjc4YlZDMk1uMWlQWFh2WDRZLU81N1VBSFBEN0UxRURKSmhITjFFYmZZRnFmUC1uZVRCei1jNmNSUTdYX0h6VkJZQkJYNTd0cXctRTZxWQ?oc=5",
+   "date": "2026-12-23T10:50:20.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T04:06:28.559Z",
+   "mention": "body"
+  },
+  {
    "title": "衆院選挙制度「抜本改革」欠かせず 有識者が議論、中選挙区も選択肢",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEZ2NvYnJYT0tyNDhpZzZGd3RKM1VJR19GVU55MVM4NEFBLUZCWmtYMnlWaDd3T25PR2swZVFJN05lYXZqN2thdE12OXJMYm1FNmpYbzFyZUhsME5RdXQ1WV9JbkVzTUpURVBMcg?oc=5",
    "date": "2026-12-23T10:47:55.000Z",
@@ -2695,6 +2730,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T17:51:24.453Z",
+   "mention": "body"
+  },
+  {
+   "title": "フィリピン議会が新副大統領を承認 弾劾罷免のサラ・ドゥテルテ氏後任",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XVmZYRmlqVjRtTkk3WERQZHdweXdIWTlaQzZyeExDSXRocnR0MTRxc0xNejdFYVhCVlBhVThjTi1RT1F6Y2QwMVNnTjlYQ0J0aUc5aFZwdWN1QVdLU0ZqOUdBRTlqMUl5bUhRUA?oc=5",
+   "date": "2026-12-23T08:43:26.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T04:06:28.559Z",
    "mention": "body"
   },
   {
@@ -33154,6 +33200,17 @@
    "source": "読売新聞",
    "mediaId": "yomiuri",
    "firstSeen": "2026-12-12T18:06:04.948Z",
+   "mention": "body"
+  },
+  {
+   "title": "福島 選挙区【衆議院選挙】開票速報・結果 衆院選2026",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aYVhKVUNjTEFQRHlmSFhUVXlCenNKbGlhVTcwN2lnZDdyR2tINlNIZTNHakl5VUtEUU41UjBPVWJMdlVURFU1bjZXWDJWRGg5dkliUkx6RXZVbE4wUEwwX21LbEp1azFDamxUTFU2UQ?oc=5",
+   "date": "2026-01-28T03:38:42.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-27T04:06:28.559Z",
    "mention": "body"
   },
   {
