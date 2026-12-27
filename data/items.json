@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T06:06:27.600Z",
- "lastAttempt": "2026-12-27T06:06:27.600Z",
+ "updatedAt": "2026-12-27T06:36:33.739Z",
+ "lastAttempt": "2026-12-27T06:36:33.739Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
@@ -9,8 +9,7 @@
   "YouTube 小林修平",
   "YouTube 須田英太郎",
   "YouTube 高山聡史",
-  "YouTube 武藤かず子",
-  "ニュース検索 古川あおい"
+  "YouTube 武藤かず子"
  ],
  "items": [
   {
@@ -124,6 +123,17 @@
    "mention": "body"
   },
   {
+   "title": "最先端AIでサイバーリスク増大 事前の備えと対応力向上急げ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfSU1tRzRTc3BRSW8wTEY2NzBzY05ZSWxoUGExbkZQeUdOMEJ6Z19tZjk1WHBOSlljUzVSSTEzZzhjN1pGLTJzT1MyYjNpdmdDRlhyVTBzWmVjUHJSdGMxOURrbk90bTQtQWhWTQ?oc=5",
+   "date": "2026-12-26T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:36:33.739Z",
+   "mention": "body"
+  },
+  {
    "title": "パックンと動画で学ぶ「iDeCo拡充！12月から何が変わる？」",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VclJKZFFiaWlhcHdxam4xRjh4TzU0MDBUOEJ4UkJaQWZMNldDUndBVm5fbDh2V3Y2Y044Q1c5UENDU2dtWHMxaXM1Q0FRVU5neVU3Q1ZyWFFWRkVfUWZxeDdiNzh0N3VINFFhZg?oc=5",
    "date": "2026-12-26T19:00:00.000Z",
@@ -190,6 +200,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "数学の難問解くAI・画期的な膵臓がん薬…26年の科学ニュース3選",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1makVlTExtcmVPYUxXU19lS0dwcWxOVDliUWw0bW9vZzRqMkNocUtoanJkbmZMMkdJaGxJR1NzLUlqR1FpeXRJdVk3cEY5THdPNzFDWVlEZnR0aUR0anplUjZXeE9vYzdOWjFhcg?oc=5",
+   "date": "2026-12-26T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:36:33.739Z",
    "mention": "body"
   },
   {
@@ -419,6 +440,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T06:00:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "北朝鮮スキーリゾート完成 金正恩氏が娘と視察、白頭山周辺",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmOGxqeUVxRzd2WU4zNHFWc0VURDVaNDhVb0UwQkd5RklrZ2czYUM5QVhCbDdPdEFsdTZuV2JaeWM4R0I4U1RqeXBremJiamFkMHhpRHhWRnFCYW0ydmJxVFhrektzbWZqQzNzNA?oc=5",
    "date": "2026-12-26T05:19:46.000Z",
@@ -449,17 +481,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:27:04.290Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T04:01:05.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -1241,6 +1262,17 @@
    "mention": "body"
   },
   {
+   "title": "埼玉の有効求人倍率、11月0.97倍 2カ月連続で低下",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxVUlINkZKMVBETjY0QS1yOTF0cDVCMTZoQ01OREpFZ3UwTGVsQVBrNjdlTkVKSExqQnl3QUN3SmdNNTA0X3BhZzRTb0NWTDNQNFl5UzRiMlpKeWVVR3dDR2VNWGw4cGpOaDNYdQ?oc=5",
+   "date": "2026-12-25T09:08:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:36:33.739Z",
+   "mention": "body"
+  },
+  {
    "title": "JR北海道、4〜9月期は営業赤字縮小 増収効果で",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NWEp1TDU3SWdLZWRJaU14djVUUmRwZDE1NmpIMjZtMlRrbEN6ZENMdjVzVDEwY3doLVRGcE1CUW5uQTJZWVpaNTNuOVZzMlM2VjJNdnJOaGo1TUpwel8wYTZJcjFYbHpxcEJwSw?oc=5",
    "date": "2026-12-25T09:06:50.000Z",
@@ -1326,6 +1358,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "リロクラブ、iBANKマーケティングに対し銀行公式アプリ「Wallet+」のクーポンを大幅拡充",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tMU16SWg3QWd4c25xVmNKWHdOSDd2X3JwSENQT2o1emNWcXdodDJ3SUExdXN0MnRmZm9yOUJFQUNoRUl3TEFYRjRlWDlNQ19lWUZOS1pqUDJDVDNzVllGNmNhYXctRDk4SWVEQg?oc=5",
+   "date": "2026-12-25T08:31:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:36:33.739Z",
    "mention": "body"
   },
   {
@@ -2129,6 +2172,28 @@
    "mention": "body"
   },
   {
+   "title": "人事、リケンNPR",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wR2FlWnlXa1BJLWg2aFlhblNiYXhpQVpNLXZKMTc4aEpfWm9jdk8xR29FSFF5NUhvbVdDQ19velROVkxVVjVxQlRUV29Kc3NpUEg4OHlBWEJ6XzhRdEZrenNnV0xDZDZxOEgtSQ?oc=5",
+   "date": "2026-12-24T09:48:18.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:36:33.739Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、三菱化工機",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mR2pwb3JtLURvWjBLUmpUWlhfTkdfRlhOT2VrQ0RTUF8zbTd1U0tKeTI4WFFtdFZpWGJndWkzUlRxODVwSE1NcWdVWEwyY3pkeGhYZXBTYjFxa1pTQ0pLaHNfUnFsU3BEUDJlMQ?oc=5",
+   "date": "2026-12-24T09:46:24.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:36:33.739Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、日本CMK",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qaDRmRkxheE00aEZtUFBmTDdzOWVlV3YtNEx2VzNpWnBMUHZvS1BLOXJQNXdqNGM0SmtDRjBRZm0wQ1R3ZC1neGxHVXh6NzhfdDZiOE80YmdvYXhrT3lWR2t1RGJrSlNWQ0YtTw?oc=5",
    "date": "2026-12-24T09:46:21.000Z",
@@ -2390,6 +2455,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、ベリサーブ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CckRoUTlIbTluRFZQdmYzYlNHcUZFSHRHV01pbk9URXBsQVdORHZ6Tzl1T0NZRG85YUFJc0xXeDhiMmRiM1ctejVoVmY4cXI1VUk2anhUY3Jpcnc0YVlFMU9mNXppaVAzMWd2MQ?oc=5",
+   "date": "2026-12-24T06:27:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:36:33.739Z",
    "mention": "body"
   },
   {
@@ -3479,6 +3555,17 @@
    "mention": "body"
   },
   {
+   "title": "群馬のゴルフ練習場運営イーグル、破産手続き開始 負債20億円",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCZjBIdGw3TW1FTjFjX0RFdHBtQWpKUTV6Y3lLTWpQekMxY1NIdUE5aFJyWmVaRzNHOTlfUVduaWQ1ckdXdHdwOG8wOXlZTVlGMFlxR1UtR2FGaWxVRk1GeV9LR3U1Yl9CZmt5OQ?oc=5",
+   "date": "2026-12-21T09:48:02.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:36:33.739Z",
+   "mention": "body"
+  },
+  {
    "title": "チームみらいの「ギュられ」体験 #安野貴博 #ギュられる",
    "link": "https://www.youtube.com/shorts/xAtxtWjMYQ0",
    "date": "2026-12-21T09:38:37.000Z",
@@ -3626,6 +3713,17 @@
    ],
    "description": "①台湾をめぐる日本の立場を確かめる 12月2日に衆議院の外務委員会で質問に立ちました。取り上げたテーマは3つあるので、テーマごとに記事を分けます。この記事は一つ目の日中関係と台湾についてです。 1．質問の背景 続きをみる",
    "firstSeen": "2026-12-21T03:06:12.510Z"
+  },
+  {
+   "title": "大分県、台湾の中小企業支援機関と覚書締結 県産品の販路拡大めざす",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IUXZ4RGx5eTJOVVBZakZuZDY0akdOUnkxN1JMMms1aFkwcFlpT3Y4RUJuckxBeTM5NXo1dkRFVS1wWG5taEFxZms5U3lKc3NTRkJfY3VTQURob1hTalp2bVlYenpNRUVLNml6Rw?oc=5",
+   "date": "2026-12-21T02:08:47.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:36:33.739Z",
+   "mention": "body"
   },
   {
    "title": "高市内閣支持率、横ばい62％ 経済閣僚の留任 「適切」65%テレ東・日経 9月世論調査",
