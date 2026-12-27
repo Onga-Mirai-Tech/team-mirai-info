@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-27T01:06:31.190Z",
- "lastAttempt": "2026-12-27T01:06:31.190Z",
+ "updatedAt": "2026-12-27T02:06:12.745Z",
+ "lastAttempt": "2026-12-27T02:06:12.745Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 党名"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "日曜サロン 政治記者が引き出すゲストの本音、日本の未来図",
@@ -26,6 +24,28 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-27T01:06:31.190Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費税減税 高市政権の高転びか 「消費税減税」逆転可決の顛末",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14Y0xOV0NJaU9VVm1nOFNleDZ2U3JYU3VtRHlCTktZUDh2RzJXVW8zREY1dzBibWZNc1B0S3ZNZzhib0Rsa09QOVNLbHVtMmdDNTdPYWJ4RmhKMnU2WG02dGZON3NEQVF4YlhQTTRfaEw2dw?oc=5",
+   "date": "2026-12-27T01:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
+   "title": "イスラエル軍、ヒズボラ軍事部門トップを攻撃 報復の恐れ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aN0tSa05WS3JpMXFHVnNQYlJsT0ZQZ3pxTTlMNktOTlptT2RvZW4zcFFJZzhXQlBIMV9GczlJaXladjZMT29jbHRaZ0RITWYzWWdfMnpuWUlVbUgtUVk5YkhLZXhkUndvdjRJRg?oc=5",
+   "date": "2026-12-27T00:01:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T02:06:12.745Z",
    "mention": "body"
   },
   {
@@ -81,17 +101,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T23:06:10.406Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-26T19:06:57.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -464,6 +473,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-26T01:06:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -923,6 +943,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、ダイドードリンコ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QQndxaHJlWjlPYnBkUFUtM21DVXJJS2JEUTNvSGVSMV95ODAxdEc3MTAxLWJ6b1FxUl85emxHREJYY0J2Ulo3SGxFR0FYemVkSWlDcHFBaGx6WHlDNDNSellVS042eGZSWHFYZA?oc=5",
+   "date": "2026-12-25T10:11:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T02:06:12.745Z",
    "mention": "body"
   },
   {
@@ -1547,6 +1578,17 @@
    "mention": "body"
   },
   {
+   "title": "ギンビス、受験生応援パッケージの「たべっ子どうぶつラムネ」を期間限定販売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3MHh5bThLbHpFOXNuNjhKOVpMamlNUWJQMWZzVzliSE1NWG4yeFM3SEg4RWZPRkFfbEJOUnY2UXFJZHRzLUZGT1lQVDBybEdaalI0UTFCb2Rwb1JqU29iaVBOME00TXlSZ2ppbw?oc=5",
+   "date": "2026-12-25T03:33:10.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
    "title": "セカンドストリートのセカンドリテイリング、顧客情報5.4万件漏洩 カード情報含む",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zSmNBdVpLV0dlZGlLVkIxWGRLMi1hNTAteWJIbmR4OXFCajNpTTkyVllYQ2VxemlJcU13bXRySGpkQTIwbTZHOGJWVEh1VUNfUWlkYjJvUVhqWVVmakFPUURHckNPeGZGUkZUbQ?oc=5",
    "date": "2026-12-25T03:25:28.000Z",
@@ -1734,6 +1776,17 @@
    "mention": "body"
   },
   {
+   "title": "スティーブン・ホルトのニュース・発言など最新記事",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMnJoRF9la3lwell2a2RFSTI2VHBQdVNuam91RzlFRFFRczJRb1NEWENrVHRIQVI4U293VVVSemh4QmdPblVBMGM0Z0RHbVJHanJ1SF9OTEdkUGZ3NXZTcW9Kc19OTDBBdHZiSE5zUWpHWHJHYjZiOTU5bGxwN08wOGRubmxxRFpUZGJ6Nm5VektPZUFkQmtKQXpMYVBsVjFtV3Z3NlFNRlJHeUNYTmgyS3ZxN2hrWGRSWnA4RTVR?oc=5",
+   "date": "2026-12-24T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
    "title": "OpenAIの「娘自作･結婚式」騒動、社員が無許可で監視を無効化",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIVG8wTUJTbm9UcHIyOFVuOTVqYl9pNlVjMVo1dEh1M0RGQVBrQk9QM3pGZFUteVBhZ1JIWHhscy12Y2t0TkRObXlQRnZmM1lWOGVDUzhsYk00aWRVUHFCeWJXdUV3bWdmdTZYdw?oc=5",
    "date": "2026-12-24T19:38:11.000Z",
@@ -1797,6 +1850,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:06:15.660Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費税率引き下げと物価",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yNVRKblktekZ4bmNobnlZZVEzejdaUHhqWEoycXFiNzd1eXBIaXIyNTFKenp4Y2drWDBROVBRcXBmMjBmRHp3bFVPb0otNHg2T0VSNmJtNk95QkIwZi0xNUhlVHVpVncxZVotRw?oc=5",
+   "date": "2026-12-24T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T02:06:12.745Z",
    "mention": "body"
   },
   {
@@ -2416,6 +2480,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T21:06:07.667Z",
+   "mention": "body"
+  },
+  {
+   "title": "薮田洋平のニュース・発言など最新記事",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zZTBSeS1RdzY1djdNalRESEFPMktxMjBrczlwY2dnZzRKSGJJZ25Kdy1WSUtLb2d1MGxJMmxKSE9YRG5NZDVGaHFNanJCcEJCa3l2aUxEcXFsLUROUS1vV09tamZVOEd2dmx1a0NQNVpOQlVIMVE?oc=5",
+   "date": "2026-12-23T09:56:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T02:06:12.745Z",
    "mention": "body"
   },
   {
