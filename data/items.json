@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T05:06:26.973Z",
- "lastAttempt": "2026-12-27T05:06:26.973Z",
+ "updatedAt": "2026-12-27T06:06:27.600Z",
+ "lastAttempt": "2026-12-27T06:06:27.600Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
@@ -9,7 +9,8 @@
   "YouTube 小林修平",
   "YouTube 須田英太郎",
   "YouTube 高山聡史",
-  "YouTube 武藤かず子"
+  "YouTube 武藤かず子",
+  "ニュース検索 古川あおい"
  ],
  "items": [
   {
@@ -774,6 +775,17 @@
    "mention": "body"
   },
   {
+   "title": "バングラデシュ前首相のハシナ氏「28日に帰国」 前与党が発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96Q3N2a0tCVXVncWliS29Ec1RMUWhCZHpnMkxxczlKY1VzbGRUbTRIbHdDNlBvQ0s3dlNkdEJxdDJsUHhUbUt5VnV2UkZPUHluTm5qV0FOZ3k3ZHlZNDUtYU9sN2U4Z3QxbDJveQ?oc=5",
+   "date": "2026-12-25T14:07:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:06:27.600Z",
+   "mention": "body"
+  },
+  {
    "title": "小村 潤（共産党）【参議院選挙2022】経歴・関連ニュース",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uSVVDOS1ZdTRUTVVmSnNLZlV6THJ5SkpRVDJoNmM4aERydEkzeFk1Y2JfZElYZGtsbjdoTkhpa2F1RGNyN0RrUW5wMFVGejdaQnFUclFwVkZqaUZSMV9lUkpxdUdOQUJKYnRrOTRHZGFFa2hn?oc=5",
    "date": "2026-12-25T13:18:51.000Z",
@@ -793,6 +805,17 @@
    "source": "TBS",
    "mediaId": "tbs",
    "firstSeen": "2026-12-25T17:06:14.071Z",
+   "mention": "body"
+  },
+  {
+   "title": "特別防衛監察とは 防衛相直轄、今回で8回目",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ielFpbkdxSzdUdWZtQnZwU0xqRG1HaDFJM3BnUGVhTE82NXNSeFFGc2hET3FINjN3cWhQRkRoZDVvdkFQZHRKNE1nNVMxVEpJS3JrelJaODNLTjFsemlQMHotREdmQlhOVURmVA?oc=5",
+   "date": "2026-12-25T13:10:31.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:06:27.600Z",
    "mention": "body"
   },
   {
@@ -1152,6 +1175,17 @@
    "mention": "body"
   },
   {
+   "title": "「おメェでたい1年に」 通天閣で干支引き継ぎ式",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnMXotTFBjczk2UmE1M1NTYjhxVm9wR3l5WmVGVFplMjFuZEJyMU5lX3pfUldydk9HWHRVcm5SdTJWMExSX0N5REd0RVJnX0RHSGp1NGlQMkh1cm5qTU4xTzNGUnh6bUxEanB6Yw?oc=5",
+   "date": "2026-12-25T09:31:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:06:27.600Z",
+   "mention": "body"
+  },
+  {
    "title": "消費税減税の先、見通せぬ「強く豊かな日本」",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TVG1NZVNSVzJSekl5QnBHSFhEM2t0Tnd1M1ptVUl3Q0hfN3FKWlRGZXU0RFI0Vy16TVE0TjBoVlFybmxPVVJ4TWxHY1JiaDViM2dRN3JhMmNPV2M5cjlibWhNWHhHMDc0eUlnUw?oc=5",
    "date": "2026-12-25T09:30:00.000Z",
@@ -1160,6 +1194,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "四国の百貨店売上高、11月は0.7%減 食料品など主要品目が不調",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsdVVuQzBZT29nQ0hvdHF3ZGY3WWN2VnZJaEdwTjZhMm8wQ0gyc254bHRWZ19vMldfLXZUTzBLaDlFMlZvZlFOQmJqSVhlRWRwcFA3UUdKT21MWVdxTm03Q1VwVElHWFdIaVNHUw?oc=5",
+   "date": "2026-12-25T09:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:06:27.600Z",
    "mention": "body"
   },
   {
@@ -1193,6 +1238,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "JR北海道、4〜9月期は営業赤字縮小 増収効果で",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NWEp1TDU3SWdLZWRJaU14djVUUmRwZDE1NmpIMjZtMlRrbEN6ZENMdjVzVDEwY3doLVRGcE1CUW5uQTJZWVpaNTNuOVZzMlM2VjJNdnJOaGo1TUpwel8wYTZJcjFYbHpxcEJwSw?oc=5",
+   "date": "2026-12-25T09:06:50.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:06:27.600Z",
    "mention": "body"
   },
   {
@@ -1674,6 +1730,17 @@
    "mention": "body"
   },
   {
+   "title": "消費税減税の農家・外食支援に88億円 26年度予備費の支出決定",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwYVpvRzlVOUc5MVZtTUtEX2xQUU11eWtna01NSjJDOFNfcndZZnFtOTI5TGVaWlc1NE1EVG5zY0l1RW5xcDRLTHRvM2pGdHVXOVYzaUZTMlpibF9SMTdHUFBPYndjY09MdGRENg?oc=5",
+   "date": "2026-12-25T02:23:25.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:06:27.600Z",
+   "mention": "body"
+  },
+  {
    "title": "「推し活」9000万人、地域潤す 香川は1公演で波及効果3億円",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XakhJTnpra1NDZ3QxbmpENFpLdVQ2ak4wN1lLbDV1a0VPcEdtMWJtUGlsM3JQcVhvSGdZQmc3RWdOMzJHX3kzX1JhVW1PdHBrWmpzUVp0d2puZGNIRDJ3R0d3SUM4ZllWWUVkbQ?oc=5",
    "date": "2026-12-25T02:01:00.000Z",
@@ -1913,6 +1980,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-24T05:06:31.102Z",
+   "mention": "body"
+  },
+  {
+   "title": "赤沢亮正のニュース・発言など最新記事",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5YmJBMFVaaUMyOV96VHJ0TWNuQ1ljN1FUS2M4dWkyalRJcUFYTUFiMnpZd01vbHUxTVB6VGFhanI4R1dqY1JIa3JzRGpSQjBDTmUyZG9RdHREUQ?oc=5",
+   "date": "2026-12-24T14:08:12.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:06:27.600Z",
    "mention": "body"
   },
   {
@@ -2293,6 +2371,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、H.U.グループホールディングス",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HeTdMbnV3UHFrUUFUNVNDMnJ2d0NUWXh5VFpGTVZHVWFoTmgzUzNyS3dMdzdTREdpTWZ3NVZBVUYyWDZOMG5FcVBuZ2ZYUkNfM2JoT3pxS240OGxUYUpmOWlpVEYxT2x2b1pWSQ?oc=5",
+   "date": "2026-12-24T06:47:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:06:27.600Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、日本バイリーン",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QVE5SbTVQck5lakZWdkZraENvZS16TzZNOHA0OTRFUXZSWmpxSkl5NUdsajYtcV9JazROd1NqYWdMZEVwTW9YQXNLdDVzOXhKWl9GYmUtTmltS1JhRVhqbTQ5U29VTUNpMHJGTQ?oc=5",
    "date": "2026-12-24T06:47:22.000Z",
@@ -2312,6 +2401,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T05:06:26.973Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、帝人",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VOV85R1JDWk5NNklHaGJ1cUpEQ2szOWZmYWtNQTdmbnZ1SXBUSEtPdzV3N1RXTFkwRlFXampIeERaczNMN3ZFemhDR1duX2k4OVp4TmlfWXVQS0ZvcFpYY3U3MVB4TWRvOHBzbQ?oc=5",
+   "date": "2026-12-24T05:43:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:06:27.600Z",
    "mention": "body"
   },
   {
@@ -3054,6 +3154,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/352150291/rectangle_large_type_2_ce3574296ad15b890b4ed9df2bc22fca.png?width=800",
    "description": "本記事は、2026年12月9日（水）に峰島侑也＠チームみらいYouTubeチャンネルで公開した以下の動画の内容の書き起こしです。 続きをみる",
    "firstSeen": "2026-12-23T01:46:06.957Z"
+  },
+  {
+   "title": "「ラック」のニュース・最新情報",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGbGJkaHJtTDJJeXZXQWdlalFoSG53R2hTbU1DUENjZ056Nm91YVhyb0pObU1teEV2MWxQOFlXU1ZBTU90UGR1Y0ZIbWo4eXljMmNmWU5zcWlQZTdM?oc=5",
+   "date": "2026-12-22T23:01:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T06:06:27.600Z",
+   "mention": "body"
   },
   {
    "title": "小山田祐太のニュース・発言など最新記事",
