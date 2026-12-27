@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T16:06:14.600Z",
- "lastAttempt": "2026-12-27T16:06:14.600Z",
+ "updatedAt": "2026-12-27T17:06:21.196Z",
+ "lastAttempt": "2026-12-27T17:06:21.196Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -17,7 +17,7 @@
   },
   {
    "title": "経済",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc1JISmctQnQwVDdtTUptVjRkMlZvNElBay1aeGNublQ0UnBFR29zb1hPUkhjRWkydENaU0NHSjFyX3FzcWlXN1A3bGNUVFNTX0wyLW9QM1lzekNmcEJlUER3d0draUhfVWhfdGx3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DTVAyVXA4WGhGc09RZm1IRVhHQ2FuWjBkRjNXNkg3dVNBQlFzOEE2Zl9NcjhRaFNFaFNqNUQ2QS12QnZ1R1RXWkZKanVIOU9Rd2dTV0tUbVNUc2hTeE5BcjZZQ3dEVWFJNmdGWUtB?oc=5",
    "date": "2026-12-27T15:03:30.000Z",
    "type": "media",
    "kind": "article",
@@ -104,6 +104,28 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T12:06:08.803Z",
+   "mention": "body"
+  },
+  {
+   "title": "調達コストとは 米社債の金利は3年ぶり高水準",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mS3ZqQ3ZNbW0zWFBQWUdmY0JweWxieXdMOUs4V0NBbF8wTklRQWNnSUNPWGswR2Q1UmpwZXlBcjZmaElQa2twcVpTUE5wWVp5R2Nyc0d6Y2dyTDl3ZFpvWUxtNk5aVFhIMXFSeQ?oc=5",
+   "date": "2026-12-27T10:20:20.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
+   "mention": "body"
+  },
+  {
+   "title": "セルビア大統領選挙、投票開始 化学者の与党候補が優勢",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50TlJlRnUxb29mS0FtNjZYOUtyWUlsQlcwTlVhUUhFUjlkX0ZNVHJZellLVFlSdnNXLWlITUlFc2drQmp6WHJfQ3VjYk5MNlp5Y25naWExa1gtNFh0MHBpRVZLbzRLR3A1dkxtRg?oc=5",
+   "date": "2026-12-27T10:15:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
    "mention": "body"
   },
   {
@@ -2456,6 +2478,28 @@
    "mention": "body"
   },
   {
+   "title": "人事、長大",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4Y3JxeEtvWnpmWEhfMGd4SVM2bzNVa1lqbDFTa0E1bU5XQ3NNeU1KNGpBeWVNQlBMOFJTTVd5clM5VlhiWF80ZnV1dV9BR1FCeHRhTkhmZVVGZFdUTFF3OVVxekpRVHYyQXZmZA?oc=5",
+   "date": "2026-12-25T02:38:19.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
+   "mention": "body"
+  },
+  {
+   "title": "バンダイナムコフィルムワークス、情報発信サイト「Bandai Namco Filmworks EYE」を正式オープン",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBb0hlM2VkeVphb2xER0cyMXdmNU1ITEFrUjBMbGtqTU1ERFVLMGk0SnhBdkxRaF80QksyUTRwMEwwdlhTODFjVTNwU1dLcUdJQlNOaG93bC0wN2RQOUFESkhrVW1kb3hNcGdZag?oc=5",
+   "date": "2026-12-25T02:25:07.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
+   "mention": "body"
+  },
+  {
    "title": "消費税減税の農家・外食支援に88億円 26年度予備費の支出決定",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwYVpvRzlVOUc5MVZtTUtEX2xQUU11eWtna01NSjJDOFNfcndZZnFtOTI5TGVaWlc1NE1EVG5zY0l1RW5xcDRLTHRvM2pGdHVXOVYzaUZTMlpibF9SMTdHUFBPYndjY09MdGRENg?oc=5",
    "date": "2026-12-25T02:23:25.000Z",
@@ -2775,6 +2819,17 @@
    "mention": "body"
   },
   {
+   "title": "しまむら、韓国に進出へ 27年2月以降にロッテマート内に出店",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZMU9WdjZFVzJfMXlZV1V6a3pFYWhoOUt1SVIzWWZZWi1EeG14NGJJTTFzTFQ1aXRMWjB2Ymc3R3V4cDVIQlU2a29nM0ZkdFRoSFQxRjVOSXdPNmoxaHNzbjJZSFJxRXNNWEwyYg?oc=5",
+   "date": "2026-12-24T10:51:35.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
+   "mention": "body"
+  },
+  {
    "title": "中部電力、採用辞退者らの個人情報流出 タレントXに不正アクセスで",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qU2FnbjFhR1pyMWtWMVBQRkdKTngzVl9ZbDg0Uk1FZC1Wdm5zX2k3Y2NraERaYVdpMDh0Z2hpeExSMlBacWhfb1pIRXloYzd1anl2UERIRXYwTVg4RnR0aHZkMVNyZU5WUjNIaw?oc=5",
    "date": "2026-12-24T10:48:10.000Z",
@@ -2987,6 +3042,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、竹中工務店",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CbnlLUjZFUFVNTWhWWE1oamhMUjhHWE1kSVQ0cEdXVUJVUW85Slh3ekwtdEg5b2RPaUpqWmFQamdjbUgxNktVZDg4UlZJUWpKYU1nTDduX0Jma1VOMy0zSzdZYVdmaWQycF9ybw?oc=5",
+   "date": "2026-12-24T09:44:10.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
+   "mention": "body"
+  },
+  {
    "title": "Joshin、個人情報の漏洩のべ38万件 不正アクセス最終調査で",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDRE5VLVdiVzFPSzhUTHJ6NEM4XzdsOVFVMlhTdDZWbUI2emxKV0N5QjNEMU1paDc3eWJCbjZXZHlOQnJFdGlrdDJmYXExUlZYa2hHX2NpRmk5ZmtSNGNCTWUyM1JUYVhHTzI0Sg?oc=5",
    "date": "2026-12-24T09:29:35.000Z",
@@ -3050,6 +3116,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:06:15.660Z",
+   "mention": "body"
+  },
+  {
+   "title": "HKS、静岡・新東名のサービスエリアにカスタム車展示",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOVlqU19aT3dGTWtwS1NXYmRJVk56Ykg2QlRpTTVtV1VucG9Wd0hab0NWYTM1QTVxUXJNYnpfZk1OT1hUVHNTckRZR1JYTWNOcGYzbm5wRDNMMWp3VXhFSXducTJ4Q2lCTGpreg?oc=5",
+   "date": "2026-12-24T09:07:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
    "mention": "body"
   },
   {
@@ -3160,6 +3237,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:06:15.660Z",
+   "mention": "body"
+  },
+  {
+   "title": "幸楽苑、JR郡山駅前に新店オープン 24日の開業日には行列も",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4VzgxZ2VpVkh1YkswQ3d0a3lGQ2xrdjlGNmhpZnFoUUpMSm1rb2NaLV84VnU3d1lLeUVCaFp3dFV0ZVY4c2ZyV29jNmh1ZU9meXZJdDA0VjFvV0k4TWF0cFhrWTV3RjJucHQ1WQ?oc=5",
+   "date": "2026-12-24T08:10:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
    "mention": "body"
   },
   {
@@ -3394,6 +3482,17 @@
    "mention": "body"
   },
   {
+   "title": "自民と維新、政治資金の第三者委員会設置へ 受け手・上限規制を議論",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3UTE0bXBEcHNIUWhnMW4xenlyc3NPdVBpOHZVYXlKZGk0eG11bFZRRmk3MmZNWGk3YU9LXzZUMzZMd1NJWHBJSFp0azRkYVNTWXhFbVdvSzFrcnlNY003UlVCX0dZa1dtZ1VoeQ?oc=5",
+   "date": "2026-12-24T05:25:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
+   "mention": "body"
+  },
+  {
    "title": "比例代表 東北【衆議院選挙】開票速報・結果 衆院選2026",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9POS1DU0N2eFJHRU5fSHVVeXA0OEFDTEhCYTdFQk1HSWNocEFyWXRfVmpiZjI4c3RmcTJqSW1VV3llQkRrelloNFZxcy04WVRNdVNjb2gyWUJwYXJmQ3JSUE5ZNGRVMXl3MlVoclQzQQ?oc=5",
    "date": "2026-12-24T05:15:05.000Z",
@@ -3496,6 +3595,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T04:06:28.559Z",
+   "mention": "body"
+  },
+  {
+   "title": "ゼンショーHD、「オリーブの丘」で「うにとイカのクリームスープパスタ」を含む月替わり商品2品を発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PZkM3N3J0UUJZSnB3alktc0pQd3p1LW9CVlJZLVY3REJiQzUzLXZhdlZlMlk4RFo4V3BDamxTSlJBc0VKNFRkX2pzZGtZWWJfbExNM080VVNJQmRPX0YyeHl0S1Q3NzQtTTVXTA?oc=5",
+   "date": "2026-12-24T03:15:17.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
    "mention": "body"
   },
   {
@@ -34855,6 +34965,17 @@
    "thumb": "https://i2.ytimg.com/vi/y3fP8nnfUoY/hqdefault.jpg",
    "description": "================ ＜高山さとし プロフィール＞ 1986年生まれ、京都府京都市出身。コンサルタント。灘中学・高校を卒業後、慶應義塾大学経済学部、大学院経済学研究科を修了。外資系コンサルティング会社のボストン・コンサルティング",
    "firstSeen": "2026-11-18T13:28:18.738Z"
+  },
+  {
+   "title": "鹿児島 選挙区【衆議院選挙】開票速報・結果 衆院選2026",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QcjNVX05md2RwLW5FcTZIUEN6bzE1RHdIb24zeUw3cjJ1UTd2WEFWRlFJMUhDZHdsRDVXbU9Jd2VWd3JCVG5nMHNCendUUVRTZjdrdHlWSGxPZk5hYnhLdVlFcmVBQ1V4UjFkS1BfNA?oc=5",
+   "date": "2026-01-27T10:16:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-27T17:06:21.196Z",
+   "mention": "body"
   },
   {
    "title": "みらい 南関東 小林修平 | 衆院選2026",
