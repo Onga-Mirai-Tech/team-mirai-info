@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T18:06:35.708Z",
- "lastAttempt": "2026-12-27T18:06:35.708Z",
+ "updatedAt": "2026-12-27T19:06:15.968Z",
+ "lastAttempt": "2026-12-27T19:06:15.968Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -13,6 +13,28 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T18:06:35.708Z",
+   "mention": "body"
+  },
+  {
+   "title": "「もっと円高が望ましい」52%「円安に」7% 日経郵送世論調査",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UY2Q4dlowTkktUWpTS09TMGQ0aDNFY19Sakx5bmV3cDJGWW56bE9scFVTT3c1LUVBZkpVZGtWMVZabXhPUEh0emVaLTFneG1rSDRLaVZzelg5NVFPbVpxMXpaWENSdVFqYlRNbg?oc=5",
+   "date": "2026-12-27T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T19:06:15.968Z",
+   "mention": "body"
+  },
+  {
+   "title": "医療制度の再設計を考える（7）医療を支える内発的動機",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRTlURkliM0I1Z29sekpUeTd2TEFDeWNRbGUxeTlzMmxtZmlBY0NJMkstWGVBblBiSlBocVpyTmRKcm1ZbjloLUFkVjRxZ1VwaHAyWWhXRVZqemV0NVBkLTRRVHd6WGFlM1dCYg?oc=5",
+   "date": "2026-12-27T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T19:06:15.968Z",
    "mention": "body"
   },
   {
@@ -1813,6 +1835,17 @@
    "mention": "body"
   },
   {
+   "title": "静岡空港、11月の搭乗者数22%減 ANA便の運休影響",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jS1FpN1lLR1FGUUI0UlVvTVNDMk1TV1NmMDl1M3RWZ0tKblkzOWxFM0NTYVdmZHA0Uk5aMWhlUHZzM0U4LXdjT05mNUpQZkgtN2dIYjk5Qk9CQjctMjhBcFlkV2lVdTNzN2ZIRg?oc=5",
+   "date": "2026-12-25T08:55:39.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T19:06:15.968Z",
+   "mention": "body"
+  },
+  {
    "title": "横須賀市長選挙、新たに中川早織市議が出馬表明",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BNGRzQ1JsT2cwWDVxR0ZQUDlPLXhia0VXUUZYaGw2dGM3UkxfdWtZbnB2MFVtYVV0NzFZX3kzU3lPUE9OWG5Cc2YtR2tCSS01WUNtbmZvdmJ5V3lLWUE0a3RGM095VUpEV1JzaA?oc=5",
    "date": "2026-12-25T08:45:25.000Z",
@@ -2002,6 +2035,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
+   "title": "鳥居食品、ウイスキーの「バーボン樽」でソースを1年熟成",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kRGdHYnRBeVRWSFhWbV8wcmloOThtWDJyZjF3akgtMlp1TUl5d1NhMGJIb3hRblJsWkhoSEx5V2VzeWhBTGlzcEgxa2wzal82YTNwRE1GVFF5MVJXZkhSNW9DeHo0UmVnRldZbQ?oc=5",
+   "date": "2026-12-25T07:33:24.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T19:06:15.968Z",
    "mention": "body"
   },
   {
@@ -2552,6 +2596,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T06:06:27.600Z",
+   "mention": "body"
+  },
+  {
+   "title": "ゼンショーHD、ジョリーパスタで「『窯焼きチーズパスタ』炙りずわい蟹のトマトクリームソース」など3品を発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40Y1dUZS1iZUtzVXJnQmdubnk3bTlXVnJSTEVpV3JWbkljeWtuWThmWDFObGVIWWplbWpfOVNRakNMcmdOeU5zemRSYlRqMURSeEgySGg4YVA1VVJZbmJJVEI1UXRkdEF1clNIWQ?oc=5",
+   "date": "2026-12-25T02:19:09.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T19:06:15.968Z",
    "mention": "body"
   },
   {
@@ -3119,6 +3174,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、バンドー化学",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55ZGU1LXpRR2JacUViRFFqdkg0cGdyOHNCVTBwME1HaEtzOUFyeG5wLVIzRWlFVEZFb0dTVVRXazVCWEdpM3plVVhzUFprSmMyWlZ0dTJPZC1pa05VS3FSaVg3YzZJZzF4Ui1yYw?oc=5",
+   "date": "2026-12-24T09:44:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T19:06:15.968Z",
+   "mention": "body"
+  },
+  {
    "title": "Joshin、個人情報の漏洩のべ38万件 不正アクセス最終調査で",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDRE5VLVdiVzFPSzhUTHJ6NEM4XzdsOVFVMlhTdDZWbUI2emxKV0N5QjNEMU1paDc3eWJCbjZXZHlOQnJFdGlrdDJmYXExUlZYa2hHX2NpRmk5ZmtSNGNCTWUyM1JUYVhHTzI0Sg?oc=5",
    "date": "2026-12-24T09:29:35.000Z",
@@ -3383,6 +3449,17 @@
    "mention": "body"
   },
   {
+   "title": "朝日生命、AIを活用した応対品質の向上実現に向けた取組みについて発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wZGo5S1FiclpVZ1QtTk80TUNwX2kxQmR3cHBtNDRZLVpWNkk0aGFIbDB6cUVKN1Ixbm1UQ1dJVVF4al9SWjU2T0lzUnpfNTJkUzRLeDFlUjF1NUhLYnJ4Slo3dEhYNDFIX0l3WA?oc=5",
+   "date": "2026-12-24T07:55:10.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T19:06:15.968Z",
+   "mention": "body"
+  },
+  {
    "title": "IBJ、「婚活と親の距離感に関する意識調査」の結果を発表",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hcmc5a0VNaFRoRVktdXlOZlRibjFsRklEQk9DM01NWndOcnBVc1NUUThOTmZDZF9INHJmS2oyTG9mYXBvRFVRLUtuTE1EbFNYc2JjZFVZUEp4ZEh6YUJORXRRVDEwbWE0bHZoWA?oc=5",
    "date": "2026-12-24T07:29:59.000Z",
@@ -3512,6 +3589,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
+   "title": "JR西日本商事、「500系新幹線」と試験車両「WIN350」をモチーフにした商品を発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42X2NveDkzem9SdnBOanZ4QXlrMTk5ZVlxS1dpakl0WURqeDg2akQ3Vk5rbVRzVGR3ZUw0d2ZXTlVLSmd6UVFuNVZEeUFLNnFuZWItbWR4ZkJNcGItLUNLblYxZHRUenQyOXdZMw?oc=5",
+   "date": "2026-12-24T06:02:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T19:06:15.968Z",
    "mention": "body"
   },
   {
@@ -4940,6 +5028,17 @@
    "thumb": "https://i1.ytimg.com/vi/xAtxtWjMYQ0/hqdefault.jpg",
    "description": "三省堂「今年の新語2026」で大賞に選ばれた「ギュられる」。AIに仕事や役割を取って代わられることを指すこの言葉をきっかけに、党首・安野貴博、山根有紀也、エディが、この1年で仕事の現場に起きた変化を語ります。また、チームみらいが実施したAI",
    "firstSeen": "2026-12-21T10:06:09.418Z"
+  },
+  {
+   "title": "NTTデータ、耐量子暗号への移行支援対象を拡充 新たに公共・製造業",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tbnlEVnkydTJreXZ1ZFlNV24zVmlOdF9seEdzcjN3ZkdzaW9RQWg4Zk1pVkRFSVF4M3FJcEE5VmRsUFRpMWRjQVFtUEhZdGRvUUVzSXBkb3g0cE1FbmJnaDhCeG8tM3RvQWw2bw?oc=5",
+   "date": "2026-12-21T09:30:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T19:06:15.968Z",
+   "mention": "body"
   },
   {
    "title": "【ギュられる。】AIに仕事を奪われる？受注減・採用停止…現場の実感と496件の声から考えるAI失業【前編】#チームみらい #安野貴博 #ベーシックインカム",
