@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T13:06:11.228Z",
- "lastAttempt": "2026-12-27T13:06:11.228Z",
+ "updatedAt": "2026-12-27T13:59:51.886Z",
+ "lastAttempt": "2026-12-27T13:59:51.886Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -1285,6 +1285,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、ギークリー",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CLXhZVmFtOVlCdGlETGliUWxMdkdiM05iM3Y2QThWZUlYRmxkQ19xTzhCdVU4OGhDelNiWGxET3N0dTlZQkk5Zm9KUUN5Ylk4UmxuSUNLSEUwSEgtUlhBR2Roa0pkVEdiX2tYZQ?oc=5",
+   "date": "2026-12-25T10:12:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:59:51.886Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、ソニー生命保険",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwY0hXbEZ2M29pM0NjMENRcElrZTNKQkswSXRLeGhBTUN4XzRWQVN4OHNXTThhVmZfdEJrRFc0VXhDQU5CQW5wNVNPdjY1VnJyZFZaMHJ5bmc4U2FwZVVjcVhqTXEzX2NtcWV2UA?oc=5",
    "date": "2026-12-25T10:12:35.000Z",
@@ -1637,6 +1648,17 @@
    "mention": "body"
   },
   {
+   "title": "山梨中央銀行、普通預金金利0.6%に引き上げ 27年2月から",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54bi04SS1DUmFVR3U4SGNlc1FoRWtvY2hsT3ZxeV9wa3R2VFdGT0k5REZtN1NaSDhRRkVwcVlVSDF3d0pabWNLczJFT1Y1cDRSeVdXeXlkd1kwNnBILXZMaDlZLThLU3dTM3htdg?oc=5",
+   "date": "2026-12-25T09:15:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:59:51.886Z",
+   "mention": "body"
+  },
+  {
    "title": "埼玉の有効求人倍率、11月0.97倍 2カ月連続で低下",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxVUlINkZKMVBETjY0QS1yOTF0cDVCMTZoQ01OREpFZ3UwTGVsQVBrNjdlTkVKSExqQnl3QUN3SmdNNTA0X3BhZzRTb0NWTDNQNFl5UzRiMlpKeWVVR3dDR2VNWGw4cGpOaDNYdQ?oc=5",
    "date": "2026-12-25T09:08:36.000Z",
@@ -1906,6 +1928,17 @@
    "mention": "body"
   },
   {
+   "title": "太陽監査法人、監査先6社の情報漏洩 氏名や住所など約7万件",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyTFA4MkVfdDc5aGFOXzVDYU81ZnpoblZBV1MyOU9RZTZJZDJ0RFdrVkZaei1uMlU5QkVpWlhlUWJGQjA5Z1M3REFsOXpTVGdhY0lUcEc2QzN1Y2FtR3NnLVk2eWZxM1RYbDlRZw?oc=5",
+   "date": "2026-12-25T06:58:09.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:59:51.886Z",
+   "mention": "body"
+  },
+  {
    "title": "東京綱(5981)配当異動",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoMXB3VDVoRmViRFZpMFNROXBscnE2aXZMZjAxcTVxR3l5RjZqSF8yclZLM0NfUEVBMUk3YmJsdUFiZTBDWGI5YVl6V3RFSVV5dVhCRU5vM1hmYzFFdjU3OWt6MzFyTG1mTzNfQg?oc=5",
    "date": "2026-12-25T06:55:02.000Z",
@@ -1969,6 +2002,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:06:15.660Z",
+   "mention": "body"
+  },
+  {
+   "title": "住友生命、健康増進サービスで情報漏洩 専用コインで一時不正交換",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yU3c3SklsMW9BS0ozcHRkWGRnMHY5cVNVSmhWM01Ia2tSWDUxcHVoWHU1OEpmWlNyMjNEV2VtZmVIOTVOaXhjSXA0ZXRaYTRLZ1NSdmxkcG5WOVQ1OG1vZng2MWFIbEViX0tJdg?oc=5",
+   "date": "2026-12-25T06:10:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:59:51.886Z",
    "mention": "body"
   },
   {
@@ -2156,6 +2200,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T17:51:24.453Z",
+   "mention": "body"
+  },
+  {
+   "title": "経産相、ガソリン補助金「半年程度支援可能に」 財源に1.6兆円追加",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HWUNxazZIeWVHT1BtSkNnYXRGLWdGeFBMaFV3bEpaeUx1bnFPTy10aWw3TGNqcmR2ZUFPSFdZY3hFNGtOSGRTZG9YMXQ4aENzUUYtVm5pR05ZUTVCcmFyOVVVOFdIZDlJZVpIRQ?oc=5",
+   "date": "2026-12-25T04:23:25.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:59:51.886Z",
    "mention": "body"
   },
   {
@@ -2830,6 +2885,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "アイリスオーヤマの顧客情報漏洩、100万人増え最大875万人と特定",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53aDVONEZRLUNuMERfTFZsa2lxY1hId01CYXR5aTBBcGtrajA1YXpVTFZKOGo0MVByeENzOXMxc3dFOHFXTUR3ZXJnYUhVd1pSaDdvZndmdW11SmI0X2ZNa202YUJJSjBDdjZQMw?oc=5",
+   "date": "2026-12-24T09:20:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T13:59:51.886Z",
    "mention": "body"
   },
   {
