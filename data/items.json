@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-27T17:06:21.196Z",
- "lastAttempt": "2026-12-27T17:06:21.196Z",
+ "updatedAt": "2026-12-27T18:06:35.708Z",
+ "lastAttempt": "2026-12-27T18:06:35.708Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "若々しい犬トモ 内閣府事務次官・林幸宏",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52MlJBNS1wOFBpVDlPaHd4Q0dPR2dIOUNYQjVabVJ4ckkxeE5xaENOUWFsOWs3dGtkQjN2REk0N3VTVUl3NVhpUm5fZWozcjhpRU9FdVY5amc3UV9jVnBLTExtS2NEVkFLemNsdA?oc=5",
+   "date": "2026-12-27T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T18:06:35.708Z",
+   "mention": "body"
+  },
   {
    "title": "アクセスランキング",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVcmVTTzJpSTJDWWY1bFl6OWE0TVYyZ0dETV8yY0l1TDloclJ3cDVwbzc1dVdqYVR1ODBfS3hCQ0VRN1NMQXVPc1NmV28zLXA1UkJuREdRdkxzRUJYQ1lNdkpCSkd2Mm8w?oc=5",
@@ -104,6 +115,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T12:06:08.803Z",
+   "mention": "body"
+  },
+  {
+   "title": "故石川文洋さん作品2万点、沖縄県公文書館が公開準備 復帰前資料も",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jb1hoQm9NOHhndERpU2hqWUtsUEF1dEx1NFQtdXdpLUVZSVdKQzhEVGFQU0w1TXoyQ1kyQ2tpU1VpN0dXYmI0MUZYX0V5aHVSaVRjSTlOLVZUQWp5enZXS3d2SEgwNkRxN1RiWA?oc=5",
+   "date": "2026-12-27T11:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T18:06:35.708Z",
    "mention": "body"
   },
   {
@@ -454,6 +476,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T18:58:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "今週のクロスワード 静物画・静物写真のこと",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82V1VNd2psN2I4YTZrckR2bW00SVQxME1Mc0VIR2ppWDJkcUNPS3E5WGpkcGwtU3lSaHBtSnFlNWZFZlFrWExkYzRsaHNpeGNiNF9vd0tPTXlXcG5INXp0XzRVQnk1Q3R2andKMw?oc=5",
    "date": "2026-12-26T17:30:00.000Z",
@@ -520,17 +553,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T08:06:23.013Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T16:59:51.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -1846,6 +1868,17 @@
    "mention": "body"
   },
   {
+   "title": "Umios、北米のHigh Liner Foodsを子会社化するため財務上の特約が付された金銭消費貸借契約を締結",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXQmtuS0ZEQzRSNS1CN1FkVjNEQnpaLVFyXzZyT0JsNVgtbmNPYmhVelFPOEcwV3IyQjhmaFZyQmlyLXVoSVhaQnFKeWg0aFNSSEZTWU1tWVFDYkJWMkliRGFpMmVyQ0ctLS1mWQ?oc=5",
+   "date": "2026-12-25T08:35:02.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T18:06:35.708Z",
+   "mention": "body"
+  },
+  {
    "title": "2027年1月電気代、東京電力など全10社値下げ 政府補助金増で",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfSlRGZ0NwZHMtdm9ab3RXVjU0LTR2dmgwemloQWJUeXJVODBCalNHR0pQR0JWdjY4ckRHZW82VXhxSWoyZWJ4eXFTTEtqVjZjM2loZ0l2Y2J0dS10T25aZ2R2aHlpUXhoelVZbA?oc=5",
    "date": "2026-12-25T08:34:30.000Z",
@@ -2456,6 +2489,17 @@
    "mention": "body"
   },
   {
+   "title": "11月の国内建設受注額、24%増 2カ月連続プラス",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56QzIxejNtNWZ2T3ZlbG0tQzlIaXF6cGY1b09YZUt6UjFHMVNlRlQ5ZFZCUE84SVNWZW91ZUdobmptSjFNN1VMYUJDUTFvMlhnRzF1NDBXSVdubEF4eXlvX3U3QXVWOGMyNllJcg?oc=5",
+   "date": "2026-12-25T02:48:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T18:06:35.708Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、マツダ",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNDZjMU40aTB5ZTZwS0U4U256alhwdEhsLUo2emM0MUI1UXNoNFhxaTd0V3ZTQ1BGaTNob0NwUjBpOS1iUzVOOFJDakRfeUd0SFV6WDBOaUt4Rl9XT0JOWDNYU0c4U3ZIc2dUQg?oc=5",
    "date": "2026-12-25T02:39:50.000Z",
@@ -2552,6 +2596,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:06:15.660Z",
+   "mention": "body"
+  },
+  {
+   "title": "ゴディバ、「ピクミン」とコラボした「ゴディバ meets ピクミン」コレクションを数量・期間限定販売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jS29iQ0ZuRDJTR1VuenJ3LXBKVjVKNGl1X3pNNjlST0NMTXR4TWhaUXhyTkliNnExdDlFb3RCTDN1NDFuQ250dzR2c28tNDhfSWhqZlNOR001dmwtd1NvLWswbk1aY2R5YmxRbw?oc=5",
+   "date": "2026-12-25T01:41:11.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T18:06:35.708Z",
    "mention": "body"
   },
   {
@@ -2761,6 +2816,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
+   "title": "AI任せの顧客対応に待った 米国で「生身の人間と話せる権利」法制化",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wbk9LTE1WeElLRldTazVkTDBZWjYyMGl5VjRTMkRxeDVIQVNHX0RKTUszZ2N2UHdnNTFldjZTZDRDX2JRWUhjSWh6RjVtX0tjM1hkLThseTlWSjVncXdRMnd0MURWRGUwdE9QbA?oc=5",
+   "date": "2026-12-24T15:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T18:06:35.708Z",
    "mention": "body"
   },
   {
@@ -3086,6 +3152,17 @@
    "mention": "body"
   },
   {
+   "title": "BYDが兵庫県西宮市に新店舗 27年1月、県内3店舗目",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zdFpWSlZKRW9kMmpOVTh2R1Q2cF93dV8zdzNvQXB6WW8zei1penE4R25KYWFVbk9XUkkzamVwS2tTYzJwdjVKRlN0MDcyQXRKd1JZWFprTzJVZE5hTlR5anZ5d1dTZVhSWEE2eA?oc=5",
+   "date": "2026-12-24T09:16:12.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T18:06:35.708Z",
+   "mention": "body"
+  },
+  {
    "title": "群馬の金融強化へ初会合、前橋財務事務所・群馬銀など 先進事例学ぶ",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43cUlhcFhzU3lBRy1OYjhOeE8tTUtYZVFwaUpobG5iS2FFOWlDMF9kUl9jRE1QSzlTdlhMYmdWMlZiVmFYanlwdzBSR01Xa1JObThnTGZhTDJGRkZkTkVaWEhIR09mU1VoanBLRg?oc=5",
    "date": "2026-12-24T09:15:00.000Z",
@@ -3237,6 +3314,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:06:15.660Z",
+   "mention": "body"
+  },
+  {
+   "title": "東京海上日動あんしん生命、「あんしん変額年金」を発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Yc0czd0VFN3RzVUNmS09CSHRpQ0RYWlFOSEtlWWlUUk1SZmpKS1cydGo3QVlBQjg0SVk2dDE1dEFHUWxyQXRjLWR4bmRrUzBSN0ktN0JlNWpLV01ybThLUTZkNHlIMVJDZ3lINg?oc=5",
+   "date": "2026-12-24T08:13:11.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T18:06:35.708Z",
    "mention": "body"
   },
   {
