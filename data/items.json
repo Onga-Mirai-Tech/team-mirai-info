@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-27T09:06:33.055Z",
- "lastAttempt": "2026-12-27T09:06:33.055Z",
+ "updatedAt": "2026-12-27T10:06:35.290Z",
+ "lastAttempt": "2026-12-27T10:06:35.290Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "革新的医薬品の供給確保に最大5割補助 経産省、ドラッグロス抑止",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XZUxBOEt1Ymh3ZFpKbkFmUDhKX09HZjhac0hBa0hSUEQ0NndSMzBzajZxTDdvdTQ4Um1hQmpMTWloR1hnRmpsRE5MMW5ETThvajdLSFBnT3NBR0lSRmJsUGtYblQtZ0o3SXVyXw?oc=5",
+   "date": "2026-12-27T09:49:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
+   "mention": "body"
+  },
   {
    "title": "議員の評価を公開!? #チみラジ #チームみらい #安野貴博",
    "link": "https://www.youtube.com/shorts/tvThbiMdcXE",
@@ -121,17 +132,6 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-27T00:03:21.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "イスラエル軍、ヒズボラ軍事部門トップを攻撃 報復の恐れ",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aN0tSa05WS3JpMXFHVnNQYlJsT0ZQZ3pxTTlMNktOTlptT2RvZW4zcFFJZzhXQlBIMV9GczlJaXladjZMT29jbHRaZ0RITWYzWWdfMnpuWUlVbUgtUVk5YkhLZXhkUndvdjRJRg?oc=5",
    "date": "2026-12-27T00:01:45.000Z",
@@ -140,6 +140,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
+   "title": "イスラエル軍、ヒズボラ軍事部門トップを殺害 報復の恐れ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aN0tSa05WS3JpMXFHVnNQYlJsT0ZQZ3pxTTlMNktOTlptT2RvZW4zcFFJZzhXQlBIMV9GczlJaXladjZMT29jbHRaZ0RITWYzWWdfMnpuWUlVbUgtUVk5YkhLZXhkUndvdjRJRg?oc=5",
+   "date": "2026-12-27T00:01:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
    "mention": "body"
   },
   {
@@ -377,6 +388,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T11:00:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "出光興産、光通信速度2倍へ新素材 生成AI需要増で29年にも投入",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0Q3BJbzBYNGhpYjYwQnFKVDFIb3ZablItYmNZYTdfdzNIOEhpb0dxQmhtd3BVTnV0Ynd2UTUxdjZwbFN2Z0JQTkdtUGlBMEQzY3pTR0xoNUlKaFVkY2dhOUY4LU9ZMVgzN1JJaA?oc=5",
    "date": "2026-12-26T10:30:00.000Z",
@@ -407,6 +429,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T17:51:24.453Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-26T10:02:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -451,17 +484,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T07:06:27.834Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T09:00:45.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -860,6 +882,17 @@
    "mention": "body"
   },
   {
+   "title": "「私の履歴書復刻版」スタート初年は36人 本田宗一郎氏ら電子版に",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzR1h4UV9MZVRWa2xnYzEza29oZGJEcjlNa19TQmFSUmxMM0xraFhzUXNxTDR3S1M3azFqSUF6RHhrb2otbFYtQmdReXlNNXk1a05KUzRrLWV4dnRUTVI2enBwYWtrN3JodENvcg?oc=5",
+   "date": "2026-12-25T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
+   "mention": "body"
+  },
+  {
    "title": "高齢者のがん治療、手術か緩和ケアか 年齢ではなく本人の意思を尊重",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUcTdzRzRncW5zY1pFbE5RV0xBQWZCUmxLRlg4dHUzQXl0MUdIandEQktrN1JOMDNBNGxIT1hXSDU5eHlER0pDT0JSUDBHdG02d0t1cHZhSVJiZDZKZi16d0xUcU5aODF5WVhwOQ?oc=5",
    "date": "2026-12-25T17:00:00.000Z",
@@ -934,6 +967,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T06:06:27.600Z",
+   "mention": "body"
+  },
+  {
+   "title": "東京ガス系、個人情報65万件流出の恐れ 電話受付代行サービスで",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kWWNHUGVBc3drczhrUXlmVHZnV0dFbG03dzllODZhOVFLSkdnTEp4eE1YUVllblByTEZNNkpnUFdQWHhWR3pGWjRJalBjeGx0SlRsYXJKU3V4VE9BQTMyWTBjMmdCc1lzVjI1Ug?oc=5",
+   "date": "2026-12-25T13:33:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
    "mention": "body"
   },
   {
@@ -1158,6 +1202,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、三菱UFJリサーチ&コンサルティング",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VUmlpYlhDb0w3N0tXZXhRRXluVTlQaWJSSVh4Y1RTTHZZcFBxUDJ0UHBMS0dXU2wxWnR4Mms3NTlxZjVFVVdCYjMwTGVuMXFsemhiSEVaNGZQTFJ5blZzcV9EZ3g4V29qRjRYdQ?oc=5",
+   "date": "2026-12-25T10:10:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
    "mention": "body"
   },
   {
@@ -1628,6 +1683,17 @@
    "mention": "body"
   },
   {
+   "title": "イム・ウンスンのニュース・発言など最新記事",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOTlMOHcxV29DT3VGLTA3eGY4OF9hUFJTM21SVXoxNWRUaVVva2NJNXl2dDVzYW1Pb3hLa1E2Yk9UVExvOWhtVnp1LUoyMjdOcTU2VDgyTVFfaHdzeXdyeUdNYVFvNHZIeVVBOTh5MktuU2J5X2o2V01hbW9nQzNpN0RIZkhMOUpxLWdBWllWMjJZWFhwdnB4MlV3?oc=5",
+   "date": "2026-12-25T07:21:26.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
+   "mention": "body"
+  },
+  {
    "title": "池田泉州銀行、普通預金金利0.6%に上げ 27年2月1日から適用",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GWi1QLWQwaHFkckJENDZwUXhFSVZTeVkyWE9DMlMwQVRHV1h1Tnd4UXhSZjVmb3ZMb2FZLWRkNnozR2d1V0NKQkEyRHJXdEpqSnFvbWNac2hjRXM2aGVGME4yQXZLbEZfNzhFeg?oc=5",
    "date": "2026-12-25T07:17:00.000Z",
@@ -1713,6 +1779,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "今夜のNEXT 過去最大151.7兆円予算案を徹底検証",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PZHVUTXVPc0NVclZ0X1VneHVzb0xZT1Rwb2p1SFFuUDZDMWRLS3hnVjAzN0RGdElYUXBwWkdCTk5QY1hKVVE0azFWMy05Z3ExNWo2X1c0dzVuMk93N3ZJRUl1NXQzbHZ5c0p2Sg?oc=5",
+   "date": "2026-12-25T06:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
    "mention": "body"
   },
   {
@@ -1812,6 +1889,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、テイクアンドギヴ・ニーズ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iS0JkZTA4bmt1SUZZM3VvRTJOVzE5TU9RaGFjamRaMjZrOWZ0a3pXNjhCc1NLaHdmbmZwaHhmNDRYMFdjMHU3RW1Sd21CaEJLVnd1U3dLdlRNN1ZLV3Z2eVBERTQ2a3hhVWRhVg?oc=5",
+   "date": "2026-12-25T05:07:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
    "mention": "body"
   },
   {
@@ -2467,6 +2555,17 @@
    "mention": "body"
   },
   {
+   "title": "静岡市、960人の個人情報漏洩 不燃・粗大ゴミの受付システムで",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDSDlsNS03RmVGcGt6ckVwaGp0bHN4d2VvbWFOX01XNS0tZ0pEOWVSV1loNUZ6a3A5emVhUjBoTm9HSFFaWG9GUEZmSDZ6X0JPM0hCN01OMThrUFNpNTdmZWxTVlpEdDVDT2pVcQ?oc=5",
+   "date": "2026-12-24T09:17:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
+   "mention": "body"
+  },
+  {
    "title": "群馬の金融強化へ初会合、前橋財務事務所・群馬銀など 先進事例学ぶ",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43cUlhcFhzU3lBRy1OYjhOeE8tTUtYZVFwaUpobG5iS2FFOWlDMF9kUl9jRE1QSzlTdlhMYmdWMlZiVmFYanlwdzBSR01Xa1JObThnTGZhTDJGRkZkTkVaWEhIR09mU1VoanBLRg?oc=5",
    "date": "2026-12-24T09:15:00.000Z",
@@ -2698,6 +2797,28 @@
    "mention": "body"
   },
   {
+   "title": "スズキ、11月の生産・販売・輸出実績を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzWnRtWXJzek5ieG95dmp6c05FVXdNTTFmRHdDTkxYd2g0NnN2bmJSb3J2a1h0YS1UNDd0RWdLWndHTkUydXlUNzlLOWR5VENHRWNVY2RUbXBYWVFsaWg1eWVrSGxFLUJSdkhLVw?oc=5",
+   "date": "2026-12-24T06:39:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
+   "mention": "body"
+  },
+  {
+   "title": "SUBARU、11月の生産・販売・輸出実績を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53d05mb1AxZzFiNlA1YU1ZdzZtRlozb2R3YmNZYmo4TVBabkVGWG5nOGxzd3ZWS2p5Tm05Y3NrbnAyN0xXaUdSMjBtWFkwUXVZVW5SV2pNdXdfcnVWVHk4VEc4Mmw4SnloNk1yRQ?oc=5",
+   "date": "2026-12-24T06:29:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、ベリサーブ",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CckRoUTlIbTluRFZQdmYzYlNHcUZFSHRHV01pbk9URXBsQVdORHZ6Tzl1T0NZRG85YUFJc0xXeDhiMmRiM1ctejVoVmY4cXI1VUk2anhUY3Jpcnc0YVlFMU9mNXppaVAzMWd2MQ?oc=5",
    "date": "2026-12-24T06:27:36.000Z",
@@ -2822,6 +2943,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:06:15.660Z",
+   "mention": "body"
+  },
+  {
+   "title": "博報堂、生活者発想技術研究所が「多様化する家族とソロ化に関する意識調査」の結果を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1Qi1NVHI1SERmb0dxaTZjMlAyMloyUVM3eFU3bWYxVFFha2M2b1E2YVgwV3I4VlJlaDZNYjhoR0w4aGhKclVueUNyTHVrQmlfdVNOOTkxWEJ5aTAybV8yLUdhelROQzYzMm9UOQ?oc=5",
+   "date": "2026-12-24T03:31:10.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
    "mention": "body"
   },
   {
@@ -3474,6 +3606,17 @@
    "mention": "title"
   },
   {
+   "title": "秋田のシニアeスポーツチーム、格闘ゲームの体験会 新部門の選手発掘へ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iWmowT0xjcDNlZWVMcEVkTDg5OFBJd2g3VVBzTHFNUk8tU0s1WUc5dWVZNkQtM3BwWkFWUjZhZ0x2WFBILWJXX3FHcU1ZNWFzdF9RRW4xOUdIUEludmhIMkVnTzJTam4xbUtKbg?oc=5",
+   "date": "2026-12-23T04:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
+   "mention": "body"
+  },
+  {
    "title": "衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lNW0tazZwVGpWcllubEFhRXpod29tQWhmQmFlTWljemJmWDZRU2EyWmoxbVZXZmpQTW4xQWp3T2FYanBiOUdEeHhzTVpjakNUQUFjSlI2RzhYaVJrR1RN?oc=5",
    "date": "2026-12-23T03:15:00.000Z",
@@ -3706,6 +3849,17 @@
    "mention": "body"
   },
   {
+   "title": "「ぺんてる」のアストラム、「開明」の墨汁事業取得 27年1月販売開始",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQaHF2aUs1bnFiOS14aEYwdkJCbmpHcm5rRGF4NzUzcVlrMkZCMG14V19jb2JxMFFDVzFqZXN5TTN1My1Qd2FHTzRlS0ZpeWdEajNpb25vNU1wVHk3V1UzQm5fQzdja3VuOUFmTg?oc=5",
+   "date": "2026-12-22T07:13:58.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
+   "mention": "body"
+  },
+  {
    "title": "博報堂、Yoyogi Animation Groupとエンタメ新会社 IPでマーケ支援",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xSTZKa3FwSXRJU0Z2NlZaaU5MNDhmZThUZUc2SENyNGRYdVlGTWdVWXZ0YTZtajMzQ1gtT3BzVTVOcFM5U09XZmR1WS05YkRHSDN5UlNpNzBEVkpteVllUEFmNFpUa3JPeUxscw?oc=5",
    "date": "2026-12-22T07:00:00.000Z",
@@ -3747,6 +3901,28 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-22T09:06:13.870Z",
+   "mention": "body"
+  },
+  {
+   "title": "トランプ氏、イラン攻撃で露呈した軍事力の限界 27年も出口なき対立",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TWmtQcHhrOWloMURNTDlWRm9adFlPNGdMbGdmY0h0SXlLVXlJTU1IUVVqNm90RkZFVjJwNUtlNW0zWjFHaEs3Qkp5S3lRel9leW81djlIdG9EWHl0SXN6QWdNOUNsT3VuQldFNg?oc=5",
+   "date": "2026-12-22T02:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
+   "mention": "body"
+  },
+  {
+   "title": "木村勇気のニュース・発言など最新記事",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SSlAxczhxVGhubUkzcEFJNUU5S0FtZzVHNUFPR2NCYTlZZ1dlVFJOSFRQdFdVRXFuVkxlMUhuUWJjc0djTzlWbzVqMzFSb2ZlYkVKeC1ySXhfTDRfZkRZVlc3VjFRY3Juclhab2k2YUNQMk1KSkE?oc=5",
+   "date": "2026-12-22T00:42:39.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T10:06:35.290Z",
    "mention": "body"
   },
   {
