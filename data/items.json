@@ -1,12 +1,23 @@
 {
- "updatedAt": "2026-12-27T15:06:12.270Z",
- "lastAttempt": "2026-12-27T15:06:12.270Z",
+ "updatedAt": "2026-12-27T16:06:14.600Z",
+ "lastAttempt": "2026-12-27T16:06:14.600Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
+   "title": "アクセスランキング",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVcmVTTzJpSTJDWWY1bFl6OWE0TVYyZ0dETV8yY0l1TDloclJ3cDVwbzc1dVdqYVR1ODBfS3hCQ0VRN1NMQXVPc1NmV28zLXA1UkJuREdRdkxzRUJYQ1lNdkpCSkd2Mm8w?oc=5",
+   "date": "2026-12-27T15:07:34.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T16:06:14.600Z",
+   "mention": "body"
+  },
+  {
    "title": "経済",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DTVAyVXA4WGhGc09RZm1IRVhHQ2FuWjBkRjNXNkg3dVNBQlFzOEE2Zl9NcjhRaFNFaFNqNUQ2QS12QnZ1R1RXWkZKanVIOU9Rd2dTV0tUbVNUc2hTeE5BcjZZQ3dEVWFJNmdGWUtB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc1JISmctQnQwVDdtTUptVjRkMlZvNElBay1aeGNublQ0UnBFR29zb1hPUkhjRWkydENaU0NHSjFyX3FzcWlXN1A3bGNUVFNTX0wyLW9QM1lzekNmcEJlUER3d0draUhfVWhfdGx3?oc=5",
    "date": "2026-12-27T15:03:30.000Z",
    "type": "media",
    "kind": "article",
@@ -492,7 +503,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T16:00:51.000Z",
+   "date": "2026-12-26T16:59:51.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -2093,6 +2104,17 @@
    "mention": "body"
   },
   {
+   "title": "日本百貨店協会、11月の全国百貨店売上高概況を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rSXE2Z3cyTzJmUXlvVEh1Y2Q1aU9oaEZhaHJtZzRCMEV3NHgyUWcwUzc0U3RsU3lDYXBCcTlmWkFUbGpONTI0d1hJclVaNklFQXhyU2lqS3VDYjN1My1FTEw1QkRGV2hmYmdoMQ?oc=5",
+   "date": "2026-12-25T05:59:46.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T16:06:14.600Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、清水建設",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95cDNscXJfS193SUFoZ1BmaEpFWktsUjF5Y0lNZFg4N1cyMmdvLWRRS3Rqcmx0WEluNzVLTm1vdWhaUlJ5MWk4ekh6UEhadFNqV18wcU5wVFR6TTBRZEVQMFNHNHNWbjU5V2NTTw?oc=5",
    "date": "2026-12-25T05:45:58.000Z",
@@ -2123,6 +2145,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T15:06:12.270Z",
+   "mention": "body"
+  },
+  {
+   "title": "PwCコンサルティング、「Tech Intelligence Report 2027年1月版」を公開",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByNkFUZTliakFhMHNiZnI1aWF0Tlg3S3R6dHM3U1BZRGFlY1JhUFZBTGs5dnFxUnJSMWlqX0d1VHdZSVphR3FscGJaSjZIUGJPcEpHcmp2dWVCS21HbU5NTXV3Q1RWWlN6WjlVag?oc=5",
+   "date": "2026-12-25T05:41:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T16:06:14.600Z",
    "mention": "body"
   },
   {
@@ -3535,6 +3568,17 @@
    "firstSeen": "2026-12-23T01:06:21.877Z"
   },
   {
+   "title": "マウスコンピューター、iiyamaからゲーミング液晶ディスプレイ「G-MASTER GCB2784HSU-B1A」を発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EY1ZDZi1mLWNYX0NwN3BLd1p0dmRKaXlaMDdabTBjbmZJb2NUV3BQX2pBaWlPcFVSTWJPckVFUDVoLXoxZWJ3QVMxemFFSnRKbkx4Xy1hcnF6bVZJcnBpeS00T3MtUi1JSzRVbQ?oc=5",
+   "date": "2026-12-24T02:01:12.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T16:06:14.600Z",
+   "mention": "body"
+  },
+  {
    "title": "エービーシー・マート、ブーツブランド「DANNER」が「WAIPER」と「STUMPTOWN」による別注モデルを発売",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yZ0d3c3otUUtoZ29wOEc0Rkt5ZmpteUduWW1Qb3RxMEI4VUVJRkVEUUVvc0UtZmdOdEt1TFRudlIwcXNoZ0dWb2xhU2NoejZXd1NZb2pGVXptUnVJVHF4aC1tYnJXM3lYTk1Fag?oc=5",
    "date": "2026-12-24T01:39:12.000Z",
@@ -3565,6 +3609,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "国連総会、暫定事務総長にポラード氏任命 トップ不在が長期化の恐れ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12QjhBQ1c0aUp0WW9hLTJFVjduMU5OUW5DcUNtQVRSVnlCRU41SlRNOHc2WDNpMnptNlZ1cy00YkZYYl9CQ1hQVUQ2dE5Jcm9fd1UxVGRJQUlzYkExZm9reHJQTEM3MWlrYjk3Wg?oc=5",
+   "date": "2026-12-24T00:12:10.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T16:06:14.600Z",
    "mention": "body"
   },
   {
