@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T06:36:33.739Z",
- "lastAttempt": "2026-12-27T06:36:33.739Z",
+ "updatedAt": "2026-12-27T07:06:27.834Z",
+ "lastAttempt": "2026-12-27T07:06:27.834Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
@@ -335,6 +335,17 @@
    "mention": "body"
   },
   {
+   "title": "今冬最強の寒気、日本海側中心に大雪 JAL・ANAは計200便超が欠航",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1POE5tQ2JHVGtzMjFySzZXVEQwQ1oxX3ZVWDdoRmNzTThyV2NRR3JKRGRYV1Zrb21jMVBXbTBGRnNiRWFYLTViOFVhM3ZwYXlxMFJHcXVVWTRRbkY3dGstWTU0TnZXMjc5YlAwSQ?oc=5",
+   "date": "2026-12-26T09:08:09.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T07:06:27.834Z",
+   "mention": "body"
+  },
+  {
    "title": "【ギュられる。後編】「AI就職氷河期」は来る？暮らしはどう支える？国がやるべきことと、人に残る役割を考える #チームみらい #安野貴博 #ベーシックインカム",
    "link": "https://www.youtube.com/watch?v=gP8hK6s5jEI",
    "date": "2026-12-26T09:00:22.000Z",
@@ -418,6 +429,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T07:00:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "中国の情報機関「位置情報の流出に警戒を」 日本経済新聞報道に言及",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EbWZ3anJPa3A2YjU5bjhhUWVUTDVLTUc1aVR4LVZmaUhJMlFJaV9QN2J5S0l0aGY3bEdJS2dvWmZvQjU0dVdCeEhTMmdrc1JNRVgxNXVWX014WGdELU9qaS1OeDRhdUh5aTgyZw?oc=5",
    "date": "2026-12-26T07:00:02.000Z",
@@ -437,17 +459,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T17:51:24.453Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T06:00:51.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -3096,6 +3107,17 @@
    "mention": "body"
   },
   {
+   "title": "四国で蓄電池の戦略産業クラスター形成 政府が計画策定",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tcEhUVDNnckV4REk0Z2xrTWVzSjFsVjlLNGpuaXpHT3AwcVl0MnhKTUFwZWluMzF0WnlVSEw4RXgtRnNiMlhPNzRxR1VKaDdBVUdLd0l6ZDRXQktvMUJudkI3dGc1Wi01MEVycw?oc=5",
+   "date": "2026-12-23T07:30:07.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T07:06:27.834Z",
+   "mention": "body"
+  },
+  {
    "title": "みなと銀行が事務職50人を営業職に AIで業務圧縮、29年3月期までに",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VellqUXllZkFTZU1ROXFQMGdpSGZtR3NMdVhsa1pXUGlzVi0xbW16WlUzYlRwQUZHR2JOUjdYQkNSU1hDWUFfVjl1ZC16OWRxb09NemFPc2x5RkJMeTVwaGlFdGlLU1dFUnM0WA?oc=5",
    "date": "2026-12-23T07:00:00.000Z",
@@ -3616,6 +3638,17 @@
    "mention": "body"
   },
   {
+   "title": "東海東京フィナンシャル・ホールディングス、最終減益",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHX3RWS0otREl1ajJ3TDI3MlVFWUVLV1otWHIyOEFVdHB0VGx3RDlHcXc2RGlDWGhxNlpwbFMydWhLT1R5VnJYR2Vkb3Q4ZE12T013Q29YOXM2d2FqWGtBdW45REdRWWtHbTZGVw?oc=5",
+   "date": "2026-12-21T07:40:15.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T07:06:27.834Z",
+   "mention": "body"
+  },
+  {
    "title": "年寄り扱いで認知症・介護リスク増 東京女子医大や千葉大などの研究",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96Ri1NNXlDQmlkNjg2eVJrYlNIcFg5WkdrV2hiVmpLamJET1dNWDZaU3JHTVRHZF9BeVJDbkZfRC0yb1dnUlFpTjlPcjV2SGVWaTJiTHFZUTllUFhycXpSUnBpQmNxeVZYWkhKSA?oc=5",
    "date": "2026-12-21T05:00:00.000Z",
@@ -3646,6 +3679,17 @@
    "source": "フジテレビ",
    "mediaId": "fuji",
    "firstSeen": "2026-12-21T06:23:28.636Z",
+   "mention": "body"
+  },
+  {
+   "title": "協同乳業、「メイトーカフェ キャラメルラテプリン」を発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkTEVtTGZ6TUZYeUI5Z0o1Z2tSQWhqYVk3cjd0cU5TUklYSmxZb2JhQUE5VzVBWWJkVE9BY253VnFhbHhaQ2ZZOENOU3hVWklrN19pSk5BYW81RXduYVpNSG93X2RralVDV1k5aQ?oc=5",
+   "date": "2026-12-21T03:27:09.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T07:06:27.834Z",
    "mention": "body"
   },
   {
