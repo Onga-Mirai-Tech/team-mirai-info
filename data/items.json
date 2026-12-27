@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T21:06:15.656Z",
- "lastAttempt": "2026-12-27T21:06:15.656Z",
+ "updatedAt": "2026-12-27T22:06:18.888Z",
+ "lastAttempt": "2026-12-27T22:06:18.888Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -13,6 +13,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T20:02:24.820Z",
+   "mention": "body"
+  },
+  {
+   "title": "世界を知る経済・ビジネス書 2026年のおすすめ10選",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96QW5PZnliamxESlFXQm9ISnZjSDRid3c4NE1LRHdvcXVFaFZuM0p5OWx4WmxvZmtHajRjVGpsZDdCV29vWXF4SDE1blN1ZzdjX0lIak1rRWhMaFFMUmpwUjJkMkNQOXgwdnFzdg?oc=5",
+   "date": "2026-12-27T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T22:06:18.888Z",
    "mention": "body"
   },
   {
@@ -46,6 +57,50 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T19:06:15.968Z",
+   "mention": "body"
+  },
+  {
+   "title": "事業戦略に税務の視点を",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PZTFOeU1SVDZJX0FuTmpjVmZBdWN6emtZZ1lDSm0wb0dvbDJhWnVjVzNqSUVaZUlkN1NfSDl5RVk0bG5ESmRMRG5WT24waVI0S2pjaEVia2VsbThGdWJheC1LQjJ0azVVOVN6ZA?oc=5",
+   "date": "2026-12-27T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T22:06:18.888Z",
+   "mention": "body"
+  },
+  {
+   "title": "小糸製作所が高機能ヘッドランプの普及版を開発 ハイビームでもまぶしくない製品、29年めどで量産へ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4aE42Rm9XVWgxeVpJUFlwN21aeC1lbUswZFlTaml0blhQV0Fyell2cTd4MnRBVTFxRXpOS055S0xZSkdWY1hRUURqRUJlbzZOTDNZVmNWN1hYX2x0Q1U5d2VkVkh1Nlk2SU1uRA?oc=5",
+   "date": "2026-12-27T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T22:06:18.888Z",
+   "mention": "body"
+  },
+  {
+   "title": "林野火災で消火剤本格使用 今冬から消防庁指針、ヘリ散布で延焼防止",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Z0xEcTZFQ2JtNXlyS3FSdDgzbzFKZVR1MVRkYU1LeFo0R0RyX3lsa09sbFdDLS1ySkdFc0xHaXpwUF9BU1dBb3FYSy1Nbk5kNE1RVGo2RndiWTcxM2hMSE1MNmRRMDVVdEJfLQ?oc=5",
+   "date": "2026-12-27T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T22:06:18.888Z",
+   "mention": "body"
+  },
+  {
+   "title": "イラン大統領、27年度予算案を議会提出 防衛能力を強化",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94dVR4WWZzNmNtdEN2ZTYxTnpyZUNYQ3V2QTJHMGtfVUM2MEh2c1RJOTlRUnZYWkRlOTNQT3lwd2ktSDNjaHFuRWUtMy04V0gyRms2eW42bVVMOWgtS1ZQNTlHZGpGbzZyVFNlMg?oc=5",
+   "date": "2026-12-27T15:42:02.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T22:06:18.888Z",
    "mention": "body"
   },
   {
@@ -239,6 +294,17 @@
    "mention": "body"
   },
   {
+   "title": "世界の株・債券発行、過去最大の15兆ドル 国と企業がマネー争奪戦",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZkJXX0oyVXJMYXk1dXlmTzBGSzZ1VVN6eU5XTkFMaWxELUMtYVFqRmp4STk5YnJXUGJjR3RpVmx4R21OUkE2ZUNGU0hhQUc4eXRHWDV2dTBCVkFxMHFlRGxQREJNYjFMNVFUbQ?oc=5",
+   "date": "2026-12-27T09:00:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T22:06:18.888Z",
+   "mention": "body"
+  },
+  {
    "title": "議員の評価を公開!? #チみラジ #チームみらい #安野貴博",
    "link": "https://www.youtube.com/shorts/tvThbiMdcXE",
    "date": "2026-12-27T08:45:21.000Z",
@@ -423,12 +489,23 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-26T21:01:15.000Z",
+   "date": "2026-12-26T22:01:10.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T21:57:10.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -517,17 +594,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T13:06:11.228Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T19:58:40.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -1593,6 +1659,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、横浜ゴム",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tT3k4WUg1a05ERUNSQ09iNzNRekxrVzNfb0VBNlJiS2hCMGVQWnk2SEhYZlNyVTJKM011cF9USWN0QmdaZnNhOExRWjc1N2U1QU1XTlh2OURJaHFoQ2cxZEZKQ3V4TFRDeFlKbA?oc=5",
+   "date": "2026-12-25T10:10:26.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T22:06:18.888Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、大京穴吹建設",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmd0picDBlTjZSMWRSckZzWkNiM1F4a3VCVnY3UzBiU213cFhwQjlraFBHajhxUWxKZzZDMXNodUU3ZmVSTU14cm1FczZ3LTFhdFRBMl9pRmhObnFuZnpLQ3R5TnZYWWk3cUVvYQ?oc=5",
    "date": "2026-12-25T10:10:02.000Z",
@@ -2321,6 +2398,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T15:06:12.270Z",
+   "mention": "body"
+  },
+  {
+   "title": "ライオン事務器、「＜sumafy（スマフィ）＞すまいの書類ホルダー」を発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VaXBYck9xWThDbzFVOFp5OWV4UHNTSmdveVM2aHdjRmluNDlyTUlwLUw3QTN0MDF0LUdoczdzcjJNRFBzaHhMcDZOUDEwT3hpMGxsR3NXOWpJb3V4MzkyWjh1NWNONnUzR1NINQ?oc=5",
+   "date": "2026-12-25T05:41:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T22:06:18.888Z",
    "mention": "body"
   },
   {
@@ -3229,6 +3317,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、河西工業",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwSk1ZVUlDWjRaWEJSaXBqa2piRmdkYjQwSHZCNVd2NWZZMWVGWWhqRTBWUjJzTFhXN2Y0WHFFc0VRNGhBMnpmT0hYZ3RhUHVJcUtreGVtVGIxZmI4dFZZRl9RdXlJbEh1RFlYSQ?oc=5",
+   "date": "2026-12-24T09:47:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T22:06:18.888Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、三菱化工機",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mR2pwb3JtLURvWjBLUmpUWlhfTkdfRlhOT2VrQ0RTUF8zbTd1U0tKeTI4WFFtdFZpWGJndWkzUlRxODVwSE1NcWdVWEwyY3pkeGhYZXBTYjFxa1pTQ0pLaHNfUnFsU3BEUDJlMQ?oc=5",
    "date": "2026-12-24T09:46:24.000Z",
@@ -3809,6 +3908,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T11:06:12.330Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、日清紡ホールディングス",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sbjVjNmlJWWUtSUU5X3VIZ0gtcmpVT1VWcThlNHpQZ0tsc0NOMmoyUzJ4NWJyZzJWZW42SlN2ZDhxRFVRV3pRbFlsdTVpWTRndF9JYklzcmFfcVd1UFlKT0ZBdDZIT2w3UXlVdw?oc=5",
+   "date": "2026-12-24T05:43:47.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T22:06:18.888Z",
    "mention": "body"
   },
   {
