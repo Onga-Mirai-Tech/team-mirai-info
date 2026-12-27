@@ -1,8 +1,14 @@
 {
- "updatedAt": "2026-12-27T02:06:12.745Z",
- "lastAttempt": "2026-12-27T02:06:12.745Z",
+ "updatedAt": "2026-12-27T03:06:25.391Z",
+ "lastAttempt": "2026-12-27T03:06:25.391Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 党公式",
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史"
+ ],
  "items": [
   {
    "title": "日曜サロン 政治記者が引き出すゲストの本音、日本の未来図",
@@ -46,6 +52,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-26T21:06:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -443,6 +460,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-26T03:02:50.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "最大9連休の年末年始、出国ラッシュ始まる 雪で交通機関に乱れも",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GV21sY040d1BoOHY0ZjUtY0ItSTFvdDhLZ0QzbldfMUVpMGdUb3kyMmhmMmRvS0k2TVFIc1FZQWdRMXBuQmNvYUJlVnljWjJ3NDQzRVI1Y0ctOGEzV09MUnI0QU14Q1BvQy1OTw?oc=5",
    "date": "2026-12-26T03:01:23.000Z",
@@ -473,17 +501,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-26T01:06:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -1512,17 +1529,6 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-25T04:22:53.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "2027年度予算、首相「強い経済と財政持続可能性を両立」 脱補正と説明",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iV0xfSUpjUTFqMTFwTTZuaVBKU0NSbE4zNnJvNTVmVEthUXBBQk5qelRHQ3dBQTgyQ3NRcVBoRFRwWXY5Z0Z2c3hDbDJWenRLejRrOUhodVN6VnhrdDFmLVRjVnkxY3ByM1BTNQ?oc=5",
    "date": "2026-12-25T04:10:00.000Z",
@@ -2065,6 +2071,17 @@
    "mention": "body"
   },
   {
+   "title": "JAL、月1万円以上のNISA取引でポイント付与 SBI証券と連携",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01QkxYQ3NvX3B1WXQ3U3Qwa2NwOWpJWDJmd2E2UHN2ZzdEbkdyV0k1RW1nRzltazBlLVM5b05Zbl9HNHhZR1RGeVBTbExQX3RneTdmaTZ3T0YtSUU3UkpSaXhENHhXa3Fkd1hQdw?oc=5",
+   "date": "2026-12-24T08:24:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T03:06:25.391Z",
+   "mention": "body"
+  },
+  {
    "title": "公立高専の運営費支援2倍に 総務省、理系人材育成へ27年度から",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81eHVHQnctb1N1NzdybHpTcVBLYWF0cEc2VDNFalF0TmxsT1dSRGdJVFpKVHlrUEZxd01JYjRmcnZ4SVVQZFZhRkxWcFprSUVnbms0YkJSR1ZUbnFOM0hUY1Z6Y2hTODNMRXp3SQ?oc=5",
    "date": "2026-12-24T08:23:02.000Z",
@@ -2258,12 +2275,12 @@
    "mention": "body"
   },
   {
-   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！12月23日(水)21時頃開始予定 ※時間変更あり",
-   "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
+   "title": "YouTube【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表",
+   "link": "https://youtu.be/mgfBgEYy0YE",
    "date": "2026-12-24T02:04:33.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -2346,6 +2363,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "スタンリー・タンのニュース・発言など最新記事",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3U1ZUZuTFNKa0xCZ2I3Z180LWx0YW9QQnRWcnFNOFR5Z1ZsMXNwVnEwcmFMTHl4R2FEOEhBcUF0ZHk3UmZMS2V3OU9tNTVHWTJDc1B4SVNvYmFKRnNlbGtFTkN1eURDc0ZDM21wZlpjN05Ic292b1lNb0NPQnpfTzkyN09EbmtaWDU3blU5YUpQU0lfZ0hzWmpOdEpMbmpQYXlOVDFB?oc=5",
+   "date": "2026-12-23T19:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T03:06:25.391Z",
    "mention": "body"
   },
   {
@@ -2894,12 +2922,12 @@
    "mention": "body"
   },
   {
-   "title": "【チみラジ】#10「安野さんは友達はいるんですか？」ゲスト：みよし こういち氏【安野貴博×石井玄｜ポッドキャスト】",
-   "link": "https://www.youtube.com/watch?v=iYDBTXLpyQA",
+   "title": "ポッドキャスト「チみラジ」#10 配信",
+   "link": "https://youtu.be/iYDBTXLpyQA",
    "date": "2026-12-22T13:00:29.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -3154,12 +3182,12 @@
    "firstSeen": "2026-12-21T10:06:09.418Z"
   },
   {
-   "title": "【ギュられる。】AIに仕事を奪われる？受注減・採用停止…現場の実感と496件の声から考えるAI失業【前編】#チームみらい #安野貴博 #ベーシックインカム",
-   "link": "https://www.youtube.com/watch?v=l4BqKZLkjfs",
+   "title": "YouTube【ギュられる。】AIに仕事を奪われる？現場の実感と496件の声から考えるAI失業（前編）",
+   "link": "https://youtu.be/l4BqKZLkjfs",
    "date": "2026-12-21T09:30:26.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -3410,12 +3438,12 @@
    "mention": "body"
   },
   {
-   "title": "【政治とカネ】データ×AIで政治資金の透明化はどう進む？国会・政党・有権者の次の一手を西田尚史氏に聞く【後編】#チームみらい #峰島侑也",
-   "link": "https://www.youtube.com/watch?v=KMgLU94JOTk",
+   "title": "YouTube【政治とカネ】データ×AIで政治資金の透明化はどう進む？西田尚史氏に聞く（後編）",
+   "link": "https://youtu.be/KMgLU94JOTk",
    "date": "2026-12-20T11:00:38.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
@@ -3679,12 +3707,12 @@
    "firstSeen": "2026-12-19T12:06:12.222Z"
   },
   {
-   "title": "【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？データベース運営・西田尚史氏が忖度なしで評価【前編】#チームみらい #峰島侑也",
-   "link": "https://www.youtube.com/watch?v=wrVhWAuBJ00",
+   "title": "YouTube【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？西田尚史氏が忖度なしで評価（前編）",
+   "link": "https://youtu.be/wrVhWAuBJ00",
    "date": "2026-12-19T11:00:05.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
@@ -3757,12 +3785,12 @@
    "firstSeen": "2026-12-18T23:06:10.580Z"
   },
   {
-   "title": "結局どうなった？消費減税｜国会会期延長｜週刊チームみらいNEWS (2026年12月18日) #峰島侑也 #古川あおい",
-   "link": "https://www.youtube.com/watch?v=3TR2pm6gxSY",
+   "title": "YouTube「週刊チームみらいNEWS」（結局どうなった？消費減税／国会会期延長）",
+   "link": "https://youtu.be/3TR2pm6gxSY",
    "date": "2026-12-18T22:37:31.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "furukawa",
     "mineshima"
