@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T00:06:15.565Z",
- "lastAttempt": "2026-12-28T00:06:15.565Z",
+ "updatedAt": "2026-12-28T01:06:13.692Z",
+ "lastAttempt": "2026-12-28T01:06:13.692Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -146,6 +146,16 @@
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T15:06:12.270Z",
    "mention": "body"
+  },
+  {
+   "title": "党員・寄付者向けニュースレター「チームみらいTIMES」を掲載",
+   "link": "https://team-mir.ai/news/20261228",
+   "date": "2026-12-27T15:00:00.000Z",
+   "dateOnly": true,
+   "type": "official",
+   "kind": "news",
+   "source": "党公式サイト",
+   "firstSeen": "2026-12-28T01:06:13.692Z"
   },
   {
    "title": "宮崎県知事選挙、多選「考慮した」77% 共同通信出口調査",
@@ -2863,6 +2873,17 @@
    "mention": "body"
   },
   {
+   "title": "東京商工リサーチ、2026年7-9月の上場ビジネス・シティホテル「客室単価・稼働率」調査結果を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mWHVIZTBLWFFuSlU0a2ZaRnl1YTNFNFllU1NmeU1YSUNFMVZmeTNNTFRMNFhoZGRKeU1HbWVIbEF3OFkza00wYXlPTWN0LS1laUhyTFNlbkQ0aUZTenl6akk2ek13TDJ1b1pfcw?oc=5",
+   "date": "2026-12-25T02:19:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T01:06:13.692Z",
+   "mention": "body"
+  },
+  {
    "title": "「推し活」9000万人、地域潤す 香川は1公演で波及効果3億円",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XakhJTnpra1NDZ3QxbmpENFpLdVQ2ak4wN1lLbDV1a0VPcEdtMWJtUGlsM3JQcVhvSGdZQmc3RWdOMzJHX3kzX1JhVW1PdHBrWmpzUVp0d2puZGNIRDJ3R0d3SUM4ZllWWUVkbQ?oc=5",
    "date": "2026-12-25T02:01:00.000Z",
@@ -2926,6 +2947,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T18:06:35.708Z",
+   "mention": "body"
+  },
+  {
+   "title": "矢野経済研究所、クレジットカード市場に関する調査結果を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KT3JDc3Vxa1J3OHdNNXM2dkt2cDk2eHdjWEpEemgya0lXU3JnTkNmQjRvZTh5T0NGX09RZS1XcjUtRE0zeWo5bDVsOTJYaHRveXRENXJvMDMtbnp3NTdtOXo5MVFuczRFZzBucw?oc=5",
+   "date": "2026-12-25T01:33:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T01:06:13.692Z",
    "mention": "body"
   },
   {
@@ -4010,6 +4042,17 @@
    "mention": "body"
   },
   {
+   "title": "住友生命、2027年1月1日より一時払終身保険の予定利率を引き上げ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rTC1fME1CQ0RUZndFN0FzR0Mta2NPN3prdDZGNVZVTnpyQmExNGlGVnVpcnM0elR5V2VzdmdJSEkzNUkxS1Z4Q19pa0cyZ2NfVnQ1SWNVcTRndWVIQWtHVGhwTXh2c1NwTzg5Ug?oc=5",
+   "date": "2026-12-24T06:11:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T01:06:13.692Z",
+   "mention": "body"
+  },
+  {
    "title": "JR西日本商事、「500系新幹線」と試験車両「WIN350」をモチーフにした商品を発売",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42X2NveDkzem9SdnBOanZ4QXlrMTk5ZVlxS1dpakl0WURqeDg2akQ3Vk5rbVRzVGR3ZUw0d2ZXTlVLSmd6UVFuNVZEeUFLNnFuZWItbWR4ZkJNcGItLUNLblYxZHRUenQyOXdZMw?oc=5",
    "date": "2026-12-24T06:02:08.000Z",
@@ -4843,6 +4886,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "東京海上あんしん生命、変額個人年金を販売 運用ニーズ取り込む",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSVEVvZ1B0NldRb0lTSXY3eGNCNVpIX1VKelM2VTQ2OGVqdlJtcVJqa1pSZWNSLW44WFV6WVh0R0R5NVFqbDdEbFNXbUJQenFDclVLN3djMHA3YWh1VmZFa3JnUUxOWVh5dXNkNw?oc=5",
+   "date": "2026-12-23T07:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T01:06:13.692Z",
    "mention": "body"
   },
   {
