@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T17:06:14.898Z",
- "lastAttempt": "2026-12-28T17:06:14.898Z",
+ "updatedAt": "2026-12-28T18:06:36.394Z",
+ "lastAttempt": "2026-12-28T18:06:36.394Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -68,17 +68,6 @@
    "thumb": "https://i2.ytimg.com/vi/az1FNGc64VU/hqdefault.jpg",
    "description": "チームみらい 2026年12月19日～12月25日の活動報告は、#峰島侑也 と #安野貴博 がお届けします。本編をぜひご覧ください！",
    "firstSeen": "2026-12-28T10:06:17.408Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-28T06:55:39.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
@@ -158,6 +147,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T00:06:15.565Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-27T18:54:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -3109,6 +3109,17 @@
    "mention": "body"
   },
   {
+   "title": "お年玉にも物価高波及 27年平均予算、過去最高の2万6671円に",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWS1c0LWNLT2NfVGpqOXZZRGRBZHlwa3FIX184QWdEcy1FeTJYdEYxZEp1aWlGVDFrUEpVUFpYUDZVRzJYanhIZHBrTnBxNGtXYW0tUmptaTh3U0NMN1VGeDdRNTVValpXaVdwOQ?oc=5",
+   "date": "2026-12-25T02:40:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T18:06:36.394Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、マツダ",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNDZjMU40aTB5ZTZwS0U4U256alhwdEhsLUo2emM0MUI1UXNoNFhxaTd0V3ZTQ1BGaTNob0NwUjBpOS1iUzVOOFJDakRfeUd0SFV6WDBOaUt4Rl9XT0JOWDNYU0c4U3ZIc2dUQg?oc=5",
    "date": "2026-12-25T02:39:50.000Z",
@@ -3293,6 +3304,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T01:06:13.692Z",
+   "mention": "body"
+  },
+  {
+   "title": "とがめられた職場恋愛、クリスマスに決めた退職 引き継ぎせず訴訟に",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kaGNYS25XTU9PUlVsdW9HTE5GTkMtcWo3QWQxWk1JYndiUWZvYlhPNmt6Y3hKYTRWU0IzTkp6V0ltMzFNVFZVZEpVOWZDTFFKc1F5OUlyXzZ5R3FUT1JNZDYyX1Y5cDljM3BmdQ?oc=5",
+   "date": "2026-12-25T01:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T18:06:36.394Z",
    "mention": "body"
   },
   {
@@ -5134,6 +5156,17 @@
    "mention": "body"
   },
   {
+   "title": "美術史家・池上英洋さん（4）留学でお世話になった加納達則さんの絵",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SSk56WVFVcVh2OHY4MmlJWkRHZm9JUmpjdV8yMkg3MjF2VG14NnpsdmFPZjMtVVIxY3hvaGZuSXk4OVozdGJObUItelJtdWlZTXlmaUtXeTk4bTlWc2xPajdLWkk3Wi1yT1htYg?oc=5",
+   "date": "2026-12-23T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T18:06:36.394Z",
+   "mention": "body"
+  },
+  {
    "title": "スタンリー・タンのニュース・発言など最新記事",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3U1ZUZuTFNKa0xCZ2I3Z180LWx0YW9QQnRWcnFNOFR5Z1ZsMXNwVnEwcmFMTHl4R2FEOEhBcUF0ZHk3UmZMS2V3OU9tNTVHWTJDc1B4SVNvYmFKRnNlbGtFTkN1eURDc0ZDM21wZlpjN05Ic292b1lNb0NPQnpfTzkyN09EbmtaWDU3blU5YUpQU0lfZ0hzWmpOdEpMbmpQYXlOVDFB?oc=5",
    "date": "2026-12-23T19:30:00.000Z",
@@ -5186,6 +5219,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:27:04.290Z",
+   "mention": "body"
+  },
+  {
+   "title": "中国・振海智能、「局所乾式」で水中溶接 海洋設備補修へロボ開発",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsSzNxWndBUkVjaVlHa29EZkFyZV9MN2ptOHBvMWNCWnFsdUlUWmVGWjJhc2RpdWJIcENsOE1wRDhCVlR6QnM5V1RjcEZPX1Jsd1Y0N2tWVThvUllwRlpjZ0dudkxhREhrVF9zUw?oc=5",
+   "date": "2026-12-23T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T18:06:36.394Z",
    "mention": "body"
   },
   {
@@ -5551,6 +5595,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "11月の工作機械受注額46%増 単月で過去4番目の高水準",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNanVfVzFGbElyX2NyTTMtMHdJN1QxckZpUkc3SWhkZ1NqaVpFZzR0MWFoa25sTXVrbjU1OGJZeHNDVWw4cndKTldXcmxMcjgySzFsVWhlU0dqaUtDdnlwSTZNbG9ZckFSd0pxTg?oc=5",
+   "date": "2026-12-23T08:55:26.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T18:06:36.394Z",
    "mention": "body"
   },
   {
@@ -6012,6 +6067,17 @@
    "mention": "body"
   },
   {
+   "title": "［社説］税収の偏在是正 国は地方と東京の溝深めぬ抜本改革を",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBZG5YWkg0ZjRMYkRPbTAzcDZhYmxkc3duZEtBZG9jTGpZbDc4X1BUNFJIalRSN01JY1Q3T3lPSUV4UlVpY0ZSMnFZcmczVEtMLW9sdXVKSEdDU0FNR0lsM2lyVXlYc0JmTWs4ag?oc=5",
+   "date": "2026-12-22T10:05:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T18:06:36.394Z",
+   "mention": "body"
+  },
+  {
    "title": "ウリ信用組合、北海道財務局が刑事告発 検査忌避の疑い",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ORmNRNUsyZVYwZjFaRjZGWnNQeFJGa3ZkUWlHaE9ZZ2ZHTFBNTjNhc1E4Z3BLVWgzdTFlaVJnUmgwQnkxaHVyZWpSckl1ZGRoSFZnaFRWT01EM0hfRkRBd0Foc2JFYTR4Z2d0dQ?oc=5",
    "date": "2026-12-22T09:58:55.000Z",
@@ -6089,6 +6155,17 @@
    "mention": "body"
   },
   {
+   "title": "武田薬品、ENTYVIOの点滴静注製剤が潰瘍性大腸炎およびクローン病の小児患者に対する治療薬として米FDAより承認を取得",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aQ0lpTll6R0p5SFBYcDFVVjB2VDVOOHowZE9jQlZKZlFnakxDVUE2alJWRVdvaTlfd3ZJT3gwSjhHQVZvd0FmOWh4M3p4QWNuclN6eVVKTkUxNjNnRkgtRWkzU3o3bXZYQlVqRQ?oc=5",
+   "date": "2026-12-22T08:21:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T18:06:36.394Z",
+   "mention": "body"
+  },
+  {
    "title": "横浜ゴム、メキシコ新工場開所 27年3月までに乗用車用タイヤ量産",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXR2dsbzIzV1pPLUdrQW5CNlNZTnhkWlIyQ1hiOFF5S1NDVmhoelZPY1ZDUlFOVEp5a2liWTNDeTB4Y19XYlk1WVdBajJ1M1VGanJ5ZnZsWGtWSFhURTdDdXpDYzBzSGRSLXpFNg?oc=5",
    "date": "2026-12-22T08:20:43.000Z",
@@ -6108,6 +6185,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T17:06:14.898Z",
+   "mention": "body"
+  },
+  {
+   "title": "NTTデータ先端技術、AIによる暗黙知活用のアセスメントを提供開始",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qdE5jeFVSNDEyZ3ZRejJib0d4cGx4RmpNNDBMNkUwWFFtLTY5bWRBT01OdThXMkUxTkdETWRxR19JaVJjZjRNTzFZSlJmQ1QwOVQ2Vm1UNGZCOXFXRko1Ylpyc0dUNkVScm01ZQ?oc=5",
+   "date": "2026-12-22T08:08:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T18:06:36.394Z",
    "mention": "body"
   },
   {
