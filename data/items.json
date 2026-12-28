@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-28T18:06:36.394Z",
- "lastAttempt": "2026-12-28T18:06:36.394Z",
+ "updatedAt": "2026-12-28T19:06:19.925Z",
+ "lastAttempt": "2026-12-28T19:06:19.925Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-28T13:53:02.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "なんで勉強しなくちゃいけないの？",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
@@ -147,17 +158,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T00:06:15.565Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-27T18:54:38.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -3472,6 +3472,28 @@
    "mention": "body"
   },
   {
+   "title": "華金クリスマスでも「予定なし」55%で3年連続増 あり派は予算増",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XWDVMSHhUVGhwY205dUI0YmJ6akotSzVOZUVMV3phdEpkRDFjS1dtSXJoZ1BzUTl1YWJEVU1YREhDZi13b2xzV210eG1kQjRZVzdBcWNMbEF5NWFoN3RNUWFFS1V1S0tUZVhUdg?oc=5",
+   "date": "2026-12-24T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T19:06:19.925Z",
+   "mention": "body"
+  },
+  {
+   "title": "人口減少、埼玉県も「再編」「再建」の大波 26年回顧記者座談会",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4NDNYc3B4MF9KY3U5S2QxTTB0NU9MUFNOeWxQX3NlQXRuLTVGNGxxSXg4Nl9PM3FQajIyZEl0Z0lkMEw4akFGckdIcEU0dURMbkd3MFJHTlA1bXVOaWFNeUR0Vm4tb0ItTXZzMQ?oc=5",
+   "date": "2026-12-24T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T19:06:19.925Z",
+   "mention": "body"
+  },
+  {
    "title": "OpenAIの「娘自作･結婚式」騒動、社員が無許可で監視を無効化",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIVG8wTUJTbm9UcHIyOFVuOTVqYl9pNlVjMVo1dEh1M0RGQVBrQk9QM3pGZFUteVBhZ1JIWHhscy12Y2t0TkRObXlQRnZmM1lWOGVDUzhsYk00aWRVUHFCeWJXdUV3bWdmdTZYdw?oc=5",
    "date": "2026-12-24T19:38:11.000Z",
@@ -5367,6 +5389,17 @@
    "mention": "body"
   },
   {
+   "title": "ヤマエGHDが宮崎市に物流拠点 事業費300億円、新規雇用300人",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zLUFiZDMxTUdQbExrS1dOaEdhWHMxaC1tbEcyd3dqNFd3UzlacmxCNWZDX1NhVEdrQl9ULUJRVmRmUGN5ZXpMaGNjRUwzeFM4R2RTMzk4TDE3Z3dWcEZrT2xQa0tvVnh2Q2FuOA?oc=5",
+   "date": "2026-12-23T10:12:33.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T19:06:19.925Z",
+   "mention": "body"
+  },
+  {
    "title": "広島県福山市、防災拠点でヒト型ロボット GMOなどと実証実験",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IcDNCN0NwaWdDUzNBcklrbkFTeUpueUJxdG52cjRrc3FhQkdUbUNRMVdSNU42ZkFJbmN3LVRKRzJfdmZSLUlIR2ptTFRPaFhXeXhVTVBhM0JHRFR6dUZzYW5KV2ROVXhReDBJWA?oc=5",
    "date": "2026-12-23T10:10:54.000Z",
@@ -5386,6 +5419,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T21:06:07.667Z",
+   "mention": "body"
+  },
+  {
+   "title": "介護2割負担5年越しで拡大、年収240万円以上 改定率3.71%",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52MzVWdXljT255RjNDMDNHMDJLNU5WeDhzYlU2Q00zUi1uazNSRGYyTWNWVjEyaDlQdG1YdVVLbFBNQ1I1VkJBdWNRaE4ydzZaMkdSR0I1Rmxmd0tvN2FYTUVtWkRQWDVvT3ZObw?oc=5",
+   "date": "2026-12-23T10:06:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T19:06:19.925Z",
    "mention": "body"
   },
   {
@@ -5694,6 +5738,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T07:06:27.834Z",
+   "mention": "body"
+  },
+  {
+   "title": "山形市が地場産業成長プラン 「案内所」起点に観光振興、消費額増へ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EOFNDSVpNdEFZUEVOTGxGX1QxcHhteThzbm82dkM3QllacDBXejZORGpSQkkzTzdjcDlsa2xlMUphbWItbEZyeDV3ZWdaYTJadUpzaGtnZDR3bVZuVldhRC16cnJqVk5wOVhPUQ?oc=5",
+   "date": "2026-12-23T07:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T19:06:19.925Z",
    "mention": "body"
   },
   {
@@ -6328,6 +6383,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T14:06:19.087Z",
+   "mention": "body"
+  },
+  {
+   "title": "KDDIアイレット、「AI Web アプリケーション脆弱性診断サービス」を提供開始",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GT2xPNEo1cElOcUxfS2gtMWJxVEJ0WGdVXzMxN1pDZm8xTEg2eDctbWYxR3hGNmhJa05ISG1BRG9BWDF2Q0NoZzVRSDlwVVVKZEFOU1drb2lNZ2hGc3pVckQ0X210c0RRVDEzYw?oc=5",
+   "date": "2026-12-22T03:23:57.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T19:06:19.925Z",
    "mention": "body"
   },
   {
