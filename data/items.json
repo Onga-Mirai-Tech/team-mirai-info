@@ -1,11 +1,8 @@
 {
- "updatedAt": "2026-12-28T14:06:19.087Z",
- "lastAttempt": "2026-12-28T14:06:19.087Z",
+ "updatedAt": "2026-12-28T15:06:19.244Z",
+ "lastAttempt": "2026-12-28T15:06:19.244Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 TBS",
-  "ニュース検索 古川あおい"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "なんで勉強しなくちゃいけないの？",
@@ -2749,6 +2746,17 @@
    "mention": "body"
   },
   {
+   "title": "日本フードサービス協会、11月の外食産業市場動向調査結果を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QeGpoVS1JNC1fNDg1SzN3UVphTVZUZ0lRNjFMWVZoalVCeGl6SVJsSU1KSG1URG82Y1dXX1VKRW9zc0JaUDVITWFUcmRmZ0tnM0lzNU1LYXJZM3ZKN2pFRDg4NF9hSEVXZ0Y5cQ?oc=5",
+   "date": "2026-12-25T05:19:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T15:06:19.244Z",
+   "mention": "body"
+  },
+  {
    "title": "スペースデータ、ウェブサイト「文化を守る」で福井県の毫攝寺 御影堂を空間知能で再現し公開",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iOTBfWmJtdDBYbG93cHo0MXQxWDRtamszZ3AyNmxReGtjOTBzTE41N1VVcC02bnVPY3VfbGhFbnFmN0ZXYy02ajh2dnNpMWJiSmJ4MWVzYzQ1MzB4bG5OSllkejBxRUgtSDdsWg?oc=5",
    "date": "2026-12-25T05:17:11.000Z",
@@ -3398,6 +3406,28 @@
    "mention": "body"
   },
   {
+   "title": "「人類を終わらせる。」AIから宣告文が届く日 27年、共存への仮想実験",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wS0VSQ1NTY2VMUjI0djhBYkZmNzAwWmFkWi1nY3RfZ1o0bEdGRm9DT1pXYzFoNWZqdTMwZlJQeDBLVDExOS1RZGxNYmUxZlg0OWVuQVR1ZGlqWk9lRG0zYkhuQ01ETGdRLUlCWg?oc=5",
+   "date": "2026-12-24T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T15:06:19.244Z",
+   "mention": "body"
+  },
+  {
+   "title": "ローマ教皇庁チェルニー枢機卿「アンソロピックは大きな間違い」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yemNxZWhUOXZ2X0lnNTU2SEcyNHd5bDFlbGFNUVJtV25TaXdxS3RIeWF3SzhpMEFaeWgyNWcyZjVxOThGNUZ1cTl3UmZjb2hKRUI4QV9JT251OVNDbEtmeV9zUzVod0MtMmRWSw?oc=5",
+   "date": "2026-12-24T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T15:06:19.244Z",
+   "mention": "body"
+  },
+  {
    "title": "OpenAIの「娘自作･結婚式」騒動、社員が無許可で監視を無効化",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIVG8wTUJTbm9UcHIyOFVuOTVqYl9pNlVjMVo1dEh1M0RGQVBrQk9QM3pGZFUteVBhZ1JIWHhscy12Y2t0TkRObXlQRnZmM1lWOGVDUzhsYk00aWRVUHFCeWJXdUV3bWdmdTZYdw?oc=5",
    "date": "2026-12-24T19:38:11.000Z",
@@ -4017,6 +4047,17 @@
    "mention": "body"
   },
   {
+   "title": "鈴与商事、空調設備販売の三州を買収 首都圏で事業拡大",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DQXE3a3Uydk4zWnUtVWNTVjBlNzFRT1VSS01lYUtpZzNsWjd6YU81U1FNWm1XWEpYSXByVDdQQ2xsTVBFNHJhRmx0cFo5VUNBeU5heUNCN1NHVG9Ja0lpeWVEeTYtdm4za25yaA?oc=5",
+   "date": "2026-12-24T09:08:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T15:06:19.244Z",
+   "mention": "body"
+  },
+  {
    "title": "HKS、静岡・新東名のサービスエリアにカスタム車展示",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOVlqU19aT3dGTWtwS1NXYmRJVk56Ykg2QlRpTTVtV1VucG9Wd0hab0NWYTM1QTVxUXJNYnpfZk1OT1hUVHNTckRZR1JYTWNOcGYzbm5wRDNMMWp3VXhFSXducTJ4Q2lCTGpreg?oc=5",
    "date": "2026-12-24T09:07:08.000Z",
@@ -4300,6 +4341,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T19:06:15.968Z",
+   "mention": "body"
+  },
+  {
+   "title": "失効免許証流用 警察庁6部署に業務指導、神奈川の巡査長を懲戒処分",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53MWtiVGRPS1Bvd2lnUi1JRW1ZWHhIU2ozNlczMXpNRWZaMDZOYjJDdGpSM25XdzlHeDZXank0NUp0bkJUSTBTTTF2M2pIMnlWemhGM3ZWVWFaanZZOW40WklQZTl4alZpRzVmZA?oc=5",
+   "date": "2026-12-24T07:55:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T15:06:19.244Z",
    "mention": "body"
   },
   {
@@ -5150,6 +5202,17 @@
    "firstSeen": "2026-12-23T13:06:16.305Z"
   },
   {
+   "title": "国会会期延長、15年ぶりの年2回 高市政権「参院強硬」を堅持",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKZWk0ZV9fZHlJMkVqeEcydkRZZHBvUXcyRmluR1hKcW1XUUlKV3JFWDBXYUt1Tl9sdjhnMjc3UWVkYUxJTDJnVGEyeUNZbmhPbmlXa1JYeFZiQmxlb3R1MEdqZmlvSW0yZ1FGeA?oc=5",
+   "date": "2026-12-23T11:21:56.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T15:06:19.244Z",
+   "mention": "body"
+  },
+  {
    "title": "ジャックス、個人情報3万2000件漏洩 学生証の画像データ176件も",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nekY4dW8zWVZkMklka1JVRF9CbzM0cjc4YlZDMk1uMWlQWFh2WDRZLU81N1VBSFBEN0UxRURKSmhITjFFYmZZRnFmUC1uZVRCei1jNmNSUTdYX0h6VkJZQkJYNTd0cXctRTZxWQ?oc=5",
    "date": "2026-12-23T10:50:20.000Z",
@@ -5935,6 +5998,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、チャーム・ケア・コーポレーション",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGRVcxTFM2N3U2ZFo0b2tOblpudXJPNkFfZFJLeHEzNFRucTRHTDhyRGI4eHJKc1UyVkU3bTlPMXR1Q1RlQ0tkSXZJN0g2Z1RfNGsxY2pVaUJiMjRnU0t1aXZMU042THhBeXVncQ?oc=5",
+   "date": "2026-12-22T07:16:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T15:06:19.244Z",
    "mention": "body"
   },
   {
