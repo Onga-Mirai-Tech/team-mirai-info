@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-28T05:06:21.726Z",
- "lastAttempt": "2026-12-28T05:06:21.726Z",
+ "updatedAt": "2026-12-28T06:06:28.287Z",
+ "lastAttempt": "2026-12-28T06:06:28.287Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
   "YouTube 安野貴博",
-  "YouTube 高山聡史"
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
  ],
  "items": [
   {
@@ -24,13 +28,24 @@
   },
   {
    "title": "改正皇室典範が成立、衆院解散総選挙で自民圧勝 令和8年国内10大ニュース",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZV8wVlRUMks2dThCVjh3Y1hLNExrcWhYYmFSckFMSGJfdHlEMjUtb2c0djlQcTAxSDBIZk10SzJ3N0E0bzc0R2pseUlEXzI3MDdDeFJidTItUVNwOWVoendkOUE4UV9lOUJ0WFc3S21OZWxVU04zWTdnaU9KZHVlVHp4UlRORUVBd2dacg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbUVZTkVEQnZGWFA3cFhfcWExTEdBU1MzcnVLb1NQUFZMRDhTZXIwU2RGU25ZNXNtMi1BOVFtZGlXdHRhMDhYdDEyV0xiWFFBMjRiWlAtZUpMQ1p1SHlwbGxBYkRXRjd3YzZhVWtnSndBeWFqRnc?oc=5",
    "date": "2026-12-28T03:00:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-28T03:06:24.483Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-28T00:56:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -42,17 +57,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-27T22:56:40.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -1665,6 +1669,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、福井銀行",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94V2RVaUdvd094algzRGFFRXBkSkMtcVRxVENxRzlIOEhxWGNYTWItZHBYZVNWRW9UVWlWN3ZqZmkzeW9PTFZaaVlNUHRGdmVIM216U0Y4emVETEdiUXVUQ2tXaEhNeFdhN3A5cg?oc=5",
+   "date": "2026-12-25T10:12:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T06:06:28.287Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、ソニー生命保険",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwY0hXbEZ2M29pM0NjMENRcElrZTNKQkswSXRLeGhBTUN4XzRWQVN4OHNXTThhVmZfdEJrRFc0VXhDQU5CQW5wNVNPdjY1VnJyZFZaMHJ5bmc4U2FwZVVjcVhqTXEzX2NtcWV2UA?oc=5",
    "date": "2026-12-25T10:12:35.000Z",
@@ -2605,6 +2620,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、不二越",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PMjZHaTg5aW96anAwZDRvaURsREVmX25Ibkh4NDJOeHdDYWIxTVdhQUhtSGxKamxXREpQS1hJRWhLZkNmSFBUWU9mbHprMVE4M0d6SXFWTG9lR2ZHWWNuQW91Tk54Q3F4ZmtTcg?oc=5",
+   "date": "2026-12-25T05:16:07.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T06:06:28.287Z",
+   "mention": "body"
+  },
+  {
    "title": "慶洋エンジニアリング、「通信」を長期間備蓄できる防災用モバイルWi-Fiルーター「AN-S117+」を販売開始",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OQ2ltQV9OSml2b0pwbGFrMjE3TC02M2cyMVFrVzVmUFJMRDd2RnhaZURqckpzTkFwS3loa2xqU1ByQnI3YnQzYnpid2luVmZkWlpIQkJrTE1mZGhfNmVZOWk3NzJ1Y3VRaXRUUg?oc=5",
    "date": "2026-12-25T05:15:11.000Z",
@@ -2822,6 +2848,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、GMOフィナンシャルゲート",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MTEN3ZWFWTXU0R1pPdUZyX09xYU82Ny1oa3l2SUFPeTBZdmg2Y2pCczUwRnpla1VzVDN3eG50elN5ajNQUGt6Zm55UDFGWEp6NXo3ZlVobzhPX0w4S0dBZ1J0WHZjZm5DRlFSdw?oc=5",
+   "date": "2026-12-25T03:10:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T06:06:28.287Z",
    "mention": "body"
   },
   {
@@ -3317,6 +3354,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "芸備線存廃巡り詰めの議論、自治体は地域へ影響指摘 協議会幹事会",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wSkVWX2FoQWRGcngxZzhqandMZmJoY2RxV0hVYkY1RGtaMnlERUszTkdHVW5xN19acW5qTkFRVkpIVkt5a2tjZ1FZNHJJanZlTk85ZExQOUc0anMxMHlTQmZhazRrR1hOYjdoQw?oc=5",
+   "date": "2026-12-24T10:56:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T06:06:28.287Z",
    "mention": "body"
   },
   {
@@ -3840,6 +3888,28 @@
    "mention": "body"
   },
   {
+   "title": "中部電力系、静岡県内の電線工事で申請漏れ 自治体と190万円精算",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JYTZTanA3MTlLb0RlMUptLV9OdllFdlZnajl2eTBTVTNQbWI4VEMzRS1rUTZpV3VBVnVHUlIyalcyWWZSczNHejlFdE5lN3o5ZUtoRWdBRmpmVzNraTZDUzRkY3NNdXBBYi1DSA?oc=5",
+   "date": "2026-12-24T08:40:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T06:06:28.287Z",
+   "mention": "body"
+  },
+  {
+   "title": "南海フェリーの航路存続へ国に支援要望 和歌山・徳島両県知事",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9feXNPOFpxRDluVEE0SDYxcU83a0VmUFdvck5jYXk1TGZXTXZIMW5BQkdrQU1HU3MwOHIwQXZxZ3ljWGNucWFMQmU5c2hkWHFOblJTYkpkN1V2YVZ6UVFSdEVfd0Q4Qm41MlJieQ?oc=5",
+   "date": "2026-12-24T08:40:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T06:06:28.287Z",
+   "mention": "body"
+  },
+  {
    "title": "スズキの四輪世界生産、11月は微減 15カ月ぶりマイナス",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEemNZQkIxdE9QSmRsbWtncjc5M0dJeXFWYXZXdndfUHRibG9oaU9jamxDSVIyOTFubjZxSUhDbjJPRzFjbW9vN0NpVy13eUZmaVE1T0lnYzVlM09OYjQ5M3B3bkZwMDJsTHlEcQ?oc=5",
    "date": "2026-12-24T08:39:26.000Z",
@@ -4082,6 +4152,17 @@
    "mention": "body"
   },
   {
+   "title": "HIS、鳥取県と包括的な観光推進に関する協定を締結",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GMGpUVFNPeW82V3ktU0swSzJkaG4xa0FzT0VSX1ZEWUplWUNMTmR4UEVVUTVpZ1A4bDJjYm95TzJpV0JQWVB6bDVDVWVnYk1FdW1aNFJDSGpSTlRieXdKenRTWUFhNkdab1Q4SQ?oc=5",
+   "date": "2026-12-24T07:01:01.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T06:06:28.287Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、住友不動産ハウジング",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lTEFWMHZuNUhiSTBJS0RoVEVRcFEyeFJWZlNEMWlPXzN3XzlRX1VGOUtNRFpjWkgtNF9uRjlqZElyaEFRSkFzNXN3QUlLT3pnVThmYXU1VGh2Z08tNWZ4ZnRMekUyQWp4N0hHVg?oc=5",
    "date": "2026-12-24T06:47:29.000Z",
@@ -4189,6 +4270,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
+   "title": "トヨタ系販売店と三重県志摩市が連携協定 災害時にモビリティー活用",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mT2ZjbGc0STgyY2J3cVloaF9HcXZoTnhicXNGc2VNZWlpMERrSEN1VTg5R3ZYbkhjMDM4eUdNRWNmRmlLcjhEQkN0bnRSdThTcmxCdDFWV3BhWjlVSWgtU01Zd0FGUWlEb1lRaw?oc=5",
+   "date": "2026-12-24T06:13:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T06:06:28.287Z",
    "mention": "body"
   },
   {
@@ -4717,6 +4809,17 @@
    "mention": "body"
   },
   {
+   "title": "日本維新の会、統一地方選前の2月に奈良で党大会 高市首相も招待",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QcW04ckFLZFlhRlhhcmpjQlZ4Qnoyd2NXZXlQWGhocm5pc3FIRXJTc09IdlhyR1pXYWt1VEU4Q3ZuaWVfNHJiY01YUEN1R3hxVG53X2EwQVQ5WExtSFEtckUxbTB6NmxGVUI1OQ?oc=5",
+   "date": "2026-12-23T13:12:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T06:06:28.287Z",
+   "mention": "body"
+  },
+  {
    "title": "臨時国会が閉会 政府・与党の国会運営に野党からは批判相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ia2RsNlY0QV9JZ1ByRjFfTG1wcjBzSDU5RVgwQUV5RnpwQ1N2ZmpBN0ZCWFgxMnVFUE1fZmJpVThBVDhMNzF0RTh5WEhQYUhxb21XaGROODNhZkREOFZnMXd3RkQ?oc=5",
    "date": "2026-12-23T12:49:21.000Z",
@@ -4970,6 +5073,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "FPパートナー、最終減益",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oOU5KSjI5NnJZckMyRXpmZzhaYzZJTkdHV1JuYVYtRDBNdXY3bHhrSW5KM3RtLWFQb2NBYmdwc09QU3A2MEF4YUcxNkljNjFqN1RrSGR0dThsT1VHcXZnX2pGbGVPSFQ1U2tVbA?oc=5",
+   "date": "2026-12-23T09:00:19.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T06:06:28.287Z",
    "mention": "body"
   },
   {
