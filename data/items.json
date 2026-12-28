@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T12:06:12.060Z",
- "lastAttempt": "2026-12-28T12:06:12.060Z",
+ "updatedAt": "2026-12-28T12:29:16.729Z",
+ "lastAttempt": "2026-12-28T12:29:16.729Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -45,6 +45,17 @@
    "firstSeen": "2026-12-28T10:06:17.408Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-28T06:51:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
    "date": "2026-12-28T05:57:14.000Z",
@@ -53,17 +64,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-28T04:53:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -1400,6 +1400,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T07:06:27.267Z",
+   "mention": "body"
+  },
+  {
+   "title": "高市自民圧勝、記者が見た舞台裏 2027年の政治・外交はどうなる",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YSFlNUExuN1lRZExRQ1dlRVdwOUVkZU51ZW9hbGZpTnRCUXhNcm51Z2hLdFZOck9BdHpfUWFnSURzbm56NlVwbGp0SnJYOVRtRG1KMVZ5c250Q2V1TUJrN1JBRjZjVFVxTnFNWg?oc=5",
+   "date": "2026-12-25T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-25T22:06:11.401Z",
    "mention": "body"
   },
   {
@@ -3290,17 +3301,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-24T20:06:16.750Z",
-   "mention": "body"
-  },
-  {
-   "title": "高市自民圧勝、記者が見た舞台裏 2027年の政治・外交はどうなる",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YSFlNUExuN1lRZExRQ1dlRVdwOUVkZU51ZW9hbGZpTnRCUXhNcm51Z2hLdFZOck9BdHpfUWFnSURzbm56NlVwbGp0SnJYOVRtRG1KMVZ5c250Q2V1TUJrN1JBRjZjVFVxTnFNWg?oc=5",
-   "date": "2026-12-24T20:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "日本経済新聞",
-   "mediaId": "nikkei",
-   "firstSeen": "2026-12-25T22:06:11.401Z",
    "mention": "body"
   },
   {
@@ -5819,6 +5819,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T21:06:07.667Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、日本ビジネスシステムズ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ja1EyMjl2dkdXRE1QcWlmbmVuQkp6SEMyMUcyWk9tMUtrVzFjMnVXYlExa2RhY19QMFR5Mmc2RjFEVlRjNXN3UTBvZ3l5eTRwTXV2ZDdxNFpybEQ2MTh6ZjNlaGx1UTFlb1I4dA?oc=5",
+   "date": "2026-12-22T08:32:20.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T12:29:16.729Z",
    "mention": "body"
   },
   {
