@@ -1,9 +1,31 @@
 {
- "updatedAt": "2026-12-28T19:06:19.925Z",
- "lastAttempt": "2026-12-28T19:06:19.925Z",
+ "updatedAt": "2026-12-28T20:06:16.235Z",
+ "lastAttempt": "2026-12-28T20:06:16.235Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "進むAI業務代替「成果に700倍の差」「創作活動でも」 日本の備えは？",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhUGFUa1d6UHpGeHo3UmxjMHVFcy1qU1VmYU85T211NHJHWlZMbG9UMlZwcHRlc2hzNm1mNlJzMkhpdGNRN3Z4T0ZzZExzbzVNamN4bmFXbHJmcXhDcWZSVkszci1hLWRLeTZvcQ?oc=5",
+   "date": "2026-12-28T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T20:06:16.235Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-28T15:47:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
@@ -79,17 +101,6 @@
    "thumb": "https://i2.ytimg.com/vi/az1FNGc64VU/hqdefault.jpg",
    "description": "チームみらい 2026年12月19日～12月25日の活動報告は、#峰島侑也 と #安野貴博 がお届けします。本編をぜひご覧ください！",
    "firstSeen": "2026-12-28T10:06:17.408Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-28T06:51:29.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "子どもが生まれてはじめたこと #チームみらい",
@@ -6276,6 +6287,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、SMC",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14QlM1ajdpVXhydEdzcmxIZGNNUW1VSzF0TkdBdEVLaGZaWWhRd1ZBVFdvSjBZeDk3TW1JOVR0aG5UWlo1dkZ6SEZ6Q2dHLTRnN08xU2RCdHc1bGREd1pmNGYzTnhUeFRvM3NLQg?oc=5",
+   "date": "2026-12-22T07:18:35.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T20:06:16.235Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、チャーム・ケア・コーポレーション",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGRVcxTFM2N3U2ZFo0b2tOblpudXJPNkFfZFJLeHEzNFRucTRHTDhyRGI4eHJKc1UyVkU3bTlPMXR1Q1RlQ0tkSXZJN0g2Z1RfNGsxY2pVaUJiMjRnU0t1aXZMU042THhBeXVncQ?oc=5",
    "date": "2026-12-22T07:16:05.000Z",
@@ -6394,6 +6416,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T19:06:19.925Z",
+   "mention": "body"
+  },
+  {
+   "title": "ソフトバンクと大和ハウス、建設業に特化したフィジカルAIの社会実装に向けて協業を開始",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HVmVXVDVHblJnOEYtbF9DWUVPUE56ZEhqQm5HdXF3clByZm8ydHZPZjlpLWtNSGpFQ2ZXaG9rUks4MEZyY3R5UDdKZG93TFc1eGFJTXhwZ3lSa0ZSNF9CX0prNk1Wc2J5ZkstVg?oc=5",
+   "date": "2026-12-22T02:08:03.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T20:06:16.235Z",
    "mention": "body"
   },
   {
