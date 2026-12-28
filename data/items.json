@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T01:06:13.692Z",
- "lastAttempt": "2026-12-28T01:06:13.692Z",
+ "updatedAt": "2026-12-28T01:43:38.193Z",
+ "lastAttempt": "2026-12-28T01:43:38.193Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -420,6 +420,17 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-27T01:59:17.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "フィンランド領空侵犯疑いはロシア軍輸送機 南部沖合で2分間飛行",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90NmZnWnhhc1ZxSzBTeWhwY1dVU1VXMjlWR2JpbGRITzBxNWxGcVdxeXB3Qm4zQlF3Vi1WWXEwcC1lQ1hJdWNYUURvaC0tZVlWaW9NUTFmZ1djeGVSeWZHYVVaYlZZdWthQlRuSg?oc=5",
    "date": "2026-12-27T01:14:00.000Z",
@@ -516,17 +527,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T10:06:35.290Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-26T23:59:37.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -2837,6 +2837,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T17:06:21.196Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃対処に241億円、「能動的防御」の機材整備 警察庁予算案",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fTWZXOTB3cVV2RnloVFQ5NHFKUDdOc0M0MWFuVlRsUnBFWEtKNDZKZ0xGTVNvMk0tVnJzUEpmamZaZUo0V25IX3pBOXlSNWlGMS16N3JvMzF6bEg2VnctSzdzTmRaSmFOQzFPaA?oc=5",
+   "date": "2026-12-25T02:30:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T01:43:38.193Z",
    "mention": "body"
   },
   {
