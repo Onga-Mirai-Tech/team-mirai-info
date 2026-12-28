@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-28T20:06:16.235Z",
- "lastAttempt": "2026-12-28T20:06:16.235Z",
+ "updatedAt": "2026-12-28T21:06:26.069Z",
+ "lastAttempt": "2026-12-28T21:06:26.069Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "中道改革連合わずか8カ月で分裂 後継「民改」支持率0.0％で解党へ 「旧立憲」議員の苦闘の1年 FNN世論調査分析",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVRVhjSmVZSENQY0R5MVE5UGc2TTZ5T0llTGZhMlVzVnotZm0tSXViMVFucERUWk9Qb3ZzRnhrbU9WV3V6X1JxTmotUEZZZw?oc=5",
+   "date": "2026-12-28T21:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "フジテレビ",
+   "mediaId": "fuji",
+   "firstSeen": "2026-12-28T21:06:26.069Z",
+   "mention": "body"
+  },
   {
    "title": "進むAI業務代替「成果に700倍の差」「創作活動でも」 日本の備えは？",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhUGFUa1d6UHpGeHo3UmxjMHVFcy1qU1VmYU85T211NHJHWlZMbG9UMlZwcHRlc2hzNm1mNlJzMkhpdGNRN3Z4T0ZzZExzbzVNamN4bmFXbHJmcXhDcWZSVkszci1hLWRLeTZvcQ?oc=5",
@@ -13,6 +24,20 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T20:06:16.235Z",
+   "mention": "body"
+  },
+  {
+   "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
+   "date": "2026-12-28T19:15:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-25T17:06:14.071Z",
    "mention": "body"
   },
   {
@@ -333,20 +358,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T13:06:11.228Z",
-   "mention": "body"
-  },
-  {
-   "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
-   "date": "2026-12-27T11:37:48.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "members": [
-    "anno"
-   ],
-   "firstSeen": "2026-12-25T17:06:14.071Z",
    "mention": "body"
   },
   {
@@ -5730,6 +5741,17 @@
    "mention": "body"
   },
   {
+   "title": "第四北越FG・群馬銀行が臨時総会、経営統合承認 27年4月新会社",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ydEc1bGtOMXZTVkthbGNjanFIb0hWZlRGYVU5QkJOeXM2LVVsaGtfeEtpU0xEUUxZNVBoT3Z4VmFRZ2pTQnZDYW5YV1I5SHJCS09xQnFjMEstckVWSnBSMEJXcDBabzU5MTRMRQ?oc=5",
+   "date": "2026-12-23T07:50:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T21:06:26.069Z",
+   "mention": "body"
+  },
+  {
    "title": "損保ジャパンとクオステラ、細胞培養時の追加負担を補償するサービス",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12Wm9UN3ZERGhYSGk2MkNZeWVKc0tGTXAzcHlWMFRSOXZ1bUJiWUlyOVFQZG9Ka0t6NmlFS2ZDR29xcnE4VndIUXMxMmJMeEIwUzdBZ1lBcTNGUWhWR2ZXUGU0dGxkRVVBaFdwVQ?oc=5",
    "date": "2026-12-23T07:36:57.000Z",
@@ -5793,6 +5815,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "クリント・イーストウッドさん死去、不条理な米国を悠然と歩く 刻んだ決意と苦渋",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93dVg1dDJhUnhJRkFEZU5aOXdDQzBRaEZJTG10WGVqY1FVNkJ0aXQ4Qno4dGktSGNWRmtkQ0VPVGRSOFdoQl83eFVJN1NTcFMxUlI1bUp6Z2REeWl0cWs0bUhWMUlQeVRGSHpkNA?oc=5",
+   "date": "2026-12-23T06:28:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T21:06:26.069Z",
    "mention": "body"
   },
   {
@@ -6276,6 +6309,17 @@
    "mention": "body"
   },
   {
+   "title": "中2女子6人に1人、1週間運動時間「ゼロ」 理由は「運動嫌い」6割",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2QVdUbE1zWlBUUVZMVTFwRXdfbXJyZkZhblV0cDBDMDB4V3E5bEZRMmZSY0JUclFzcVVCem8wRllfQThKTFdLVE1leEg2UUw4aTFwOHY3T0NBYnFUVVlRY1ZsbU9wMTJpYjdaWA?oc=5",
+   "date": "2026-12-22T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T21:06:26.069Z",
+   "mention": "body"
+  },
+  {
    "title": "ANAHD、中堅2社持ち株会社の完全子会社化 契約締結1月中に延期",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZN1JPUi1VY2IwUzFmTUFqRTJRSUFXeWRTZkROa2w2cVVKTVFpR0NudTJtY1Q4UUpaTlNXWlFiaHZYSDN6c3V1SDA2RmUzWlBfMUh2YUdraWRxTEFVaEt0WVpfY1JXc3pUb3IyQg?oc=5",
    "date": "2026-12-22T07:19:36.000Z",
@@ -6350,6 +6394,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
+   "title": "米プレステ購入者、トランプ関税還付金の支払い求めるも敗訴",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ka28wdDJITDU3dHZsT19lc0tlbXl6UF96ZjdObnVCVHI2WmU0UUE5akstNV9RVURIMkFRZW1UZEx1NGs1aDZLRVR0eFJpaEd1WUlMdnNHRGFHck5KelRjRWNMMk40eHRuQnB5ZA?oc=5",
+   "date": "2026-12-22T06:53:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T21:06:26.069Z",
    "mention": "body"
   },
   {
