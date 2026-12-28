@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T23:06:16.501Z",
- "lastAttempt": "2026-12-27T23:06:16.501Z",
+ "updatedAt": "2026-12-28T00:06:15.565Z",
+ "lastAttempt": "2026-12-28T00:06:15.565Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -24,6 +24,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T22:06:18.888Z",
+   "mention": "body"
+  },
+  {
+   "title": "東京大学・納富信留教授「AI時代、不知を自覚した探求が人間ならでは」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVFRpNzB3WHBrY05PTS1yYnl2QTNfY1JPNWo4TDZGTWpkcnhDNkZYX1hBeUw4TjRjbWdNek93Z1I4Z3ctR3h0akNqNXVmNXR4d04xQnI5S3NsbzM5eEZIVUU5TmpxSDNRRndkcQ?oc=5",
+   "date": "2026-12-27T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T00:06:15.565Z",
    "mention": "body"
   },
   {
@@ -454,6 +465,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-27T00:55:54.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "ロシア、ウクライナへ大規模攻撃準備 年末停戦前とゼレンスキー氏主張",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzVDJGVHBCNnVjbTBXRjZNMVNqTThVNnNsbUhUOVN2VnNuTFRNUmh2YnRlQmpHS1dLVHBDUHlIU0FqWW13OXhiOG9ZTzdfaFVXUjd6U2V4OU1qRlJJSmY5cUQzOEFaQjZOS3VPZg?oc=5",
    "date": "2026-12-27T00:46:53.000Z",
@@ -487,20 +509,9 @@
    "mention": "body"
   },
   {
-   "title": "東―西日本、日本海側で大雪の恐れ 今冬一番の寒気が流入",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yRDNheUp1MFNONEpyWGFOeXlHX05FZERaUVBBbXBpY0R5b002WnozenZ4UGk5d3pUQnRFbzUwNEJzY0NCdGlwQzFPT0dmcU5ZZ3VvUG5UQTJvaC1IZEFVY2VCbTZaM2Q5YVhCdg?oc=5",
-   "date": "2026-12-26T23:24:51.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "日本経済新聞",
-   "mediaId": "nikkei",
-   "firstSeen": "2026-12-27T09:06:33.055Z",
-   "mention": "body"
-  },
-  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-26T22:01:10.000Z",
+   "date": "2026-12-26T23:59:37.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -509,14 +520,14 @@
    "mention": "body"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-26T21:57:10.000Z",
+   "title": "東―西日本、日本海側で大雪の恐れ 今冬一番の寒気が流入",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yRDNheUp1MFNONEpyWGFOeXlHX05FZERaUVBBbXBpY0R5b002WnozenZ4UGk5d3pUQnRFbzUwNEJzY0NCdGlwQzFPT0dmcU5ZZ3VvUG5UQTJvaC1IZEFVY2VCbTZaM2Q5YVhCdg?oc=5",
+   "date": "2026-12-26T23:24:51.000Z",
    "type": "media",
    "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T09:06:33.055Z",
    "mention": "body"
   },
   {
@@ -944,6 +955,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T17:51:24.453Z",
+   "mention": "body"
+  },
+  {
+   "title": "「Zoff」、顧客情報漏洩か 佐川急便への不正アクセスで",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZNlBkR21KNkN2ZlR6MUdpNDA5ZXN6NExZVWxYSm5Sd2k0bF8xc2MtTDcya2UzbGJYNjFqWTZhbUNhXzR1dlNaR2FKazZHT1N0cHF5UG92TnhCRFItUDJSbmpuckJXMDlEejA5MA?oc=5",
+   "date": "2026-12-26T05:40:53.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T00:06:15.565Z",
    "mention": "body"
   },
   {
@@ -2874,6 +2896,17 @@
    "mention": "body"
   },
   {
+   "title": "東急とイッツ・コムとケーブルテレビ品川、イッツ・コムによるケーブルテレビ品川の吸収合併について発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EMzA0ME1kR05seTN5c2JYQVladnNWODVRNDZZUzZrWk10eFZ0U2RCc0lpMVRrNWpTNzFuMlZUdUNJWlFJNGZ4SG5ncExlS2lSbHdsb1p1TFVrYnlXbWZMWmhzTDZBNkV2SW5zNA?oc=5",
+   "date": "2026-12-25T01:49:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T00:06:15.565Z",
+   "mention": "body"
+  },
+  {
    "title": "セイコーソリューションズ、慶大と会話型AIアバターを用いた高齢者の健康維持・生活支援の共同研究を開始",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rVEFyaEcwZUhWRTRLaUpteFRCY2tJT2pBUmx5bGtTd2V2WEZVM1JwWHlocDFyLUpMbmdscUgzUXRMWTRqaFVUUkZ6Qko1NkthTTFJbUhhbWlveS10R1plbTNOcEpGN2NJMnB3Rw?oc=5",
    "date": "2026-12-25T01:47:35.000Z",
@@ -3025,6 +3058,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T02:06:12.745Z",
+   "mention": "body"
+  },
+  {
+   "title": "太秦映画村「冬ねぶた祭り」に青森県が疑義 後援取り消し検討",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56TkhwUXo1NHRSNFFZZUoyUDZpZTJDRE1GeTA0a2NyMjJsMlhvQXZlWTlqMHcya1NWS2VFMERpZ2JrMXZaWkYyU29zYm41ZGtRMDU4N205VzhYSjNlNWxoUHZQYUVYNFktVjc1VQ?oc=5",
+   "date": "2026-12-24T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T00:06:15.565Z",
    "mention": "body"
   },
   {
@@ -3317,6 +3361,17 @@
    "mention": "body"
   },
   {
+   "title": "松山商工会議所、中野新市長に要望書 長期的な経済成長戦略の策定を",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sM1hNcUN4dHJua2xzU3N2Wl90UXNkX2lUdFVGS1NVZTk1RUtiZXctb3FzX3pqVnQ5U2ZhUWxQb1Bod2Q3Z2QwMEhEMmJSWHJJdlJmNWcyX3JwNGhRUHlIN0tLa0JsekYyQjl2WA?oc=5",
+   "date": "2026-12-24T10:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T00:06:15.565Z",
+   "mention": "body"
+  },
+  {
    "title": "オアシス、LINEヤフー陣営に保有株売却の再契約 カカクコムTOB",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KVEpzQ19ib0NvbGdtNVBfZUNUbWpjbWF5N0hZMEtRVEpMM3ExMVpNR1NpY1JkajVUQVBOYkFxTHBBQkZseE1ZNWtoVnlEZHFlSnFSekIxMlFnYmRnYi1LUC1jaHVXWkhpSGZHTw?oc=5",
    "date": "2026-12-24T09:50:21.000Z",
@@ -3490,6 +3545,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "静岡の12月の景気判断、据え置き 日銀概況",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxMmNhOWdCTzdaWE1hLTVLb0t4MlVKc1BqSm5tbjBsNzFoeElIS0VESDludFJWVE8zbUg4dFhjZ2FRcmpXN3FKRzZMc1VPVjloQ0cyTDA1S3FYdERfMmRVLWFhNnBLdlRYckQwQQ?oc=5",
+   "date": "2026-12-24T09:22:40.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T00:06:15.565Z",
    "mention": "body"
   },
   {
@@ -3776,6 +3842,28 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T19:06:15.968Z",
+   "mention": "body"
+  },
+  {
+   "title": "オーストラリア、全議員にGPS付き緊急通報装置を支給 脅迫相次ぎ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51b0d1Z05ac01SNXVzdXd1YnV6RVJ4eTBRbjF1RmliQkFpQmM2THpYVFRVUTh2R1JKd1RZdkNBNzVzR3NRb0EyX1E1UFFqWDJHcnU1aWg4dDQwc0dWSU1WN20xXzF6YXN2Zi1Tbg?oc=5",
+   "date": "2026-12-24T07:36:51.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T00:06:15.565Z",
+   "mention": "body"
+  },
+  {
+   "title": "栗田工業、財務経理業務の効率化・高度化に向け国内シェアードサービス会社2社を統合",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiR2IwbHRuZk11d1lZN3pzaHRJV3N2VGJGVzRka0lENkNtelVfV3Y1eE5wVVN1NVd0RmhFejVZd1V2LWZsemV3WHVGcVVzRGRDSnBCOFp4NGFwM1dGb1cxOVBweUVKTWFYMFlmeQ?oc=5",
+   "date": "2026-12-24T07:33:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T00:06:15.565Z",
    "mention": "body"
   },
   {
@@ -4692,6 +4780,17 @@
    "mention": "body"
   },
   {
+   "title": "ティアック、オーディオルーティングマトリクスミキサー「TASCAM Sonicview Rack」などを発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ic2VvbGNtSUtDc0x1Y3F5WEx6SXpjRGRySS1hUHpHZTZMOHVOMG51azNfX0lfejBYU1VxQnBGQ3BiNWZRRVowMXppd1dXOFdoVU5ZYi0wZE5uOFhoc2VNUkQ2Z2ZGUm1HOG91dA?oc=5",
+   "date": "2026-12-23T08:38:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T00:06:15.565Z",
+   "mention": "body"
+  },
+  {
    "title": "サッポロビール、カールスバーグとシンガポールに合弁設立",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lcE45aWV6NElfNXBiWGdiTTJZQ18xOXFScm9aVnBCeHdaZGw0QThuTHlGNHRTdk5ob2VDZ3FmdTJpVi1ISFk0dmFfTjdIdE1KalV1VnZoa0xxd2VYTkwybGNnR0FWeXlEbXpfYQ?oc=5",
    "date": "2026-12-23T08:12:14.000Z",
@@ -5114,6 +5213,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T08:06:23.013Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、千代田化工建設",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRGpWZnNldWpUbUx3Q0JKUjltM0F5MTEzbmRGT1ZHZ1NYQ2FheUNvYjUtZWlkaGcxQWFoSWktY3B3dmVnamtoUEQ5SnRjX1V1Y1NfSHpod0J2eW0yZjZiT1ZqOHpMaExMSFdUNA?oc=5",
+   "date": "2026-12-22T07:15:59.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T00:06:15.565Z",
    "mention": "body"
   },
   {
