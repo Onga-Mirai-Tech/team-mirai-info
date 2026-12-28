@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-28T11:06:12.508Z",
- "lastAttempt": "2026-12-28T11:06:12.508Z",
+ "updatedAt": "2026-12-28T12:06:12.060Z",
+ "lastAttempt": "2026-12-28T12:06:12.060Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 土橋章宏"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "霞が関の人材流出を止めるには〜働き方と処遇の改革を考える〜",
@@ -539,6 +537,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-23T07:06:11.652Z",
+   "mention": "body"
+  },
+  {
+   "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9Sem5IWXFPYWFtbXVNRU0yU3YwZFQxVXVwSFlEYWpYbklKSHBocXducE1BandlMmNkRzFtOTZQNmdsRUVCX0hGYTVoUjY2clYwbkZ6eVdST0xHM3B4ZUNHZ3B1RXFMLVNSVU4zVlRZOFF6dU14YXdOZXVtUWRPN0VJNTVxV1diZkRqVjRjSGpKUQ?oc=5",
+   "date": "2026-12-27T01:00:22.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-28T12:06:12.060Z",
    "mention": "body"
   },
   {
@@ -1101,6 +1110,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T22:27:04.290Z",
+   "mention": "body"
+  },
+  {
+   "title": "森末治のニュース・発言など最新記事",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SWFlnVmREQW1oYy1tcjVWbmxLR25rMWJDcmg0ajQ2eUwyXzhWMDI3bjZjcVBQNFBpX2FUeUVRZjk0TjBRb2l2Uk1HRGN5aExqRGtsTWdCZFBydlNzLVc3a1Y0SUhaNDZTclE?oc=5",
+   "date": "2026-12-26T03:36:44.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T12:06:12.060Z",
    "mention": "body"
   },
   {
@@ -1695,6 +1715,17 @@
    "mention": "body"
   },
   {
+   "title": "東北･2026年回顧 半導体･AI関連など成長産業集積へ期待膨らむ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yd1RIajU2MFJNY2ZuTzhuVXJ3OHhrQ1Fmbjc0TXRnbDJXQmxjNENic0psOU1kblctRlItQWhwVU9CeVFNbkxoeERqSW1aLWNlbUxfbldCZzR2TnRJWWo5MG1PVDJ2bTJNdmNGYg?oc=5",
+   "date": "2026-12-25T10:50:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T12:06:12.060Z",
+   "mention": "body"
+  },
+  {
    "title": "山形市の未来ひらく提案、若者が市民に披露 魅力再発見など3分野",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RdXNibFdCeHphbHV5MFFwRldNVzhFcGJPVWFPSi1zbGxBN1NPOFF1eFoxUmFxR25HeXNLdnNvTW9idlhBeUlWMUlhdnhOTlROMmpJSU5ZaHRNN0ZsdTlqZ25tVDM5dXdxcTJYcA?oc=5",
    "date": "2026-12-25T10:30:00.000Z",
@@ -2165,6 +2196,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T19:06:15.968Z",
+   "mention": "body"
+  },
+  {
+   "title": "サントリー熊本工場の被害額80億円 出荷再開、フル操業は27年3月",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54YnRUdE5vV0Z2R244YXJGWkZUYjdOdTFaVi05cmZXS1FCQWgzZ3lhY1hldEl5NmRjdnM1aG5wbVUxM01kQS1xTzRwc0M3TTc2czhLU3FzNWxuamJsX196NXFfWUhsd0QyS3pLOQ?oc=5",
+   "date": "2026-12-25T08:52:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T12:06:12.060Z",
    "mention": "body"
   },
   {
@@ -2775,6 +2817,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T20:06:18.716Z",
+   "mention": "body"
+  },
+  {
+   "title": "危機管理・成長投資の特別会計2.8兆円 つなぎ国債1.9兆円発行",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZWWRHaS1NYmxmTk1zUTFBUktCRHlWam1iZmhFdi1RRDU3RU9HdWE4aUU5WWRURGZ4MjlhRHp1MFIxMHllRmVoRXhacnhObk5CbF84ZmFtWDU3NXB0ci1PdXF5Q1JfUks3bU53dg?oc=5",
+   "date": "2026-12-25T04:36:44.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T12:06:12.060Z",
    "mention": "body"
   },
   {
@@ -5157,6 +5210,17 @@
    "mention": "body"
   },
   {
+   "title": "日本の労働生産性、25年はOECD加盟国で31位 G7で最下位",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZOHRQbl9tUnVhMXdOTVh1NVRVcUN2bWc0SThZRXJMMzRVaGpTVTk5bkhCaWlodWJvNzhpMnRXd1hScDh4UXdMVko3VVBPcWpGeE9sM0lxdl9odDgwX0V3MHQ0OXZSTE9JYmMxOA?oc=5",
+   "date": "2026-12-23T09:35:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T12:06:12.060Z",
+   "mention": "body"
+  },
+  {
    "title": "警察官かたる詐欺の被害高額に 1億円以上1.5倍、平均1400万円超",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02ejUzbV9YQUVDUk9IVElVQkhrb0oyRVFwdXlBU0xOUWZ1NHhhLW9FQXc4NGZQLTlsYm9HR0F4NGRhYWlGZGxCaWtSTlNGOWRObkZUNUE2NW1HOWRIRWpWUDMzSDYtVHRwRk5hOA?oc=5",
    "date": "2026-12-23T09:22:50.000Z",
@@ -5992,6 +6056,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T17:51:24.453Z",
+   "mention": "body"
+  },
+  {
+   "title": "車社会の名古屋、テラスとDJで変身へ 大通りを歩いて楽しむ街に",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tSHZoMFUwU25VMWFieWc3YXdJRzkwdkxpN0VvTkdsVnpsSWctdjRSQnBLSFVhNzhYdUt3d1FHd3ZkLVY1aTdiNXRuNFF6b1prOFA1Nm9GTmU3YWxUTFdxNzJ4N0UwRzhYN2tnMQ?oc=5",
+   "date": "2026-12-21T15:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T12:06:12.060Z",
    "mention": "body"
   },
   {
