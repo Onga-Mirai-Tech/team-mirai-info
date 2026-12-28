@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-28T08:06:36.655Z",
- "lastAttempt": "2026-12-28T08:06:36.655Z",
+ "updatedAt": "2026-12-28T09:06:27.003Z",
+ "lastAttempt": "2026-12-28T09:06:27.003Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 読売新聞"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "子どもが生まれて変化したこと #チームみらい",
@@ -33,7 +31,7 @@
   },
   {
    "title": "改正皇室典範が成立、衆院解散総選挙で自民圧勝 令和8年国内10大ニュース",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbUVZTkVEQnZGWFA3cFhfcWExTEdBU1MzcnVLb1NQUFZMRDhTZXIwU2RGU25ZNXNtMi1BOVFtZGlXdHRhMDhYdDEyV0xiWFFBMjRiWlAtZUpMQ1p1SHlwbGxBYkRXRjd3YzZhVWtnSndBeWFqRnc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZV8wVlRUMks2dThCVjh3Y1hLNExrcWhYYmFSckFMSGJfdHlEMjUtb2c0djlQcTAxSDBIZk10SzJ3N0E0bzc0R2pseUlEXzI3MDdDeFJidTItUVNwOWVoendkOUE4UV9lOUJ0WFc3S21OZWxVU04zWTdnaU9KZHVlVHp4UlRORUVBd2dacg?oc=5",
    "date": "2026-12-28T03:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -4644,6 +4642,17 @@
    "source": "時事通信",
    "mediaId": "jiji",
    "firstSeen": "2026-12-24T03:06:37.747Z",
+   "mention": "body"
+  },
+  {
+   "title": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発および製造現場での活用に向けた協業に関する基本合意書を締結",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TSGFGeFJiSmVQb0dOSmJJdDFha0FqN0dJZWoyZlB3RHFLcnpkeW96a1hfcHVqNXZxZ3ZRRVdSdVF2am1jNTZtaldGQlFpdUNHeGI3dWhucldtQTk5LTFQQWdib1hKclk4OGdrTg?oc=5",
+   "date": "2026-12-24T02:39:04.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T09:06:27.003Z",
    "mention": "body"
   },
   {
