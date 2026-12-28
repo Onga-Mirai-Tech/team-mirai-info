@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-28T12:29:16.729Z",
- "lastAttempt": "2026-12-28T12:29:16.729Z",
+ "updatedAt": "2026-12-28T13:06:12.523Z",
+ "lastAttempt": "2026-12-28T13:06:12.523Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "高市早苗首相、秘書官らと初の夜会食 臨時国会を終え慰労",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Gd0Q3THNlSmliXzNHNWVJdjZkVy11TjVLd3ROY2Y0NEhUaGJKX010SjdkemM0YkNDS3l3MVExb0FZNzNVWF8wanBfOUpEWDY5a3BJMFJYRHNfY3dhOUQ2UUVocEhtNVZpb3Fneg?oc=5",
+   "date": "2026-12-28T13:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T13:06:12.523Z",
+   "mention": "body"
+  },
   {
    "title": "霞が関の人材流出を止めるには〜働き方と処遇の改革を考える〜",
    "link": "https://www.youtube.com/watch?v=RfQ6iwuMyng",
@@ -45,6 +56,17 @@
    "firstSeen": "2026-12-28T10:06:17.408Z"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-28T06:55:39.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
    "date": "2026-12-28T06:51:29.000Z",
@@ -53,17 +75,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-28T05:57:14.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -82,7 +93,7 @@
   },
   {
    "title": "改正皇室典範が成立、衆院解散総選挙で自民圧勝 令和8年国内10大ニュース",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbUVZTkVEQnZGWFA3cFhfcWExTEdBU1MzcnVLb1NQUFZMRDhTZXIwU2RGU25ZNXNtMi1BOVFtZGlXdHRhMDhYdDEyV0xiWFFBMjRiWlAtZUpMQ1p1SHlwbGxBYkRXRjd3YzZhVWtnSndBeWFqRnc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZV8wVlRUMks2dThCVjh3Y1hLNExrcWhYYmFSckFMSGJfdHlEMjUtb2c0djlQcTAxSDBIZk10SzJ3N0E0bzc0R2pseUlEXzI3MDdDeFJidTItUVNwOWVoendkOUE4UV9lOUJ0WFc3S21OZWxVU04zWTdnaU9KZHVlVHp4UlRORUVBd2dacg?oc=5",
    "date": "2026-12-28T03:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -224,17 +235,6 @@
    "mention": "body"
   },
   {
-   "title": "アクセスランキング",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVcmVTTzJpSTJDWWY1bFl6OWE0TVYyZ0dETV8yY0l1TDloclJ3cDVwbzc1dVdqYVR1ODBfS3hCQ0VRN1NMQXVPc1NmV28zLXA1UkJuREdRdkxzRUJYQ1lNdkpCSkd2Mm8w?oc=5",
-   "date": "2026-12-27T15:07:34.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "日本経済新聞",
-   "mediaId": "nikkei",
-   "firstSeen": "2026-12-27T16:06:14.600Z",
-   "mention": "body"
-  },
-  {
    "title": "経済",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DTVAyVXA4WGhGc09RZm1IRVhHQ2FuWjBkRjNXNkg3dVNBQlFzOEE2Zl9NcjhRaFNFaFNqNUQ2QS12QnZ1R1RXWkZKanVIOU9Rd2dTV0tUbVNUc2hTeE5BcjZZQ3dEVWFJNmdGWUtB?oc=5",
    "date": "2026-12-27T15:03:30.000Z",
@@ -243,6 +243,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T15:06:12.270Z",
+   "mention": "body"
+  },
+  {
+   "title": "アクセスランキング",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVcmVTTzJpSTJDWWY1bFl6OWE0TVYyZ0dETV8yY0l1TDloclJ3cDVwbzc1dVdqYVR1ODBfS3hCQ0VRN1NMQXVPc1NmV28zLXA1UkJuREdRdkxzRUJYQ1lNdkpCSkd2Mm8w?oc=5",
+   "date": "2026-12-27T15:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T16:06:14.600Z",
    "mention": "body"
   },
   {
