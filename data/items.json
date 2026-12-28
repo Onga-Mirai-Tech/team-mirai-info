@@ -1,10 +1,8 @@
 {
- "updatedAt": "2026-12-28T22:06:15.158Z",
- "lastAttempt": "2026-12-28T22:06:15.158Z",
+ "updatedAt": "2026-12-28T23:00:29.479Z",
+ "lastAttempt": "2026-12-28T23:00:29.479Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 高山聡史"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "中道改革連合わずか8カ月で分裂 後継「民改」支持率0.0％で解党へ 「旧立憲」議員の苦闘の1年 FNN世論調査分析",
@@ -45,23 +43,12 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-28T15:47:27.000Z",
+   "date": "2026-12-28T17:47:36.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-28T13:53:02.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -152,6 +139,17 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-28T03:06:24.483Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-27T23:51:41.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -4115,6 +4113,17 @@
    "mention": "body"
   },
   {
+   "title": "ジョン・リシュトンのニュース・発言など最新記事",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb29tVF9FMjQ2RGdXdnhVQzY4XzlmalhyMlJmYmtKMFNmUWVHM0RMUDgyUUJ4RTVwMy1VY1FuR21ZU2VDSVpBYUpqY2Z2OU1DUHgtN3FOWEV0N2Q4a05NMGxGUzZoanBPdGxxUnRRLVRYb09lcjlPVndzbzhhRkZZY1hfeXR1YlozWVVKRnp6dm1oWHFzb21kVTZLVTFPbWF6Qi1lR2Q0NGNmckIxcWxFcUdR?oc=5",
+   "date": "2026-12-24T09:19:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T23:00:29.479Z",
+   "mention": "body"
+  },
+  {
    "title": "静岡市、960人の個人情報漏洩 不燃・粗大ゴミの受付システムで",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDSDlsNS03RmVGcGt6ckVwaGp0bHN4d2VvbWFOX01XNS0tZ0pEOWVSV1loNUZ6a3A5emVhUjBoTm9HSFFaWG9GUEZmSDZ6X0JPM0hCN01OMThrUFNpNTdmZWxTVlpEdDVDT2pVcQ?oc=5",
    "date": "2026-12-24T09:17:49.000Z",
@@ -6228,6 +6237,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T22:06:15.158Z",
+   "mention": "body"
+  },
+  {
+   "title": "五番勝負第5局（5）広瀬章人九段対伊藤匠王座",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tOHZyRmhmbk9LZUhBREpFWGJGSXc1aE04akIzRklBWjFrUHd3NS1fcktEYmV0YUdCNlNKbGxWanlISjRRRzJ5U2tkSHBNTW9iUFhjRlZZcmxaVVlKdzd2QTN3U0Zva1N5Nm9rbQ?oc=5",
+   "date": "2026-12-22T17:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T23:00:29.479Z",
    "mention": "body"
   },
   {
