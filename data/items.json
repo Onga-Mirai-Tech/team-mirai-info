@@ -1,15 +1,28 @@
 {
- "updatedAt": "2026-12-28T03:06:24.483Z",
- "lastAttempt": "2026-12-28T03:06:24.483Z",
+ "updatedAt": "2026-12-28T04:06:21.327Z",
+ "lastAttempt": "2026-12-28T04:06:21.327Z",
  "fetchOk": true,
  "failedSources": [
-  "YouTube 古川あおい",
+  "YouTube 安野貴博",
   "YouTube 小林修平",
-  "YouTube 須田英太郎",
   "YouTube 高山聡史",
   "YouTube 武藤かず子"
  ],
  "items": [
+  {
+   "title": "子どもが生まれて変化したこと #チームみらい",
+   "link": "https://www.youtube.com/shorts/R-1oakJNsEE",
+   "date": "2026-12-28T03:56:54.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "須田英太郎 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/R-1oakJNsEE/hqdefault.jpg",
+   "description": "子どもが生まれて変化したこと . . チームみらい・衆議院議員の 須田英太郎です。 📣 国会で起きていることを、できるだけわかりやすくお伝えします。 ✅AI・デジタルなど新しい技術と政治 ✅政策の背景や争点をわかりやすく解説 フォローして",
+   "firstSeen": "2026-12-28T04:06:21.327Z"
+  },
   {
    "title": "改正皇室典範が成立、衆院解散総選挙で自民圧勝 令和8年国内10大ニュース",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZV8wVlRUMks2dThCVjh3Y1hLNExrcWhYYmFSckFMSGJfdHlEMjUtb2c0djlQcTAxSDBIZk10SzJ3N0E0bzc0R2pseUlEXzI3MDdDeFJidTItUVNwOWVoendkOUE4UV9lOUJ0WFc3S21OZWxVU04zWTdnaU9KZHVlVHp4UlRORUVBd2dacg?oc=5",
@@ -22,9 +35,20 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-27T22:56:40.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-27T22:55:58.000Z",
+   "date": "2026-12-27T21:55:55.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -456,17 +480,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T08:06:23.013Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-27T01:59:17.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -3487,6 +3500,17 @@
    "mention": "body"
   },
   {
+   "title": "ソウル高裁、旧統一教会の韓総裁に懲役2年4月の実刑 金品を提供",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yTDdHUFljRzlZX09xUlNoZHU0OEtQaGxmT2dWRTQzUGZKRml5Vmw2dEhLaWxvYzZvcy1RMXBDQmpQX3FHT2tFQlY3NHRvaHdQQ0lwNjliU2ZOeE1ZTVV5N0xtdklva3I5bGJyQw?oc=5",
+   "date": "2026-12-24T09:50:06.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T04:06:21.327Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、プレシジョン・システム・サイエンス",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9weGhiemF4VEN1cTRvU05zd05kbWMwMlNmemZCUGJvaU9XR2xQal9kNDVqamdXMUdFMVhzSURtVGlYbEs0anFhZ2xzSnY2bFBydFNhY2VQTHF6OTdaSllqU0xHZG00Mnlnb3o3Zg?oc=5",
    "date": "2026-12-24T09:48:41.000Z",
@@ -4301,6 +4325,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T19:06:18.864Z",
+   "mention": "body"
+  },
+  {
+   "title": "MMD研究所、「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNT0xfeDJzQ0RoV1h6dTBCdTBZTW5ob2t1ZE55YmJ6ZDc1STd2MVd2MU9NRzZZbGxKNjdzMUU2dFhTQnZ6M01peUtVRjF0amtUMEwxbV9SaDJibG1BUDROQ09VZzlQeXFsVFVhZA?oc=5",
+   "date": "2026-12-24T04:43:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T04:06:21.327Z",
    "mention": "body"
   },
   {
