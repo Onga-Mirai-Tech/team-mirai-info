@@ -1,12 +1,11 @@
 {
- "updatedAt": "2026-12-28T04:06:21.327Z",
- "lastAttempt": "2026-12-28T04:06:21.327Z",
+ "updatedAt": "2026-12-28T05:06:21.726Z",
+ "lastAttempt": "2026-12-28T05:06:21.726Z",
  "fetchOk": true,
  "failedSources": [
+  "YouTube 党公式",
   "YouTube 安野貴博",
-  "YouTube 小林修平",
-  "YouTube 高山聡史",
-  "YouTube 武藤かず子"
+  "YouTube 高山聡史"
  ],
  "items": [
   {
@@ -35,6 +34,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-27T23:56:09.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
    "date": "2026-12-27T22:56:40.000Z",
@@ -43,17 +53,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-27T21:55:55.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -3698,6 +3697,17 @@
    "mention": "body"
   },
   {
+   "title": "香川県、談合27社への指名停止期間を短縮 地域経済への悪影響考慮",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Kd3VOY0pEOTNsbFFUcEp6aWpjNUVmM1NSNDlJeHQtZ3BLZl9RakZGT3hCUmpiT3d4Q3VidVc1T2k4aF84UDdrRHZuODRKTTk0Y1hZV0o5X2J3TUtyZ1NITG5idUJiNHJrRURUXw?oc=5",
+   "date": "2026-12-24T09:20:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T05:06:21.726Z",
+   "mention": "body"
+  },
+  {
    "title": "静岡市、960人の個人情報漏洩 不燃・粗大ゴミの受付システムで",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDSDlsNS03RmVGcGt6ckVwaGp0bHN4d2VvbWFOX01XNS0tZ0pEOWVSV1loNUZ6a3A5emVhUjBoTm9HSFFaWG9GUEZmSDZ6X0JPM0hCN01OMThrUFNpNTdmZWxTVlpEdDVDT2pVcQ?oc=5",
    "date": "2026-12-24T09:17:49.000Z",
@@ -3959,6 +3969,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T00:06:18.930Z",
+   "mention": "body"
+  },
+  {
+   "title": "金融庁、検査官向けの研修資料作成 画一的な検査から脱却へ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyUXNFWWxlaHNXeGwtRkw1M1ZFR2pqaWl3NXQxUjgtRkZ1dkZWQlRnWjhURzhFd09uMFdIQ1FyMG8wYTJmTHlleGRzT3hwNnhvMzlkS3lUamRuU08yNnA5MmdYdktOR2s1cER2LQ?oc=5",
+   "date": "2026-12-24T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T05:06:21.726Z",
    "mention": "body"
   },
   {
@@ -4419,6 +4440,17 @@
    "mention": "body"
   },
   {
+   "title": "ファンケル、リカバリーウェア「ほぐれるベロア ルームウェア（上下セット）」を数量限定発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GeER5NXRTTXlya09VUmJMYnBEOXdoRTFTZnZJR0tjMWlnRC1paVExZktteUtrTlRjVDVOUTI0bTJsYklwUG4yQnM2dndnVHhLUDVWQkwtQ25LX0hXZXJTNG9UbGZQZEtiMk5SWA?oc=5",
+   "date": "2026-12-24T02:53:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T05:06:21.726Z",
+   "mention": "body"
+  },
+  {
    "title": "北大・東北大・海洋研究開発機構、海氷変動に伴う動物プランクトンの応答を解明",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fQjN3OC05S2hnb08xVlBZYTk0WWt1SU9XU2NuaGsyeXhGQWxhZlpYMWlfbVpKZVR1TGF4V19wYmxjSklOdm5NV3I4dDF5OGo3TEVoYTM1MkFBV19nWDBSM0dJUHpqQ3dlSzZWaw?oc=5",
    "date": "2026-12-24T02:49:55.000Z",
@@ -4474,12 +4506,12 @@
    "mention": "body"
   },
   {
-   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！12月23日(水)21時頃開始予定 ※時間変更あり",
-   "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
+   "title": "YouTube【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表",
+   "link": "https://youtu.be/mgfBgEYy0YE",
    "date": "2026-12-24T02:04:33.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -5341,12 +5373,12 @@
    "mention": "body"
   },
   {
-   "title": "【チみラジ】#10「安野さんは友達はいるんですか？」ゲスト：みよし こういち氏【安野貴博×石井玄｜ポッドキャスト】",
-   "link": "https://www.youtube.com/watch?v=iYDBTXLpyQA",
+   "title": "ポッドキャスト「チみラジ」#10 配信",
+   "link": "https://youtu.be/iYDBTXLpyQA",
    "date": "2026-12-22T13:00:29.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -5741,12 +5773,12 @@
    "mention": "body"
   },
   {
-   "title": "【ギュられる。】AIに仕事を奪われる？受注減・採用停止…現場の実感と496件の声から考えるAI失業【前編】#チームみらい #安野貴博 #ベーシックインカム",
-   "link": "https://www.youtube.com/watch?v=l4BqKZLkjfs",
+   "title": "YouTube【ギュられる。】AIに仕事を奪われる？現場の実感と496件の声から考えるAI失業（前編）",
+   "link": "https://youtu.be/l4BqKZLkjfs",
    "date": "2026-12-21T09:30:26.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -6063,12 +6095,12 @@
    "mention": "body"
   },
   {
-   "title": "【政治とカネ】データ×AIで政治資金の透明化はどう進む？国会・政党・有権者の次の一手を西田尚史氏に聞く【後編】#チームみらい #峰島侑也",
-   "link": "https://www.youtube.com/watch?v=KMgLU94JOTk",
+   "title": "YouTube【政治とカネ】データ×AIで政治資金の透明化はどう進む？西田尚史氏に聞く（後編）",
+   "link": "https://youtu.be/KMgLU94JOTk",
    "date": "2026-12-20T11:00:38.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
@@ -6332,12 +6364,12 @@
    "firstSeen": "2026-12-19T12:06:12.222Z"
   },
   {
-   "title": "【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？データベース運営・西田尚史氏が忖度なしで評価【前編】#チームみらい #峰島侑也",
-   "link": "https://www.youtube.com/watch?v=wrVhWAuBJ00",
+   "title": "YouTube【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？西田尚史氏が忖度なしで評価（前編）",
+   "link": "https://youtu.be/wrVhWAuBJ00",
    "date": "2026-12-19T11:00:05.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
