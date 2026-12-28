@@ -1,9 +1,71 @@
 {
- "updatedAt": "2026-12-28T09:06:27.003Z",
- "lastAttempt": "2026-12-28T09:06:27.003Z",
+ "updatedAt": "2026-12-28T10:06:17.408Z",
+ "lastAttempt": "2026-12-28T10:06:17.408Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "霞が関の人材流出を止めるには〜働き方と処遇の改革を考える〜",
+   "link": "https://www.youtube.com/watch?v=RfQ6iwuMyng",
+   "date": "2026-12-28T09:43:18.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "古川あおい YouTube",
+   "members": [
+    "furukawa"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/RfQ6iwuMyng/hqdefault.jpg",
+   "description": "なぜ官僚は霞が関を去っていくのか。元総務省の「元官僚芸人まつもと」さんと、元厚労省の古川あおいが、働き方の実態と変え方を語り合いました。 ▷ 古川あおいのチャンネル登録はこちら / @furukawaaoi 本動画は、チームみらい「まる見え",
+   "firstSeen": "2026-12-28T10:06:17.408Z"
+  },
+  {
+   "title": "衆院に立民会派結成 中道から13人離脱",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LUWRVRDBUVWl4dVBYUUd0UnlXOEh6UTR5RVJxTEJPTWl2VHVfNW9IVmZXRWM5dzBPazBTM0t0azlPY0pUUm5kQ0FLeXIwUWtybVRLT2hDWnpjYl9jWXNoNlFYb281WmczUFZONQ?oc=5",
+   "date": "2026-12-28T09:40:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T10:06:17.408Z",
+   "mention": "body"
+  },
+  {
+   "title": "消費税・定数削減・国会改革 臨時国会の結末は？ #チームみらい",
+   "link": "https://www.youtube.com/shorts/az1FNGc64VU",
+   "date": "2026-12-28T09:12:04.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno",
+    "mineshima"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/az1FNGc64VU/hqdefault.jpg",
+   "description": "チームみらい 2026年12月19日～12月25日の活動報告は、#峰島侑也 と #安野貴博 がお届けします。本編をぜひご覧ください！",
+   "firstSeen": "2026-12-28T10:06:17.408Z"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-28T04:57:20.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-28T04:53:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
   {
    "title": "子どもが生まれて変化したこと #チームみらい",
    "link": "https://www.youtube.com/shorts/R-1oakJNsEE",
@@ -19,36 +81,14 @@
    "firstSeen": "2026-12-28T04:06:21.327Z"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-28T03:54:50.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "改正皇室典範が成立、衆院解散総選挙で自民圧勝 令和8年国内10大ニュース",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZV8wVlRUMks2dThCVjh3Y1hLNExrcWhYYmFSckFMSGJfdHlEMjUtb2c0djlQcTAxSDBIZk10SzJ3N0E0bzc0R2pseUlEXzI3MDdDeFJidTItUVNwOWVoendkOUE4UV9lOUJ0WFc3S21OZWxVU04zWTdnaU9KZHVlVHp4UlRORUVBd2dacg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbUVZTkVEQnZGWFA3cFhfcWExTEdBU1MzcnVLb1NQUFZMRDhTZXIwU2RGU25ZNXNtMi1BOVFtZGlXdHRhMDhYdDEyV0xiWFFBMjRiWlAtZUpMQ1p1SHlwbGxBYkRXRjd3YzZhVWtnSndBeWFqRnc?oc=5",
    "date": "2026-12-28T03:00:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-28T03:06:24.483Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-28T02:57:10.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -563,6 +603,20 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T10:06:35.290Z",
+   "mention": "body"
+  },
+  {
+   "title": "小学４年生永尾柚乃 ＆ ２児の父で教員免許を持つかまいたち山内 ダブルMC！子育て×勉強バラエティ第２弾！「なんで勉強しなくちゃいけないの？」12月29日（火）ひる12時放送",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92MUNwLUJJc3VCLXpvZzMta0daZG9WQWpiSFl0NTBWWFFXUS1RbXV2alVwR1I1dHd0X2F1czN1dFdHNXl3cFREdUN0cTAyRUdVaV9nT3JxeDlZNjQ?oc=5",
+   "date": "2026-12-27T00:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "朝日新聞",
+   "mediaId": "asahi",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-28T10:06:17.408Z",
    "mention": "body"
   },
   {
@@ -2403,6 +2457,17 @@
    "mention": "body"
   },
   {
+   "title": "消費者庁、2027年度予算案174億円 ネット取引被害の実態調査進める",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uaF9XU3h5YWlzSTFULWVMSTFxWEl2S3lEbWJlUnZLQUJRX2hERXBsMnM1cExNM1FFellpMHdwT29saGFRQ0s5dFdTb1F3SFh1Qm1uMTI2eVR6VWlsVFZxZ1lFSTVHYTI2Z25vQg?oc=5",
+   "date": "2026-12-25T06:31:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T10:06:17.408Z",
+   "mention": "body"
+  },
+  {
    "title": "住宅ローン高騰へ対策、フラット35金利下げや新商品 国交省",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ic0g4WjFkdUdoRkxsVVUxV2lERGxEajFWNDdKejh2ZjdEd1pOS1JzOWpfSVgwMWFrMHBjVTB1Z0VKRkJRMjBmOXB1WW5MOWpScWhHUHp5eVJvdkxqNUMtaW1ZNkFGcjJfVGttMw?oc=5",
    "date": "2026-12-25T06:22:44.000Z",
@@ -3657,6 +3722,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T21:06:15.656Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、第一フロンティア生命保険",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQQ3p6QUZrVWNCM19oOTFLVmJfRWRwZGh3TkhaUTBlSzdCaklNMGJBQ1BrX0gycGVrdkstR3gtT19JSVZUYnZ1d1prZXNkVjVhUlRGbHpmSndqMHJ3YWZ0cXp2dFdrc1pZdWJPQg?oc=5",
+   "date": "2026-12-24T09:45:47.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T10:06:17.408Z",
    "mention": "body"
   },
   {
@@ -5241,6 +5317,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-26T21:06:07.667Z",
+   "mention": "body"
+  },
+  {
+   "title": "長野・白馬村とJR東日本が連携協定 駅周辺の混雑緩和などで協力",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBieGFRSHJ4bFVQVTA1cVJ0R2JxYVhEXzlDblZlR3BGYmlCcDZCanB6LTV4cTdoOFFyaVJOU2JtNF8wcVdRaFZ2NXNXWUVXRXdWNHkzWnAwTjBLTEl3TDkxQUdyQW1DTjBxb3ZhUw?oc=5",
+   "date": "2026-12-23T08:02:05.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T10:06:17.408Z",
    "mention": "body"
   },
   {
