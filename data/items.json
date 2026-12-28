@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-28T01:43:38.193Z",
- "lastAttempt": "2026-12-28T01:43:38.193Z",
+ "updatedAt": "2026-12-28T02:06:11.295Z",
+ "lastAttempt": "2026-12-28T02:06:11.295Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "151.6兆円の来年度予算案を閣議決定 過去最大を大幅に更新",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-27T21:29:49.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-28T02:06:11.295Z",
+   "mention": "body"
+  },
   {
    "title": "26年ヒット家電、性能より｢手間｣楽しむ レトロカメラやレコード躍進",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yN0Rtc0dtV0hDZFMzeHkweGNNREs1ZUhydGNMWGxyOVFyd085LVlKMVhoQXBId1ltQjBQSDBVR0pLSFJJTGFqQ3F4ZXhwU3NlTU8xOVB5WDFOYUpXT05YUEUxN2JwWm5wRm5aaQ?oc=5",
@@ -3811,6 +3822,17 @@
    "mention": "body"
   },
   {
+   "title": "ベトナム通信2位、KDDIと新ブランド 手軽さ売りに若年層開拓",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VTTkyMFJsYTRDNVI0SE9acC14bE9NTXVqRXU4RnBMYWtKV3k4b3VJWEUtbmRUUk9oYW5nSzlJOFZoaExnMF9GV0RkWVo3SDZIY1QxLVRPTmh6V09wakFDOXI2Q0k4YjFjWk1mTA?oc=5",
+   "date": "2026-12-24T08:15:02.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T02:06:11.295Z",
+   "mention": "body"
+  },
+  {
    "title": "東京海上日動あんしん生命、「あんしん変額年金」を発売",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Yc0czd0VFN3RzVUNmS09CSHRpQ0RYWlFOSEtlWWlUUk1SZmpKS1cydGo3QVlBQjg0SVk2dDE1dEFHUWxyQXRjLWR4bmRrUzBSN0ktN0JlNWpLV01ybThLUTZkNHlIMVJDZ3lINg?oc=5",
    "date": "2026-12-24T08:13:11.000Z",
@@ -4138,6 +4160,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T06:06:27.600Z",
+   "mention": "body"
+  },
+  {
+   "title": "ANAHD、海外ツアー参加者2.4万人の個人情報漏洩 マイル番号も流出",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5UHY3ZUhxT3RacENVRWRpSWpTdHlQZURBMjdTOWlJTkVBWXZONGlmNzFkNDliMGpubU5RMS1PSnJDMVV3aFhxbHltRGRIdUtkTW1XQUVIUFVwV3lQVHpxRE1lVk01Y2FnbVVweA?oc=5",
+   "date": "2026-12-24T05:42:13.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T02:06:11.295Z",
    "mention": "body"
   },
   {
