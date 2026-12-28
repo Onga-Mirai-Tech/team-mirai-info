@@ -1,9 +1,26 @@
 {
- "updatedAt": "2026-12-28T13:06:12.523Z",
- "lastAttempt": "2026-12-28T13:06:12.523Z",
+ "updatedAt": "2026-12-28T14:06:19.087Z",
+ "lastAttempt": "2026-12-28T14:06:19.087Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 TBS",
+  "ニュース検索 古川あおい"
+ ],
  "items": [
+  {
+   "title": "なんで勉強しなくちゃいけないの？",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
+   "date": "2026-12-28T13:15:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-21T19:06:10.272Z",
+   "mention": "body"
+  },
   {
    "title": "高市早苗首相、秘書官らと初の夜会食 臨時国会を終え慰労",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Gd0Q3THNlSmliXzNHNWVJdjZkVy11TjVLd3ROY2Y0NEhUaGJKX010SjdkemM0YkNDS3l3MVExb0FZNzNVWF8wanBfOUpEWDY5a3BJMFJYRHNfY3dhOUQ2UUVocEhtNVZpb3Fneg?oc=5",
@@ -93,7 +110,7 @@
   },
   {
    "title": "改正皇室典範が成立、衆院解散総選挙で自民圧勝 令和8年国内10大ニュース",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZV8wVlRUMks2dThCVjh3Y1hLNExrcWhYYmFSckFMSGJfdHlEMjUtb2c0djlQcTAxSDBIZk10SzJ3N0E0bzc0R2pseUlEXzI3MDdDeFJidTItUVNwOWVoendkOUE4UV9lOUJ0WFc3S21OZWxVU04zWTdnaU9KZHVlVHp4UlRORUVBd2dacg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbUVZTkVEQnZGWFA3cFhfcWExTEdBU1MzcnVLb1NQUFZMRDhTZXIwU2RGU25ZNXNtMi1BOVFtZGlXdHRhMDhYdDEyV0xiWFFBMjRiWlAtZUpMQ1p1SHlwbGxBYkRXRjd3YzZhVWtnSndBeWFqRnc?oc=5",
    "date": "2026-12-28T03:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -4440,6 +4457,17 @@
    "mention": "body"
   },
   {
+   "title": "ホンダ、11月の生産・販売・輸出実績を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TWWVWbDBIR195WXpuR1BSR0RaUU5mLW81QjM0bmxzRUJoZGVERG1lem4zVnZ4ckN3Z3E2cFo5OENxaGtUYUxLU2U4RENTcnA4UkVsWFN0c2FYS2VUU1M2dVJXdVQxODNSdkdlWA?oc=5",
+   "date": "2026-12-24T06:37:02.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T14:06:19.087Z",
+   "mention": "body"
+  },
+  {
    "title": "SUBARU、11月の生産・販売・輸出実績を発表",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53d05mb1AxZzFiNlA1YU1ZdzZtRlozb2R3YmNZYmo4TVBabkVGWG5nOGxzd3ZWS2p5Tm05Y3NrbnAyN0xXaUdSMjBtWFkwUXVZVW5SV2pNdXdfcnVWVHk4VEc4Mmw4SnloNk1yRQ?oc=5",
    "date": "2026-12-24T06:29:55.000Z",
@@ -4842,7 +4870,7 @@
    "mention": "body"
   },
   {
-   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！12月23日(水)21時頃開始予定 ※時間変更あり",
+   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！",
    "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
    "date": "2026-12-24T02:04:33.000Z",
    "type": "official",
@@ -5557,6 +5585,17 @@
    "mention": "title"
   },
   {
+   "title": "AIがネット通販・行政手続き代行 政府実証へ予算確保",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qbFhwYW9sQWNqRGlyRTNaT2RaX05yeGI4UURMOFdqU0YzZ2I1S1JLakFiOHlWWHVtX21JUzBpZ05KSjZzdEtrLURSLXRvSDVzRnNZcC1YdzUybWxMSkM3UlVHbVVvUTFhMXVLeQ?oc=5",
+   "date": "2026-12-23T04:44:37.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T14:06:19.087Z",
+   "mention": "body"
+  },
+  {
    "title": "地域航空トキエア、民事再生手続き決定 計画案期限は27年3月15日",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwbmRYUlpwXzNZNmpwbVlrbC1kWTNkazhVR1E0cDdOTU8wVVhBelRvbjJGYWZvNHRfMUtSRE4wV1hhTGM3RHlna0ROQnY0Wi02ZTVnQkVNc3lhS1BLYUllNGhzTnVQQzk5akpNRA?oc=5",
    "date": "2026-12-23T04:34:48.000Z",
@@ -5684,6 +5723,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T09:06:33.055Z",
+   "mention": "body"
+  },
+  {
+   "title": "ロシアなど4カ国、アルメニアに国民投票促す 陣営つなぎとめ狙う",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtdG01RV96cXpmZ0lSQTZhSE50VGRtY1dHVW83TUllOUx4OXVWSkczSVBvc09zU0ZpeGtIVHNTazRVczlPZjRQdnYwYldVWnZGS2hZSDJBanFpbXh0Ul9IZ2xLS0pPeUVibGpYcQ?oc=5",
+   "date": "2026-12-22T23:45:58.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T14:06:19.087Z",
    "mention": "body"
   },
   {
@@ -5844,6 +5894,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、アーレスティ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WSmluYURYenZWYXhuR1VXalYtaGRuSEtpQlRNMzJiQXF3X1Jic3R6a1JMd1JjY0JsR3UzYW1pdFVKV18yRWdQQjhFS0ZTSW02S3dqMk9oZ0tsNTlhRkFFemVNRi1uQkhMbXZNNA?oc=5",
+   "date": "2026-12-22T08:29:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T14:06:19.087Z",
+   "mention": "body"
+  },
+  {
    "title": "横浜ゴム、メキシコ新工場開所 27年3月までに乗用車用タイヤ量産",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXR2dsbzIzV1pPLUdrQW5CNlNZTnhkWlIyQ1hiOFF5S1NDVmhoelZPY1ZDUlFOVEp5a2liWTNDeTB4Y19XYlk1WVdBajJ1M1VGanJ5ZnZsWGtWSFhURTdDdXpDYzBzSGRSLXpFNg?oc=5",
    "date": "2026-12-22T08:20:43.000Z",
@@ -5885,6 +5946,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T00:06:15.565Z",
+   "mention": "body"
+  },
+  {
+   "title": "人事、エア・ウォーター・パフォーマンスケミカル",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WY2hPeEdKdVN3c0JSakJITzVGcGV1d1FVY25pZEtNd2tYNktwSUxkZEw4SUQ2V1QzQ3BpcmF0M1lxcWU4blNaeTdvdnhCdS1mSFh1Z3czTkg2RGltaTlHX3o5TjdIN1h4QU5sQw?oc=5",
+   "date": "2026-12-22T07:15:56.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T14:06:19.087Z",
    "mention": "body"
   },
   {
@@ -5951,6 +6023,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-22T09:06:13.870Z",
+   "mention": "body"
+  },
+  {
+   "title": "サーティワン、「ハッピーフレンズ コキンちゃん」を発売",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EWjY2dThMbThlMzRTWnNENG1tVHVmVDctLTVsaW9ueTVKV3NFMlJnejZ4M082cTE2T185eXZ6VXY2OS1UOUVJaHg0S09JQjBIYlp1cHRELTI5WFlzcFRJVGhLWmdaZ05RQTVhLQ?oc=5",
+   "date": "2026-12-22T03:24:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T14:06:19.087Z",
    "mention": "body"
   },
   {
@@ -6031,20 +6114,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T01:06:31.190Z",
-   "mention": "body"
-  },
-  {
-   "title": "なんで勉強しなくちゃいけないの？",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
-   "date": "2026-12-21T18:12:54.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "members": [
-    "anno"
-   ],
-   "firstSeen": "2026-12-21T19:06:10.272Z",
    "mention": "body"
   },
   {
