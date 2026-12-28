@@ -1,15 +1,9 @@
 {
- "updatedAt": "2026-12-28T07:06:27.267Z",
- "lastAttempt": "2026-12-28T07:06:27.267Z",
+ "updatedAt": "2026-12-28T08:06:36.655Z",
+ "lastAttempt": "2026-12-28T08:06:36.655Z",
  "fetchOk": true,
  "failedSources": [
-  "YouTube 党公式",
-  "YouTube 安野貴博",
-  "YouTube 古川あおい",
-  "YouTube 小林修平",
-  "YouTube 須田英太郎",
-  "YouTube 高山聡史",
-  "YouTube 武藤かず子"
+  "ニュース検索 読売新聞"
  ],
  "items": [
   {
@@ -27,6 +21,17 @@
    "firstSeen": "2026-12-28T04:06:21.327Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-28T03:54:50.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "改正皇室典範が成立、衆院解散総選挙で自民圧勝 令和8年国内10大ニュース",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbUVZTkVEQnZGWFA3cFhfcWExTEdBU1MzcnVLb1NQUFZMRDhTZXIwU2RGU25ZNXNtMi1BOVFtZGlXdHRhMDhYdDEyV0xiWFFBMjRiWlAtZUpMQ1p1SHlwbGxBYkRXRjd3YzZhVWtnSndBeWFqRnc?oc=5",
    "date": "2026-12-28T03:00:00.000Z",
@@ -40,23 +45,12 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-28T00:56:51.000Z",
+   "date": "2026-12-28T02:57:10.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-27T23:56:09.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -1122,7 +1116,7 @@
    "mention": "body"
   },
   {
-   "title": "【見逃し配信】週刊チームみらいNEWS (2026年12月25日19:00～開始予定) #安野貴博 #峰島侑也",
+   "title": "【見逃し配信】80日間の臨時国会を振り返る｜AI導入の障壁になる法令を募集中｜週刊チームみらいNEWS (2026年12月25日) #安野貴博 #峰島侑也",
    "link": "https://www.youtube.com/watch?v=1XIraw6FT2U",
    "date": "2026-12-25T22:31:13.000Z",
    "type": "official",
@@ -4686,12 +4680,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表",
-   "link": "https://youtu.be/mgfBgEYy0YE",
+   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！12月23日(水)21時頃開始予定 ※時間変更あり",
+   "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
    "date": "2026-12-24T02:04:33.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "anno"
    ],
@@ -4909,7 +4903,7 @@
   },
   {
    "title": "臨時国会が閉会 政府・与党の国会運営に野党からは批判相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ia2RsNlY0QV9JZ1ByRjFfTG1wcjBzSDU5RVgwQUV5RnpwQ1N2ZmpBN0ZCWFgxMnVFUE1fZmJpVThBVDhMNzF0RTh5WEhQYUhxb21XaGROODNhZkREOFZnMXd3RkQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rX3ltbkk2QTJ0aWJRak9DS1ZmaDF0UDgtMGNzTVIzWFNQaW1sd0RjMnFEejd5Wmc2TkdWakpYRGtiRGs0dFpNM201c1hGQ05KajBST3ZDX2IyX0NxSUF2eEpXWGxrRS1laVZNcDhhRnlhbjBh?oc=5",
    "date": "2026-12-23T12:49:21.000Z",
    "type": "media",
    "kind": "article",
@@ -5575,12 +5569,12 @@
    "mention": "body"
   },
   {
-   "title": "ポッドキャスト「チみラジ」#10 配信",
-   "link": "https://youtu.be/iYDBTXLpyQA",
+   "title": "【チみラジ】#10「安野さんは友達はいるんですか？」ゲスト：みよし こういち氏【安野貴博×石井玄｜ポッドキャスト】",
+   "link": "https://www.youtube.com/watch?v=iYDBTXLpyQA",
    "date": "2026-12-22T13:00:29.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "anno"
    ],
@@ -5707,6 +5701,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-18T13:06:22.084Z",
+   "mention": "body"
+  },
+  {
+   "title": "東海道新幹線、1月3日上り大混雑 「のぞみ」新横浜止まり前倒し投入",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UbUJRbjcwZkxfU3VVZXJiNTB0OFl5cldISW1kU2dadkx5VWV0VDQzVjItZ3ItZHFGZUdVQ0dPdHpCblRwbFZYblRmd1Ywd0Z2WVpCOGx5Ni0xdGM4djFUbm5FLW1IWVRIOGhkYg?oc=5",
+   "date": "2026-12-22T04:17:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T08:06:36.655Z",
    "mention": "body"
   },
   {
@@ -5975,12 +5980,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube【ギュられる。】AIに仕事を奪われる？現場の実感と496件の声から考えるAI失業（前編）",
-   "link": "https://youtu.be/l4BqKZLkjfs",
+   "title": "【ギュられる。】AIに仕事を奪われる？受注減・採用停止…現場の実感と496件の声から考えるAI失業【前編】#チームみらい #安野貴博 #ベーシックインカム",
+   "link": "https://www.youtube.com/watch?v=l4BqKZLkjfs",
    "date": "2026-12-21T09:30:26.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "anno"
    ],
@@ -6308,12 +6313,12 @@
    "mention": "body"
   },
   {
-   "title": "YouTube【政治とカネ】データ×AIで政治資金の透明化はどう進む？西田尚史氏に聞く（後編）",
-   "link": "https://youtu.be/KMgLU94JOTk",
+   "title": "【政治とカネ】データ×AIで政治資金の透明化はどう進む？国会・政党・有権者の次の一手を西田尚史氏に聞く【後編】#チームみらい #峰島侑也",
+   "link": "https://www.youtube.com/watch?v=KMgLU94JOTk",
    "date": "2026-12-20T11:00:38.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "mineshima"
    ],
@@ -6577,12 +6582,12 @@
    "firstSeen": "2026-12-19T12:06:12.222Z"
   },
   {
-   "title": "YouTube【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？西田尚史氏が忖度なしで評価（前編）",
-   "link": "https://youtu.be/wrVhWAuBJ00",
+   "title": "【政治とカネ】『まる見え政治資金』は本当に“まる見え”か？データベース運営・西田尚史氏が忖度なしで評価【前編】#チームみらい #峰島侑也",
+   "link": "https://www.youtube.com/watch?v=wrVhWAuBJ00",
    "date": "2026-12-19T11:00:05.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式サイト",
+   "source": "党公式 YouTube",
    "members": [
     "mineshima"
    ],
