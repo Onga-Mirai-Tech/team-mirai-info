@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-28T10:06:17.408Z",
- "lastAttempt": "2026-12-28T10:06:17.408Z",
+ "updatedAt": "2026-12-28T11:06:12.508Z",
+ "lastAttempt": "2026-12-28T11:06:12.508Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 土橋章宏"
+ ],
  "items": [
   {
    "title": "霞が関の人材流出を止めるには〜働き方と処遇の改革を考える〜",
@@ -47,7 +49,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-28T04:57:20.000Z",
+   "date": "2026-12-28T05:57:14.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -67,7 +69,7 @@
    "mention": "body"
   },
   {
-   "title": "子どもが生まれて変化したこと #チームみらい",
+   "title": "子どもが生まれてはじめたこと #チームみらい",
    "link": "https://www.youtube.com/shorts/R-1oakJNsEE",
    "date": "2026-12-28T03:56:54.000Z",
    "type": "member",
@@ -4495,6 +4497,17 @@
    "mention": "body"
   },
   {
+   "title": "人事、日清紡メカトロニクス",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zUnZQZzNuZ0tmTnhNelAtR0JidDhCcFNXdWtDMWZfVUljRXdkY3NMbnNQTmJVSG5TSUV1S3NzSGc4Rk1VTFpXTzhVSlcwWnVzQUowcGwyRUdaR1NSM0hON2RNV0J4Y2cwdm5OcA?oc=5",
+   "date": "2026-12-24T05:43:47.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T11:06:12.508Z",
+   "mention": "body"
+  },
+  {
    "title": "人事、TAフロンティア",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qRmV6Vzh3bUZEZEg2NW5SOXBmbGtRcXpGNk5oYXdTSC1fRlJJQ2h0QnExc2UzWDg0ekgyd01FcWF0RG9iNHlEVHg3eDFKVXdjYzMtT195VjBQelNKVTdyRXlaNm1Hbk80UU9TTA?oc=5",
    "date": "2026-12-24T05:43:40.000Z",
@@ -4911,6 +4924,17 @@
    "mention": "body"
   },
   {
+   "title": "プーチン氏演じる「よき皇帝」の残像 年末会見に透ける強い西欧不信",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FWEZpWW1oQzkyWUNkYk10cG5XM21ZY3I0OFNNS2pyamY2VU9xQTlXTjZ2U3gyUzVYOGNXdWhobEpBcC1CUVY1UzZ3bVotRVJkRXBXU2swMEpaTXE5LUVsdklYN3hvLWZhMnBoRw?oc=5",
+   "date": "2026-12-23T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T11:06:12.508Z",
+   "mention": "body"
+  },
+  {
    "title": "スタンリー・タンのニュース・発言など最新記事",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3U1ZUZuTFNKa0xCZ2I3Z180LWx0YW9QQnRWcnFNOFR5Z1ZsMXNwVnEwcmFMTHl4R2FEOEhBcUF0ZHk3UmZMS2V3OU9tNTVHWTJDc1B4SVNvYmFKRnNlbGtFTkN1eURDc0ZDM21wZlpjN05Ic292b1lNb0NPQnpfTzkyN09EbmtaWDU3blU5YUpQU0lfZ0hzWmpOdEpMbmpQYXlOVDFB?oc=5",
    "date": "2026-12-23T19:30:00.000Z",
@@ -5064,6 +5088,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T12:06:08.803Z",
+   "mention": "body"
+  },
+  {
+   "title": "中国がレアアース輸出規制強化、米半導体規制法成立なら ロイター報道",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HWUs3ekVjbHVaTVE3Y0o3YlRHWUswNHBSbzZyS1FpV1FRX211Z3VNRFJ5NW50ZzF6UEVxT2VuTDN5ZmwxSHF6Znc1NWE2Ulp3TjN0Yk1iaENwNUpjcmpLeDlMbzM4S0o2OHRvQw?oc=5",
+   "date": "2026-12-23T10:27:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-28T11:06:12.508Z",
    "mention": "body"
   },
   {
