@@ -1,15 +1,12 @@
 {
- "updatedAt": "2026-12-29T06:06:45.751Z",
- "lastAttempt": "2026-12-29T06:06:45.751Z",
+ "updatedAt": "2026-12-29T07:06:43.545Z",
+ "lastAttempt": "2026-12-29T07:06:43.545Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
   "YouTube 安野貴博",
-  "YouTube 古川あおい",
   "YouTube 小林修平",
-  "YouTube 須田英太郎",
-  "YouTube 高山聡史",
-  "YouTube 武藤かず子"
+  "YouTube 須田英太郎"
  ],
  "items": [
   {
@@ -24,6 +21,17 @@
     "anno"
    ],
    "firstSeen": "2026-12-25T17:06:14.071Z",
+   "mention": "body"
+  },
+  {
+   "title": "文科大臣後任は高階氏 高市総理「即戦力として」",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-29T04:50:47.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-29T07:06:43.545Z",
    "mention": "body"
   },
   {
