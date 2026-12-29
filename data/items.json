@@ -1,14 +1,22 @@
 {
- "updatedAt": "2026-12-29T07:06:43.545Z",
- "lastAttempt": "2026-12-29T07:06:43.545Z",
+ "updatedAt": "2026-12-29T07:42:11.359Z",
+ "lastAttempt": "2026-12-29T07:42:11.359Z",
  "fetchOk": true,
  "failedSources": [
-  "YouTube 党公式",
-  "YouTube 安野貴博",
-  "YouTube 小林修平",
-  "YouTube 須田英太郎"
+  "YouTube 党公式"
  ],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-29T06:07:56.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
@@ -32,17 +40,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-29T07:06:43.545Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-29T02:09:27.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -173,7 +170,7 @@
   },
   {
    "title": "改正皇室典範が成立、衆院解散総選挙で自民圧勝 令和8年国内10大ニュース",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZV8wVlRUMks2dThCVjh3Y1hLNExrcWhYYmFSckFMSGJfdHlEMjUtb2c0djlQcTAxSDBIZk10SzJ3N0E0bzc0R2pseUlEXzI3MDdDeFJidTItUVNwOWVoendkOUE4UV9lOUJ0WFc3S21OZWxVU04zWTdnaU9KZHVlVHp4UlRORUVBd2dacg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbUVZTkVEQnZGWFA3cFhfcWExTEdBU1MzcnVLb1NQUFZMRDhTZXIwU2RGU25ZNXNtMi1BOVFtZGlXdHRhMDhYdDEyV0xiWFFBMjRiWlAtZUpMQ1p1SHlwbGxBYkRXRjd3YzZhVWtnSndBeWFqRnc?oc=5",
    "date": "2026-12-28T03:00:00.000Z",
    "type": "media",
    "kind": "article",
