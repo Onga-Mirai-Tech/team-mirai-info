@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-29T09:06:28.446Z",
- "lastAttempt": "2026-12-29T09:06:28.446Z",
+ "updatedAt": "2026-12-29T10:06:17.872Z",
+ "lastAttempt": "2026-12-29T10:06:17.872Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 小林修平",
+  "ニュース検索 林拓海"
+ ],
  "items": [
+  {
+   "title": "年末特番は12月31日公開！ #チームみらい",
+   "link": "https://www.youtube.com/shorts/NpwWXCAOgMk",
+   "date": "2026-12-29T09:27:45.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "thumb": "https://i3.ytimg.com/vi/NpwWXCAOgMk/hqdefault.jpg",
+   "description": "チームみらい年末スペシャル、YouTubeで12/31に公開予定です！ぜひチャンネル登録をしてお待ちください。",
+   "firstSeen": "2026-12-29T10:06:17.872Z"
+  },
   {
    "title": "【年末答え合わせ】AI・国会・デザイン…「2026年大胆予想」はどこまで当たった？ #チームみらい #安野貴博",
    "link": "https://www.youtube.com/watch?v=Q7dA80tbTZA",
