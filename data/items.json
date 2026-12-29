@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-29T01:06:15.695Z",
- "lastAttempt": "2026-12-29T01:06:15.695Z",
+ "updatedAt": "2026-12-29T02:27:41.557Z",
+ "lastAttempt": "2026-12-29T02:27:41.557Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
+   "date": "2026-12-29T01:15:38.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-25T17:06:14.071Z",
+   "mention": "body"
+  },
   {
    "title": "【募集】10年後、あなたの暮らしや社会はどうなっていてほしいですか？ #10年後の未来 投稿企画",
    "link": "https://note.com/team_mirai_jp/n/nb60e97017abd",
@@ -17,6 +31,17 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/357577333/rectangle_large_type_2_30c92a135d8c238172a791b2f408f793.png?width=800",
    "description": "チームみらいは、noteで「 #10年後の未来 」をテーマに投稿企画を開催します。募集期間は2026年12月29日（火）から2027年1月17日（日）までです。 党首の安野貴博が公開したエッセイ 「これから10年で人類が全勝しなければならな",
    "firstSeen": "2026-12-29T01:06:15.695Z"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-29T00:07:14.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
   },
   {
    "title": "中道改革連合わずか8カ月で分裂 後継「民改」支持率0.0％で解党へ 「旧立憲」議員の苦闘の1年 FNN世論調査分析",
@@ -49,31 +74,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-28T19:45:55.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
-   "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
-   "date": "2026-12-28T19:15:38.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "members": [
-    "anno"
-   ],
-   "firstSeen": "2026-12-25T17:06:14.071Z",
    "mention": "body"
   },
   {
@@ -3560,6 +3560,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T19:06:19.925Z",
+   "mention": "body"
+  },
+  {
+   "title": "ローマ教皇庁タークソン枢機卿「AIで全人類の尊厳と幸福の促進を」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11UDMzT1pHYm9NTTJ3TS1DMDVZUC0yZGtxR2ZULTAxSDNreTYyWEFPZkdxek9TWG0wdFJHdjZZZDVpbEVwYWc1VDlZTm5FVktpLV84SG5GOGNpX1BPUXh2RlQ4RU9VclpuWnhoag?oc=5",
+   "date": "2026-12-24T20:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-29T02:27:41.557Z",
    "mention": "body"
   },
   {
