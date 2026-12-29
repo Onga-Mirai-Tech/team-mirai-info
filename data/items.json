@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-29T15:06:17.626Z",
- "lastAttempt": "2026-12-29T15:06:17.626Z",
+ "updatedAt": "2026-12-29T16:06:16.893Z",
+ "lastAttempt": "2026-12-29T16:06:16.893Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 須田英太郎"
+ ],
  "items": [
   {
    "title": "年末特番は12月31日公開！ #チームみらい",
@@ -77,6 +79,20 @@
    "mention": "body"
   },
   {
+   "title": "なんで勉強しなくちゃいけないの？",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
+   "date": "2026-12-29T05:53:28.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-21T19:06:10.272Z",
+   "mention": "body"
+  },
+  {
    "title": "【募集】10年後、あなたの暮らしや社会はどうなっていてほしいですか？ #10年後の未来 投稿企画",
    "link": "https://note.com/team_mirai_jp/n/nb60e97017abd",
    "date": "2026-12-29T00:33:02.000Z",
@@ -121,20 +137,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T20:06:16.235Z",
-   "mention": "body"
-  },
-  {
-   "title": "なんで勉強しなくちゃいけないの？",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
-   "date": "2026-12-28T13:15:37.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "members": [
-    "anno"
-   ],
-   "firstSeen": "2026-12-21T19:06:10.272Z",
    "mention": "body"
   },
   {
