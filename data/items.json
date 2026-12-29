@@ -1,9 +1,10 @@
 {
- "updatedAt": "2026-12-29T11:06:17.953Z",
- "lastAttempt": "2026-12-29T11:06:17.953Z",
+ "updatedAt": "2026-12-29T12:06:18.754Z",
+ "lastAttempt": "2026-12-29T12:06:18.754Z",
  "fetchOk": true,
  "failedSources": [
-  "ニュース検索 古川あおい"
+  "ニュース検索 須田英太郎",
+  "ニュース検索 土橋章宏"
  ],
  "items": [
   {
@@ -40,6 +41,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-29T07:06:43.545Z",
+   "mention": "body"
+  },
+  {
+   "title": "取り調べ手法の再定義も 検察官が「被告」に、相次ぐ付審判決定 AIで適正化目指す 回顧2026",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94TWpaSnMzbHRRYWNoLVBnVms5ZkRCRmFTQkFXdWlUcnlXQkNDbXRnWUdDM21EdzktQ3N5MXpGOGtlRlFDZWNfU1ltNmI0NlBTbGpRQkZKdzJBYUZCZ2NLcHczaUJrdWlmcUpKcFVFQ3RRMXZhcUE?oc=5",
+   "date": "2026-12-29T07:06:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-29T12:06:18.754Z",
    "mention": "body"
   },
   {
@@ -589,6 +601,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T13:06:11.228Z",
+   "mention": "body"
+  },
+  {
+   "title": "速報",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TQWdzaTJqMVZKa1BXSnppY2dob1dJdm5mYm5CNEQ5VlFTTzRGVnNmcHYxLXlmRDF6QmgyQkoxcnVZVTNLWjZnNDhPakVYdkZSRUo0eDFRbkI?oc=5",
+   "date": "2026-12-27T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-29T12:06:18.754Z",
    "mention": "body"
   },
   {
