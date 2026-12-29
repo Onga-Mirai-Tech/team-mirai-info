@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T23:06:13.471Z",
- "lastAttempt": "2026-12-28T23:06:13.471Z",
+ "updatedAt": "2026-12-29T00:06:12.514Z",
+ "lastAttempt": "2026-12-29T00:06:12.514Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -132,7 +132,7 @@
   },
   {
    "title": "改正皇室典範が成立、衆院解散総選挙で自民圧勝 令和8年国内10大ニュース",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbUVZTkVEQnZGWFA3cFhfcWExTEdBU1MzcnVLb1NQUFZMRDhTZXIwU2RGU25ZNXNtMi1BOVFtZGlXdHRhMDhYdDEyV0xiWFFBMjRiWlAtZUpMQ1p1SHlwbGxBYkRXRjd3YzZhVWtnSndBeWFqRnc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZV8wVlRUMks2dThCVjh3Y1hLNExrcWhYYmFSckFMSGJfdHlEMjUtb2c0djlQcTAxSDBIZk10SzJ3N0E0bzc0R2pseUlEXzI3MDdDeFJidTItUVNwOWVoendkOUE4UV9lOUJ0WFc3S21OZWxVU04zWTdnaU9KZHVlVHp4UlRORUVBd2dacg?oc=5",
    "date": "2026-12-28T03:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -2434,7 +2434,7 @@
   },
   {
    "title": "異動情報検索",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GRmNyV2Z3b1pTVHd5UmdpTVZEbWFtV2t1WWE4U0VKYmRGU1E4LXloVnJ6OEJnU0RJU3dXbXFwUXFMUW0xMDVTM2hHWHJNYkxnZFZLWlpYZGtHRWtPOWRtSk90UmVvOTM1MWxGMjJRV0tpUjF2RDhqQkpMS0Uxcmc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9idjE5dVFGcGtvU0ZlX0k2d0t3bzBRUUxFYmNiV1NWZ3hBbVlURUtZamJqUEFHdTBZWGN3SXhvUWEycTJaWWhQdjdKTTk5ajk0QmVhVnFCcjlHWGFPT1A5Vnhvem5CbTNCZXpGUkp6c0tPUjdIQnFnRW9ZdHZnNDQ?oc=5",
    "date": "2026-12-25T08:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -6648,6 +6648,20 @@
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T15:06:12.270Z",
    "mention": "body"
+  },
+  {
+   "title": "【2027/3/2(火)～３/5(金)】参議院議員 安野貴博氏、スザンヌ氏登壇！累計25万人突破、業界最大級のオンライン展示会「ITトレンドEXPO2027 Spring」開催決定！",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAweWpPekV0ajFvQ01WSHhsVU1UM1BWR1ZBb0VSZzVPRHNUZDhONFlUeFNOUHQwT1hrOHBreDRQOHFCUHV0LVQ0M0ZCd3JmV2g1akVCRjlnaHo1V2duX05nRGJZdFdvM25xZzBr?oc=5",
+   "date": "2026-12-22T01:16:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "時事通信",
+   "mediaId": "jiji",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-29T00:06:12.514Z",
+   "mention": "title"
   },
   {
    "title": "木村勇気のニュース・発言など最新記事",
