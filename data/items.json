@@ -1,10 +1,9 @@
 {
- "updatedAt": "2026-12-29T04:06:37.038Z",
- "lastAttempt": "2026-12-29T04:06:37.038Z",
+ "updatedAt": "2026-12-29T05:06:28.597Z",
+ "lastAttempt": "2026-12-29T05:06:28.597Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
-  "YouTube 安野貴博",
   "YouTube 古川あおい",
   "YouTube 小林修平",
   "YouTube 須田英太郎",
@@ -15,7 +14,7 @@
   {
    "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
-   "date": "2026-12-29T01:15:38.000Z",
+   "date": "2026-12-29T04:25:18.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ東京",
@@ -24,6 +23,17 @@
     "anno"
    ],
    "firstSeen": "2026-12-25T17:06:14.071Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-29T02:09:27.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -71,17 +81,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-28T20:06:16.235Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-28T19:49:55.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
