@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-29T00:06:12.514Z",
- "lastAttempt": "2026-12-29T00:06:12.514Z",
+ "updatedAt": "2026-12-29T01:06:15.695Z",
+ "lastAttempt": "2026-12-29T01:06:15.695Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【募集】10年後、あなたの暮らしや社会はどうなっていてほしいですか？ #10年後の未来 投稿企画",
+   "link": "https://note.com/team_mirai_jp/n/nb60e97017abd",
+   "date": "2026-12-29T00:33:02.000Z",
+   "type": "official",
+   "kind": "note",
+   "source": "党公式 note",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/357577333/rectangle_large_type_2_30c92a135d8c238172a791b2f408f793.png?width=800",
+   "description": "チームみらいは、noteで「 #10年後の未来 」をテーマに投稿企画を開催します。募集期間は2026年12月29日（火）から2027年1月17日（日）までです。 党首の安野貴博が公開したエッセイ 「これから10年で人類が全勝しなければならな",
+   "firstSeen": "2026-12-29T01:06:15.695Z"
+  },
   {
    "title": "中道改革連合わずか8カ月で分裂 後継「民改」支持率0.0％で解党へ 「旧立憲」議員の苦闘の1年 FNN世論調査分析",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVRVhjSmVZSENQY0R5MVE5UGc2TTZ5T0llTGZhMlVzVnotZm0tSXViMVFucERUWk9Qb3ZzRnhrbU9WV3V6X1JxTmotUEZZZw?oc=5",
@@ -27,6 +41,28 @@
    "mention": "body"
   },
   {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-28T19:49:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-28T19:45:55.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
    "date": "2026-12-28T19:15:38.000Z",
@@ -38,17 +74,6 @@
     "anno"
    ],
    "firstSeen": "2026-12-25T17:06:14.071Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-28T17:47:36.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -139,17 +164,6 @@
    "source": "産経新聞",
    "mediaId": "sankei",
    "firstSeen": "2026-12-28T03:06:24.483Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-27T23:51:41.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -2434,7 +2448,7 @@
   },
   {
    "title": "異動情報検索",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9idjE5dVFGcGtvU0ZlX0k2d0t3bzBRUUxFYmNiV1NWZ3hBbVlURUtZamJqUEFHdTBZWGN3SXhvUWEycTJaWWhQdjdKTTk5ajk0QmVhVnFCcjlHWGFPT1A5Vnhvem5CbTNCZXpGUkp6c0tPUjdIQnFnRW9ZdHZnNDQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GRmNyV2Z3b1pTVHd5UmdpTVZEbWFtV2t1WWE4U0VKYmRGU1E4LXloVnJ6OEJnU0RJU3dXbXFwUXFMUW0xMDVTM2hHWHJNYkxnZFZLWlpYZGtHRWtPOWRtSk90UmVvOTM1MWxGMjJRV0tpUjF2RDhqQkpMS0Uxcmc?oc=5",
    "date": "2026-12-25T08:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -24680,12 +24694,12 @@
    "mention": "body"
   },
   {
-   "title": "チームみらい 定例会見 原稿（2026年11月6日）",
+   "title": "定例会見を実施",
    "link": "https://note.com/team_mirai_jp/n/n7c4b8677b5f1",
    "date": "2026-11-06T23:45:04.000Z",
    "type": "official",
    "kind": "note",
-   "source": "党公式 note",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
