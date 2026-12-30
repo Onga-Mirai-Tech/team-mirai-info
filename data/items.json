@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-30T12:06:09.961Z",
- "lastAttempt": "2026-12-30T12:06:09.961Z",
+ "updatedAt": "2026-12-30T13:06:10.337Z",
+ "lastAttempt": "2026-12-30T13:06:10.337Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "安野貴博が2027年を予想してみた #チームみらい #AI",
+   "link": "https://www.youtube.com/shorts/vEc8lfJyT-k",
+   "date": "2026-12-30T12:25:14.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i3.ytimg.com/vi/vEc8lfJyT-k/hqdefault.jpg",
+   "description": "チームみらい党首・安野貴博が、2027年に起こりそうなことを予想しました。AIがリモートワーク社員くらいの仕事をこなし、東京でロボタクシーが走り始める？ 詳しくは本編で！",
+   "firstSeen": "2026-12-30T13:06:10.337Z"
+  },
   {
    "title": "【どうなる？2027年】AI・仕事・物価・教育…安野貴博が分野別に大胆予想！ #チームみらい",
    "link": "https://www.youtube.com/watch?v=j363ycgPsrg",
@@ -7062,12 +7076,12 @@
    "mention": "body"
   },
   {
-   "title": "【ギュられる。】AIに仕事を奪われる？受注減・採用停止…現場の実感と496件の声から考えるAI失業【前編】#チームみらい #安野貴博 #ベーシックインカム",
-   "link": "https://www.youtube.com/watch?v=l4BqKZLkjfs",
+   "title": "YouTube【ギュられる。】AIに仕事を奪われる？現場の実感と496件の声から考えるAI失業（前編）",
+   "link": "https://youtu.be/l4BqKZLkjfs",
    "date": "2026-12-21T09:30:26.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
