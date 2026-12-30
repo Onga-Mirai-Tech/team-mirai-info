@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T04:06:32.722Z",
- "lastAttempt": "2026-12-30T04:06:32.722Z",
+ "updatedAt": "2026-12-30T05:06:30.157Z",
+ "lastAttempt": "2026-12-30T05:06:30.157Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
@@ -9,9 +9,38 @@
   "YouTube 小林修平",
   "YouTube 須田英太郎",
   "YouTube 高山聡史",
-  "YouTube 武藤かず子"
+  "YouTube 武藤かず子",
+  "ニュース検索 宇佐美登"
  ],
  "items": [
+  {
+   "title": "みらい安野党首 サイバー攻撃に便乗する詐欺に警鐘…無言電話に「はい、もしもし」で声が盗まれる？（スポニチ）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Tb3Z3aWcyOHhWLWhEbnFoMTZyTU1DVEJQNnpkcFk3UWxUSFB5Ty13NGpDa1htX013Sy03REVJNUViMVJNRHJzdWZ1TmZDOTNwMGt6U0NLaVhzMm9vY0dfOWY3TnowdEZi?oc=5",
+   "date": "2026-12-30T04:42:52.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-30T05:06:30.157Z",
+   "mention": "title"
+  },
+  {
+   "title": "みらい安野党首 サイバー攻撃から資産を守る方法を解説 前田敦子「お金はどうしたらいいんですか？」（スポニチ）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96cmxvSkYxRlc5bkI0S3hJako5aU5yMGo3ZXNtTE1tSFhIbGlGWl9MY0hNY2Z5dVNOSndyY1p1aXFWVi1aMEZ0MjVsTDNQcGVsVmVIS0x5akZLNXF1R3ktekFvVU80cWls?oc=5",
+   "date": "2026-12-30T04:31:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "members": [
+    "anno"
+   ],
+   "firstSeen": "2026-12-30T05:06:30.157Z",
+   "mention": "title"
+  },
   {
    "title": "野党勢力が分散化 政権との向き合い方問われる通常国会に",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xb1hnanZuZmxFUWw3cTRVc3djS3FPTDVGSkloSm4zT1R3QUNNMjNuelhEQmlWcGxPck9jYTBZa3VZYzVaR0dlQzBVT2tnYWlrNkNQNWRSTFI3LXRHVk13?oc=5",
@@ -37139,6 +37168,17 @@
    "thumb": "https://i2.ytimg.com/vi/y3fP8nnfUoY/hqdefault.jpg",
    "description": "================ ＜高山さとし プロフィール＞ 1986年生まれ、京都府京都市出身。コンサルタント。灘中学・高校を卒業後、慶應義塾大学経済学部、大学院経済学研究科を修了。外資系コンサルティング会社のボストン・コンサルティング",
    "firstSeen": "2026-11-18T13:28:18.738Z"
+  },
+  {
+   "title": "“消費税の減税”で暮らしどうなる…各党公約の実現可能性は？税収減で社会保障は？【Nスタ解説】【選挙の日、そのまえに。】",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QNG1VcXhYMHBmY0wtTEJubmRoT1hEZG9RM2F5MmFHRnNQQWFyOU1vZnVPbm0ya0J1WXk1N0pFeE5MQ3RHQVlwS2FtVXc2Q2Y3Vmo1cV9ZTDFtcU5EWmtN?oc=5",
+   "date": "2026-01-27T13:22:10.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2026-12-30T05:06:30.157Z",
+   "mention": "body"
   },
   {
    "title": "鹿児島 選挙区【衆議院選挙】開票速報・結果 衆院選2026",
