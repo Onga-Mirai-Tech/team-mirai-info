@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-30T10:06:14.770Z",
- "lastAttempt": "2026-12-30T10:06:14.770Z",
+ "updatedAt": "2026-12-30T11:06:18.115Z",
+ "lastAttempt": "2026-12-30T11:06:18.115Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 武藤かず子"
+ ],
  "items": [
   {
    "title": "【どうなる？2027年】AI・仕事・物価・教育…安野貴博が分野別に大胆予想！ #チームみらい",
@@ -17,6 +19,17 @@
    "thumb": "https://i3.ytimg.com/vi/j363ycgPsrg/hqdefault.jpg",
    "description": "2027年はどうなる？安野貴博が、仕事・物価・教育・AIなど分野別に大胆予想！ ▷ AIで政治はどう変わる？｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmati",
    "firstSeen": "2026-12-30T10:06:14.770Z"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-30T08:31:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
   },
   {
    "title": "みらい安野党首 サイバー攻撃に便乗する詐欺に警鐘…無言電話に「はい、もしもし」で声が盗まれる？（スポニチ）",
@@ -110,17 +123,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-30T06:06:39.519Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-29T11:32:32.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
