@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-30T06:06:39.519Z",
- "lastAttempt": "2026-12-30T06:06:39.519Z",
+ "updatedAt": "2026-12-30T07:06:47.384Z",
+ "lastAttempt": "2026-12-30T07:06:47.384Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
   "YouTube 安野貴博",
+  "YouTube 古川あおい",
   "YouTube 小林修平",
   "YouTube 須田英太郎",
   "YouTube 高山聡史",
@@ -48,6 +49,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-30T02:06:12.992Z",
+   "mention": "body"
+  },
+  {
+   "title": "文科大臣後任は高階氏 高市総理「即戦力として」",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-30T01:22:07.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-29T07:06:43.545Z",
    "mention": "body"
   },
   {
@@ -118,17 +130,6 @@
    "thumb": "https://i2.ytimg.com/vi/Q7dA80tbTZA/hqdefault.jpg",
    "description": "1年前の「大胆予想」は当たった？本人たちが答え合わせ！ ▷ AIで政治はどう変わる？｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 昨年の大晦日に",
    "firstSeen": "2026-12-29T09:06:28.446Z"
-  },
-  {
-   "title": "文科大臣後任は高階氏 高市総理「即戦力として」",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-29T07:48:44.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-29T07:06:43.545Z",
-   "mention": "body"
   },
   {
    "title": "取り調べ手法の再定義も 検察官が「被告」に、相次ぐ付審判決定 AIで適正化目指す 回顧2026",
