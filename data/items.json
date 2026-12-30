@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T13:06:10.337Z",
- "lastAttempt": "2026-12-30T13:06:10.337Z",
+ "updatedAt": "2026-12-30T14:06:34.180Z",
+ "lastAttempt": "2026-12-30T14:06:34.180Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -19,6 +19,17 @@
    "firstSeen": "2026-12-30T13:06:10.337Z"
   },
   {
+   "title": "文科大臣後任は高階氏 高市総理「即戦力として」",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-30T11:22:19.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-29T07:06:43.545Z",
+   "mention": "body"
+  },
+  {
    "title": "【どうなる？2027年】AI・仕事・物価・教育…安野貴博が分野別に大胆予想！ #チームみらい",
    "link": "https://www.youtube.com/watch?v=j363ycgPsrg",
    "date": "2026-12-30T09:08:37.000Z",
@@ -31,17 +42,6 @@
    "thumb": "https://i3.ytimg.com/vi/j363ycgPsrg/hqdefault.jpg",
    "description": "2027年はどうなる？安野貴博が、仕事・物価・教育・AIなど分野別に大胆予想！ ▷ AIで政治はどう変わる？｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmati",
    "firstSeen": "2026-12-30T10:06:14.770Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-30T08:31:16.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "みらい安野党首 サイバー攻撃に便乗する詐欺に警鐘…無言電話に「はい、もしもし」で声が盗まれる？（スポニチ）",
@@ -80,17 +80,6 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-30T02:06:12.992Z",
-   "mention": "body"
-  },
-  {
-   "title": "文科大臣後任は高階氏 高市総理「即戦力として」",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-30T01:22:07.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-29T07:06:43.545Z",
    "mention": "body"
   },
   {
@@ -135,6 +124,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-30T06:06:39.519Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-29T15:32:28.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
