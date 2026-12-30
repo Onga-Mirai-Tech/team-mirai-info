@@ -1,8 +1,16 @@
 {
- "updatedAt": "2026-12-30T03:06:20.636Z",
- "lastAttempt": "2026-12-30T03:06:20.636Z",
+ "updatedAt": "2026-12-30T04:06:32.722Z",
+ "lastAttempt": "2026-12-30T04:06:32.722Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 党公式",
+  "YouTube 安野貴博",
+  "YouTube 古川あおい",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
+ ],
  "items": [
   {
    "title": "野党勢力が分散化 政権との向き合い方問われる通常国会に",
@@ -96,6 +104,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-29T06:35:16.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "なんで勉強しなくちゃいけないの？(テレ東、2026/12/29 12:00 OA)の番組情報ページ",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
    "date": "2026-12-29T05:53:28.000Z",
@@ -121,17 +140,6 @@
     "anno"
    ],
    "firstSeen": "2026-12-21T19:06:10.272Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-29T04:35:25.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -5203,12 +5211,12 @@
    "mention": "body"
   },
   {
-   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！",
-   "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
+   "title": "YouTube【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表",
+   "link": "https://youtu.be/mgfBgEYy0YE",
    "date": "2026-12-24T02:04:33.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -6378,12 +6386,12 @@
    "mention": "body"
   },
   {
-   "title": "【チみラジ】#10「安野さんは友達はいるんですか？」ゲスト：みよし こういち氏【安野貴博×石井玄｜ポッドキャスト】",
-   "link": "https://www.youtube.com/watch?v=iYDBTXLpyQA",
+   "title": "ポッドキャスト「チみラジ」#10 配信",
+   "link": "https://youtu.be/iYDBTXLpyQA",
    "date": "2026-12-22T13:00:29.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -6998,12 +7006,12 @@
    "mention": "body"
   },
   {
-   "title": "【ギュられる。】AIに仕事を奪われる？受注減・採用停止…現場の実感と496件の声から考えるAI失業【前編】#チームみらい #安野貴博 #ベーシックインカム",
-   "link": "https://www.youtube.com/watch?v=l4BqKZLkjfs",
+   "title": "YouTube【ギュられる。】AIに仕事を奪われる？現場の実感と496件の声から考えるAI失業（前編）",
+   "link": "https://youtu.be/l4BqKZLkjfs",
    "date": "2026-12-21T09:30:26.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -7331,12 +7339,12 @@
    "mention": "body"
   },
   {
-   "title": "【政治とカネ】データ×AIで政治資金の透明化はどう進む？国会・政党・有権者の次の一手を西田尚史氏に聞く【後編】#チームみらい #峰島侑也",
-   "link": "https://www.youtube.com/watch?v=KMgLU94JOTk",
+   "title": "YouTube【政治とカネ】データ×AIで政治資金の透明化はどう進む？西田尚史氏に聞く（後編）",
+   "link": "https://youtu.be/KMgLU94JOTk",
    "date": "2026-12-20T11:00:38.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "mineshima"
    ],
