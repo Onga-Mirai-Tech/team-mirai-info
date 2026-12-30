@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-30T01:06:14.479Z",
- "lastAttempt": "2026-12-30T01:06:14.479Z",
+ "updatedAt": "2026-12-30T02:06:12.992Z",
+ "lastAttempt": "2026-12-30T02:06:12.992Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "野党勢力が分散化 政権との向き合い方問われる通常国会に",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xb1hnanZuZmxFUWw3cTRVc3djS3FPTDVGSkloSm4zT1R3QUNNMjNuelhEQmlWcGxPck9jYTBZa3VZYzVaR0dlQzBVT2tnYWlrNkNQNWRSTFI3LXRHVk13?oc=5",
+   "date": "2026-12-30T01:47:48.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2026-12-30T02:06:12.992Z",
+   "mention": "body"
+  },
   {
    "title": "〈回顧2026 主なニュース〉上半期 衆院選、DC訴訟、人口減少",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UVUQ2NV9EQXBrUTFqdm9RMmRpMVdaTFlBVUNNOWlvbUdrSVltVkFFdmE0OEw2cUNMZTF3ZHJndUJsRURKUU84eXdpTFRKTWd4ZVNTcUdWSldSam9EVlk0TA?oc=5",
@@ -113,6 +124,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-29T04:35:25.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "【募集】10年後、あなたの暮らしや社会はどうなっていてほしいですか？ #10年後の未来 投稿企画",
    "link": "https://note.com/team_mirai_jp/n/nb60e97017abd",
    "date": "2026-12-29T00:33:02.000Z",
@@ -125,17 +147,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/357577333/rectangle_large_type_2_30c92a135d8c238172a791b2f408f793.png?width=800",
    "description": "チームみらいは、noteで「 #10年後の未来 」をテーマに投稿企画を開催します。募集期間は2026年12月29日（火）から2027年1月17日（日）までです。 党首の安野貴博が公開したエッセイ 「これから10年で人類が全勝しなければならな",
    "firstSeen": "2026-12-29T01:06:15.695Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-29T00:07:14.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "中道改革連合わずか8カ月で分裂 後継「民改」支持率0.0％で解党へ 「旧立憲」議員の苦闘の1年 FNN世論調査分析",
@@ -37431,6 +37442,17 @@
    ],
    "firstSeen": "2026-11-18T13:28:18.738Z",
    "mention": "title"
+  },
+  {
+   "title": "早坂敦 衆議院選挙・開票結果2026(維新 小選挙区)",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQcldCalQ3cEJxVnJrYlM4bkJyQnV3Nl9YZzJrZ2pJcTdGV1lsSFFxczhlTFBHNXhIYlgzWnBZX29xdlBtRl8wLXRyazY1Snctb0Z5d0tBUkFxdTlWcVd5UG94QTg4Sy1sTG9IZkFmU3FjUzBsbmR4Qw?oc=5",
+   "date": "2026-01-27T07:59:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "読売新聞",
+   "mediaId": "yomiuri",
+   "firstSeen": "2026-12-30T02:06:12.992Z",
+   "mention": "body"
   },
   {
    "title": "衆院選2026 北海道ブロック チームみらいの候補者一覧・開票速報・選挙結果",
