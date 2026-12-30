@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-30T22:06:13.885Z",
- "lastAttempt": "2026-12-30T22:06:13.885Z",
+ "updatedAt": "2026-12-30T23:06:18.000Z",
+ "lastAttempt": "2026-12-30T23:06:18.000Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
    "title": "文科大臣後任は高階氏 高市総理「即戦力として」",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-30T16:18:42.000Z",
+   "date": "2026-12-30T20:18:36.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -96,7 +96,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-29T23:30:07.000Z",
+   "date": "2026-12-30T00:28:49.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -3611,6 +3611,20 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T00:06:18.930Z",
+   "mention": "body"
+  },
+  {
+   "title": "「ゆとり」から「脱ゆとり」へ、変動してきた授業時間 答申の次期指導要領でどうなる学力",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SV05zR28tOTRpYl9SalpDWVRxQUVtWXJuOUoxcUtfZlBZOTNodDBGUnJaeXJvMGFxaWYzbTlYUV9abXRWdkV1V0VjbDNSVWRmUlV3UlRzLWN2M253Rm9EMUhEM19iQUR4S1E5THBZMU40QjUxQkE?oc=5",
+   "date": "2026-12-24T23:30:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "members": [
+    "kawai"
+   ],
+   "firstSeen": "2026-12-30T23:06:18.000Z",
    "mention": "body"
   },
   {
