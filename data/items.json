@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T17:18:48.812Z",
- "lastAttempt": "2026-12-30T17:18:48.812Z",
+ "updatedAt": "2026-12-30T18:06:18.487Z",
+ "lastAttempt": "2026-12-30T18:06:18.487Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -105,6 +105,17 @@
    "mention": "body"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-29T20:32:21.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "老いる日本の行く末は 「ドキュメント日本」が追った時代の潮流3選",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Gb0E2VmctVjZLS1BwaDVULUJmRFFJanRjNi1YV0ZFTVdNcnFMbG8wMGs5aHQxLV9POHFLWnd4QkdaQ1FNVUxqVTZKY0VSSHowOE9YakdlaUJDcGIteXlVeENCSVF0Y2QwLV83QQ?oc=5",
    "date": "2026-12-29T20:00:00.000Z",
@@ -113,17 +124,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-29T22:06:13.883Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-29T19:32:28.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
