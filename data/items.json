@@ -1,12 +1,31 @@
 {
- "updatedAt": "2026-12-30T16:06:23.829Z",
- "lastAttempt": "2026-12-30T16:06:23.829Z",
+ "updatedAt": "2026-12-30T17:06:13.748Z",
+ "lastAttempt": "2026-12-30T17:06:13.748Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 宇佐美登",
-  "ニュース検索 河合道雄"
- ],
+ "failedSources": [],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-30T14:36:50.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "文科大臣後任は高階氏 高市総理「即戦力として」",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-30T14:21:47.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-29T07:06:43.545Z",
+   "mention": "body"
+  },
   {
    "title": "安野貴博が2027年を予想してみた #チームみらい #AI",
    "link": "https://www.youtube.com/shorts/vEc8lfJyT-k",
@@ -20,17 +39,6 @@
    "thumb": "https://i3.ytimg.com/vi/vEc8lfJyT-k/hqdefault.jpg",
    "description": "チームみらい党首・安野貴博が、2027年に起こりそうなことを予想しました。AIがリモートワーク社員くらいの仕事をこなし、東京でロボタクシーが走り始める？ 詳しくは本編で！",
    "firstSeen": "2026-12-30T13:06:10.337Z"
-  },
-  {
-   "title": "文科大臣後任は高階氏 高市総理「即戦力として」",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-30T12:21:58.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-29T07:06:43.545Z",
-   "mention": "body"
   },
   {
    "title": "【どうなる？2027年】AI・仕事・物価・教育…安野貴博が分野別に大胆予想！ #チームみらい",
@@ -108,20 +116,9 @@
    "mention": "body"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-29T17:36:30.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-29T17:32:11.000Z",
+   "date": "2026-12-29T18:31:50.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -321,7 +318,7 @@
   },
   {
    "title": "改正皇室典範が成立、衆院解散総選挙で自民圧勝 令和8年国内10大ニュース",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZV8wVlRUMks2dThCVjh3Y1hLNExrcWhYYmFSckFMSGJfdHlEMjUtb2c0djlQcTAxSDBIZk10SzJ3N0E0bzc0R2pseUlEXzI3MDdDeFJidTItUVNwOWVoendkOUE4UV9lOUJ0WFc3S21OZWxVU04zWTdnaU9KZHVlVHp4UlRORUVBd2dacg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkbUVZTkVEQnZGWFA3cFhfcWExTEdBU1MzcnVLb1NQUFZMRDhTZXIwU2RGU25ZNXNtMi1BOVFtZGlXdHRhMDhYdDEyV0xiWFFBMjRiWlAtZUpMQ1p1SHlwbGxBYkRXRjd3YzZhVWtnSndBeWFqRnc?oc=5",
    "date": "2026-12-28T03:00:00.000Z",
    "type": "media",
    "kind": "article",
