@@ -1,8 +1,10 @@
 {
- "updatedAt": "2026-12-31T13:06:18.546Z",
- "lastAttempt": "2026-12-31T13:06:18.546Z",
+ "updatedAt": "2026-12-31T14:06:09.466Z",
+ "lastAttempt": "2026-12-31T14:06:09.466Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 林拓海"
+ ],
  "items": [
   {
    "title": "橋下徹氏、政界引退から11年…「コメンテーターの自分にモヤモヤしない？」に“4文字”で回答（スポニチ）",
@@ -13,6 +15,17 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-31T13:06:18.546Z",
+   "mention": "body"
+  },
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-31T12:09:19.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -28,17 +41,6 @@
    "thumb": "https://assets.st-note.com/production/uploads/images/359257579/rectangle_large_type_2_c62c4869d3c71132cb7df4d98fc1c361.png?width=800",
    "description": "2026年秋の臨時国会に向けて、国土交通委員会での質疑に生かすため、3つのテーマでAIインタビューを実施しました。 子育て中の移動の困りごと 移動と物流 港と船の仕事 続きをみる",
    "firstSeen": "2026-12-31T12:06:11.880Z"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-31T10:10:30.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
   },
   {
    "title": "【年末SP】ありがとう2026！議員12人の通信簿は何点？心に残った声と振り返る1年 #チームみらい #安野貴博",
@@ -85,7 +87,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-30T15:26:45.000Z",
+   "date": "2026-12-30T15:26:52.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
