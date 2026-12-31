@@ -1,8 +1,15 @@
 {
- "updatedAt": "2026-12-31T02:06:14.869Z",
- "lastAttempt": "2026-12-31T02:06:14.869Z",
+ "updatedAt": "2026-12-31T03:06:25.540Z",
+ "lastAttempt": "2026-12-31T03:06:25.540Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 党公式",
+  "YouTube 安野貴博",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
+ ],
  "items": [
   {
    "title": "進化するAI 可能性とリスクは…",
@@ -13,17 +20,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
-   "title": "文科大臣後任は高階氏 高市総理「即戦力として」",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-30T20:18:36.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-29T07:06:43.545Z",
    "mention": "body"
   },
   {
@@ -53,6 +49,17 @@
    "thumb": "https://i3.ytimg.com/vi/j363ycgPsrg/hqdefault.jpg",
    "description": "2027年はどうなる？安野貴博が、仕事・物価・教育・AIなど分野別に大胆予想！ ▷ AIで政治はどう変わる？｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmati",
    "firstSeen": "2026-12-30T10:06:14.770Z"
+  },
+  {
+   "title": "文科大臣後任は高階氏 高市総理「即戦力として」",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-30T06:20:03.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-29T07:06:43.545Z",
+   "mention": "body"
   },
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
@@ -5320,12 +5327,12 @@
    "mention": "body"
   },
   {
-   "title": "【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表！",
-   "link": "https://www.youtube.com/watch?v=mgfBgEYy0YE",
+   "title": "YouTube【年末生配信SP】少数政党に何ができた？安野が全部しゃべる夜｜2026年プラン結果発表",
+   "link": "https://youtu.be/mgfBgEYy0YE",
    "date": "2026-12-24T02:04:33.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
@@ -6495,12 +6502,12 @@
    "mention": "body"
   },
   {
-   "title": "【チみラジ】#10「安野さんは友達はいるんですか？」ゲスト：みよし こういち氏【安野貴博×石井玄｜ポッドキャスト】",
-   "link": "https://www.youtube.com/watch?v=iYDBTXLpyQA",
+   "title": "ポッドキャスト「チみラジ」#10 配信",
+   "link": "https://youtu.be/iYDBTXLpyQA",
    "date": "2026-12-22T13:00:29.000Z",
    "type": "official",
    "kind": "video",
-   "source": "党公式 YouTube",
+   "source": "党公式サイト",
    "members": [
     "anno"
    ],
