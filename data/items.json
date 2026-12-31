@@ -1,13 +1,15 @@
 {
- "updatedAt": "2026-12-31T17:06:08.827Z",
- "lastAttempt": "2026-12-31T17:06:08.827Z",
+ "updatedAt": "2026-12-31T17:32:02.005Z",
+ "lastAttempt": "2026-12-31T17:32:02.005Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 山田瑛理"
+ ],
  "items": [
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-31T15:09:17.000Z",
+   "date": "2026-12-31T16:07:46.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -278,7 +280,7 @@
   },
   {
    "title": "小4永尾柚乃vs各界の天才…「なんで勉強しなくちゃいけないの？」にどう答える！？",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SUnFfRy1LcTM1SUdBQnNVWlhOVWM0dVM5NFRESXZCQUVwbThxMHAyZlZpd05XRGd2MWlHaC1TcF9Ja1JLdVZkdG5aVGJUWEhTbUE?oc=5",
    "date": "2026-12-29T08:00:00.000Z",
    "type": "media",
    "kind": "article",
@@ -594,8 +596,8 @@
   },
   {
    "title": "経済",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc1JISmctQnQwVDdtTUptVjRkMlZvNElBay1aeGNublQ0UnBFR29zb1hPUkhjRWkydENaU0NHSjFyX3FzcWlXN1A3bGNUVFNTX0wyLW9QM1lzekNmcEJlUER3d0draUhfVWhfdGx3?oc=5",
-   "date": "2026-12-27T15:03:30.000Z",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTQjlWQ252Zk5OMXVTd3J2WmRkRXR2NTFoZXNUQUlVMHd2aDNzRHdxMmkxQUg4ckpBamFPdnE0ekpCYXlGRHZRb3ZKUTY5NHZSTnBWSXVCdE1yOW9CRFZZZy1fajlDRlY0dF96NHc4Yjk?oc=5",
+   "date": "2026-12-27T15:03:29.000Z",
    "type": "media",
    "kind": "article",
    "source": "日本経済新聞",
