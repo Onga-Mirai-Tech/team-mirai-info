@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-31T12:06:11.880Z",
- "lastAttempt": "2026-12-31T12:06:11.880Z",
+ "updatedAt": "2026-12-31T13:06:18.546Z",
+ "lastAttempt": "2026-12-31T13:06:18.546Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "橋下徹氏、政界引退から11年…「コメンテーターの自分にモヤモヤしない？」に“4文字”で回答（スポニチ）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3NUZGbExWX0pXUThIbklFekpkZnRMSmFiX1RSYUtCaHBUb1ZJV1BIREhWakNqZVBvVWx5UnZCQWJ4YXVXck13eXRNLVFqVm9uekhlR01IYVc0dHNxZ0hPU3R3VXZ3d0hq?oc=5",
+   "date": "2026-12-31T12:11:23.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "毎日新聞",
+   "mediaId": "mainichi",
+   "firstSeen": "2026-12-31T13:06:18.546Z",
+   "mention": "body"
+  },
   {
    "title": "AIインタビューの声を国会質疑に生かせたこと、生かせなかったこと",
    "link": "https://note.com/btaros/n/n97ab45f6890b",
@@ -72,6 +83,17 @@
    "firstSeen": "2026-12-31T08:06:30.199Z"
   },
   {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-30T15:26:45.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
+   "mention": "body"
+  },
+  {
    "title": "総理「任命責任を重く受け止める」 関文科大臣の辞任めぐり",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
    "date": "2026-12-30T14:18:03.000Z",
@@ -80,17 +102,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-31T05:06:21.950Z",
-   "mention": "body"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-30T13:26:21.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
