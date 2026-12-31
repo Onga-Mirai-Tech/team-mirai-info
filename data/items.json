@@ -1,15 +1,13 @@
 {
- "updatedAt": "2026-12-31T18:06:10.207Z",
- "lastAttempt": "2026-12-31T18:06:10.207Z",
+ "updatedAt": "2026-12-31T19:06:14.581Z",
+ "lastAttempt": "2026-12-31T19:06:14.581Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 須田英太郎"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-31T16:07:46.000Z",
+   "date": "2026-12-31T17:06:22.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -596,8 +594,8 @@
   },
   {
    "title": "経済",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTQjlWQ252Zk5OMXVTd3J2WmRkRXR2NTFoZXNUQUlVMHd2aDNzRHdxMmkxQUg4ckpBamFPdnE0ekpCYXlGRHZRb3ZKUTY5NHZSTnBWSXVCdE1yOW9CRFZZZy1fajlDRlY0dF96NHc4Yjk?oc=5",
-   "date": "2026-12-27T15:03:29.000Z",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc1JISmctQnQwVDdtTUptVjRkMlZvNElBay1aeGNublQ0UnBFR29zb1hPUkhjRWkydENaU0NHSjFyX3FzcWlXN1A3bGNUVFNTX0wyLW9QM1lzekNmcEJlUER3d0draUhfVWhfdGx3?oc=5",
+   "date": "2026-12-27T15:03:30.000Z",
    "type": "media",
    "kind": "article",
    "source": "日本経済新聞",
