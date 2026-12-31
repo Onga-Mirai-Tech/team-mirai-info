@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T06:06:25.514Z",
- "lastAttempt": "2026-12-31T06:06:25.514Z",
+ "updatedAt": "2026-12-31T07:06:27.581Z",
+ "lastAttempt": "2026-12-31T07:06:27.581Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
@@ -26,7 +26,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-31T00:26:45.000Z",
+   "date": "2026-12-31T02:27:01.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -3655,6 +3655,20 @@
     "kawai"
    ],
    "firstSeen": "2026-12-30T23:06:18.000Z",
+   "mention": "body"
+  },
+  {
+   "title": "教師よりユーチューブを信用する子供たち 情報教育の拡充「やり方間違えると悪影響」",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zR2hWeXhra0JleG50b0V1MXFlbnA5X3VmdmZmQUhvaUtBNnRNdXVLenU2WFBHN3JXT3ktM3FJYU9ndWVTV0hfQUhLT1hrXzFuRDY0cXllQllWelpQd2xNLTZDeU9HVXRCMUtCM3l1aFhzUVZ1WUE?oc=5",
+   "date": "2026-12-24T23:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "members": [
+    "kawai"
+   ],
+   "firstSeen": "2026-12-31T07:06:27.581Z",
    "mention": "body"
   },
   {
