@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-31T21:06:11.908Z",
- "lastAttempt": "2026-12-31T21:06:11.908Z",
+ "updatedAt": "2026-12-31T22:06:10.730Z",
+ "lastAttempt": "2026-12-31T22:06:10.730Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-31T17:06:22.000Z",
+   "date": "2026-12-31T20:07:34.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -85,7 +85,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-30T22:22:26.000Z",
+   "date": "2026-12-30T23:22:50.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -102,6 +102,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-12-31T05:06:21.950Z",
+   "mention": "body"
+  },
+  {
+   "title": "NIKKEI 日曜サロン",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iT3F5Q1h1S3FmbVhQUFk4VDNwX3p2MHlGWElTX0tvbkdjV0w2V202ZkZrZkNWU0hwWC1GUEdVLXJVTHY1UU53OWtaM0REazNaMnc?oc=5",
+   "date": "2026-12-30T21:02:53.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-31T22:06:10.730Z",
    "mention": "body"
   },
   {
