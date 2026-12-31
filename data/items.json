@@ -1,9 +1,20 @@
 {
- "updatedAt": "2026-12-31T09:06:36.528Z",
- "lastAttempt": "2026-12-31T09:06:36.528Z",
+ "updatedAt": "2026-12-31T10:06:07.321Z",
+ "lastAttempt": "2026-12-31T10:06:07.321Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-31T09:10:29.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "【年末SP】ありがとう2026！議員12人の通信簿は何点？心に残った声と振り返る1年 #チームみらい #安野貴博",
    "link": "https://www.youtube.com/watch?v=AuJF6JbNNfE",
@@ -47,14 +58,14 @@
    "firstSeen": "2026-12-31T08:06:30.199Z"
   },
   {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-31T06:10:01.000Z",
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-31T04:25:45.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -70,17 +81,6 @@
    "thumb": "https://i3.ytimg.com/vi/vEc8lfJyT-k/hqdefault.jpg",
    "description": "チームみらい党首・安野貴博が、2027年に起こりそうなことを予想しました。AIがリモートワーク社員くらいの仕事をこなし、東京でロボタクシーが走り始める？ 詳しくは本編で！",
    "firstSeen": "2026-12-30T13:06:10.337Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-30T10:25:36.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "総理「任命責任を重く受け止める」 関文科大臣の辞任めぐり",
@@ -242,7 +242,7 @@
   },
   {
    "title": "小4永尾柚乃vs各界の天才…「なんで勉強しなくちゃいけないの？」にどう答える！？",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SUnFfRy1LcTM1SUdBQnNVWlhOVWM0dVM5NFRESXZCQUVwbThxMHAyZlZpd05XRGd2MWlHaC1TcF9Ja1JLdVZkdG5aVGJUWEhTbUE?oc=5",
    "date": "2026-12-29T08:00:00.000Z",
    "type": "media",
    "kind": "article",
