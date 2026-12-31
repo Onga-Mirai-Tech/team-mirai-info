@@ -1,9 +1,22 @@
 {
- "updatedAt": "2026-12-31T15:06:16.306Z",
- "lastAttempt": "2026-12-31T15:06:16.306Z",
+ "updatedAt": "2026-12-31T16:06:16.152Z",
+ "lastAttempt": "2026-12-31T16:06:16.152Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 高山聡史"
+ ],
  "items": [
+  {
+   "title": "進化するAI 可能性とリスクは…",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
+   "date": "2026-12-31T14:09:20.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
   {
    "title": "橋下徹氏、政界引退から11年…「コメンテーターの自分にモヤモヤしない？」に“4文字”で回答（スポニチ）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3NUZGbExWX0pXUThIbklFekpkZnRMSmFiX1RSYUtCaHBUb1ZJV1BIREhWakNqZVBvVWx5UnZCQWJ4YXVXck13eXRNLVFqVm9uekhlR01IYVc0dHNxZ0hPU3R3VXZ3d0hq?oc=5",
@@ -13,17 +26,6 @@
    "source": "毎日新聞",
    "mediaId": "mainichi",
    "firstSeen": "2026-12-31T13:06:18.546Z",
-   "mention": "body"
-  },
-  {
-   "title": "進化するAI 可能性とリスクは…",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-31T12:09:19.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
   },
   {
@@ -571,6 +573,17 @@
    "mention": "body"
   },
   {
+   "title": "アクセスランキング",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVcmVTTzJpSTJDWWY1bFl6OWE0TVYyZ0dETV8yY0l1TDloclJ3cDVwbzc1dVdqYVR1ODBfS3hCQ0VRN1NMQXVPc1NmV28zLXA1UkJuREdRdkxzRUJYQ1lNdkpCSkd2Mm8w?oc=5",
+   "date": "2026-12-27T15:07:34.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T16:06:14.600Z",
+   "mention": "body"
+  },
+  {
    "title": "経済",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTQjlWQ252Zk5OMXVTd3J2WmRkRXR2NTFoZXNUQUlVMHd2aDNzRHdxMmkxQUg4ckpBamFPdnE0ekpCYXlGRHZRb3ZKUTY5NHZSTnBWSXVCdE1yOW9CRFZZZy1fajlDRlY0dF96NHc4Yjk?oc=5",
    "date": "2026-12-27T15:03:29.000Z",
@@ -579,17 +592,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T15:06:12.270Z",
-   "mention": "body"
-  },
-  {
-   "title": "アクセスランキング",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVcmVTTzJpSTJDWWY1bFl6OWE0TVYyZ0dETV8yY0l1TDloclJ3cDVwbzc1dVdqYVR1ODBfS3hCQ0VRN1NMQXVPc1NmV28zLXA1UkJuREdRdkxzRUJYQ1lNdkpCSkd2Mm8w?oc=5",
-   "date": "2026-12-27T15:00:00.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "日本経済新聞",
-   "mediaId": "nikkei",
-   "firstSeen": "2026-12-27T16:06:14.600Z",
    "mention": "body"
   },
   {
