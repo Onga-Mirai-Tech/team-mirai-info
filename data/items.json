@@ -1,13 +1,27 @@
 {
- "updatedAt": "2026-12-31T11:06:17.830Z",
- "lastAttempt": "2026-12-31T11:06:17.830Z",
+ "updatedAt": "2026-12-31T12:06:11.880Z",
+ "lastAttempt": "2026-12-31T12:06:11.880Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
   {
+   "title": "AIインタビューの声を国会質疑に生かせたこと、生かせなかったこと",
+   "link": "https://note.com/btaros/n/n97ab45f6890b",
+   "date": "2026-12-31T11:12:24.000Z",
+   "type": "member",
+   "kind": "note",
+   "source": "須田英太郎 note",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://assets.st-note.com/production/uploads/images/359257579/rectangle_large_type_2_c62c4869d3c71132cb7df4d98fc1c361.png?width=800",
+   "description": "2026年秋の臨時国会に向けて、国土交通委員会での質疑に生かすため、3つのテーマでAIインタビューを実施しました。 子育て中の移動の困りごと 移動と物流 港と船の仕事 続きをみる",
+   "firstSeen": "2026-12-31T12:06:11.880Z"
+  },
+  {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-31T09:10:29.000Z",
+   "date": "2026-12-31T10:10:30.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
