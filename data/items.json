@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T00:04:00.488Z",
- "lastAttempt": "2026-12-31T00:04:00.488Z",
+ "updatedAt": "2026-12-31T00:06:08.697Z",
+ "lastAttempt": "2026-12-31T00:06:08.697Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -83,17 +83,6 @@
    "mention": "title"
   },
   {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-30T02:27:40.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
-  },
-  {
    "title": "野党勢力が分散化 政権との向き合い方問われる通常国会に",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xb1hnanZuZmxFUWw3cTRVc3djS3FPTDVGSkloSm4zT1R3QUNNMjNuelhEQmlWcGxPck9jYTBZa3VZYzVaR0dlQzBVT2tnYWlrNkNQNWRSTFI3LXRHVk13?oc=5",
    "date": "2026-12-30T01:47:48.000Z",
@@ -102,6 +91,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2026-12-30T02:06:12.992Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-30T01:28:32.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
