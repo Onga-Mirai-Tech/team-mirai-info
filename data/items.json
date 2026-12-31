@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T10:06:07.321Z",
- "lastAttempt": "2026-12-31T10:06:07.321Z",
+ "updatedAt": "2026-12-31T11:06:17.830Z",
+ "lastAttempt": "2026-12-31T11:06:17.830Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -58,9 +58,20 @@
    "firstSeen": "2026-12-31T08:06:30.199Z"
   },
   {
+   "title": "総理「任命責任を重く受け止める」 関文科大臣の辞任めぐり",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
+   "date": "2026-12-30T14:18:03.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-31T05:06:21.950Z",
+   "mention": "body"
+  },
+  {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-31T04:25:45.000Z",
+   "date": "2026-12-30T13:26:21.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -81,17 +92,6 @@
    "thumb": "https://i3.ytimg.com/vi/vEc8lfJyT-k/hqdefault.jpg",
    "description": "チームみらい党首・安野貴博が、2027年に起こりそうなことを予想しました。AIがリモートワーク社員くらいの仕事をこなし、東京でロボタクシーが走り始める？ 詳しくは本編で！",
    "firstSeen": "2026-12-30T13:06:10.337Z"
-  },
-  {
-   "title": "総理「任命責任を重く受け止める」 関文科大臣の辞任めぐり",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2026-12-30T10:18:18.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-31T05:06:21.950Z",
-   "mention": "body"
   },
   {
    "title": "【どうなる？2027年】AI・仕事・物価・教育…安野貴博が分野別に大胆予想！ #チームみらい",
