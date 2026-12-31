@@ -1,9 +1,23 @@
 {
- "updatedAt": "2026-12-31T08:06:30.199Z",
- "lastAttempt": "2026-12-31T08:06:30.199Z",
+ "updatedAt": "2026-12-31T09:06:36.528Z",
+ "lastAttempt": "2026-12-31T09:06:36.528Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "【年末SP】ありがとう2026！議員12人の通信簿は何点？心に残った声と振り返る1年 #チームみらい #安野貴博",
+   "link": "https://www.youtube.com/watch?v=AuJF6JbNNfE",
+   "date": "2026-12-31T09:00:03.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/AuJF6JbNNfE/hqdefault.jpg",
+   "description": "議員団12人が、2026年の自分を100点満点で自己採点！ ▷ チームみらいの活動を毎週お届け｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 1年",
+   "firstSeen": "2026-12-31T09:06:36.528Z"
+  },
   {
    "title": "第222回臨時国会の質疑を振り返って",
    "link": "https://note.com/aoifurukawa/n/n308988e1a7b9",
@@ -35,7 +49,7 @@
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
-   "date": "2026-12-31T07:10:03.000Z",
+   "date": "2026-12-31T06:10:01.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -238,6 +252,17 @@
     "anno"
    ],
    "firstSeen": "2026-12-30T16:06:23.829Z",
+   "mention": "body"
+  },
+  {
+   "title": "「神に委ねてきたことが人間の責任に」石黒浩教授との対話・全文 分身の「暴走」はあるか AI×人間",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93TjlHektld0Rma2MtNGxGakRyRnJBUHdBV29FTGNIWVI0WC1EVksxYzJOQUxhVmlzOE9DNExvVGdOYkU4VHdCQVc5N2FCbHFPcjFnY3pva0tScHZjQ190QlFPVW5yU3pLa1g3Q0g1TU0zZEhuLXc?oc=5",
+   "date": "2026-12-29T08:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-31T09:06:36.528Z",
    "mention": "body"
   },
   {
