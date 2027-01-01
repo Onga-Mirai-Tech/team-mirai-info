@@ -1,16 +1,8 @@
 {
- "updatedAt": "2027-01-01T07:40:11.295Z",
- "lastAttempt": "2027-01-01T07:40:11.295Z",
+ "updatedAt": "2027-01-01T08:06:25.828Z",
+ "lastAttempt": "2027-01-01T08:06:25.828Z",
  "fetchOk": true,
- "failedSources": [
-  "YouTube 党公式",
-  "YouTube 安野貴博",
-  "YouTube 古川あおい",
-  "YouTube 小林修平",
-  "YouTube 須田英太郎",
-  "YouTube 高山聡史",
-  "YouTube 武藤かず子"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "【ことしの政局】高市首相 総裁選で再選焦点 野党は連携が課題",
@@ -22,6 +14,45 @@
    "mediaId": "nhk",
    "firstSeen": "2027-01-01T07:06:30.382Z",
    "mention": "body"
+  },
+  {
+   "title": "新年のご挨拶",
+   "link": "https://www.youtube.com/shorts/mN8MUTWJIsQ",
+   "date": "2027-01-01T04:05:33.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "高山聡史 YouTube",
+   "members": [
+    "takayama"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/mN8MUTWJIsQ/hqdefault.jpg",
+   "description": "あけましておめでとうございます。 本日、皇居で執り行われた「新年祝賀の儀」に参列いたしました。 令和9年が、皆さまにとって穏やかで実り多い一年となりますよう、心よりお祈り申し上げます。本年もどうぞよろしくお願いいたします。 #チームみらい ",
+   "firstSeen": "2027-01-01T08:06:25.828Z"
+  },
+  {
+   "title": "2027年はどんな年？漢字一文字で予測！ #チームみらい",
+   "link": "https://www.youtube.com/shorts/yrKvVGjsCoU",
+   "date": "2027-01-01T04:00:15.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "thumb": "https://i2.ytimg.com/vi/yrKvVGjsCoU/hqdefault.jpg",
+   "description": "2027年がどんな年になるのかを、議員それぞれが漢字一文字で予測！後半は、2026年の国会での発言を振り返る国会発言クイズを開催しました。 ぜひ本編をご覧ください！",
+   "firstSeen": "2027-01-01T08:06:25.828Z"
+  },
+  {
+   "title": "【新春SP】国会発言クイズ王は誰だ!? #チームみらい 議員12人が2027年を漢字で予測！ #安野貴博",
+   "link": "https://www.youtube.com/watch?v=yIXw9KofgJQ",
+   "date": "2027-01-01T04:00:11.000Z",
+   "type": "official",
+   "kind": "video",
+   "source": "党公式 YouTube",
+   "members": [
+    "anno"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/yIXw9KofgJQ/hqdefault.jpg",
+   "description": "チームみらいの議員12人が参加した新春スペシャル特番です！ ▷ 政治をもっと身近にわかりやすく｜チャンネル登録はこちら https://www.youtube.com/@team_mirai_jp?sub_confirmation=1 20",
+   "firstSeen": "2027-01-01T08:06:25.828Z"
   },
   {
    "title": "進化するAI 可能性とリスクは…",
@@ -612,17 +643,6 @@
    "mention": "body"
   },
   {
-   "title": "経済",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTENLN19jdTdUQ3BhY1VwMmtrUk92TTB6ODdteWprLTlvMU5ZYktuUm40bnRKV3RrUkhTSDM0VnU4d2VjcjdGLWFJb01VU3R6QkhDSU1RQ0I2VkZDMjlkMjg1NEhiQlpXOHZMX29yVGs?oc=5",
-   "date": "2026-12-27T15:09:33.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "日本経済新聞",
-   "mediaId": "nikkei",
-   "firstSeen": "2026-12-27T15:06:12.270Z",
-   "mention": "body"
-  },
-  {
    "title": "アクセスランキング",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVcmVTTzJpSTJDWWY1bFl6OWE0TVYyZ0dETV8yY0l1TDloclJ3cDVwbzc1dVdqYVR1ODBfS3hCQ0VRN1NMQXVPc1NmV28zLXA1UkJuREdRdkxzRUJYQ1lNdkpCSkd2Mm8w?oc=5",
    "date": "2026-12-27T15:07:34.000Z",
@@ -631,6 +651,17 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T16:06:14.600Z",
+   "mention": "body"
+  },
+  {
+   "title": "経済",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc1JISmctQnQwVDdtTUptVjRkMlZvNElBay1aeGNublQ0UnBFR29zb1hPUkhjRWkydENaU0NHSjFyX3FzcWlXN1A3bGNUVFNTX0wyLW9QM1lzekNmcEJlUER3d0draUhfVWhfdGx3?oc=5",
+   "date": "2026-12-27T15:03:30.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T15:06:12.270Z",
    "mention": "body"
   },
   {
