@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T06:06:40.770Z",
- "lastAttempt": "2027-01-01T06:06:40.770Z",
+ "updatedAt": "2027-01-01T07:06:30.382Z",
+ "lastAttempt": "2027-01-01T07:06:30.382Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
@@ -12,6 +12,17 @@
   "YouTube 武藤かず子"
  ],
  "items": [
+  {
+   "title": "【ことしの政局】高市首相 総裁選で再選焦点 野党は連携が課題",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PeTEwZjFmTl9sQUc3VkJqLS1Ed0tWZTFvUk5oQzJmcG9tOGVCLXo3SGlYMVViR2JoTWJuVUlYMVJBX29wTWNfaFNDNnhFeG9QUHJ4ZGgtZ3V2a1EzOGhn?oc=5",
+   "date": "2027-01-01T06:56:31.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "NHK",
+   "mediaId": "nhk",
+   "firstSeen": "2027-01-01T07:06:30.382Z",
+   "mention": "body"
+  },
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
