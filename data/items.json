@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T01:06:13.591Z",
- "lastAttempt": "2027-01-01T01:06:13.591Z",
+ "updatedAt": "2027-01-01T02:06:09.830Z",
+ "lastAttempt": "2027-01-01T02:06:09.830Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -13,6 +13,17 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2026-12-31T18:24:20.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -81,17 +92,6 @@
    "thumb": "https://i2.ytimg.com/vi/EKEUGs27wPs/hqdefault.jpg",
    "description": "2026年2月、衆議院議員に初当選しました。 国会議員として働き始めたこの1年、何ができて、何ができなかったのか。 衆院選と子育て、議員室の立ち上げ、自動運転や国会のデジタル改革、AIインタビューで皆さまの声を国会質疑に生かした試みについて",
    "firstSeen": "2026-12-31T08:06:30.199Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2026-12-31T01:22:58.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "総理「任命責任を重く受け止める」 関文科大臣の辞任めぐり",
