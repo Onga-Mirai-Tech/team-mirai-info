@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T07:06:30.382Z",
- "lastAttempt": "2027-01-01T07:06:30.382Z",
+ "updatedAt": "2027-01-01T07:40:11.295Z",
+ "lastAttempt": "2027-01-01T07:40:11.295Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
@@ -612,6 +612,17 @@
    "mention": "body"
   },
   {
+   "title": "経済",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTENLN19jdTdUQ3BhY1VwMmtrUk92TTB6ODdteWprLTlvMU5ZYktuUm40bnRKV3RrUkhTSDM0VnU4d2VjcjdGLWFJb01VU3R6QkhDSU1RQ0I2VkZDMjlkMjg1NEhiQlpXOHZMX29yVGs?oc=5",
+   "date": "2026-12-27T15:09:33.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "日本経済新聞",
+   "mediaId": "nikkei",
+   "firstSeen": "2026-12-27T15:06:12.270Z",
+   "mention": "body"
+  },
+  {
    "title": "アクセスランキング",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVcmVTTzJpSTJDWWY1bFl6OWE0TVYyZ0dETV8yY0l1TDloclJ3cDVwbzc1dVdqYVR1ODBfS3hCQ0VRN1NMQXVPc1NmV28zLXA1UkJuREdRdkxzRUJYQ1lNdkpCSkd2Mm8w?oc=5",
    "date": "2026-12-27T15:07:34.000Z",
@@ -620,17 +631,6 @@
    "source": "日本経済新聞",
    "mediaId": "nikkei",
    "firstSeen": "2026-12-27T16:06:14.600Z",
-   "mention": "body"
-  },
-  {
-   "title": "経済",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc1JISmctQnQwVDdtTUptVjRkMlZvNElBay1aeGNublQ0UnBFR29zb1hPUkhjRWkydENaU0NHSjFyX3FzcWlXN1A3bGNUVFNTX0wyLW9QM1lzekNmcEJlUER3d0draUhfVWhfdGx3?oc=5",
-   "date": "2026-12-27T15:03:30.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "日本経済新聞",
-   "mediaId": "nikkei",
-   "firstSeen": "2026-12-27T15:06:12.270Z",
    "mention": "body"
   },
   {
