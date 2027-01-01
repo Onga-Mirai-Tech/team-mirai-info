@@ -1,9 +1,20 @@
 {
- "updatedAt": "2027-01-01T20:06:11.128Z",
- "lastAttempt": "2027-01-01T20:06:11.128Z",
+ "updatedAt": "2027-01-01T21:06:06.386Z",
+ "lastAttempt": "2027-01-01T21:06:06.386Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9Sem5IWXFPYWFtbXVNRU0yU3YwZFQxVXVwSFlEYWpYbklKSHBocXducE1BandlMmNkRzFtOTZQNmdsRUVCX0hGYTVoUjY2clYwbkZ6eVdST0xHM3B4ZUNHZ3B1RXFMLVNSVU4zVlRZOFF6dU14YXdOZXVtUWRPN0VJNTVxV1diZkRqVjRjSGpKUQ?oc=5",
+   "date": "2027-01-01T20:50:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-28T12:06:12.060Z",
+   "mention": "body"
+  },
   {
    "title": "新着ニュース一覧 (703ページ) | TBS CROSS DIG with Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CSUxHc2xUa0pGNWNTb2ZpYzdTNGYxTHVBN3QtN1lyaWRoR0c1UTg1OVNVd1Q3cEFqYmpTX3lUZ3FlYS1kX091bmNJUW5lajhzUnI3QWhRQ2w1RFJySWx3VHZzbFhhTTEyMEJXWk9wOE50dlU?oc=5",
@@ -13,6 +24,17 @@
    "source": "TBS",
    "mediaId": "tbs",
    "firstSeen": "2027-01-01T20:06:11.128Z",
+   "mention": "body"
+  },
+  {
+   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
+   "date": "2027-01-01T13:21:58.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ朝日",
+   "mediaId": "tvasahi",
+   "firstSeen": "2026-12-04T11:06:06.936Z",
    "mention": "body"
   },
   {
@@ -28,17 +50,6 @@
    "thumb": "https://i2.ytimg.com/vi/IWKs4Q5L70M/hqdefault.jpg",
    "description": "新年あけましておめでとうございます！ 昨年は初めての国会や各地での活動を通じて 多くのことを学びました 今年もさまざまな地域を訪れ 皆さんとお話ししながら 国会で一つひとつの課題に向き合っていきます . . チームみらい・衆議院議員の 須田",
    "firstSeen": "2027-01-01T11:06:23.898Z"
-  },
-  {
-   "title": "サイバー攻撃急増 情報漏洩相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2027-01-01T08:20:55.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ朝日",
-   "mediaId": "tvasahi",
-   "firstSeen": "2026-12-04T11:06:06.936Z",
-   "mention": "body"
   },
   {
    "title": "【ことしの政局】高市首相 総裁選で再選焦点 野党は連携が課題",
@@ -999,17 +1010,6 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-11-23T07:06:11.652Z",
-   "mention": "body"
-  },
-  {
-   "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9Sem5IWXFPYWFtbXVNRU0yU3YwZFQxVXVwSFlEYWpYbklKSHBocXducE1BandlMmNkRzFtOTZQNmdsRUVCX0hGYTVoUjY2clYwbkZ6eVdST0xHM3B4ZUNHZ3B1RXFMLVNSVU4zVlRZOFF6dU14YXdOZXVtUWRPN0VJNTVxV1diZkRqVjRjSGpKUQ?oc=5",
-   "date": "2026-12-27T01:00:22.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-28T12:06:12.060Z",
    "mention": "body"
   },
   {
