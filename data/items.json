@@ -1,9 +1,23 @@
 {
- "updatedAt": "2027-01-01T10:06:05.958Z",
- "lastAttempt": "2027-01-01T10:06:05.958Z",
+ "updatedAt": "2027-01-01T11:06:23.898Z",
+ "lastAttempt": "2027-01-01T11:06:23.898Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "新年あけましておめでとうございます！ #チームみらい",
+   "link": "https://www.youtube.com/shorts/IWKs4Q5L70M",
+   "date": "2027-01-01T10:34:30.000Z",
+   "type": "member",
+   "kind": "video",
+   "source": "須田英太郎 YouTube",
+   "members": [
+    "suda"
+   ],
+   "thumb": "https://i2.ytimg.com/vi/IWKs4Q5L70M/hqdefault.jpg",
+   "description": "新年あけましておめでとうございます！ 昨年は初めての国会や各地での活動を通じて 多くのことを学びました 今年もさまざまな地域を訪れ 皆さんとお話ししながら 国会で一つひとつの課題に向き合っていきます . . チームみらい・衆議院議員の 須田",
+   "firstSeen": "2027-01-01T11:06:23.898Z"
+  },
   {
    "title": "【ことしの政局】高市首相 総裁選で再選焦点 野党は連携が課題",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PeTEwZjFmTl9sQUc3VkJqLS1Ed0tWZTFvUk5oQzJmcG9tOGVCLXo3SGlYMVViR2JoTWJuVUlYMVJBX29wTWNfaFNDNnhFeG9QUHJ4ZGgtZ3V2a1EzOGhn?oc=5",
@@ -75,6 +89,16 @@
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
    "mention": "body"
+  },
+  {
+   "title": "能登半島地震の発生から3年を迎えて",
+   "link": "https://team-mir.ai/news/20270101",
+   "date": "2026-12-31T15:00:00.000Z",
+   "dateOnly": true,
+   "type": "official",
+   "kind": "news",
+   "source": "党公式サイト",
+   "firstSeen": "2027-01-01T11:06:23.898Z"
   },
   {
    "title": "橋下徹氏、政界引退から11年…「コメンテーターの自分にモヤモヤしない？」に“4文字”で回答（スポニチ）",
