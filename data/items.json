@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T21:06:06.386Z",
- "lastAttempt": "2027-01-01T21:06:06.386Z",
+ "updatedAt": "2027-01-01T22:06:10.997Z",
+ "lastAttempt": "2027-01-01T22:06:10.997Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -690,8 +690,8 @@
   },
   {
    "title": "経済",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc1JISmctQnQwVDdtTUptVjRkMlZvNElBay1aeGNublQ0UnBFR29zb1hPUkhjRWkydENaU0NHSjFyX3FzcWlXN1A3bGNUVFNTX0wyLW9QM1lzekNmcEJlUER3d0draUhfVWhfdGx3?oc=5",
-   "date": "2026-12-27T15:03:30.000Z",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTQjlWQ252Zk5OMXVTd3J2WmRkRXR2NTFoZXNUQUlVMHd2aDNzRHdxMmkxQUg4ckpBamFPdnE0ekpCYXlGRHZRb3ZKUTY5NHZSTnBWSXVCdE1yOW9CRFZZZy1fajlDRlY0dF96NHc4Yjk?oc=5",
+   "date": "2026-12-27T15:03:29.000Z",
    "type": "media",
    "kind": "article",
    "source": "日本経済新聞",
