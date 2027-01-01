@@ -1,9 +1,20 @@
 {
- "updatedAt": "2027-01-01T19:06:13.001Z",
- "lastAttempt": "2027-01-01T19:06:13.001Z",
+ "updatedAt": "2027-01-01T20:06:11.128Z",
+ "lastAttempt": "2027-01-01T20:06:11.128Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "新着ニュース一覧 (703ページ) | TBS CROSS DIG with Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CSUxHc2xUa0pGNWNTb2ZpYzdTNGYxTHVBN3QtN1lyaWRoR0c1UTg1OVNVd1Q3cEFqYmpTX3lUZ3FlYS1kX091bmNJUW5lajhzUnI3QWhRQ2w1RFJySWx3VHZzbFhhTTEyMEJXWk9wOE50dlU?oc=5",
+   "date": "2027-01-01T15:53:08.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "TBS",
+   "mediaId": "tbs",
+   "firstSeen": "2027-01-01T20:06:11.128Z",
+   "mention": "body"
+  },
   {
    "title": "新年あけましておめでとうございます！ #チームみらい",
    "link": "https://www.youtube.com/shorts/IWKs4Q5L70M",
@@ -668,8 +679,8 @@
   },
   {
    "title": "経済",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTENLN19jdTdUQ3BhY1VwMmtrUk92TTB6ODdteWprLTlvMU5ZYktuUm40bnRKV3RrUkhTSDM0VnU4d2VjcjdGLWFJb01VU3R6QkhDSU1RQ0I2VkZDMjlkMjg1NEhiQlpXOHZMX29yVGs?oc=5",
-   "date": "2026-12-27T15:09:33.000Z",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc1JISmctQnQwVDdtTUptVjRkMlZvNElBay1aeGNublQ0UnBFR29zb1hPUkhjRWkydENaU0NHSjFyX3FzcWlXN1A3bGNUVFNTX0wyLW9QM1lzekNmcEJlUER3d0draUhfVWhfdGx3?oc=5",
+   "date": "2026-12-27T15:03:30.000Z",
    "type": "media",
    "kind": "article",
    "source": "日本経済新聞",
@@ -680,7 +691,7 @@
   {
    "title": "アクセスランキング",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVcmVTTzJpSTJDWWY1bFl6OWE0TVYyZ0dETV8yY0l1TDloclJ3cDVwbzc1dVdqYVR1ODBfS3hCQ0VRN1NMQXVPc1NmV28zLXA1UkJuREdRdkxzRUJYQ1lNdkpCSkd2Mm8w?oc=5",
-   "date": "2026-12-27T15:07:34.000Z",
+   "date": "2026-12-27T15:00:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "日本経済新聞",
