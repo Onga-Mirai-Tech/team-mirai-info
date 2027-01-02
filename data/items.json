@@ -1,10 +1,8 @@
 {
- "updatedAt": "2027-01-02T01:06:09.582Z",
- "lastAttempt": "2027-01-02T01:06:09.582Z",
+ "updatedAt": "2027-01-02T02:06:09.234Z",
+ "lastAttempt": "2027-01-02T02:06:09.234Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 武藤かず子"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "進化するAI 可能性とリスクは…",
@@ -31,7 +29,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2027-01-01T16:22:40.000Z",
+   "date": "2027-01-01T17:22:58.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -73,6 +71,17 @@
    "source": "NHK",
    "mediaId": "nhk",
    "firstSeen": "2027-01-01T07:06:30.382Z",
+   "mention": "body"
+  },
+  {
+   "title": "「AIと落語を作りました」文ジェミと創作 笑いの未来語る 落語家、桂文枝さん 83歳",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CcFU4WmlJTUZnTm1Na2Z1am1ISFItajR3U1dKT1VrNHhld29ZTFR6bmRsZXd3RXJaNTAzd3lWUXp6X2Y0Z2dncjRpTExKOG5HbHppVmI4MVNnY1BSSDV6U2dRXzZibXNkMzd2WWRfVVZPaURvaFE?oc=5",
+   "date": "2027-01-01T06:00:00.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2027-01-02T02:06:09.234Z",
    "mention": "body"
   },
   {
@@ -692,8 +701,8 @@
   },
   {
    "title": "経済",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTQjlWQ252Zk5OMXVTd3J2WmRkRXR2NTFoZXNUQUlVMHd2aDNzRHdxMmkxQUg4ckpBamFPdnE0ekpCYXlGRHZRb3ZKUTY5NHZSTnBWSXVCdE1yOW9CRFZZZy1fajlDRlY0dF96NHc4Yjk?oc=5",
-   "date": "2026-12-27T15:03:29.000Z",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc1JISmctQnQwVDdtTUptVjRkMlZvNElBay1aeGNublQ0UnBFR29zb1hPUkhjRWkydENaU0NHSjFyX3FzcWlXN1A3bGNUVFNTX0wyLW9QM1lzekNmcEJlUER3d0draUhfVWhfdGx3?oc=5",
+   "date": "2026-12-27T15:03:30.000Z",
    "type": "media",
    "kind": "article",
    "source": "日本経済新聞",
