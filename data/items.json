@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T23:06:11.340Z",
- "lastAttempt": "2027-01-01T23:06:11.340Z",
+ "updatedAt": "2027-01-02T00:06:07.184Z",
+ "lastAttempt": "2027-01-02T00:06:07.184Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
@@ -29,7 +29,7 @@
   {
    "title": "サイバー攻撃急増 情報漏洩相次ぐ",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zNkpvMjJPT3JkNkR6WWFJQUZEWkM4alpHa1JUZmhmRkhLUGU1WGo4Um1iLTZkdDdVZnAzNVQ1c2t3aUgtX2hzSV9Ld2p3eUx0aURuUTVqc2VqS3RsbFVGODZRSQ?oc=5",
-   "date": "2027-01-01T14:22:36.000Z",
+   "date": "2027-01-01T15:22:50.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
@@ -409,20 +409,9 @@
    "mention": "body"
   },
   {
-   "title": "取り調べ手法の再定義も 検察官が「被告」に、相次ぐ付審判決定 AIで適正化目指す 回顧2026",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94TWpaSnMzbHRRYWNoLVBnVms5ZkRCRmFTQkFXdWlUcnlXQkNDbXRnWUdDM21EdzktQ3N5MXpGOGtlRlFDZWNfU1ltNmI0NlBTbGpRQkZKdzJBYUZCZ2NLcHczaUJrdWlmcUpKcFVFQ3RRMXZhcUE?oc=5",
-   "date": "2026-12-29T07:06:36.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "産経新聞",
-   "mediaId": "sankei",
-   "firstSeen": "2026-12-29T12:06:18.754Z",
-   "mention": "body"
-  },
-  {
    "title": "なんで勉強しなくちゃいけないの？",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnVjU09JN0cwMXlydmdsVjlnX2dzX3F2X01mOEhnc2ROOG9ZOC1HZTVCdjVpcS1ISDZmYnFrbXVpRFhhb0NzeEFpZE95ZENLS0MyaVdoaTIwQm4teXFUeFNKR1BMX2pFZTYxS1JvaGtrdXoxWUMxSFZIQXIwRE0zbDNQemZYekstVmp2VXEtVQ?oc=5",
-   "date": "2026-12-29T05:53:28.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SUnFfRy1LcTM1SUdBQnNVWlhOVWM0dVM5NFRESXZCQUVwbThxMHAyZlZpd05XRGd2MWlHaC1TcF9Ja1JLdVZkdG5aVGJUWEhTbUE?oc=5",
+   "date": "2026-12-29T08:00:00.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ東京",
@@ -431,6 +420,17 @@
     "anno"
    ],
    "firstSeen": "2026-12-21T19:06:10.272Z",
+   "mention": "body"
+  },
+  {
+   "title": "取り調べ手法の再定義も 検察官が「被告」に、相次ぐ付審判決定 AIで適正化目指す 回顧2026",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94TWpaSnMzbHRRYWNoLVBnVms5ZkRCRmFTQkFXdWlUcnlXQkNDbXRnWUdDM21EdzktQ3N5MXpGOGtlRlFDZWNfU1ltNmI0NlBTbGpRQkZKdzJBYUZCZ2NLcHczaUJrdWlmcUpKcFVFQ3RRMXZhcUE?oc=5",
+   "date": "2026-12-29T07:06:36.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "産経新聞",
+   "mediaId": "sankei",
+   "firstSeen": "2026-12-29T12:06:18.754Z",
    "mention": "body"
   },
   {
