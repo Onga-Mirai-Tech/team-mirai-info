@@ -1,9 +1,27 @@
 {
- "updatedAt": "2027-01-02T02:06:09.234Z",
- "lastAttempt": "2027-01-02T02:06:09.234Z",
+ "updatedAt": "2027-01-02T03:06:23.641Z",
+ "lastAttempt": "2027-01-02T03:06:23.641Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "YouTube 党公式",
+  "YouTube 安野貴博",
+  "YouTube 小林修平",
+  "YouTube 須田英太郎",
+  "YouTube 高山聡史",
+  "YouTube 武藤かず子"
+ ],
  "items": [
+  {
+   "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9Sem5IWXFPYWFtbXVNRU0yU3YwZFQxVXVwSFlEYWpYbklKSHBocXducE1BandlMmNkRzFtOTZQNmdsRUVCX0hGYTVoUjY2clYwbkZ6eVdST0xHM3B4ZUNHZ3B1RXFMLVNSVU4zVlRZOFF6dU14YXdOZXVtUWRPN0VJNTVxV1diZkRqVjRjSGpKUQ?oc=5",
+   "date": "2027-01-02T02:50:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-28T12:06:12.060Z",
+   "mention": "body"
+  },
   {
    "title": "進化するAI 可能性とリスクは…",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWDBOclloRHY0eldzbGx1dXNtOFZGMTJ1VWNRQ3JyX1ItZjhTM19xODk4TndiVnN4ZjY1SjJuSjlIbmpZam1ZdHlIMHpvUFBLX1dYdTlHTW51SlhFODlHQWYzSQ?oc=5",
@@ -13,17 +31,6 @@
    "source": "テレビ朝日",
    "mediaId": "tvasahi",
    "firstSeen": "2026-11-18T18:06:04.049Z",
-   "mention": "body"
-  },
-  {
-   "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9Sem5IWXFPYWFtbXVNRU0yU3YwZFQxVXVwSFlEYWpYbklKSHBocXducE1BandlMmNkRzFtOTZQNmdsRUVCX0hGYTVoUjY2clYwbkZ6eVdST0xHM3B4ZUNHZ3B1RXFMLVNSVU4zVlRZOFF6dU14YXdOZXVtUWRPN0VJNTVxV1diZkRqVjRjSGpKUQ?oc=5",
-   "date": "2027-01-01T20:50:43.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-28T12:06:12.060Z",
    "mention": "body"
   },
   {
