@@ -1,8 +1,10 @@
 {
- "updatedAt": "2027-01-02T16:36:59.123Z",
- "lastAttempt": "2027-01-02T16:36:59.123Z",
+ "updatedAt": "2027-01-02T17:06:15.974Z",
+ "lastAttempt": "2027-01-02T17:06:15.974Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 小林修平"
+ ],
  "items": [
   {
    "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
