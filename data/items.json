@@ -1,8 +1,10 @@
 {
- "updatedAt": "2027-01-02T09:06:10.843Z",
- "lastAttempt": "2027-01-02T09:06:10.843Z",
+ "updatedAt": "2027-01-02T10:06:14.746Z",
+ "lastAttempt": "2027-01-02T10:06:14.746Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 テレビ東京"
+ ],
  "items": [
   {
    "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
@@ -17,7 +19,7 @@
   },
   {
    "title": "未年生まれ国会議員に抱負聞く ７５人、山積課題どう突破",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndC1FRW9iNkFGUXc2NVFMUHlhSHlWY2tfdXUxSXdOZHZNTGRJZjBJTnlKTXZLU2haMXVvODUzeDA0cFplRGRFMG85NDRYWkppUkVQYmpwQy1GSkZtNUZIc2twQWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yUk0za210YXBHQ3A0RlRxUUFYdDZOazNiVVkzSkNyRC02LVF6TmtpRkNhLWxDWTVyOFkxRXRfaTFjZUlLQlpMYnJzQUs4OUVCdVI0?oc=5",
    "date": "2027-01-02T07:32:20.000Z",
    "type": "media",
    "kind": "article",
