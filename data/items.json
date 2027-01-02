@@ -1,15 +1,14 @@
 {
- "updatedAt": "2027-01-02T05:06:25.965Z",
- "lastAttempt": "2027-01-02T05:06:25.965Z",
+ "updatedAt": "2027-01-02T06:06:27.994Z",
+ "lastAttempt": "2027-01-02T06:06:27.994Z",
  "fetchOk": true,
  "failedSources": [
   "YouTube 党公式",
   "YouTube 安野貴博",
-  "YouTube 古川あおい",
-  "YouTube 小林修平",
   "YouTube 須田英太郎",
   "YouTube 高山聡史",
-  "YouTube 武藤かず子"
+  "YouTube 武藤かず子",
+  "ニュース検索 宇佐美登"
  ],
  "items": [
   {
@@ -26,7 +25,7 @@
   {
    "title": "総理「任命責任を重く受け止める」 関文科大臣の辞任めぐり",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nb2FiaGplSWVJMWdlMjZSX0hrOUM5b0tGVVhhRXI2U0wzR0Y4eWM2cE5Jb19pU05BNXZ2V0cyTk9IYUpaZTRIR1RQTDV5VHNrd00wYmJuUUZxTjdZNVRiSzNn?oc=5",
-   "date": "2027-01-02T00:12:40.000Z",
+   "date": "2027-01-02T02:11:01.000Z",
    "type": "media",
    "kind": "article",
    "source": "テレビ朝日",
