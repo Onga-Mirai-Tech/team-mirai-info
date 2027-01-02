@@ -1,8 +1,10 @@
 {
- "updatedAt": "2027-01-02T14:06:10.950Z",
- "lastAttempt": "2027-01-02T14:06:10.950Z",
+ "updatedAt": "2027-01-02T15:06:15.503Z",
+ "lastAttempt": "2027-01-02T15:06:15.503Z",
  "fetchOk": true,
- "failedSources": [],
+ "failedSources": [
+  "ニュース検索 高山聡史"
+ ],
  "items": [
   {
    "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
