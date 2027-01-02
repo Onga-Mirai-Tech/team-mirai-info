@@ -1,9 +1,20 @@
 {
- "updatedAt": "2027-01-02T08:06:10.989Z",
- "lastAttempt": "2027-01-02T08:06:10.989Z",
+ "updatedAt": "2027-01-02T09:06:10.843Z",
+ "lastAttempt": "2027-01-02T09:06:10.843Z",
  "fetchOk": true,
  "failedSources": [],
  "items": [
+  {
+   "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9Sem5IWXFPYWFtbXVNRU0yU3YwZFQxVXVwSFlEYWpYbklKSHBocXducE1BandlMmNkRzFtOTZQNmdsRUVCX0hGYTVoUjY2clYwbkZ6eVdST0xHM3B4ZUNHZ3B1RXFMLVNSVU4zVlRZOFF6dU14YXdOZXVtUWRPN0VJNTVxV1diZkRqVjRjSGpKUQ?oc=5",
+   "date": "2027-01-02T08:50:43.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2026-12-28T12:06:12.060Z",
+   "mention": "body"
+  },
   {
    "title": "未年生まれ国会議員に抱負聞く ７５人、山積課題どう突破",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndC1FRW9iNkFGUXc2NVFMUHlhSHlWY2tfdXUxSXdOZHZNTGRJZjBJTnlKTXZLU2haMXVvODUzeDA0cFplRGRFMG85NDRYWkppUkVQYmpwQy1GSkZtNUZIc2twQWc?oc=5",
@@ -24,17 +35,6 @@
    "source": "共同通信",
    "mediaId": "kyodo",
    "firstSeen": "2027-01-02T08:06:10.989Z",
-   "mention": "body"
-  },
-  {
-   "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9Sem5IWXFPYWFtbXVNRU0yU3YwZFQxVXVwSFlEYWpYbklKSHBocXducE1BandlMmNkRzFtOTZQNmdsRUVCX0hGYTVoUjY2clYwbkZ6eVdST0xHM3B4ZUNHZ3B1RXFMLVNSVU4zVlRZOFF6dU14YXdOZXVtUWRPN0VJNTVxV1diZkRqVjRjSGpKUQ?oc=5",
-   "date": "2027-01-02T05:29:26.000Z",
-   "type": "media",
-   "kind": "article",
-   "source": "テレビ東京",
-   "mediaId": "tvtokyo",
-   "firstSeen": "2026-12-28T12:06:12.060Z",
    "mention": "body"
   },
   {
