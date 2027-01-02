@@ -1,10 +1,8 @@
 {
- "updatedAt": "2027-01-02T10:06:14.746Z",
- "lastAttempt": "2027-01-02T10:06:14.746Z",
+ "updatedAt": "2027-01-02T11:06:04.827Z",
+ "lastAttempt": "2027-01-02T11:06:04.827Z",
  "fetchOk": true,
- "failedSources": [
-  "ニュース検索 テレビ東京"
- ],
+ "failedSources": [],
  "items": [
   {
    "title": "日曜サロン【小池百合子（東京都知事）…「税の使い道国は透明化を」】",
@@ -15,6 +13,17 @@
    "source": "テレビ東京",
    "mediaId": "tvtokyo",
    "firstSeen": "2026-12-28T12:06:12.060Z",
+   "mention": "body"
+  },
+  {
+   "title": "番組まるごと｜NIKKEI 日曜サロン",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sNXRiQlRyUklOV2ptOFZKNVpuR2F6bXY0MWM3YTltdENMLUFwUzZFUjQ5SXRGanVwdzk1cHE0dVZmem9WLWZCdGo4NXJDUXJoRjRHS0hXUQ?oc=5",
+   "date": "2027-01-02T08:09:39.000Z",
+   "type": "media",
+   "kind": "article",
+   "source": "テレビ東京",
+   "mediaId": "tvtokyo",
+   "firstSeen": "2027-01-02T11:06:04.827Z",
    "mention": "body"
   },
   {
